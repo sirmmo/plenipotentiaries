@@ -39,7 +39,7 @@ export function seal(colour, letter, size = 44, opts = {}) {
 export function hall(style, seats, labels = {}) {
   const W = 360; const H = 236;
   const n = seats.length;
-  const renaissance = style === 'renaissance';
+  const renaissance = style === 'renaissance' || style === 'baroque';
   const table = renaissance
     ? `<ellipse cx="180" cy="118" rx="118" ry="62" fill="var(--wood)" stroke="var(--ink)" stroke-width="2"/>
        <ellipse cx="180" cy="114" rx="108" ry="54" fill="var(--cloth)" opacity=".92"/>
@@ -75,7 +75,7 @@ export function hall(style, seats, labels = {}) {
 
 /** A ball (Vienna) or a banquet (Lodi): a small scene for the influence sheet and the chronicle. */
 export function ballroom(style) {
-  if (style === 'renaissance') {
+  if (style === 'renaissance' || style === 'baroque') {
     return `<svg class="scene" viewBox="0 0 320 140" aria-hidden="true">
       <path d="M20 30 Q160 -10 300 30" fill="none" stroke="var(--rule)" stroke-width="2"/>
       ${[60, 130, 200, 270].map((x) => `<path d="M${x - 20} 30 Q${x} 10 ${x + 20} 30 L${x + 20} 70 L${x - 20} 70 Z" fill="none" stroke="var(--rule)" stroke-width="1"/>`).join('')}
@@ -99,7 +99,7 @@ export function ballroom(style) {
 
 /** A small ornament for headings: a laurel (Biedermeier) or a knot (Renaissance). */
 export function ornament(style) {
-  return style === 'renaissance'
+  return style === 'renaissance' || style === 'baroque'
     ? '<svg class="orn" viewBox="0 0 120 16" aria-hidden="true"><path d="M2 8 H44 M76 8 H118" stroke="currentColor" stroke-width="1"/><path d="M60 2 L66 8 L60 14 L54 8 Z M48 8 q6 -6 12 0 q6 6 12 0" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>'
     : '<svg class="orn" viewBox="0 0 120 16" aria-hidden="true"><path d="M2 8 H40 M80 8 H118" stroke="currentColor" stroke-width="1"/><g fill="currentColor">' + [0, 1, 2, 3].map((i) => `<ellipse cx="${44 + i * 5}" cy="${6 + (i % 2) * 4}" rx="3" ry="1.4" transform="rotate(${i % 2 ? 30 : -30} ${44 + i * 5} 8)"/><ellipse cx="${76 - i * 5}" cy="${6 + (i % 2) * 4}" rx="3" ry="1.4" transform="rotate(${i % 2 ? -30 : 30} ${76 - i * 5} 8)"/>`).join('') + '<circle cx="60" cy="8" r="2.4"/></g></svg>';
 }

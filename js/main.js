@@ -17,7 +17,8 @@ import { createVoiceFor, voiceSettingsSheet } from './voice.js';
 import { OnlineCtl, onlineSheet } from './net.js';
 import { achievementsFor, unlock, showAchievements } from './achievements.js';
 
-const SCENARIOS = ['vienna', 'lodi'];
+// The scenarios, in the order of their dates (game/scenarios.json); each map is fetched when chosen.
+let SCENARIOS = ['vienna', 'lodi'];
 const GAME = new URL('../game/', import.meta.url);
 
 export const app = {
@@ -34,21 +35,27 @@ window.__pleni = app;
 async function boot() {
   await setLang(store.get('lang', preferredLang()));
   window.WavedashHook?.progress(0.2);
-  for (const id of SCENARIOS) {
+  SCENARIOS = await fetch(new URL('scenarios.json', GAME)).then((r) => r.json());
+  await Promise.all(SCENARIOS.map(async (id, i) => {
     const base = new URL(`${id}/`, GAME);
-    const [G, look] = await Promise.all([loadGameUrl(base), fetch(new URL('look.json', base)).then((r) => r.json())]);
-    app.scenarios[id] = { G, look };
-    window.WavedashHook?.progress(0.3 + 0.3 * SCENARIOS.indexOf(id));
-  }
+    try {
+      const [G, look] = await Promise.all([loadGameUrl(base, { map: false }), fetch(new URL('look.json', base)).then((r) => r.json())]);
+      app.scenarios[id] = { G, look, base };
+    } catch (e) { console.error(`scenario ${id}:`, e); }
+    window.WavedashHook?.progress(0.2 + (0.5 * (i + 1)) / SCENARIOS.length);
+  }));
+  SCENARIOS = SCENARIOS.filter((id) => app.scenarios[id]);
   if (!app.scenarios[app.sid]) app.sid = 'vienna';
-  setScenario(app.sid);
+  await setScenario(app.sid);
   const q = new URLSearchParams(location.search);
   window.WavedashHook?.ready();
   renderTitle();
   if (q.get('room')) await onlineSheet(app, { join: q.get('room').toUpperCase() });
 }
 
-function setScenario(id) {
+async function setScenario(id) {
+  const sc = app.scenarios[id];
+  if (!sc.G.map) sc.G.map = await fetch(new URL('map.json', sc.base)).then((r) => r.json());
   app.sid = id;
   app.G = app.scenarios[id].G;
   app.look = app.scenarios[id].look;
@@ -77,10 +84,8 @@ function renderTitle() {
   const saved = store.get('save');
   const sc = (id) => {
     const { G, look } = app.scenarios[id];
-    return h(`button.scenario-card${id === app.sid ? '.on' : ''}`, { type: 'button', 'data-scenario': id, onclick: () => { setScenario(id); renderTitle(); } },
-      svg(`<svg class="card-art" viewBox="0 0 100 60" aria-hidden="true">${look.style === 'renaissance'
-        ? '<path d="M10 50 V22 Q50 2 90 22 V50" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="50" cy="32" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M41 32h18M50 23v18" stroke="currentColor" stroke-width="1.5"/>'
-        : '<rect x="14" y="18" width="72" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M26 18v-8h48v8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="50" cy="33" r="7" fill="currentColor" opacity=".7"/>'}</svg>`),
+    return h(`button.scenario-card${id === app.sid ? '.on' : ''}`, { type: 'button', 'data-scenario': id, 'data-look': look.style, 'aria-pressed': id === app.sid ? 'true' : 'false', onclick: async () => { await setScenario(id); renderTitle(); } },
+      h('span.year', String(G.scenario.year)),
       h('strong', N(G.scenario.name)), h('span.dates', N(G.scenario.dates)));
   };
   main().replaceChildren(h('section.title',
@@ -88,7 +93,8 @@ function renderTitle() {
       svg(ornament(app.look.style)),
       h('h1', t('game.title')), h('p.tagline', t('game.tagline')),
       svg(ornament(app.look.style))),
-    h('div.scenarios', SCENARIOS.map(sc)),
+    h('h2.pick', t('title.pick')),
+    h('div.scenarios', SCENARIOS.filter((id) => app.scenarios[id]).map(sc)),
     h('p.intro', N(app.G.scenario.intro)),
     h('div.title-actions',
       h('button.primary.big', { type: 'button', 'data-act': 'new', onclick: () => renderSetup() }, t('title.new')),
@@ -141,6 +147,7 @@ export function renderSetup(mode = setupState.mode) {
         h('p.hint', t(`setup.mode.${mode}.about`)),
         h('h2', one ? t('setup.power') : t('setup.powers')),
         h('div.power-grid', G.players.map(powerCard)),
+        (G.absent || []).length ? h('p.hint', t('setup.absent', { list: G.absent.map(pname).join(', ') })) : null,
         h('p.hint', one ? t('setup.power.about') : t('setup.powers.about', { n: setupState.powers.length }))),
       h('section.panel',
         h('h2', t('setup.preset')),
@@ -209,9 +216,9 @@ class LocalCtl {
   stop() { clearInterval(this.timer); }
 }
 
-function resume(saved) {
+async function resume(saved) {
   if (!app.scenarios[saved.scenario]) return;
-  setScenario(saved.scenario);
+  await setScenario(saved.scenario);
   const ctl = Object.create(LocalCtl.prototype);
   ctl.G = app.G;
   ctl.setup = saved.setup;
@@ -350,6 +357,7 @@ function termSheet(key) {
 /** Where an aim stands now: won, lost, on the table, opposed, held by an army, threatened, safe, not raised. */
 function aimStatus(o) {
   const G = app.G; const S0 = S();
+  if (o.measure) return { k: 'measure', n: Math.round(objectiveShare(G, o, treatyFor(G, S0)) * 100) };
   const inTreaty = new Set(S0.treaty);
   const table = [...S0.drafts.map((d) => ({ ...d, draft: true })), ...S0.packages.filter((k) => k.status === 'pending')];
   const on = (id) => table.find((k) => k.clauses.includes(id));
@@ -387,6 +395,7 @@ function aimStatusText(st) {
     case 'threat': return t('aim.threat', { n: st.pkg });
     case 'safe-settled': return t('aim.safe-settled');
     case 'safe': return t('aim.safe');
+    case 'measure': return t('aim.measure', { n: st.n });
     default: return t('aim.raise');
   }
 }
@@ -561,6 +570,12 @@ function advice(k, draft, eff) {
   return t('advice.neutral');
 }
 
+/** The table a package is negotiated at, where the congress has two. */
+function venueTag(clauses) {
+  const v = clauses.map((id) => app.G.issues[app.G.clauses[id].issue]?.venue).find(Boolean);
+  return v && app.G.venues?.[v] ? h('span.tag.venue', N(app.G.venues[v].name)) : null;
+}
+
 function packageCard(k, draft) {
   const S0 = S();
   const G = app.G;
@@ -575,7 +590,7 @@ function packageCard(k, draft) {
   const blocked = !draft && S0.phase === 'sign' && k.signers.some((p) => p !== me && k.sigs[p] === false);
   const tone = draft ? 'draft' : blocked ? 'blocked' : eff > 0 ? 'good' : eff < 0 ? 'bad' : 'neutral';
   return h(`article.pkg.tone-${tone}${mineToSign && sig === undefined ? '.todo' : ''}`, { 'data-pkg': k.id },
-    h('header', h('span.pkg-no', `№ ${k.id}`), h('span.pkg-by', t('agenda.by', { who })), k.round < S0.round ? h('span.tag', t('agenda.older')) : null),
+    h('header', h('span.pkg-no', `№ ${k.id}`), h('span.pkg-by', t('agenda.by', { who })), venueTag(k.clauses), k.round < S0.round ? h('span.tag', t('agenda.older')) : null),
     h('ol.clauses', k.clauses.map((id) => h('li', { 'data-clause': id }, clauseName(id), objectiveMarks(id)))),
     h('p.advice', advice(k, draft, eff), net ? h('small', ` · ${t('pkg.public', { n: net > 0 ? `+${net}` : net })}`) : null),
     h('div.signers', h('small', t('pkg.signers'), ' ', term('signers'), ' '), signers.map((p) => {
@@ -830,7 +845,7 @@ function clausePicker(chosen, done, opts = {}) {
         const cs = Object.values(G.clauses).filter((c) => c.issue === iss.id && clauseOn(G, S0, c.id));
         const settled = cs.filter((c) => S0.slots[c.slot]).length === cs.length;
         return h('details.issue', { open: cs.some((c) => sel.includes(c.id)) || undefined },
-          h('summary', N(iss.name), settled ? h('em', ` — ${t('pick.settled')}`) : ''),
+          h('summary', N(iss.name), iss.venue && G.venues?.[iss.venue] ? h('span.tag.venue', N(G.venues[iss.venue].name)) : null, settled ? h('em', ` — ${t('pick.settled')}`) : ''),
           iss.about ? h('p.hint', N(iss.about)) : null,
           h('ul', cs.map((c) => {
             const on = sel.includes(c.id);
@@ -909,7 +924,7 @@ function paneTreaty() {
   for (const id of S0.treaty) (byIssue[G.clauses[id].issue] = byIssue[G.clauses[id].issue] || []).push(id);
   let art = 0;
   return h('article.treaty-doc',
-    h('header', svg(ornament(app.look.style)), h('h2', t(`treaty.title.${app.look.style}`)), h('p.sub', N(G.scenario.dates))),
+    h('header', svg(ornament(app.look.style)), h('h2', app.look.treaty ? N(app.look.treaty) : t(`treaty.title.${app.look.style}`)), h('p.sub', N(G.scenario.dates))),
     S0.treaty.length ? Object.values(G.issues).sort((a, b) => a.order - b.order).filter((i) => byIssue[i.id]).map((i) => h('section', h('h3', N(i.name)),
       byIssue[i.id].map((id) => h('p.article', h('span.art-no', t('treaty.article', { n: ++art })), ' ', N(G.clauses[id].text || G.clauses[id].short))))) : h('p.empty', t('treaty.empty')),
     S0.treaty.length ? h('footer.signatures', G.players.map((p) => h('span.sig', { style: { color: P(p).colour } }, N(P(p).envoy) || pname(p)))) : null);
@@ -966,7 +981,7 @@ function sessionSummary(entries, round, sc = {}) {
   const stall = [...entries].reverse().find((l) => l.k === 'stalled');
   const moved = stall && stall.a?.clock !== S0.clock ? t('summary.clock.events', { was: stall.a.clock }) : '';
   sheet({
-    title: S0.phase === 'plenary' ? t('summary.final') : t('summary.title', { n: round, when: N(app.G.scenario.calendar[round - 1] || '') }), closeLabel: t('ui.continue'), kind: 'gazette-veil',
+    title: S0.phase === 'plenary' ? t('summary.final') : t('summary.title', { n: round, when: N(app.G.scenario.calendar[round - 1] || '') }), closeLabel: t('ui.close'), kind: 'gazette-veil',
     body: h('div.gazette', svg(ornament(app.look.style)), forYou, h('h3', t('summary.happened')), chronicle(keep),
       S0.toggles.war_clock ? h('p.war-line', svg(clockDial(S0.clock, app.G.war.collapse_at, app.G.war.resume_at)), t('summary.clock', { n: S0.clock, max: app.G.war.collapse_at }), moved ? ` ${moved}` : '', ' ', term('warclock')) : null),
     actions: [{ label: t('ui.continue'), primary: true, onclick: (s) => s.close() }, { label: t('tab.map'), onclick: (s) => { s.close(); app.tab = 'map'; renderCongress(); } }],
@@ -1066,6 +1081,10 @@ function renderDebrief() {
       h('tbody', R.ranking.map(scoreRow), h('tr.minor-head', h('td', { colspan: 4 }, t('debrief.minors'))), G.minors.filter((p) => R.powers[p] && !R.ranking.includes(p)).map(scoreRow))),
     h('p.hint', t('debrief.bonus.about', { durable: G.score.durable_bonus, opinion: G.score.opinion_bonus })),
     R.standing?.length ? h('p.hint', t('debrief.standing', { list: R.standing.map(clauseName).join('; ') })) : null,
+    (G.absent || []).length && !S0.collapsed ? h('section.received', (G.absent || []).map((p) => {
+      const l = [...S0.log].reverse().find((x) => (x.k === 'received' || x.k === 'received-refused') && x.a.p === p);
+      return l ? h('p', h('strong', pname(p)), ': ', t(l.k === 'received' ? 'debrief.accepted' : 'debrief.refusedtreaty', { loss: l.a.loss })) : null;
+    })) : null,
     ach.length ? h('section.ach-won', h('h2', t('debrief.achievements')), h('ul', ach.map((a) => h('li', t(`ach.${a}`))))) : null,
     h('section', h('h2', t('debrief.hands')), h('p.hint', t('debrief.hands.about')), G.players.map(handBlock)),
     h('section.history', h('h2', t('debrief.history')), h('p', t('debrief.similarity', { n: similarity, same, of: histAll.length })),
@@ -1089,4 +1108,4 @@ boot().catch((e) => {
 });
 
 /** For the lobby, when a room plays the other scenario. */
-export function setScenarioExternal(id) { if (app.scenarios[id]) setScenario(id); }
+export async function setScenarioExternal(id) { if (app.scenarios[id]) await setScenario(id); }

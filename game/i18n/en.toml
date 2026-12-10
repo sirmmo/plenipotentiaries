@@ -6,6 +6,7 @@ title = "Plenipotentiaries"
 tagline = "The war is over. The peace is not."
 
 [title]
+pick = "Choose a congress"
 new = "New congress"
 continue = "Continue: {scenario}"
 online = "Play online"
@@ -27,6 +28,7 @@ session = "Session {n} of {of}"
 "session.short" = "session {n}"
 
 [setup]
+absent = "Not at the table: {list}. They receive the treaty at the end and accept or refuse it."
 mode = "Who plays"
 "mode.solo" = "Solo"
 "mode.hotseat" = "Hot seat"
@@ -216,6 +218,8 @@ tabled = "Drafted: it will be tabled when the talks close."
 title = "Chronicle"
 
 [log]
+received-refused = "{p}, not at the table, receives the treaty and refuses it."
+received = "{p}, not at the table, receives the treaty and accepts it."
 open = "The congress opens."
 session = "Session {round} opens."
 tabled = "Tabled: {pkgs}."
@@ -377,6 +381,8 @@ cannot = "Not possible now (money, or nobody to use it on)."
 [treaty]
 "title.biedermeier" = "Final Act of the Congress"
 "title.renaissance" = "Instrumentum Pacis"
+"title.baroque" = "Instrument of Peace"
+"title.modern" = "Treaty of Peace"
 article = "Art. {n}."
 empty = "Nothing has been signed yet."
 
@@ -430,6 +436,8 @@ aims = "Your sovereign charges you to obtain, in this order of importance:"
 partial = "Partial gains count partially. Keep these instructions to yourself: the others will try to guess them."
 "sign.biedermeier" = "The Chancellery"
 "sign.renaissance" = "Datum in Cancellaria"
+"sign.baroque" = "Given at the Chancery"
+"sign.modern" = "The Secretariat"
 go = "To the congress"
 
 [privacy]
@@ -527,6 +535,8 @@ rules = "Letters written by a model are marked as such. They are not historical 
 "problem.timeout" = "The model took too long: the rule book writes."
 
 [debrief]
+refusedtreaty = "not at the table, refused the treaty (it would have lost {loss} in public value). What followed is in the chronicle."
+accepted = "not at the table, accepted the treaty (it lost {loss} in public value)."
 bonus = "Bonuses / penalties"
 "bonus.about" = "Scores are out of 100: the bonuses ({durable} each for a durable peace, up to ±{opinion} for opinion at home) make up what the instructions missed, but never go past 100; penalties for refusing the treaty or for war take away, never below nothing."
 standing = "Left open by the treaty, held by the occupier (counted at one half, unrecognised): {list}."
@@ -590,6 +600,7 @@ ROOM_OF_THREE = "A room of envoys"
 "ROOM_OF_THREE.about" = "Finish an online congress with three people or more."
 
 [why]
+venues = "A package is negotiated at one table: these clauses belong to different venues."
 opinion = "Your public at home will not stand for so great a concession in one package."
 empty = "Choose at least one clause."
 too-many = "Too many clauses for one package."
@@ -658,6 +669,7 @@ durable = "If at the end no great power is humiliated (left with very little of 
 signers = "Every power listed must sign for the package to pass. Name in green: has signed. Struck through: has rejected. “(if № 5)”: signs only if package № 5 passes too. Plain: not decided yet."
 
 [aim]
+measure = "Now {n}%"
 won = "In the treaty ✓ {n}%"
 lost = "Lost: {what} was signed"
 table = "On the table: package № {n}"

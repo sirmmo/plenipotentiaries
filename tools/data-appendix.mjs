@@ -8,7 +8,8 @@ const MARK = '<!-- appendix: written by tools/data-appendix.mjs; do not edit bel
 const file = new URL('../DATA.md', import.meta.url);
 const head = readFileSync(file, 'utf8').split(MARK)[0].trimEnd();
 const out = [head, '', MARK, ''];
-for (const id of ['vienna', 'lodi']) {
+const ids = JSON.parse(readFileSync(new URL('../game/scenarios.json', import.meta.url), 'utf8')).filter((id) => { try { readFileSync(new URL(`../game/${id}/scenario.toml`, import.meta.url)); return true; } catch { return false; } });
+for (const id of ids) {
   const G = await loadGameDir(new URL(`../game/${id}/`, import.meta.url).pathname, { map: false });
   const en = (x) => (x && (x.en || x.it)) || '';
   out.push(`# Appendix: ${en(G.scenario.name)}, objectives`, '', '| Objective | Power | Weight | Fixed | Achieved by (share) / spoiled by | Source |', '|---|---|---|---|---|---|');

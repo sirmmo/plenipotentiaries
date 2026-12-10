@@ -5,6 +5,7 @@ title = "Plenipotenziari"
 tagline = "La guerra è finita. La pace no."
 
 [title]
+pick = "Scegli un congresso"
 new = "Nuovo congresso"
 continue = "Continua: {scenario}"
 online = "Gioca online"
@@ -26,6 +27,7 @@ session = "Sessione {n} di {of}"
 "session.short" = "sessione {n}"
 
 [setup]
+absent = "Assenti dal tavolo: {list}. Ricevono il trattato alla fine e lo accettano o lo respingono."
 mode = "Chi gioca"
 "mode.solo" = "Da solo"
 "mode.hotseat" = "A turno"
@@ -215,6 +217,8 @@ tabled = "Preparato: andrà sul tavolo alla fine dei colloqui."
 title = "Cronaca"
 
 [log]
+received-refused = "{p}, assente dal tavolo, riceve il trattato e lo respinge."
+received = "{p}, assente dal tavolo, riceve il trattato e lo accetta."
 open = "Il congresso si apre."
 session = "Si apre la sessione {round}."
 tabled = "Sul tavolo: {pkgs}."
@@ -376,6 +380,8 @@ cannot = "Non possibile ora (denaro, o nessuno su cui usarlo)."
 [treaty]
 "title.biedermeier" = "Atto finale del Congresso"
 "title.renaissance" = "Instrumentum Pacis"
+"title.baroque" = "Strumento di pace"
+"title.modern" = "Trattato di pace"
 article = "Art. {n}."
 empty = "Ancora non si è firmato nulla."
 
@@ -429,6 +435,8 @@ aims = "Il vostro sovrano vi incarica di ottenere, in quest'ordine d'importanza:
 partial = "I risultati parziali contano in parte. Tenete per voi queste istruzioni: gli altri cercheranno di indovinarle."
 "sign.biedermeier" = "La Cancelleria"
 "sign.renaissance" = "Datum in Cancellaria"
+"sign.baroque" = "Dato in Cancelleria"
+"sign.modern" = "La Segreteria"
 go = "Al congresso"
 
 [privacy]
@@ -526,6 +534,8 @@ rules = "Le lettere scritte da un modello sono segnalate come tali. Non sono cit
 "problem.timeout" = "Il modello ci ha messo troppo: scrive il regolamento."
 
 [debrief]
+refusedtreaty = "assente dal tavolo, ha respinto il trattato (avrebbe perso {loss} di valore pubblico). Il seguito è nella cronaca."
+accepted = "assente dal tavolo, ha accettato il trattato (perdendo {loss} di valore pubblico)."
 bonus = "Premi / penalità"
 "bonus.about" = "I punti sono su 100: i premi ({durable} a testa per una pace duratura, fino a ±{opinion} per l'opinione in patria) colmano ciò che le istruzioni non hanno ottenuto, ma non oltre 100; le penalità per il rifiuto del trattato o per la guerra tolgono, mai sotto zero."
 standing = "Lasciato aperto dal trattato, tenuto da chi lo occupa (conta a metà, non riconosciuto): {list}."
@@ -589,6 +599,7 @@ ROOM_OF_THREE = "Una stanza d'inviati"
 "ROOM_OF_THREE.about" = "Finisci un congresso online con tre persone o più."
 
 [why]
+venues = "Un pacchetto si tratta a un solo tavolo: queste clausole appartengono a sedi diverse."
 opinion = "Il tuo pubblico in patria non tollererebbe una concessione così grande in un solo pacchetto."
 empty = "Scegli almeno una clausola."
 too-many = "Troppe clausole per un pacchetto."
@@ -657,6 +668,7 @@ durable = "Se alla fine nessuna grande potenza è umiliata (rimasta con pochissi
 signers = "Ogni potenza elencata deve firmare perché il pacchetto passi. Nome in verde: ha firmato. Barrato: ha respinto. «(se № 5)»: firma solo se passa anche il pacchetto № 5. Normale: non ha ancora deciso."
 
 [aim]
+measure = "Ora {n}%"
 won = "Nel trattato ✓ {n}%"
 lost = "Perso: è stato firmato {what}"
 table = "Sul tavolo: pacchetto № {n}"

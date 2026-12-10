@@ -7,6 +7,7 @@ title = "Die Bevollmächtigten"
 tagline = "Der Krieg ist vorbei. Der Frieden nicht."
 
 [title]
+pick = "Wähle einen Kongress"
 new = "Neuer Kongress"
 continue = "Fortsetzen: {scenario}"
 online = "Online spielen"
@@ -28,6 +29,7 @@ session = "Sitzung {n} von {of}"
 "session.short" = "Sitzung {n}"
 
 [setup]
+absent = "Nicht am Tisch: {list}. Sie erhalten den Vertrag am Ende und nehmen ihn an oder lehnen ihn ab."
 mode = "Wer spielt"
 "mode.solo" = "Allein"
 "mode.hotseat" = "Reihum"
@@ -217,6 +219,8 @@ tabled = "Entworfen: Es kommt auf den Tisch, wenn die Gespräche enden."
 title = "Chronik"
 
 [log]
+received-refused = "{p}, nicht am Tisch, erhält den Vertrag und lehnt ihn ab."
+received = "{p}, nicht am Tisch, erhält den Vertrag und nimmt ihn an."
 open = "Der Kongress wird eröffnet."
 session = "Sitzung {round} beginnt."
 tabled = "Auf dem Tisch: {pkgs}."
@@ -378,6 +382,8 @@ cannot = "Jetzt nicht möglich (Geld, oder niemand dafür)."
 [treaty]
 "title.biedermeier" = "Schlussakte des Kongresses"
 "title.renaissance" = "Instrumentum Pacis"
+"title.baroque" = "Friedensinstrument"
+"title.modern" = "Friedensvertrag"
 article = "Art. {n}."
 empty = "Noch ist nichts unterschrieben."
 
@@ -431,6 +437,8 @@ aims = "Ihr Souverän beauftragt Sie, in dieser Reihenfolge der Wichtigkeit zu e
 partial = "Teilerfolge zählen teilweise. Behalten Sie diese Instruktionen für sich: Die anderen werden versuchen, sie zu erraten."
 "sign.biedermeier" = "Die Staatskanzlei"
 "sign.renaissance" = "Datum in Cancellaria"
+"sign.baroque" = "Gegeben in der Kanzlei"
+"sign.modern" = "Das Sekretariat"
 go = "Zum Kongress"
 
 [privacy]
@@ -528,6 +536,8 @@ rules = "Von einem Modell geschriebene Briefe sind als solche gekennzeichnet. Si
 "problem.timeout" = "Das Modell hat zu lange gebraucht: Das Regelwerk schreibt."
 
 [debrief]
+refusedtreaty = "nicht am Tisch, hat den Vertrag abgelehnt (es hätte {loss} an öffentlichem Wert verloren). Was folgte, steht in der Chronik."
+accepted = "nicht am Tisch, hat den Vertrag angenommen (Verlust an öffentlichem Wert: {loss})."
 bonus = "Boni / Strafen"
 "bonus.about" = "Die Wertung geht bis 100: Die Boni (je {durable} für einen dauerhaften Frieden, bis zu ±{opinion} für die Meinung daheim) füllen auf, was die Instruktionen verfehlten, aber nie über 100; Strafen für die Ablehnung des Vertrags oder für den Krieg ziehen ab, nie unter null."
 standing = "Vom Vertrag offen gelassen, vom Besatzer gehalten (zur Hälfte gezählt, nicht anerkannt): {list}."
@@ -591,6 +601,7 @@ ROOM_OF_THREE = "Ein Raum voller Gesandter"
 "ROOM_OF_THREE.about" = "Beende einen Online-Kongress mit drei oder mehr Personen."
 
 [why]
+venues = "Ein Paket wird an einem Tisch verhandelt: Diese Klauseln gehören zu verschiedenen Verhandlungsorten."
 opinion = "Die Öffentlichkeit daheim würde ein so großes Zugeständnis in einem Paket nicht hinnehmen."
 empty = "Wähle mindestens eine Klausel."
 too-many = "Zu viele Klauseln für ein Paket."
@@ -659,6 +670,7 @@ durable = "Ist am Ende keine Großmacht gedemütigt (mit sehr wenig ihrer Ziele)
 signers = "Jede genannte Macht muss unterschreiben, damit das Paket durchgeht. Name in Grün: hat unterschrieben. Durchgestrichen: hat abgelehnt. „(wenn № 5)“: unterschreibt nur, wenn auch Paket № 5 durchgeht. Normal: noch nicht entschieden."
 
 [aim]
+measure = "Jetzt {n}%"
 won = "Im Vertrag ✓ {n}%"
 lost = "Verloren: {what} wurde unterschrieben"
 table = "Auf dem Tisch: Paket № {n}"

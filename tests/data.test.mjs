@@ -1,5 +1,5 @@
 // The scenarios as data: they load (schema and cross-references), every objective and every source key
-// is in DATA.md, both are complete in English and Italian, the map places fall on the map.
+// is in DATA.md, they are complete in English, Italian and German, the map places fall on the map.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -10,7 +10,7 @@ const DATA = readFileSync(new URL('../DATA.md', import.meta.url), 'utf8');
 for (const id of SCENARIOS) {
   test(`${id}: loads, validated against the schema`, async () => {
     const G = await scenario(id);
-    assert.equal(G.majors.length, 5, 'five great powers');
+    assert.ok(G.majors.length >= 4 && G.majors.length <= 7, 'four to seven great powers');
     assert.ok(G.players.length <= 8 && G.players.length >= 6, 'up to eight seats');
     assert.ok(Object.keys(G.clauses).length >= 40);
     assert.ok(Object.keys(G.objectives).length >= 50);
@@ -31,15 +31,15 @@ for (const id of SCENARIOS) {
     for (const p of Object.values(G.powers)) assert.ok(!p.source || DATA.includes(`## ${p.source}`), `power ${p.id}: ${p.source}`);
   });
 
-  test(`${id}: every text in English and Italian; historical clauses exist for each power's debrief`, async () => {
+  test(`${id}: every text in English, Italian and German; historical clauses exist for each power's debrief`, async () => {
     const G = await scenario(id);
-    const both = (x, what) => { assert.ok(x && x.en && x.it, `${what} needs en and it`); };
+    const both = (x, what) => { assert.ok(x && x.en && x.it && x.de, `${what} needs en, it and de`); };
     both(G.scenario.name, 'scenario name');
     for (const p of Object.values(G.powers)) { both(p.name, `power ${p.id}`); both(p.envoy, `envoy of ${p.id}`); }
     for (const c of Object.values(G.clauses)) both(c.short, `clause ${c.id}`);
     for (const i of Object.values(G.issues)) both(i.name, `issue ${i.id}`);
     for (const h of G.history) both(h.text, `history of ${h.power}`);
-    for (const e of G.events) for (const s of e.steps) if (s.t === 'do' && s.e.t === 'message') for (const l of ['en', 'it']) assert.ok(G.texts[l][`event.${s.e.key}`], `event.${s.e.key} in ${l}`);
+    for (const e of G.events) for (const s of e.steps) if (s.t === 'do' && s.e.t === 'message') for (const l of ['en', 'it', 'de']) assert.ok(G.texts[l][`event.${s.e.key}`], `event.${s.e.key} in ${l}`);
     for (const p of G.majors) assert.ok(G.history.some((h) => h.power === p), `history for ${p}`);
   });
 

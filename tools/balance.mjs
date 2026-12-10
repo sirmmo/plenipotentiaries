@@ -8,7 +8,7 @@ import { loadGameDir } from '../vendor/opencongress/src/node.js';
 import { simulate } from '../vendor/opencongress/src/local.js';
 
 const runs = Number(process.argv[2] || 40);
-const ids = process.argv.slice(3).length ? process.argv.slice(3) : ['vienna', 'lodi'];
+const ids = process.argv.slice(3).length ? process.argv.slice(3) : JSON.parse((await import('node:fs')).readFileSync(new URL('../game/scenarios.json', import.meta.url), 'utf8'));
 const mean = (a) => a.reduce((x, y) => x + y, 0) / a.length;
 const sd = (a) => Math.sqrt(mean(a.map((x) => (x - mean(a)) ** 2)));
 const f = (x) => x.toFixed(1).padStart(6);

@@ -217,24 +217,45 @@ export function createMap(canvas, opts) {
     const fs = Math.max(10, Math.min(15, 11 * Math.sqrt(view.s)));
     ctx.font = `${fs * px}px ${col('--body', 'serif')}`;
     ctx.lineJoin = 'round';
-    for (const r of regions) {
-      if (!r.value && view.s < 0.9 && !o.allLabels) continue;
+    // Each name goes where it collides with nothing already placed (names, tokens) and stays on the
+    // screen: the scenario's preferred side first, then the others; the weightiest places first.
+    // A small place whose name fits nowhere goes unnamed; a valued one takes the least-bad side.
+    const vis = { x0: -view.x / view.s, y0: -view.y / view.s, x1: (W - view.x) / view.s, y1: (H - view.y) / view.s };
+    const placed = [];
+    const tokens = regions.filter((r) => r.value).map((r) => ({ x: r.xy[0], y: r.xy[1], r: tok + 2 * px, id: r.id }));
+    const hitBox = (b, c) => b.x0 < c.x1 && b.x1 > c.x0 && b.y0 < c.y1 && b.y1 > c.y0;
+    const hitTok = (b, t) => { const cx = Math.max(b.x0, Math.min(t.x, b.x1)); const cy = Math.max(b.y0, Math.min(t.y, b.y1)); return (cx - t.x) ** 2 + (cy - t.y) ** 2 < t.r * t.r; };
+    const order = [...regions].filter((r) => r.value || view.s >= 0.9 || o.allLabels).sort((a, b) => (b.value || 0) - (a.value || 0));
+    for (const r of order) {
       const name = opts.name(r);
       const [x, y] = r.xy;
       const off = (r.value ? tok + 4 * px : 4 * px);
-      const dir = r.label || 'e';
-      let lx = x; let ly = y; let align = 'center'; let base = 'middle';
-      if (dir.includes('e')) { lx = x + off; align = 'left'; }
-      if (dir.includes('w')) { lx = x - off; align = 'right'; }
-      if (dir === 'n' || dir === 'ne' || dir === 'nw') { ly = y - off; base = 'bottom'; }
-      if (dir === 's' || dir === 'se' || dir === 'sw') { ly = y + off; base = 'top'; }
-      ctx.textAlign = align; ctx.textBaseline = base;
       ctx.font = `${r.value ? '' : 'italic '}${fs * px}px ${col('--body', 'serif')}`;
+      const w = ctx.measureText(name).width; const h = fs * px;
+      const pref = r.label || 'e';
+      let best = null;
+      for (const dir of [pref, 'e', 'w', 'n', 's', 'ne', 'se', 'nw', 'sw']) {
+        let lx = x; let ly = y; let align = 'center'; let base = 'middle';
+        if (dir.includes('e')) { lx = x + off; align = 'left'; }
+        if (dir.includes('w')) { lx = x - off; align = 'right'; }
+        if (dir === 'n' || dir === 'ne' || dir === 'nw') { ly = y - off; base = 'bottom'; }
+        if (dir === 's' || dir === 'se' || dir === 'sw') { ly = y + off; base = 'top'; }
+        const x0 = align === 'left' ? lx : align === 'right' ? lx - w : lx - w / 2;
+        const y0 = base === 'bottom' ? ly - h : base === 'top' ? ly : ly - h / 2;
+        const box = { x0, y0, x1: x0 + w, y1: y0 + h };
+        const off_screen = box.x0 < vis.x0 + 2 * px || box.x1 > vis.x1 - 2 * px || box.y0 < vis.y0 || box.y1 > vis.y1;
+        const bad = placed.filter((q) => hitBox(box, q)).length * 3 + tokens.filter((t) => t.id !== r.id && hitTok(box, t)).length * 2 + (off_screen ? 4 : 0);
+        if (!best || bad < best.bad) best = { bad, lx, ly, align, base, box };
+        if (!bad) break;
+      }
+      if (best.bad && !r.value) continue;
+      placed.push(best.box);
+      ctx.textAlign = best.align; ctx.textBaseline = best.base;
       ctx.strokeStyle = paper; ctx.lineWidth = 3 * px; ctx.globalAlpha = 0.9;
-      ctx.strokeText(name, lx, ly);
+      ctx.strokeText(name, best.lx, best.ly);
       ctx.globalAlpha = 1;
       ctx.fillStyle = ink;
-      ctx.fillText(name, lx, ly);
+      ctx.fillText(name, best.lx, best.ly);
     }
     ctx.restore();
   }

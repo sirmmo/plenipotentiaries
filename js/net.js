@@ -63,7 +63,7 @@ async function connect(app, s, code) {
         // The room plays the other scenario: start again with it.
         rt.leave();
         const { setScenarioExternal } = await import('./main.js');
-        setScenarioExternal?.(w.meta.scenario);
+        await setScenarioExternal?.(w.meta.scenario);
         return connect(app, s, code);
       }
     } else await oc.host({ scenario: app.sid });

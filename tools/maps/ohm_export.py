@@ -114,9 +114,9 @@ def main():
             if len(c) < 3:
                 continue
             pr = [P(x, y) for x, y in c]
-            if B.area(pr) < MIN_AREA[mp]:
+            if B.area(pr) < cfg.get('ohm_min_area', MIN_AREA.get(mp, 2.0)):
                 continue
-            s = B.dp_ring(pr, TOL[mp])
+            s = B.dp_ring(pr, cfg.get('ohm_tol', TOL.get(mp, 0.4)))
             if len(s) >= 3:
                 polys.append(s)
         d = B.to_path(polys, True)
