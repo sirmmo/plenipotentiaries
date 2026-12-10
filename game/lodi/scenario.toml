@@ -5,21 +5,21 @@ scripts = ["events.pax"]
 
 [scenario]
 id = "lodi"
-name = { en = "The Peace of Lodi", it = "La pace di Lodi" }
-dates = { en = "October 1453 – March 1455", it = "ottobre 1453 – marzo 1455" }
+name = { en = "The Peace of Lodi", it = "La pace di Lodi", de = "Der Friede von Lodi" }
+dates = { en = "October 1453 – March 1455", it = "ottobre 1453 – marzo 1455", de = "Oktober 1453 – März 1455" }
 year = 1453
 map = "map.json"
 style = "renaissance"
 language = "en"
-languages = ["en", "it"]
+languages = ["en", "it", "de"]
 rounds = $rounds
 calendar = [
-  { en = "October 1453", it = "ottobre 1453" }, { en = "December 1453", it = "dicembre 1453" },
-  { en = "February 1454", it = "febbraio 1454" }, { en = "April 1454", it = "aprile 1454" },
-  { en = "June 1454", it = "giugno 1454" }, { en = "August 1454", it = "agosto 1454" },
-  { en = "November 1454", it = "novembre 1454" }, { en = "January 1455", it = "gennaio 1455" },
+  { en = "October 1453", it = "ottobre 1453", de = "Oktober 1453" }, { en = "December 1453", it = "dicembre 1453", de = "Dezember 1453" },
+  { en = "February 1454", it = "febbraio 1454", de = "Februar 1454" }, { en = "April 1454", it = "aprile 1454", de = "April 1454" },
+  { en = "June 1454", it = "giugno 1454", de = "Juni 1454" }, { en = "August 1454", it = "agosto 1454", de = "August 1454" },
+  { en = "November 1454", it = "novembre 1454", de = "November 1454" }, { en = "January 1455", it = "gennaio 1455", de = "Januar 1455" },
 ]
-intro = { en = "Constantinople has fallen. Venice and Naples have fought Milan and Florence for two years, and every treasury is empty. A friar goes quietly between the Doge and the Duke; the Pope calls the powers to Rome. Can Italy make a peace that holds?", it = "Costantinopoli è caduta. Venezia e Napoli combattono Milano e Firenze da due anni, e ogni tesoro è vuoto. Un frate va in silenzio dal doge al duca; il papa chiama le potenze a Roma. Può l'Italia fare una pace che duri?" }
+intro = { en = "Constantinople has fallen. Venice and Naples have fought Milan and Florence for two years, and every treasury is empty. A friar goes quietly between the Doge and the Duke; the Pope calls the powers to Rome. Can Italy make a peace that holds?", it = "Costantinopoli è caduta. Venezia e Napoli combattono Milano e Firenze da due anni, e ogni tesoro è vuoto. Un frate va in silenzio dal doge al duca; il papa chiama le potenze a Roma. Può l'Italia fare una pace che duri?", de = "Konstantinopel ist gefallen. Seit zwei Jahren kämpfen Venedig und Neapel gegen Mailand und Florenz, und alle Kassen sind leer. Ein Mönch geht still zwischen dem Dogen und dem Herzog hin und her; der Papst ruft die Mächte nach Rom. Kann Italien einen Frieden schließen, der hält?" }
 seats_max = 8
 
 [war]
@@ -52,40 +52,40 @@ events_per_round = 1
 
 [[mediator]]
 id = "simone"
-name = { en = "Fra Simone da Camerino", it = "Fra Simone da Camerino" }
+name = { en = "Fra Simone da Camerino", it = "Fra Simone da Camerino", de = "Fra Simone da Camerino" }
 every = 2
-about = { en = "An Augustinian friar trusted by the Doge and the Duke, who carried the secret talks that led to Lodi (who sent him is disputed).", it = "Un frate agostiniano di cui si fidavano il doge e il duca, che portò le trattative segrete da cui nacque Lodi (chi lo mandasse è discusso)." }
+about = { en = "An Augustinian friar trusted by the Doge and the Duke, who carried the secret talks that led to Lodi (who sent him is disputed).", it = "Un frate agostiniano di cui si fidavano il doge e il duca, che portò le trattative segrete da cui nacque Lodi (chi lo mandasse è discusso).", de = "Ein Augustinermönch, dem der Doge und der Herzog vertrauten und der die geheimen Verhandlungen führte, aus denen Lodi hervorging (wer ihn schickte, ist umstritten)." }
 source = "L-POWERS"
 
 [[toggle]]
 id = "ottoman"
 group = "events"
-name = { en = "The Ottoman threat", it = "La minaccia ottomana" }
+name = { en = "The Ottoman threat", it = "La minaccia ottomana", de = "Die osmanische Bedrohung" }
 needs = ["events"]
 [[toggle]]
 id = "condottieri"
 group = "events"
-name = { en = "Unemployed condottieri", it = "Condottieri senza ingaggio" }
+name = { en = "Unemployed condottieri", it = "Condottieri senza ingaggio", de = "Condottieri ohne Anstellung" }
 needs = ["events"]
 
 [[preset]]
 id = "salon"
-name = { en = "Salon", it = "Salotto" }
-about = { en = "Short and gentle: six sessions, helpful bots, everyone's historical aims in the open, no spies or gifts, a slow war clock.", it = "Breve e gentile: sei sessioni, bot disponibili, gli obiettivi storici di tutti allo scoperto, niente spie né doni, un orologio della guerra lento." }
+name = { en = "Salon", it = "Salotto", de = "Salon" }
+about = { en = "Short and gentle: six sessions, helpful bots, everyone's historical aims in the open, no spies or gifts, a slow war clock.", it = "Breve e gentile: sei sessioni, bot disponibili, gli obiettivi storici di tutti allo scoperto, niente spie né doni, un orologio della guerra lento.", de = "Kurz und sanft: sechs Sitzungen, hilfsbereite Bots, die historischen Ziele aller offen, keine Spione und keine Geschenke, eine langsame Kriegsuhr." }
 toggles = { open_aims = true, spies = false, bribes = false, letters = false, threats = false, durable = true, guide = true }
 difficulty = "easy"
 rounds = 6
 speed = 0.5
 [[preset]]
 id = "congress"
-name = { en = "Congress", it = "Congresso" }
-about = { en = "The standard game: eight sessions, every tool of influence, objectives secret.", it = "La partita normale: otto sessioni, tutti gli strumenti d'influenza, obiettivi segreti." }
+name = { en = "Congress", it = "Congresso", de = "Kongress" }
+about = { en = "The standard game: eight sessions, every tool of influence, objectives secret.", it = "La partita normale: otto sessioni, tutti gli strumenti d'influenza, obiettivi segreti.", de = "Das normale Spiel: acht Sitzungen, alle Mittel der Einflussnahme, Ziele geheim." }
 toggles = { open_aims = false, guide = true }
 difficulty = "normal"
 [[preset]]
 id = "machiavelli"
-name = { en = "Machiavelli", it = "Machiavelli" }
-about = { en = "Hidden objectives, spies and bribes everywhere, a fast war clock, cunning bots.", it = "Obiettivi nascosti, spie e corruzione ovunque, un orologio della guerra veloce, bot astuti." }
+name = { en = "Machiavelli", it = "Machiavelli", de = "Machiavelli" }
+about = { en = "Hidden objectives, spies and bribes everywhere, a fast war clock, cunning bots.", it = "Obiettivi nascosti, spie e corruzione ovunque, un orologio della guerra veloce, bot astuti.", de = "Verborgene Ziele, Spione und Bestechung überall, eine schnelle Kriegsuhr, gerissene Bots." }
 toggles = { open_aims = false, spies = true, bribes = true, letters = true, threats = true, guide = false }
 difficulty = "hard"
 speed = 1.5

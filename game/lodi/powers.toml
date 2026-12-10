@@ -4,88 +4,88 @@
 
 [[power]]
 id = "milan"
-name = { en = "Milan", it = "Milano" }
-adjective = { en = "Milanese", it = "milanese" }
-envoy = { en = "Duke Francesco Sforza", it = "il duca Francesco Sforza" }
-envoys = { en = "Francesco Sforza signed at Lodi in person; his councillors Sceva de Curte, Giacomo Trivulzio, Angelo Simonetta; Nicodemo Tranchedini of Pontremoli at Rome", it = "Francesco Sforza firmò a Lodi di persona; i consiglieri Sceva de Curte, Giacomo Trivulzio, Angelo Simonetta; Nicodemo Tranchedini da Pontremoli a Roma" }
-title = { en = "Duke of Milan", it = "Duca di Milano" }
+name = { en = "Milan", it = "Milano", de = "Mailand" }
+adjective = { en = "Milanese", it = "milanese", de = "mailändisch" }
+envoy = { en = "Duke Francesco Sforza", it = "il duca Francesco Sforza", de = "Herzog Francesco Sforza" }
+envoys = { en = "Francesco Sforza signed at Lodi in person; his councillors Sceva de Curte, Giacomo Trivulzio, Angelo Simonetta; Nicodemo Tranchedini of Pontremoli at Rome", it = "Francesco Sforza firmò a Lodi di persona; i consiglieri Sceva de Curte, Giacomo Trivulzio, Angelo Simonetta; Nicodemo Tranchedini da Pontremoli a Roma", de = "Francesco Sforza unterzeichnete in Lodi persönlich; seine Räte Sceva de Curte, Giacomo Trivulzio, Angelo Simonetta; Nicodemo Tranchedini aus Pontremoli in Rom" }
+title = { en = "Duke of Milan", it = "Duca di Milano", de = "Herzog von Mailand" }
 colour = "#8a2f2f"
 rank = 1
 money = 25
 opinion = 50
 capital = "milan"
 claims = ["ghiara-milan", "sforza-recognised", "crema-milan", "cremona-milan"]
-persona = { en = "A condottiere become duke, whose claim runs through his wife Bianca Maria Visconti; shrewd, soldierly, short of money and of a lawful title.", it = "Un condottiero diventato duca, con un diritto che passa per la moglie Bianca Maria Visconti; accorto, soldatesco, a corto di denaro e di un titolo legittimo." }
+persona = { en = "A condottiere become duke, whose claim runs through his wife Bianca Maria Visconti; shrewd, soldierly, short of money and of a lawful title.", it = "Un condottiero diventato duca, con un diritto che passa per la moglie Bianca Maria Visconti; accorto, soldatesco, a corto di denaro e di un titolo legittimo.", de = "Ein Condottiere, der Herzog wurde, mit einem Anspruch, der über seine Frau Bianca Maria Visconti läuft; schlau, soldatisch, knapp an Geld und an einem rechtmäßigen Titel." }
 source = "L-POWERS"
 
 [[power]]
 id = "venice"
-name = { en = "Venice", it = "Venezia" }
-adjective = { en = "Venetian", it = "veneziano" }
-envoy = { en = "Paolo Barbo, for Doge Francesco Foscari", it = "Paolo Barbo, per il doge Francesco Foscari" }
-envoys = { en = "Paolo Barbo, sole Venetian syndic at Lodi (mandate of 28 March 1454); Cristoforo Moro and Orsato Giustiniani at Rome; Bartolomeo Marcello at Constantinople", it = "Paolo Barbo, unico sindaco veneziano a Lodi (mandato del 28 marzo 1454); Cristoforo Moro e Orsato Giustiniani a Roma; Bartolomeo Marcello a Costantinopoli" }
-title = { en = "Orator and syndic of the Republic", it = "Oratore e sindaco della Repubblica" }
+name = { en = "Venice", it = "Venezia", de = "Venedig" }
+adjective = { en = "Venetian", it = "veneziano", de = "venezianisch" }
+envoy = { en = "Paolo Barbo, for Doge Francesco Foscari", it = "Paolo Barbo, per il doge Francesco Foscari", de = "Paolo Barbo, für den Dogen Francesco Foscari" }
+envoys = { en = "Paolo Barbo, sole Venetian syndic at Lodi (mandate of 28 March 1454); Cristoforo Moro and Orsato Giustiniani at Rome; Bartolomeo Marcello at Constantinople", it = "Paolo Barbo, unico sindaco veneziano a Lodi (mandato del 28 marzo 1454); Cristoforo Moro e Orsato Giustiniani a Roma; Bartolomeo Marcello a Costantinopoli", de = "Paolo Barbo, einziger venezianischer Syndikus in Lodi (Vollmacht vom 28. März 1454); Cristoforo Moro und Orsato Giustiniani in Rom; Bartolomeo Marcello in Konstantinopel" }
+title = { en = "Orator and syndic of the Republic", it = "Oratore e sindaco della Repubblica", de = "Orator und Syndikus der Republik" }
 colour = "#b07a2a"
 rank = 2
 money = 35
 opinion = 50
 capital = "venice"
 claims = ["crema-venice", "bergamo-venice", "brescia-venice", "venice-sultan"]
-persona = { en = "The Republic's envoy: discreet, legal-minded, mindful of the Levant trade and of finances the war has exhausted.", it = "L'inviato della Repubblica: discreto, attento al diritto, al commercio del Levante e a finanze che la guerra ha esaurito." }
+persona = { en = "The Republic's envoy: discreet, legal-minded, mindful of the Levant trade and of finances the war has exhausted.", it = "L'inviato della Repubblica: discreto, attento al diritto, al commercio del Levante e a finanze che la guerra ha esaurito.", de = "Der Gesandte der Republik: diskret, juristisch denkend, bedacht auf den Levantehandel und auf Finanzen, die der Krieg erschöpft hat." }
 source = "L-POWERS"
 
 [[power]]
 id = "florence"
-name = { en = "Florence", it = "Firenze" }
-adjective = { en = "Florentine", it = "fiorentino" }
-envoy = { en = "Cosimo de' Medici's envoys", it = "gli inviati di Cosimo de' Medici" }
-envoys = { en = "Cosimo de' Medici leads from the Dieci di Balìa; Bernardo Giugni and Giannozzo Pitti at Rome; Giannozzo Pandolfini and Piero di Cosimo de' Medici sign the League", it = "Cosimo de' Medici guida dai Dieci di Balìa; Bernardo Giugni e Giannozzo Pitti a Roma; Giannozzo Pandolfini e Piero di Cosimo de' Medici firmano la Lega" }
-title = { en = "For the Dieci di Balìa", it = "Per i Dieci di Balìa" }
+name = { en = "Florence", it = "Firenze", de = "Florenz" }
+adjective = { en = "Florentine", it = "fiorentino", de = "florentinisch" }
+envoy = { en = "Cosimo de' Medici's envoys", it = "gli inviati di Cosimo de' Medici", de = "die Gesandten des Cosimo de' Medici" }
+envoys = { en = "Cosimo de' Medici leads from the Dieci di Balìa; Bernardo Giugni and Giannozzo Pitti at Rome; Giannozzo Pandolfini and Piero di Cosimo de' Medici sign the League", it = "Cosimo de' Medici guida dai Dieci di Balìa; Bernardo Giugni e Giannozzo Pitti a Roma; Giannozzo Pandolfini e Piero di Cosimo de' Medici firmano la Lega", de = "Cosimo de' Medici führt aus den Dieci di Balìa; Bernardo Giugni und Giannozzo Pitti in Rom; Giannozzo Pandolfini und Piero di Cosimo de' Medici unterzeichnen die Liga" }
+title = { en = "For the Dieci di Balìa", it = "Per i Dieci di Balìa", de = "Für die Dieci di Balìa" }
 colour = "#6b3f8a"
 rank = 3
 money = 35
 opinion = 45
 capital = "florence"
 claims = ["trade-restored", "pescaia-florence", "league-25"]
-persona = { en = "A banker's republic: prudent, well informed, tired of war taxes that turn the city against the Medici.", it = "Una repubblica di banchieri: prudente, ben informata, stanca delle tasse di guerra che mettono la città contro i Medici." }
+persona = { en = "A banker's republic: prudent, well informed, tired of war taxes that turn the city against the Medici.", it = "Una repubblica di banchieri: prudente, ben informata, stanca delle tasse di guerra che mettono la città contro i Medici.", de = "Eine Republik der Bankiers: vorsichtig, gut unterrichtet, müde der Kriegssteuern, die die Stadt gegen die Medici aufbringen." }
 source = "L-POWERS"
 
 [[power]]
 id = "naples"
-name = { en = "Naples", it = "Napoli" }
-adjective = { en = "Neapolitan", it = "napoletano" }
-envoy = { en = "King Alfonso's envoys", it = "gli inviati di re Alfonso" }
-envoys = { en = "Alfonso V of Aragon, King of Naples; Marino Caracciolo and Michele Riccio at Rome; his son Ferrante commanded in Tuscany", it = "Alfonso V d'Aragona, re di Napoli; Marino Caracciolo e Michele Riccio a Roma; il figlio Ferrante comandava in Toscana" }
-title = { en = "For the King of Aragon and Naples", it = "Per il re d'Aragona e di Napoli" }
+name = { en = "Naples", it = "Napoli", de = "Neapel" }
+adjective = { en = "Neapolitan", it = "napoletano", de = "neapolitanisch" }
+envoy = { en = "King Alfonso's envoys", it = "gli inviati di re Alfonso", de = "die Gesandten König Alfons’" }
+envoys = { en = "Alfonso V of Aragon, King of Naples; Marino Caracciolo and Michele Riccio at Rome; his son Ferrante commanded in Tuscany", it = "Alfonso V d'Aragona, re di Napoli; Marino Caracciolo e Michele Riccio a Roma; il figlio Ferrante comandava in Toscana", de = "Alfons V. von Aragón, König von Neapel; Marino Caracciolo und Michele Riccio in Rom; sein Sohn Ferrante befehligte in der Toskana" }
+title = { en = "For the King of Aragon and Naples", it = "Per il re d'Aragona e di Napoli", de = "Für den König von Aragón und Neapel" }
 colour = "#c08a2e"
 rank = 4
 money = 30
 opinion = 55
 capital = "naples"
 claims = ["pescaia-naples", "exclusions", "war-costs"]
-persona = { en = "The Magnanimous king's envoys: proud, generous in manner, unbending on the king's honour and his quarrel with Genoa; left out of the secret talks.", it = "Gli inviati del re Magnanimo: fieri, generosi nei modi, irremovibili sull'onore del re e sulla sua contesa con Genova; esclusi dalle trattative segrete." }
+persona = { en = "The Magnanimous king's envoys: proud, generous in manner, unbending on the king's honour and his quarrel with Genoa; left out of the secret talks.", it = "Gli inviati del re Magnanimo: fieri, generosi nei modi, irremovibili sull'onore del re e sulla sua contesa con Genova; esclusi dalle trattative segrete.", de = "Die Gesandten des Großmütigen: stolz, großzügig im Auftreten, unbeugsam in der Ehre des Königs und in seinem Streit mit Genua; von den geheimen Verhandlungen ausgeschlossen." }
 source = "L-POWERS"
 
 [[power]]
 id = "papacy"
-name = { en = "The Papacy", it = "Il Papato" }
-adjective = { en = "papal", it = "pontificio" }
-envoy = { en = "Pope Nicholas V's legates", it = "i legati di papa Niccolò V" }
-envoys = { en = "Nicholas V (Tommaso Parentucelli), who called a peace congress at Rome in 1453; Cardinal Domenico Capranica, legate to Naples", it = "Niccolò V (Tommaso Parentucelli), che convocò un congresso di pace a Roma nel 1453; il cardinale Domenico Capranica, legato a Napoli" }
-title = { en = "For the Holy See", it = "Per la Santa Sede" }
+name = { en = "The Papacy", it = "Il Papato", de = "Das Papsttum" }
+adjective = { en = "papal", it = "pontificio", de = "päpstlich" }
+envoy = { en = "Pope Nicholas V's legates", it = "i legati di papa Niccolò V", de = "die Legaten Papst Nikolaus’ V." }
+envoys = { en = "Nicholas V (Tommaso Parentucelli), who called a peace congress at Rome in 1453; Cardinal Domenico Capranica, legate to Naples", it = "Niccolò V (Tommaso Parentucelli), che convocò un congresso di pace a Roma nel 1453; il cardinale Domenico Capranica, legato a Napoli", de = "Nikolaus V. (Tommaso Parentucelli), der 1453 einen Friedenskongress nach Rom einberief; Kardinal Domenico Capranica, Legat in Neapel" }
+title = { en = "For the Holy See", it = "Per la Santa Sede", de = "Für den Heiligen Stuhl" }
 colour = "#c9a94a"
 rank = 5
 money = 30
 opinion = 55
 capital = "rome"
 claims = ["crusade", "league-25", "papal-presidency"]
-persona = { en = "A humanist pope, builder and book collector, alarmed by the fall of Constantinople, calling for peace among Christians and a crusade; sometimes thought partial to Alfonso.", it = "Un papa umanista, costruttore e bibliofilo, allarmato dalla caduta di Costantinopoli, che chiede la pace tra i cristiani e una crociata; a volte ritenuto parziale verso Alfonso." }
+persona = { en = "A humanist pope, builder and book collector, alarmed by the fall of Constantinople, calling for peace among Christians and a crusade; sometimes thought partial to Alfonso.", it = "Un papa umanista, costruttore e bibliofilo, allarmato dalla caduta di Costantinopoli, che chiede la pace tra i cristiani e una crociata; a volte ritenuto parziale verso Alfonso.", de = "Ein humanistischer Papst, Bauherr und Büchersammler, erschüttert vom Fall Konstantinopels, der zum Frieden unter den Christen und zum Kreuzzug aufruft; manchen gilt er als Alfons zugeneigt." }
 source = "L-POWERS"
 
 [[power]]
 id = "genoa"
-name = { en = "Genoa", it = "Genova" }
-envoy = { en = "Doge Pietro Fregoso's envoys", it = "gli inviati del doge Pietro Fregoso" }
+name = { en = "Genoa", it = "Genova", de = "Genua" }
+envoy = { en = "Doge Pietro Fregoso's envoys", it = "gli inviati del doge Pietro Fregoso", de = "die Gesandten des Dogen Pietro Fregoso" }
 colour = "#a63c3c"
 major = false
 playable = true
@@ -93,39 +93,39 @@ rank = 10
 money = 15
 capital = "genoa"
 claims = ["genoa-in-league"]
-persona = { en = "At war with Alfonso over Corsica; an ally of Sforza.", it = "In guerra con Alfonso per la Corsica; alleata di Sforza." }
+persona = { en = "At war with Alfonso over Corsica; an ally of Sforza.", it = "In guerra con Alfonso per la Corsica; alleata di Sforza.", de = "Im Krieg mit Alfons um Korsika; verbündet mit Sforza." }
 source = "L-MINORS"
 
 [[power]]
 id = "savoy"
-name = { en = "Savoy", it = "Savoia" }
-envoy = { en = "Duke Louis's envoys", it = "gli inviati del duca Ludovico" }
+name = { en = "Savoy", it = "Savoia", de = "Savoyen" }
+envoy = { en = "Duke Louis's envoys", it = "gli inviati del duca Ludovico", de = "die Gesandten Herzog Ludwigs" }
 colour = "#4a6a9a"
 major = false
 playable = true
 rank = 11
 money = 12
 capital = "turin"
-persona = { en = "Defeated by Sforza in 1449; under French pressure.", it = "Sconfitta da Sforza nel 1449; sotto pressione francese." }
+persona = { en = "Defeated by Sforza in 1449; under French pressure.", it = "Sconfitta da Sforza nel 1449; sotto pressione francese.", de = "1449 von Sforza geschlagen; unter französischem Druck." }
 source = "L-MINORS"
 
 [[power]]
 id = "mantua"
-name = { en = "Mantua", it = "Mantova" }
-envoy = { en = "Marquis Ludovico III Gonzaga's envoys", it = "gli inviati del marchese Ludovico III Gonzaga" }
+name = { en = "Mantua", it = "Mantova", de = "Mantua" }
+envoy = { en = "Marquis Ludovico III Gonzaga's envoys", it = "gli inviati del marchese Ludovico III Gonzaga", de = "die Gesandten des Markgrafen Ludovico III. Gonzaga" }
 colour = "#c0503a"
 major = false
 playable = true
 rank = 12
 money = 12
 capital = "mantua"
-persona = { en = "A condottiere in Sforza's pay whose brother served Venice.", it = "Un condottiero al soldo di Sforza, con il fratello al servizio di Venezia." }
+persona = { en = "A condottiere in Sforza's pay whose brother served Venice.", it = "Un condottiero al soldo di Sforza, con il fratello al servizio di Venezia.", de = "Ein Condottiere in Sforzas Sold, dessen Bruder Venedig diente." }
 source = "L-MINORS"
 
 [[power]]
 id = "montferrat"
-name = { en = "Montferrat", it = "Monferrato" }
-envoy = { en = "Marquis Giovanni IV Paleologo's envoys", it = "gli inviati del marchese Giovanni IV Paleologo" }
+name = { en = "Montferrat", it = "Monferrato", de = "Montferrat" }
+envoy = { en = "Marquis Giovanni IV Paleologo's envoys", it = "gli inviati del marchese Giovanni IV Paleologo", de = "die Gesandten des Markgrafen Giovanni IV. Paleologo" }
 colour = "#5d8a5d"
 major = false
 rank = 13
@@ -135,8 +135,8 @@ source = "L-MINORS"
 
 [[power]]
 id = "ferrara"
-name = { en = "Ferrara", it = "Ferrara" }
-envoy = { en = "Borso d'Este's envoys", it = "gli inviati di Borso d'Este" }
+name = { en = "Ferrara", it = "Ferrara", de = "Ferrara" }
+envoy = { en = "Borso d'Este's envoys", it = "gli inviati di Borso d'Este", de = "die Gesandten des Borso d'Este" }
 colour = "#4f8c8c"
 major = false
 rank = 14
@@ -146,8 +146,8 @@ source = "L-MINORS"
 
 [[power]]
 id = "siena"
-name = { en = "Siena", it = "Siena" }
-envoy = { en = "the Sienese envoys", it = "gli inviati senesi" }
+name = { en = "Siena", it = "Siena", de = "Siena" }
+envoy = { en = "the Sienese envoys", it = "gli inviati senesi", de = "die sienesischen Gesandten" }
 colour = "#7a5a3a"
 major = false
 rank = 15

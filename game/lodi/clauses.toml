@@ -5,8 +5,8 @@
 # ---- The Lombard frontier --------------------------------------------------------------------
 [[issue]]
 id = "lombard"
-name = { en = "The Lombard frontier", it = "La frontiera lombarda" }
-about = { en = "Venice holds Bergamo, Brescia and Crema; Sforza holds much of their countryside, the Ghiara d'Adda and Cremona. Where does the Republic end and the Duchy begin?", it = "Venezia tiene Bergamo, Brescia e Crema; Sforza gran parte del loro contado, la Ghiara d'Adda e Cremona. Dove finisce la Repubblica e comincia il Ducato?" }
+name = { en = "The Lombard frontier", it = "La frontiera lombarda", de = "Die lombardische Grenze" }
+about = { en = "Venice holds Bergamo, Brescia and Crema; Sforza holds much of their countryside, the Ghiara d'Adda and Cremona. Where does the Republic end and the Duchy begin?", it = "Venezia tiene Bergamo, Brescia e Crema; Sforza gran parte del loro contado, la Ghiara d'Adda e Cremona. Dove finisce la Repubblica e comincia il Ducato?", de = "Venedig hält Bergamo, Brescia und Crema; Sforza hält einen Großteil ihres Umlands, die Ghiara d'Adda und Cremona. Wo endet die Republik, wo beginnt das Herzogtum?" }
 source = "L-LOMBARD"
 regions = ["crema", "bergamo", "brescia", "ghiara", "cremona", "lecco", "castiglione"]
 order = 1
@@ -21,7 +21,7 @@ to = "venice"
 signers = ["venice", "milan"]
 public = { venice = 1, milan = -1 }
 historical = true
-short = { en = "Crema stays Venetian; Cerreto's walls razed", it = "Crema resta veneziana; abbattute le mura di Cerreto" }
+short = { en = "Crema stays Venetian; Cerreto's walls razed", it = "Crema resta veneziana; abbattute le mura di Cerreto", de = "Crema bleibt venezianisch; die Mauern von Cerreto werden geschleift" }
 [[clause]]
 id = "crema-milan"
 issue = "lombard"
@@ -30,7 +30,7 @@ kind = "cede"
 region = "crema"
 to = "milan"
 signers = ["venice", "milan"]
-short = { en = "Crema to the Duke", it = "Crema al duca" }
+short = { en = "Crema to the Duke", it = "Crema al duca", de = "Crema an den Herzog" }
 [[clause]]
 id = "bergamo-venice"
 issue = "lombard"
@@ -41,7 +41,7 @@ to = "venice"
 signers = ["venice", "milan"]
 public = { venice = 2, milan = -1 }
 historical = true
-short = { en = "The Duke gives back the Bergamasque places", it = "Il duca restituisce i luoghi del Bergamasco" }
+short = { en = "The Duke gives back the Bergamasque places", it = "Il duca restituisce i luoghi del Bergamasco", de = "Der Herzog gibt die Orte im Bergamaskischen zurück" }
 [[clause]]
 id = "bergamo-milan"
 issue = "lombard"
@@ -50,7 +50,7 @@ kind = "cede"
 region = "bergamo"
 to = "milan"
 signers = ["venice", "milan"]
-short = { en = "Bergamo to the Duke", it = "Bergamo al duca" }
+short = { en = "Bergamo to the Duke", it = "Bergamo al duca", de = "Bergamo an den Herzog" }
 [[clause]]
 id = "brescia-venice"
 issue = "lombard"
@@ -61,7 +61,7 @@ to = "venice"
 signers = ["venice", "milan"]
 public = { venice = 2, milan = -1 }
 historical = true
-short = { en = "The Duke gives back the Brescian places", it = "Il duca restituisce i luoghi del Bresciano" }
+short = { en = "The Duke gives back the Brescian places", it = "Il duca restituisce i luoghi del Bresciano", de = "Der Herzog gibt die Orte im Brescianischen zurück" }
 [[clause]]
 id = "brescia-milan"
 issue = "lombard"
@@ -70,7 +70,7 @@ kind = "cede"
 region = "brescia"
 to = "milan"
 signers = ["venice", "milan"]
-short = { en = "Brescia to the Duke", it = "Brescia al duca" }
+short = { en = "Brescia to the Duke", it = "Brescia al duca", de = "Brescia an den Herzog" }
 [[clause]]
 id = "brescia-split"
 issue = "lombard"
@@ -81,7 +81,7 @@ to = "milan"
 part = 0.5
 signers = ["venice", "milan"]
 compromise = true
-short = { en = "The Bassa Bresciana to the Duke, the city to Venice", it = "La Bassa Bresciana al duca, la città a Venezia" }
+short = { en = "The Bassa Bresciana to the Duke, the city to Venice", it = "La Bassa Bresciana al duca, la città a Venezia", de = "Die Bassa Bresciana an den Herzog, die Stadt an Venedig" }
 [[clause]]
 id = "ghiara-milan"
 issue = "lombard"
@@ -92,8 +92,8 @@ to = "milan"
 signers = ["venice", "milan"]
 public = { milan = 2, venice = -1 }
 historical = true
-short = { en = "The Ghiara d'Adda stays the Duke's", it = "La Ghiara d'Adda resta al duca" }
-text = { en = "The Duke keeps Caravaggio, Treviglio, Brignano, Rivolta and the other lands of the Ghiara d'Adda, and Mozzanica.", it = "Il duca tiene Caravaggio, Treviglio, Brignano, Rivolta e le altre terre della Ghiara d'Adda, e Mozzanica." }
+short = { en = "The Ghiara d'Adda stays the Duke's", it = "La Ghiara d'Adda resta al duca", de = "Die Ghiara d'Adda bleibt beim Herzog" }
+text = { en = "The Duke keeps Caravaggio, Treviglio, Brignano, Rivolta and the other lands of the Ghiara d'Adda, and Mozzanica.", it = "Il duca tiene Caravaggio, Treviglio, Brignano, Rivolta e le altre terre della Ghiara d'Adda, e Mozzanica.", de = "Der Herzog behält Caravaggio, Treviglio, Brignano, Rivolta und die übrigen Orte der Ghiara d'Adda sowie Mozzanica." }
 [[clause]]
 id = "ghiara-venice"
 issue = "lombard"
@@ -102,7 +102,7 @@ kind = "cede"
 region = "ghiara"
 to = "venice"
 signers = ["venice", "milan"]
-short = { en = "The Ghiara d'Adda to Venice", it = "La Ghiara d'Adda a Venezia" }
+short = { en = "The Ghiara d'Adda to Venice", it = "La Ghiara d'Adda a Venezia", de = "Die Ghiara d'Adda an Venedig" }
 [[clause]]
 id = "cremona-milan"
 issue = "lombard"
@@ -113,7 +113,7 @@ to = "milan"
 signers = ["venice", "milan"]
 public = { milan = 1 }
 historical = true
-short = { en = "Cremona stays the Duke's", it = "Cremona resta al duca" }
+short = { en = "Cremona stays the Duke's", it = "Cremona resta al duca", de = "Cremona bleibt beim Herzog" }
 [[clause]]
 id = "cremona-venice"
 issue = "lombard"
@@ -122,7 +122,7 @@ kind = "cede"
 region = "cremona"
 to = "venice"
 signers = ["venice", "milan"]
-short = { en = "Sforza evacuates Cremona: the Po and the Adda as his border", it = "Sforza sgombra Cremona: il Po e l'Adda come confine" }
+short = { en = "Sforza evacuates Cremona: the Po and the Adda as his border", it = "Sforza sgombra Cremona: il Po e l'Adda come confine", de = "Sforza räumt Cremona: Po und Adda als seine Grenze" }
 [[clause]]
 id = "adda-border"
 issue = "lombard"
@@ -133,7 +133,7 @@ to = "milan"
 signers = ["venice", "milan"]
 historical = true
 compromise = true
-short = { en = "The Adda as in the Peace of Cremona of 1441; the Brivio bastion razed", it = "L'Adda come nella pace di Cremona del 1441; abbattuto il bastione di Brivio" }
+short = { en = "The Adda as in the Peace of Cremona of 1441; the Brivio bastion razed", it = "L'Adda come nella pace di Cremona del 1441; abbattuto il bastione di Brivio", de = "Die Adda wie im Frieden von Cremona 1441; die Bastion von Brivio wird geschleift" }
 [[clause]]
 id = "castiglione-mantua"
 issue = "lombard"
@@ -143,7 +143,7 @@ region = "castiglione"
 to = "mantua"
 signers = ["venice", "mantua"]
 historical = true
-short = { en = "Castiglione delle Stiviere back to Mantua", it = "Castiglione delle Stiviere restituita a Mantova" }
+short = { en = "Castiglione delle Stiviere back to Mantua", it = "Castiglione delle Stiviere restituita a Mantova", de = "Castiglione delle Stiviere zurück an Mantua" }
 [[clause]]
 id = "amnesty"
 issue = "lombard"
@@ -152,7 +152,7 @@ kind = "principle"
 signers = ["venice", "milan"]
 public = { milan = 1 }
 historical = true
-short = { en = "Pardon for those who sided with the Duke", it = "Perdono per chi parteggiò per il duca" }
+short = { en = "Pardon for those who sided with the Duke", it = "Perdono per chi parteggiò per il duca", de = "Amnestie für alle, die zum Herzog hielten" }
 [[clause]]
 id = "no-poaching"
 issue = "lombard"
@@ -160,13 +160,13 @@ slot = "captains"
 kind = "principle"
 signers = ["venice", "milan"]
 historical = true
-short = { en = "Neither side hires the other's captains", it = "Nessuno assolda i capitani dell'altro" }
+short = { en = "Neither side hires the other's captains", it = "Nessuno assolda i capitani dell'altro", de = "Keine Seite nimmt die Hauptleute der anderen in Sold" }
 
 # ---- Sforza's legitimacy ---------------------------------------------------------------------
 [[issue]]
 id = "sforza"
-name = { en = "Sforza's title", it = "Il titolo di Sforza" }
-about = { en = "A condottiere holds Milan by conquest and through his wife; the Emperor has not invested him, Alfonso claims Filippo Maria's inheritance.", it = "Un condottiero tiene Milano per conquista e per via della moglie; l'imperatore non l'ha investito, Alfonso rivendica l'eredità di Filippo Maria." }
+name = { en = "Sforza's title", it = "Il titolo di Sforza", de = "Sforzas Titel" }
+about = { en = "A condottiere holds Milan by conquest and through his wife; the Emperor has not invested him, Alfonso claims Filippo Maria's inheritance.", it = "Un condottiero tiene Milano per conquista e per via della moglie; l'imperatore non l'ha investito, Alfonso rivendica l'eredità di Filippo Maria.", de = "Ein Condottiere hält Mailand durch Eroberung und über seine Frau; der Kaiser hat ihn nicht belehnt, Alfons beansprucht das Erbe Filippo Marias." }
 source = "L-SFORZA"
 order = 2
 
@@ -179,7 +179,7 @@ of = "milan"
 signers = ["milan", "venice", "naples", "papacy"]
 public = { milan = 3, naples = -1 }
 historical = true
-short = { en = "Francesco Sforza recognised as Duke of Milan", it = "Francesco Sforza riconosciuto duca di Milano" }
+short = { en = "Francesco Sforza recognised as Duke of Milan", it = "Francesco Sforza riconosciuto duca di Milano", de = "Francesco Sforza als Herzog von Mailand anerkannt" }
 [[clause]]
 id = "sforza-investiture"
 issue = "sforza"
@@ -187,13 +187,13 @@ slot = "investiture"
 kind = "title"
 signers = ["milan", "papacy", "venice"]
 public = { milan = 2 }
-short = { en = "The powers press the Emperor to invest Sforza", it = "Le potenze premono sull'imperatore perché investa Sforza" }
+short = { en = "The powers press the Emperor to invest Sforza", it = "Le potenze premono sull'imperatore perché investa Sforza", de = "Die Mächte drängen den Kaiser, Sforza zu belehnen" }
 
 # ---- The Turk --------------------------------------------------------------------------------
 [[issue]]
 id = "ottoman"
-name = { en = "The Turk", it = "Il Turco" }
-about = { en = "Constantinople fell on 29 May 1453. The Pope has called a crusade and ordered peace among Christians; Venice's trade lives in the Levant.", it = "Costantinopoli è caduta il 29 maggio 1453. Il papa ha bandito la crociata e ordinato la pace tra i cristiani; il commercio di Venezia vive nel Levante." }
+name = { en = "The Turk", it = "Il Turco", de = "Der Türke" }
+about = { en = "Constantinople fell on 29 May 1453. The Pope has called a crusade and ordered peace among Christians; Venice's trade lives in the Levant.", it = "Costantinopoli è caduta il 29 maggio 1453. Il papa ha bandito la crociata e ordinato la pace tra i cristiani; il commercio di Venezia vive nel Levante.", de = "Konstantinopel fiel am 29. Mai 1453. Der Papst hat zum Kreuzzug aufgerufen und Frieden unter den Christen geboten; Venedigs Handel lebt von der Levante." }
 source = "L-OTTOMAN"
 order = 3
 
@@ -203,7 +203,7 @@ issue = "ottoman"
 kind = "league"
 signers = ["papacy", "venice", "milan", "florence", "naples"]
 public = { papacy = 3, venice = -1, florence = -1 }
-short = { en = "Every power pays its share of the Pope's crusade", it = "Ogni potenza paga la sua parte della crociata del papa" }
+short = { en = "Every power pays its share of the Pope's crusade", it = "Ogni potenza paga la sua parte della crociata del papa", de = "Jede Macht zahlt ihren Anteil am Kreuzzug des Papstes" }
 [[clause]]
 id = "venice-sultan"
 issue = "ottoman"
@@ -212,7 +212,7 @@ kind = "principle"
 signers = ["venice", "papacy"]
 public = { venice = 2, papacy = -2 }
 historical = true
-short = { en = "Venice keeps its own peace with the Sultan", it = "Venezia tiene la sua pace con il sultano" }
+short = { en = "Venice keeps its own peace with the Sultan", it = "Venezia tiene la sua pace con il sultano", de = "Venedig behält seinen eigenen Frieden mit dem Sultan" }
 [[clause]]
 id = "naval-subsidy"
 issue = "ottoman"
@@ -223,14 +223,14 @@ of = "venice"
 signers = ["venice", "milan", "florence"]
 public = { venice = 1, milan = -1, florence = -1 }
 historical = true
-short = { en = "Milan and Florence pay for twenty Venetian galleys", it = "Milano e Firenze pagano venti galee veneziane" }
-text = { en = "When Venice arms a fleet against an aggressor, Milan and Florence pay it 5,000 ducats a month for twenty galleys.", it = "Quando Venezia arma una flotta contro un aggressore, Milano e Firenze le pagano 5.000 ducati al mese per venti galee." }
+short = { en = "Milan and Florence pay for twenty Venetian galleys", it = "Milano e Firenze pagano venti galee veneziane", de = "Mailand und Florenz bezahlen zwanzig venezianische Galeeren" }
+text = { en = "When Venice arms a fleet against an aggressor, Milan and Florence pay it 5,000 ducats a month for twenty galleys.", it = "Quando Venezia arma una flotta contro un aggressore, Milano e Firenze le pagano 5.000 ducati al mese per venti galee.", de = "Rüstet Venedig eine Flotte gegen einen Angreifer, zahlen ihm Mailand und Florenz für zwanzig Galeeren 5.000 Dukaten im Monat." }
 
 # ---- The League ------------------------------------------------------------------------------
 [[issue]]
 id = "league"
-name = { en = "The Italic League", it = "La Lega italica" }
-about = { en = "A defensive league of the Italian powers: for how long, with whom, against whom?", it = "Una lega difensiva delle potenze italiane: per quanto, con chi, contro chi?" }
+name = { en = "The Italic League", it = "La Lega italica", de = "Die Italische Liga" }
+about = { en = "A defensive league of the Italian powers: for how long, with whom, against whom?", it = "Una lega difensiva delle potenze italiane: per quanto, con chi, contro chi?", de = "Eine Verteidigungsliga der italienischen Mächte: für wie lange, mit wem, gegen wen?" }
 source = "L-LEAGUE"
 order = 4
 
@@ -241,8 +241,8 @@ kind = "league"
 signers = ["venice", "milan", "florence", "naples", "papacy"]
 public = { papacy = 2, venice = 1, milan = 1, florence = 1 }
 historical = true
-short = { en = "A defensive league for twenty-five years and beyond", it = "Una lega difensiva per venticinque anni e oltre" }
-text = { en = "Each defends the others' Italian states against any unprovoked attacker, with fixed contingents; no separate peace, no new alliance without the consent of all.", it = "Ciascuno difende gli stati italiani degli altri contro chi li attacca senza provocazione, con contingenti fissi; nessuna pace separata, nessuna nuova alleanza senza il consenso di tutti." }
+short = { en = "A defensive league for twenty-five years and beyond", it = "Una lega difensiva per venticinque anni e oltre", de = "Eine Verteidigungsliga für fünfundzwanzig Jahre und darüber hinaus" }
+text = { en = "Each defends the others' Italian states against any unprovoked attacker, with fixed contingents; no separate peace, no new alliance without the consent of all.", it = "Ciascuno difende gli stati italiani degli altri contro chi li attacca senza provocazione, con contingenti fissi; nessuna pace separata, nessuna nuova alleanza senza il consenso di tutti.", de = "Jeder verteidigt die italienischen Staaten der anderen gegen jeden Angreifer, der ohne Anlass angreift, mit festen Kontingenten; kein Separatfrieden, kein neues Bündnis ohne die Zustimmung aller." }
 [[clause]]
 id = "league-short"
 issue = "league"
@@ -250,7 +250,7 @@ kind = "league"
 signers = ["venice", "milan", "florence", "naples", "papacy"]
 public = { papacy = 1 }
 compromise = true
-short = { en = "A league for five years, without fixed contingents", it = "Una lega per cinque anni, senza contingenti fissi" }
+short = { en = "A league for five years, without fixed contingents", it = "Una lega per cinque anni, senza contingenti fissi", de = "Eine Liga für fünf Jahre, ohne feste Kontingente" }
 [[clause]]
 id = "exclusions"
 issue = "league"
@@ -259,7 +259,7 @@ kind = "principle"
 signers = ["naples", "milan", "venice", "florence"]
 public = { naples = 2, genoa = -3 }
 historical = true
-short = { en = "Alfonso free to fight Genoa, Sigismondo Malatesta and Astorgio Manfredi", it = "Alfonso libero di combattere Genova, Sigismondo Malatesta e Astorgio Manfredi" }
+short = { en = "Alfonso free to fight Genoa, Sigismondo Malatesta and Astorgio Manfredi", it = "Alfonso libero di combattere Genova, Sigismondo Malatesta e Astorgio Manfredi", de = "Alfons darf Genua, Sigismondo Malatesta und Astorgio Manfredi bekriegen" }
 [[clause]]
 id = "genoa-in-league"
 issue = "league"
@@ -267,7 +267,7 @@ slot = "exclusions"
 kind = "principle"
 signers = ["naples", "milan", "venice", "florence", "genoa"]
 public = { genoa = 3, naples = -3 }
-short = { en = "Genoa admitted to the League", it = "Genova ammessa nella Lega" }
+short = { en = "Genoa admitted to the League", it = "Genova ammessa nella Lega", de = "Genua wird in die Liga aufgenommen" }
 [[clause]]
 id = "borso-league"
 issue = "league"
@@ -276,7 +276,7 @@ kind = "principle"
 signers = ["ferrara", "venice", "milan", "florence"]
 public = { ferrara = 2 }
 historical = true
-short = { en = "Borso d'Este in the League with an honourable place", it = "Borso d'Este nella Lega con un posto d'onore" }
+short = { en = "Borso d'Este in the League with an honourable place", it = "Borso d'Este nella Lega con un posto d'onore", de = "Borso d'Este in der Liga, mit einem Ehrenplatz" }
 [[clause]]
 id = "arbitration"
 issue = "league"
@@ -285,7 +285,7 @@ kind = "principle"
 signers = ["venice", "milan", "florence", "papacy"]
 historical = true
 compromise = true
-short = { en = "Disputes go to arbiters; no dispute breaks the peace", it = "Le controversie agli arbitri; nessuna controversia rompe la pace" }
+short = { en = "Disputes go to arbiters; no dispute breaks the peace", it = "Le controversie agli arbitri; nessuna controversia rompe la pace", de = "Streitfälle gehen an Schiedsrichter; kein Streit bricht den Frieden" }
 [[clause]]
 id = "papal-presidency"
 issue = "league"
@@ -294,13 +294,13 @@ kind = "precedence"
 signers = ["venice", "milan", "florence", "naples", "papacy"]
 public = { papacy = 3 }
 historical = true
-short = { en = "The League proclaimed at Rome under the Pope", it = "La Lega proclamata a Roma sotto il papa" }
+short = { en = "The League proclaimed at Rome under the Pope", it = "La Lega proclamata a Roma sotto il papa", de = "Die Liga wird in Rom unter dem Papst verkündet" }
 
 # ---- Tuscany ---------------------------------------------------------------------------------
 [[issue]]
 id = "tuscany"
-name = { en = "Alfonso's war in Tuscany", it = "La guerra di Alfonso in Toscana" }
-about = { en = "Ferrante's army has held places in Florentine Tuscany; Alfonso wants his war costs back.", it = "L'esercito di Ferrante tiene luoghi nella Toscana fiorentina; Alfonso vuole rimborsate le spese di guerra." }
+name = { en = "Alfonso's war in Tuscany", it = "La guerra di Alfonso in Toscana", de = "Alfons’ Krieg in der Toskana" }
+about = { en = "Ferrante's army has held places in Florentine Tuscany; Alfonso wants his war costs back.", it = "L'esercito di Ferrante tiene luoghi nella Toscana fiorentina; Alfonso vuole rimborsate le spese di guerra.", de = "Ferrantes Heer hält Orte in der florentinischen Toskana besetzt; Alfons will seine Kriegskosten zurück." }
 source = "L-TUSCANY"
 regions = ["foiano", "vada", "pescaia", "giglio"]
 order = 5
@@ -314,7 +314,7 @@ region = "pescaia"
 to = "naples"
 signers = ["naples", "florence"]
 historical = true
-short = { en = "Alfonso keeps Castiglione della Pescaia", it = "Alfonso tiene Castiglione della Pescaia" }
+short = { en = "Alfonso keeps Castiglione della Pescaia", it = "Alfonso tiene Castiglione della Pescaia", de = "Alfons behält Castiglione della Pescaia" }
 [[clause]]
 id = "pescaia-florence"
 issue = "tuscany"
@@ -323,7 +323,7 @@ kind = "restore"
 region = "pescaia"
 to = "florence"
 signers = ["naples", "florence"]
-short = { en = "Castiglione della Pescaia back to Florence", it = "Castiglione della Pescaia restituita a Firenze" }
+short = { en = "Castiglione della Pescaia back to Florence", it = "Castiglione della Pescaia restituita a Firenze", de = "Castiglione della Pescaia zurück an Florenz" }
 [[clause]]
 id = "giglio-naples"
 issue = "tuscany"
@@ -333,7 +333,7 @@ region = "giglio"
 to = "naples"
 signers = ["naples", "florence"]
 historical = true
-short = { en = "Alfonso keeps Giglio", it = "Alfonso tiene il Giglio" }
+short = { en = "Alfonso keeps Giglio", it = "Alfonso tiene il Giglio", de = "Alfons behält Giglio" }
 [[clause]]
 id = "giglio-florence"
 issue = "tuscany"
@@ -342,7 +342,7 @@ kind = "restore"
 region = "giglio"
 to = "florence"
 signers = ["naples", "florence"]
-short = { en = "Giglio back to Florence", it = "Il Giglio restituito a Firenze" }
+short = { en = "Giglio back to Florence", it = "Il Giglio restituito a Firenze", de = "Giglio zurück an Florenz" }
 [[clause]]
 id = "foiano-florence"
 issue = "tuscany"
@@ -353,7 +353,7 @@ to = "florence"
 signers = ["naples", "florence"]
 historical = true
 compromise = true
-short = { en = "Alfonso's army leaves Florentine territory", it = "L'esercito di Alfonso lascia il territorio fiorentino" }
+short = { en = "Alfonso's army leaves Florentine territory", it = "L'esercito di Alfonso lascia il territorio fiorentino", de = "Alfons’ Heer räumt das florentinische Gebiet" }
 [[clause]]
 id = "foiano-naples"
 issue = "tuscany"
@@ -362,7 +362,7 @@ kind = "cede"
 region = "foiano"
 to = "naples"
 signers = ["naples", "florence"]
-short = { en = "Alfonso keeps Foiano", it = "Alfonso tiene Foiano" }
+short = { en = "Alfonso keeps Foiano", it = "Alfonso tiene Foiano", de = "Alfons behält Foiano" }
 [[clause]]
 id = "war-costs"
 issue = "tuscany"
@@ -373,7 +373,7 @@ to = "naples"
 amount = 100
 signers = ["naples", "florence"]
 public = { florence = -2, naples = 2 }
-short = { en = "Florence repays Alfonso's war costs", it = "Firenze rimborsa ad Alfonso le spese di guerra" }
+short = { en = "Florence repays Alfonso's war costs", it = "Firenze rimborsa ad Alfonso le spese di guerra", de = "Florenz erstattet Alfons die Kriegskosten" }
 [[clause]]
 id = "war-costs-half"
 issue = "tuscany"
@@ -385,7 +385,7 @@ amount = 50
 signers = ["naples", "florence"]
 public = { florence = -1, naples = 1 }
 compromise = true
-short = { en = "Florence pays part of Alfonso's war costs", it = "Firenze paga parte delle spese di guerra di Alfonso" }
+short = { en = "Florence pays part of Alfonso's war costs", it = "Firenze paga parte delle spese di guerra di Alfonso", de = "Florenz zahlt einen Teil von Alfons’ Kriegskosten" }
 [[clause]]
 id = "siena-peace"
 issue = "tuscany"
@@ -394,13 +394,13 @@ kind = "principle"
 signers = ["siena", "florence"]
 historical = true
 compromise = true
-short = { en = "Siena and Florence give back what each took", it = "Siena e Firenze restituiscono ciò che ciascuna ha preso" }
+short = { en = "Siena and Florence give back what each took", it = "Siena e Firenze restituiscono ciò che ciascuna ha preso", de = "Siena und Florenz geben zurück, was jedes genommen hat" }
 
 # ---- Trade -----------------------------------------------------------------------------------
 [[issue]]
 id = "trade"
-name = { en = "Trade", it = "I commerci" }
-about = { en = "Venice and Naples expelled the Florentine merchants in 1451.", it = "Venezia e Napoli cacciarono i mercanti fiorentini nel 1451." }
+name = { en = "Trade", it = "I commerci", de = "Der Handel" }
+about = { en = "Venice and Naples expelled the Florentine merchants in 1451.", it = "Venezia e Napoli cacciarono i mercanti fiorentini nel 1451.", de = "Venedig und Neapel wiesen 1451 die florentinischen Kaufleute aus." }
 source = "L-TRADE"
 order = 6
 
@@ -412,12 +412,12 @@ signers = ["venice", "naples", "florence", "milan"]
 public = { florence = 2 }
 historical = true
 compromise = true
-short = { en = "Trade and tolls as before the war; the bans on Florentines lifted", it = "Commerci e pedaggi come prima della guerra; revocati i bandi contro i fiorentini" }
+short = { en = "Trade and tolls as before the war; the bans on Florentines lifted", it = "Commerci e pedaggi come prima della guerra; revocati i bandi contro i fiorentini", de = "Handel und Zölle wie vor dem Krieg; die Verbote gegen die Florentiner aufgehoben" }
 
 # ---- The west: Savoy, Montferrat, Parma -------------------------------------------------------
 [[issue]]
 id = "west"
-name = { en = "Savoy, Montferrat and Parma", it = "Savoia, Monferrato e Parma" }
+name = { en = "Savoy, Montferrat and Parma", it = "Savoia, Monferrato e Parma", de = "Savoyen, Montferrat und Parma" }
 source = "L-MINORS"
 regions = ["novara", "alessandria", "parma"]
 order = 7
@@ -432,7 +432,7 @@ to = "milan"
 signers = ["milan", "montferrat"]
 historical = true
 compromise = true
-short = { en = "Montferrat gives back the Alessandrino places", it = "Il Monferrato restituisce i luoghi dell'Alessandrino" }
+short = { en = "Montferrat gives back the Alessandrino places", it = "Il Monferrato restituisce i luoghi dell'Alessandrino", de = "Montferrat gibt die Orte im Alessandrino zurück" }
 [[clause]]
 id = "alessandria-montferrat"
 issue = "west"
@@ -441,7 +441,7 @@ kind = "cede"
 region = "alessandria"
 to = "montferrat"
 signers = ["milan", "montferrat"]
-short = { en = "The Alessandrino to Montferrat", it = "L'Alessandrino al Monferrato" }
+short = { en = "The Alessandrino to Montferrat", it = "L'Alessandrino al Monferrato", de = "Das Alessandrino an Montferrat" }
 [[clause]]
 id = "novara-milan"
 issue = "west"
@@ -451,7 +451,7 @@ region = "novara"
 to = "milan"
 signers = ["milan", "savoy"]
 historical = true
-short = { en = "Savoy gives back the Novarese places", it = "La Savoia restituisce i luoghi del Novarese" }
+short = { en = "Savoy gives back the Novarese places", it = "La Savoia restituisce i luoghi del Novarese", de = "Savoyen gibt die Orte im Novarese zurück" }
 [[clause]]
 id = "novara-savoy"
 issue = "west"
@@ -460,7 +460,7 @@ kind = "cede"
 region = "novara"
 to = "savoy"
 signers = ["milan", "savoy"]
-short = { en = "The Novarese places to Savoy", it = "I luoghi del Novarese alla Savoia" }
+short = { en = "The Novarese places to Savoy", it = "I luoghi del Novarese alla Savoia", de = "Die Orte im Novarese an Savoyen" }
 [[clause]]
 id = "parma-ferrara"
 issue = "west"
@@ -469,12 +469,12 @@ kind = "cede"
 region = "parma"
 to = "ferrara"
 signers = ["milan", "ferrara"]
-short = { en = "Parma to Borso d'Este", it = "Parma a Borso d'Este" }
+short = { en = "Parma to Borso d'Este", it = "Parma a Borso d'Este", de = "Parma an Borso d'Este" }
 
 # ---- Marriages -------------------------------------------------------------------------------
 [[issue]]
 id = "marriages"
-name = { en = "Marriages", it = "Matrimoni" }
+name = { en = "Marriages", it = "Matrimoni", de = "Heiraten" }
 source = "L-MARRIAGES"
 order = 8
 
@@ -485,7 +485,7 @@ slot = "savoy-marriage"
 kind = "marry"
 powers = ["milan", "savoy"]
 historical = true
-short = { en = "Filippo Maria Sforza betrothed to Maria of Savoy", it = "Filippo Maria Sforza promesso a Maria di Savoia" }
+short = { en = "Filippo Maria Sforza betrothed to Maria of Savoy", it = "Filippo Maria Sforza promesso a Maria di Savoia", de = "Filippo Maria Sforza mit Maria von Savoyen verlobt" }
 [[clause]]
 id = "aragon-marriage"
 issue = "marriages"
@@ -493,8 +493,8 @@ slot = "aragon-marriage"
 kind = "marry"
 powers = ["milan", "naples"]
 historical = true
-short = { en = "Sforza and Aragon joined by marriage", it = "Sforza e Aragona uniti da matrimoni" }
-text = { en = "Children of Sforza and of Alfonso's house are promised to each other (the Sforza–Aragon marriages that followed the League).", it = "Figli di Sforza e della casa di Alfonso sono promessi gli uni agli altri (i matrimoni Sforza–Aragona che seguirono la Lega)." }
+short = { en = "Sforza and Aragon joined by marriage", it = "Sforza e Aragona uniti da matrimoni", de = "Sforza und Aragón durch Heiraten verbunden" }
+text = { en = "Children of Sforza and of Alfonso's house are promised to each other (the Sforza–Aragon marriages that followed the League).", it = "Figli di Sforza e della casa di Alfonso sono promessi gli uni agli altri (i matrimoni Sforza–Aragona che seguirono la Lega).", de = "Kinder Sforzas und des Hauses Alfons’ werden einander versprochen (die Heiraten zwischen Sforza und Aragón, die auf die Liga folgten)." }
 [[clause]]
 id = "este-marriage"
 issue = "marriages"
@@ -502,4 +502,4 @@ slot = "este-marriage"
 kind = "marry"
 powers = ["milan", "ferrara"]
 historical = true
-short = { en = "Beatrice d'Este marries Tristano Sforza", it = "Beatrice d'Este sposa Tristano Sforza" }
+short = { en = "Beatrice d'Este marries Tristano Sforza", it = "Beatrice d'Este sposa Tristano Sforza", de = "Beatrice d'Este heiratet Tristano Sforza" }

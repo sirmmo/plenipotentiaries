@@ -18,7 +18,7 @@ power = "austria"
 kind = "security"
 weight = 10
 fixed = true
-name = { en = "Contain Russia in Poland", it = "Contenere la Russia in Polonia" }
+name = { en = "Contain Russia in Poland", it = "Contenere la Russia in Polonia", de = "Russland in Polen eindämmen" }
 forms = [{ clause = "poland-partition", share = 1 }, { clause = "poland-independent", share = 0.8 }, { clause = "poland-kingdom", share = 0.4 }]
 source = "V-POL"
 [[objective]]
@@ -27,7 +27,7 @@ power = "austria"
 kind = "security"
 weight = 9
 draw = 3
-name = { en = "Keep Prussia out of Dresden", it = "Tenere la Prussia fuori da Dresda" }
+name = { en = "Keep Prussia out of Dresden", it = "Tenere la Prussia fuori da Dresda", de = "Preußen aus Dresden heraushalten" }
 avoid = [{ clause = "saxony-all", share = 1 }, { clause = "saxony-rhine", share = 1 }, { clause = "saxony-part", share = 0.4 }]
 source = "V-SAX"
 [[objective]]
@@ -44,7 +44,7 @@ power = "austria"
 kind = "prestige"
 weight = 6
 draw = 1.5
-name = { en = "Preside over Germany", it = "Presiedere la Germania" }
+name = { en = "Preside over Germany", it = "Presiedere la Germania", de = "Den Vorsitz in Deutschland führen" }
 forms = [{ clause = "confed-loose", share = 1 }, { clause = "confed-empire", share = 1 }, { clause = "confed-strong", share = 0.4 }]
 source = "V-GERMANY"
 [[objective]]
@@ -53,7 +53,7 @@ power = "austria"
 kind = "fortress"
 weight = 5
 draw = 2
-name = { en = "No Prussian Mainz", it = "Niente Magonza prussiana" }
+name = { en = "No Prussian Mainz", it = "Niente Magonza prussiana", de = "Kein preußisches Mainz" }
 avoid = [{ clause = "mainz-prussia" }]
 source = "V-RHINE"
 [[objective]]
@@ -104,7 +104,7 @@ power = "britain"
 kind = "security"
 weight = 15
 fixed = true
-name = { en = "A strong Prussia on the Rhine", it = "Una Prussia forte sul Reno" }
+name = { en = "A strong Prussia on the Rhine", it = "Una Prussia forte sul Reno", de = "Ein starkes Preußen am Rhein" }
 forms = [{ clause = "rhine-prussia", share = 1 }, { clause = "rhine-netherlands", share = 0.5 }]
 source = "V-RHINE"
 [[objective]]
@@ -113,7 +113,7 @@ power = "britain"
 kind = "security"
 weight = 15
 fixed = true
-name = { en = "A barrier against France in the Low Countries", it = "Una barriera contro la Francia nei Paesi Bassi" }
+name = { en = "A barrier against France in the Low Countries", it = "Una barriera contro la Francia nei Paesi Bassi", de = "Eine Schranke gegen Frankreich in den Niederlanden" }
 forms = [{ clause = "belgium-netherlands" }]
 source = "V-LOW"
 [[objective]]
@@ -122,7 +122,7 @@ power = "britain"
 kind = "principle"
 weight = 24
 fixed = true
-name = { en = "End the slave trade", it = "Porre fine alla tratta" }
+name = { en = "End the slave trade", it = "Porre fine alla tratta", de = "Den Sklavenhandel beenden" }
 forms = [{ clause = "slave-abolition", share = 1 }, { clause = "slave-boycott", share = 0.7 }, { clause = "slave-declaration", share = 0.65 }]
 source = "V-SLAVE"
 [[objective]]
@@ -131,7 +131,7 @@ power = "britain"
 kind = "security"
 weight = 11
 draw = 2
-name = { en = "No Russian Poland reaching into Germany", it = "Nessuna Polonia russa fin dentro la Germania" }
+name = { en = "No Russian Poland reaching into Germany", it = "Nessuna Polonia russa fin dentro la Germania", de = "Kein russisches Polen, das bis nach Deutschland reicht" }
 forms = [{ clause = "poland-partition", share = 1 }, { clause = "poland-independent", share = 1 }, { clause = "poland-kingdom", share = 0.4 }]
 source = "V-POL"
 [[objective]]
@@ -188,7 +188,7 @@ power = "britain"
 kind = "security"
 weight = 6
 draw = 2
-name = { en = "Satisfy Prussia in Saxony", it = "Soddisfare la Prussia in Sassonia" }
+name = { en = "Satisfy Prussia in Saxony", it = "Soddisfare la Prussia in Sassonia", de = "Preußen in Sachsen zufriedenstellen" }
 forms = [{ clause = "saxony-part", share = 1 }, { clause = "saxony-all", share = 0.6 }]
 source = "V-SAX"
 
@@ -199,7 +199,7 @@ power = "russia"
 kind = "territory"
 weight = 10
 fixed = true
-name = { en = "A Kingdom of Poland under the tsar", it = "Un Regno di Polonia sotto lo zar" }
+name = { en = "A Kingdom of Poland under the tsar", it = "Un Regno di Polonia sotto lo zar", de = "Ein Königreich Polen unter dem Zaren" }
 forms = [{ clause = "poland-kingdom", share = 1 }, { clause = "poland-partition", share = 0.4 }, { clause = "poland-independent", share = 0.2 }]
 source = "V-POL"
 [[objective]]
@@ -208,7 +208,7 @@ power = "russia"
 kind = "guarantee"
 weight = 10
 fixed = true
-name = { en = "Saxony for the Prussian ally", it = "La Sassonia per l'alleato prussiano" }
+name = { en = "Saxony for the Prussian ally", it = "La Sassonia per l'alleato prussiano", de = "Sachsen für den preußischen Verbündeten" }
 forms = [{ clause = "saxony-all", share = 1 }, { clause = "saxony-rhine", share = 1 }, { clause = "saxony-part", share = 0.5 }]
 source = "V-SAX"
 [[objective]]
@@ -241,7 +241,7 @@ power = "russia"
 kind = "territory"
 weight = 3
 draw = 2
-name = { en = "Keep Tarnopol", it = "Tenere Tarnopol" }
+name = { en = "Keep Tarnopol", it = "Tenere Tarnopol", de = "Tarnopol behalten" }
 avoid = [{ clause = "tarnopol-austria" }]
 source = "V-POL"
 [[objective]]
@@ -292,7 +292,7 @@ power = "prussia"
 kind = "territory"
 weight = 15
 fixed = true
-name = { en = "Saxony", it = "La Sassonia" }
+name = { en = "Saxony", it = "La Sassonia", de = "Sachsen" }
 forms = [{ clause = "saxony-all", share = 1 }, { clause = "saxony-rhine", share = 0.9 }, { clause = "saxony-part", share = 0.65 }]
 source = "V-SAX"
 [[objective]]
@@ -375,7 +375,7 @@ power = "france"
 kind = "prestige"
 weight = 14
 fixed = true
-name = { en = "A seat among the great powers", it = "Un posto tra le grandi potenze" }
+name = { en = "A seat among the great powers", it = "Un posto tra le grandi potenze", de = "Ein Platz unter den Großmächten" }
 forms = [{ clause = "france-equal" }]
 source = "V-FRANCE"
 [[objective]]
@@ -384,7 +384,7 @@ power = "france"
 kind = "principle"
 weight = 15
 fixed = true
-name = { en = "Saxony survives: legitimacy", it = "La Sassonia sopravvive: legittimità" }
+name = { en = "Saxony survives: legitimacy", it = "La Sassonia sopravvive: legittimità", de = "Sachsen überlebt: Legitimität" }
 forms = [{ clause = "saxony-intact", share = 1 }, { clause = "saxony-part", share = 0.7 }]
 source = "V-SAX"
 [[objective]]
@@ -393,7 +393,7 @@ power = "france"
 kind = "dynasty"
 weight = 12
 draw = 3
-name = { en = "Murat out of Naples", it = "Murat fuori da Napoli" }
+name = { en = "Murat out of Naples", it = "Murat fuori da Napoli", de = "Murat aus Neapel vertreiben" }
 forms = [{ clause = "naples-ferdinand" }]
 source = "V-ITALY"
 [[objective]]
@@ -410,7 +410,7 @@ power = "france"
 kind = "indemnity"
 weight = 13
 draw = 2
-name = { en = "Pay nothing", it = "Non pagare nulla" }
+name = { en = "Pay nothing", it = "Non pagare nulla", de = "Nichts bezahlen" }
 avoid = [{ clause = "indemnity-high", share = 1 }, { clause = "indemnity-low", share = 0.5 }]
 source = "V-FRANCE"
 [[objective]]
@@ -419,7 +419,7 @@ power = "france"
 kind = "security"
 weight = 9
 draw = 1
-name = { en = "No foreign army on French soil", it = "Nessun esercito straniero sul suolo francese" }
+name = { en = "No foreign army on French soil", it = "Nessun esercito straniero sul suolo francese", de = "Kein fremdes Heer auf französischem Boden" }
 avoid = [{ clause = "france-occupation" }]
 source = "V-FRANCE"
 [[objective]]
@@ -452,7 +452,7 @@ power = "france"
 kind = "trade"
 weight = 7
 draw = 1
-name = { en = "No immediate abolition", it = "Nessuna abolizione immediata" }
+name = { en = "No immediate abolition", it = "Nessuna abolizione immediata", de = "Keine sofortige Abschaffung" }
 avoid = [{ clause = "slave-abolition", share = 1 }, { clause = "slave-boycott", share = 0.6 }]
 source = "V-SLAVE"
 [[objective]]
@@ -470,7 +470,7 @@ power = "austria"
 kind = "security"
 weight = 16
 draw = 4
-name = { en = "Saxony whole, for its king", it = "La Sassonia intera, al suo re" }
+name = { en = "Saxony whole, for its king", it = "La Sassonia intera, al suo re", de = "Ganz Sachsen, für seinen König" }
 forms = [{ clause = "saxony-intact", share = 1 }, { clause = "saxony-part", share = 0.3 }]
 source = "V-SAX"
 [[objective]]
@@ -479,7 +479,7 @@ power = "austria"
 kind = "fortress"
 weight = 6
 draw = 2
-name = { en = "Mainz for Bavaria", it = "Magonza alla Baviera" }
+name = { en = "Mainz for Bavaria", it = "Magonza alla Baviera", de = "Mainz für Bayern" }
 forms = [{ clause = "mainz-bavaria", share = 1 }, { clause = "mainz-federal", share = 0.3 }]
 source = "V-RHINE"
 
@@ -490,7 +490,7 @@ power = "austria"
 kind = "dynasty"
 weight = 4
 draw = 1
-name = { en = "Honour the treaty with Murat", it = "Onorare il trattato con Murat" }
+name = { en = "Honour the treaty with Murat", it = "Onorare il trattato con Murat", de = "Den Vertrag mit Murat einhalten" }
 avoid = [{ clause = "naples-ferdinand" }]
 source = "V-ITALY"
 [[objective]]
@@ -499,7 +499,7 @@ power = "prussia"
 kind = "prestige"
 weight = 5
 draw = 1
-name = { en = "Keep France out of the inner circle", it = "Tenere la Francia fuori dal cerchio ristretto" }
+name = { en = "Keep France out of the inner circle", it = "Tenere la Francia fuori dal cerchio ristretto", de = "Frankreich aus dem inneren Kreis heraushalten" }
 avoid = [{ clause = "france-equal" }]
 source = "V-FRANCE"
 [[objective]]
@@ -508,7 +508,7 @@ power = "russia"
 kind = "prestige"
 weight = 4
 draw = 1
-name = { en = "The victors decide, not France", it = "Decidono i vincitori, non la Francia" }
+name = { en = "The victors decide, not France", it = "Decidono i vincitori, non la Francia", de = "Die Sieger entscheiden, nicht Frankreich" }
 avoid = [{ clause = "france-equal", share = 0.6 }, { clause = "triple-alliance", share = 1 }]
 source = "V-FRANCE"
 [[objective]]
@@ -517,7 +517,7 @@ power = "france"
 kind = "security"
 weight = 8
 draw = 2
-name = { en = "Less Austria in Italy", it = "Meno Austria in Italia" }
+name = { en = "Less Austria in Italy", it = "Meno Austria in Italia", de = "Weniger Österreich in Italien" }
 avoid = [{ clause = "legations-austria", share = 1 }, { clause = "lombardy-austria", share = 0.4 }, { clause = "parma-marielouise", share = 0.5 }]
 source = "V-ITALY"
 
@@ -536,7 +536,7 @@ power = "bavaria"
 kind = "principle"
 weight = 12
 fixed = true
-name = { en = "Bavaria stays sovereign", it = "La Baviera resta sovrana" }
+name = { en = "Bavaria stays sovereign", it = "La Baviera resta sovrana", de = "Bayern bleibt souverän" }
 forms = [{ clause = "confed-loose", share = 1 }, { clause = "confed-strong", share = 0.2 }]
 source = "V-GERMANY"
 [[objective]]
@@ -545,7 +545,7 @@ power = "bavaria"
 kind = "territory"
 weight = 8
 draw = 1
-name = { en = "Keep Salzburg", it = "Tenere Salisburgo" }
+name = { en = "Keep Salzburg", it = "Tenere Salisburgo", de = "Salzburg behalten" }
 avoid = [{ clause = "salzburg-austria" }]
 source = "V-RHINE"
 [[objective]]
@@ -602,7 +602,7 @@ power = "sweden"
 kind = "indemnity"
 weight = 8
 draw = 1
-name = { en = "Sell Pomerania well", it = "Vendere bene la Pomerania" }
+name = { en = "Sell Pomerania well", it = "Vendere bene la Pomerania", de = "Pommern gut verkaufen" }
 forms = [{ clause = "pomerania-prussia", share = 1 }, { clause = "pomerania-denmark", share = 0.6 }]
 source = "V-NORTH"
 [[objective]]
@@ -619,7 +619,7 @@ power = "saxony"
 kind = "dynasty"
 weight = 30
 fixed = true
-name = { en = "The king keeps his kingdom", it = "Il re conserva il regno" }
+name = { en = "The king keeps his kingdom", it = "Il re conserva il regno", de = "Der König behält sein Königreich" }
 forms = [{ clause = "saxony-intact", share = 1 }, { clause = "saxony-part", share = 0.5 }]
 source = "V-SAX"
 [[objective]]
@@ -628,7 +628,7 @@ power = "denmark"
 kind = "territory"
 weight = 20
 fixed = true
-name = { en = "Compensation for Norway", it = "Un compenso per la Norvegia" }
+name = { en = "Compensation for Norway", it = "Un compenso per la Norvegia", de = "Entschädigung für Norwegen" }
 forms = [{ clause = "pomerania-denmark", share = 1 }, { clause = "lauenburg-denmark", share = 0.7 }, { clause = "norway-denmark", share = 1 }]
 source = "V-NORTH"
 [[objective]]
@@ -653,7 +653,7 @@ power = "spain"
 kind = "trade"
 weight = 10
 fixed = true
-name = { en = "Keep the trade for now", it = "Tenere la tratta per ora" }
+name = { en = "Keep the trade for now", it = "Tenere la tratta per ora", de = "Den Sklavenhandel vorerst beibehalten" }
 avoid = [{ clause = "slave-abolition", share = 1 }, { clause = "slave-boycott", share = 0.7 }, { clause = "slave-declaration", share = 0.2 }]
 source = "V-SLAVE"
 [[objective]]
@@ -662,7 +662,7 @@ power = "portugal"
 kind = "trade"
 weight = 15
 fixed = true
-name = { en = "Keep the trade south of the Equator", it = "Tenere la tratta a sud dell'Equatore" }
+name = { en = "Keep the trade south of the Equator", it = "Tenere la tratta a sud dell'Equatore", de = "Den Sklavenhandel südlich des Äquators beibehalten" }
 avoid = [{ clause = "slave-abolition", share = 1 }, { clause = "slave-boycott", share = 0.7 }, { clause = "slave-declaration", share = 0.2 }]
 source = "V-SLAVE"
 [[objective]]
@@ -703,7 +703,7 @@ power = "wurttemberg"
 kind = "principle"
 weight = 20
 fixed = true
-name = { en = "No masters in Germany", it = "Nessun padrone in Germania" }
+name = { en = "No masters in Germany", it = "Nessun padrone in Germania", de = "Keine Herren in Deutschland" }
 forms = [{ clause = "confed-loose", share = 1 }, { clause = "confed-empire", share = 0.3 }]
 source = "V-GERMANY"
 [[objective]]
@@ -712,7 +712,7 @@ power = "baden"
 kind = "principle"
 weight = 20
 fixed = true
-name = { en = "No masters in Germany", it = "Nessun padrone in Germania" }
+name = { en = "No masters in Germany", it = "Nessun padrone in Germania", de = "Keine Herren in Deutschland" }
 forms = [{ clause = "confed-loose", share = 1 }, { clause = "confed-empire", share = 0.3 }]
 source = "V-GERMANY"
 [[objective]]

@@ -4,7 +4,7 @@
 
 [[region]]
 id = "milan"
-name = { en = "Milan", it = "Milano" }
+name = { en = "Milan", it = "Milano", de = "Mailand" }
 lat = 45.467
 lon = 9.190
 sovereign = "milan"
@@ -12,7 +12,7 @@ value = 0
 label = "w"
 [[region]]
 id = "lodi"
-name = { en = "Lodi", it = "Lodi" }
+name = { en = "Lodi", it = "Lodi", de = "Lodi" }
 lat = 45.317
 lon = 9.500
 sovereign = "milan"
@@ -20,7 +20,7 @@ value = 0
 label = "s"
 [[region]]
 id = "crema"
-name = { en = "Crema", it = "Crema" }
+name = { en = "Crema", it = "Crema", de = "Crema" }
 lat = 45.363
 lon = 9.687
 sovereign = "venice"
@@ -31,7 +31,7 @@ value = 2
 label = "se"
 [[region]]
 id = "bergamo"
-name = { en = "Bergamo", it = "Bergamo" }
+name = { en = "Bergamo", it = "Bergamo", de = "Bergamo" }
 lat = 45.695
 lon = 9.670
 sovereign = "venice"
@@ -42,7 +42,7 @@ value = 3
 label = "n"
 [[region]]
 id = "brescia"
-name = { en = "Brescia", it = "Brescia" }
+name = { en = "Brescia", it = "Brescia", de = "Brescia" }
 lat = 45.542
 lon = 10.217
 sovereign = "venice"
@@ -53,7 +53,7 @@ value = 3
 label = "n"
 [[region]]
 id = "ghiara"
-name = { en = "The Ghiara d'Adda", it = "La Ghiara d'Adda" }
+name = { en = "The Ghiara d'Adda", it = "La Ghiara d'Adda", de = "Die Ghiara d'Adda" }
 lat = 45.498
 lon = 9.643
 sovereign = "milan"
@@ -64,7 +64,7 @@ value = 2
 label = "w"
 [[region]]
 id = "cremona"
-name = { en = "Cremona", it = "Cremona" }
+name = { en = "Cremona", it = "Cremona", de = "Cremona" }
 lat = 45.133
 lon = 10.025
 sovereign = "milan"
@@ -75,7 +75,7 @@ value = 2
 label = "s"
 [[region]]
 id = "lecco"
-name = { en = "Lecco and the Valsassina", it = "Lecco e la Valsassina" }
+name = { en = "Lecco and the Valsassina", it = "Lecco e la Valsassina", de = "Lecco und die Valsassina" }
 lat = 45.850
 lon = 9.400
 sovereign = "milan"
@@ -86,7 +86,7 @@ value = 1
 label = "n"
 [[region]]
 id = "castiglione"
-name = { en = "Castiglione delle Stiviere", it = "Castiglione delle Stiviere" }
+name = { en = "Castiglione delle Stiviere", it = "Castiglione delle Stiviere", de = "Castiglione delle Stiviere" }
 lat = 45.392
 lon = 10.489
 sovereign = "mantua"
@@ -97,7 +97,7 @@ value = 1
 label = "e"
 [[region]]
 id = "verona"
-name = { en = "Verona", it = "Verona" }
+name = { en = "Verona", it = "Verona", de = "Verona" }
 lat = 45.439
 lon = 10.993
 sovereign = "venice"
@@ -105,14 +105,14 @@ value = 0
 label = "e"
 [[region]]
 id = "venice"
-name = { en = "Venice", it = "Venezia" }
+name = { en = "Venice", it = "Venezia", de = "Venedig" }
 lat = 45.438
 lon = 12.336
 sovereign = "venice"
 value = 0
 [[region]]
 id = "mantua"
-name = { en = "Mantua", it = "Mantova" }
+name = { en = "Mantua", it = "Mantova", de = "Mantua" }
 lat = 45.156
 lon = 10.792
 sovereign = "mantua"
@@ -120,7 +120,7 @@ value = 0
 label = "s"
 [[region]]
 id = "parma"
-name = { en = "Parma", it = "Parma" }
+name = { en = "Parma", it = "Parma", de = "Parma" }
 lat = 44.802
 lon = 10.328
 sovereign = "milan"
@@ -130,7 +130,7 @@ value = 1
 label = "w"
 [[region]]
 id = "novara"
-name = { en = "The Novarese", it = "Il Novarese" }
+name = { en = "The Novarese", it = "Il Novarese", de = "Das Novarese" }
 lat = 45.450
 lon = 8.620
 sovereign = "milan"
@@ -141,7 +141,7 @@ value = 1
 label = "w"
 [[region]]
 id = "alessandria"
-name = { en = "The Alessandrino", it = "L'Alessandrino" }
+name = { en = "The Alessandrino", it = "L'Alessandrino", de = "Das Alessandrino" }
 lat = 44.917
 lon = 8.617
 sovereign = "milan"
@@ -152,7 +152,7 @@ value = 1
 label = "s"
 [[region]]
 id = "casale"
-name = { en = "Casale", it = "Casale" }
+name = { en = "Casale", it = "Casale", de = "Casale" }
 lat = 45.133
 lon = 8.450
 sovereign = "montferrat"
@@ -160,14 +160,14 @@ value = 0
 label = "w"
 [[region]]
 id = "turin"
-name = { en = "Turin", it = "Torino" }
+name = { en = "Turin", it = "Torino", de = "Turin" }
 lat = 45.079
 lon = 7.676
 sovereign = "savoy"
 value = 0
 [[region]]
 id = "genoa"
-name = { en = "Genoa", it = "Genova" }
+name = { en = "Genoa", it = "Genova", de = "Genua" }
 lat = 44.407
 lon = 8.934
 sovereign = "genoa"
@@ -175,14 +175,14 @@ value = 0
 label = "s"
 [[region]]
 id = "ferrara"
-name = { en = "Ferrara", it = "Ferrara" }
+name = { en = "Ferrara", it = "Ferrara", de = "Ferrara" }
 lat = 44.839
 lon = 11.618
 sovereign = "ferrara"
 value = 0
 [[region]]
 id = "bologna"
-name = { en = "Bologna", it = "Bologna" }
+name = { en = "Bologna", it = "Bologna", de = "Bologna" }
 lat = 44.494
 lon = 11.343
 sovereign = "papacy"
@@ -190,13 +190,13 @@ value = 0
 label = "w"
 [[region]]
 id = "rimini"
-name = { en = "Rimini", it = "Rimini" }
+name = { en = "Rimini", it = "Rimini", de = "Rimini" }
 lat = 44.059
 lon = 12.568
 value = 0
 [[region]]
 id = "florence"
-name = { en = "Florence", it = "Firenze" }
+name = { en = "Florence", it = "Firenze", de = "Florenz" }
 lat = 43.771
 lon = 11.254
 sovereign = "florence"
@@ -204,7 +204,7 @@ value = 0
 label = "n"
 [[region]]
 id = "pisa"
-name = { en = "Pisa", it = "Pisa" }
+name = { en = "Pisa", it = "Pisa", de = "Pisa" }
 lat = 43.717
 lon = 10.400
 sovereign = "florence"
@@ -212,7 +212,7 @@ value = 0
 label = "w"
 [[region]]
 id = "foiano"
-name = { en = "Foiano and the Val di Chiana", it = "Foiano e la Val di Chiana" }
+name = { en = "Foiano and the Val di Chiana", it = "Foiano e la Val di Chiana", de = "Foiano und das Val di Chiana" }
 lat = 43.257
 lon = 11.816
 sovereign = "florence"
@@ -223,7 +223,7 @@ value = 2
 label = "e"
 [[region]]
 id = "vada"
-name = { en = "Vada", it = "Vada" }
+name = { en = "Vada", it = "Vada", de = "Vada" }
 lat = 43.352
 lon = 10.456
 sovereign = "florence"
@@ -234,7 +234,7 @@ value = 1
 label = "w"
 [[region]]
 id = "pescaia"
-name = { en = "Castiglione della Pescaia", it = "Castiglione della Pescaia" }
+name = { en = "Castiglione della Pescaia", it = "Castiglione della Pescaia", de = "Castiglione della Pescaia" }
 lat = 42.766
 lon = 10.881
 sovereign = "florence"
@@ -245,7 +245,7 @@ value = 2
 label = "w"
 [[region]]
 id = "giglio"
-name = { en = "Giglio", it = "Il Giglio" }
+name = { en = "Giglio", it = "Il Giglio", de = "Giglio" }
 lat = 42.355
 lon = 10.905
 sovereign = "florence"
@@ -256,7 +256,7 @@ value = 1
 label = "w"
 [[region]]
 id = "siena"
-name = { en = "Siena", it = "Siena" }
+name = { en = "Siena", it = "Siena", de = "Siena" }
 lat = 43.319
 lon = 11.331
 sovereign = "siena"
@@ -264,21 +264,21 @@ value = 0
 label = "w"
 [[region]]
 id = "piombino"
-name = { en = "Piombino", it = "Piombino" }
+name = { en = "Piombino", it = "Piombino", de = "Piombino" }
 lat = 42.917
 lon = 10.533
 value = 0
 label = "w"
 [[region]]
 id = "rome"
-name = { en = "Rome", it = "Roma" }
+name = { en = "Rome", it = "Roma", de = "Rom" }
 lat = 41.893
 lon = 12.483
 sovereign = "papacy"
 value = 0
 [[region]]
 id = "naples"
-name = { en = "Naples", it = "Napoli" }
+name = { en = "Naples", it = "Napoli", de = "Neapel" }
 lat = 40.836
 lon = 14.249
 sovereign = "naples"
@@ -286,9 +286,9 @@ value = 0
 
 [[front]]
 id = "lombard"
-name = { en = "Lombardy", it = "Lombardia" }
+name = { en = "Lombardy", it = "Lombardia", de = "Lombardei" }
 sides = [["venice", "savoy", "montferrat"], ["milan", "florence", "mantua"]]
 [[front]]
 id = "tuscan"
-name = { en = "Tuscany", it = "Toscana" }
+name = { en = "Tuscany", it = "Toscana", de = "Toskana" }
 sides = [["naples", "siena"], ["florence", "milan"]]

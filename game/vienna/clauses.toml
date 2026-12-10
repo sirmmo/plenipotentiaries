@@ -7,8 +7,8 @@
 # ---- Poland ----------------------------------------------------------------------------------
 [[issue]]
 id = "poland"
-name = { en = "The Polish question", it = "La questione polacca" }
-about = { en = "The tsar's armies hold the Duchy of Warsaw; he wants it as a kingdom of his own. Austria and Britain fear Russian power in the heart of Europe.", it = "Gli eserciti dello zar occupano il Ducato di Varsavia; lui lo vuole come regno suo. Austria e Gran Bretagna temono la potenza russa nel cuore dell'Europa." }
+name = { en = "The Polish question", it = "La questione polacca", de = "Die polnische Frage" }
+about = { en = "The tsar's armies hold the Duchy of Warsaw; he wants it as a kingdom of his own. Austria and Britain fear Russian power in the heart of Europe.", it = "Gli eserciti dello zar occupano il Ducato di Varsavia; lui lo vuole come regno suo. Austria e Gran Bretagna temono la potenza russa nel cuore dell'Europa.", de = "Die Heere des Zaren halten das Herzogtum Warschau besetzt; er will es als eigenes Königreich. Österreich und Großbritannien fürchten die russische Macht im Herzen Europas." }
 source = "V-POL"
 regions = ["warsaw", "posen", "thorn", "krakow", "tarnopol"]
 order = 1
@@ -23,8 +23,8 @@ to = "russia"
 signers = ["russia", "austria", "prussia", "britain"]
 public = { russia = 4, austria = -1, britain = -1 }
 historical = true
-short = { en = "A Kingdom of Poland under the tsar", it = "Un Regno di Polonia sotto lo zar" }
-text = { en = "Most of the Duchy of Warsaw becomes a Kingdom of Poland, joined to Russia by its constitution, with the tsar as king.", it = "La maggior parte del Ducato di Varsavia diventa un Regno di Polonia, unito alla Russia dalla sua costituzione, con lo zar come re." }
+short = { en = "A Kingdom of Poland under the tsar", it = "Un Regno di Polonia sotto lo zar", de = "Ein Königreich Polen unter dem Zaren" }
+text = { en = "Most of the Duchy of Warsaw becomes a Kingdom of Poland, joined to Russia by its constitution, with the tsar as king.", it = "La maggior parte del Ducato di Varsavia diventa un Regno di Polonia, unito alla Russia dalla sua costituzione, con lo zar come re.", de = "Der größte Teil des Herzogtums Warschau wird ein Königreich Polen, durch seine Verfassung mit Russland verbunden, mit dem Zaren als König." }
 [[clause]]
 id = "poland-partition"
 issue = "poland"
@@ -34,8 +34,8 @@ region = "warsaw"
 signers = ["russia", "austria", "prussia", "britain"]
 public = { russia = -2, prussia = 1, austria = 2 }
 compromise = true
-short = { en = "The Duchy partitioned along the old lines", it = "Il Ducato spartito lungo le vecchie linee" }
-text = { en = "The Duchy of Warsaw is divided among Russia, Prussia and Austria much as Poland was before 1807.", it = "Il Ducato di Varsavia è diviso fra Russia, Prussia e Austria più o meno come la Polonia prima del 1807." }
+short = { en = "The Duchy partitioned along the old lines", it = "Il Ducato spartito lungo le vecchie linee", de = "Das Herzogtum entlang der alten Linien geteilt" }
+text = { en = "The Duchy of Warsaw is divided among Russia, Prussia and Austria much as Poland was before 1807.", it = "Il Ducato di Varsavia è diviso fra Russia, Prussia e Austria più o meno come la Polonia prima del 1807.", de = "Das Herzogtum Warschau wird zwischen Russland, Preußen und Österreich aufgeteilt, ungefähr wie Polen vor 1807." }
 [[clause]]
 id = "poland-independent"
 issue = "poland"
@@ -44,8 +44,8 @@ kind = "principle"
 region = "warsaw"
 signers = ["russia", "austria", "prussia", "britain", "france"]
 public = { russia = -3, prussia = -2, austria = -1, britain = 1, france = 1 }
-short = { en = "An independent Poland", it = "Una Polonia indipendente" }
-text = { en = "A Polish kingdom independent of all three powers, a cause Britain professed and none pursued.", it = "Un regno polacco indipendente dalle tre potenze, causa che la Gran Bretagna professò e nessuno perseguì." }
+short = { en = "An independent Poland", it = "Una Polonia indipendente", de = "Ein unabhängiges Polen" }
+text = { en = "A Polish kingdom independent of all three powers, a cause Britain professed and none pursued.", it = "Un regno polacco indipendente dalle tre potenze, causa che la Gran Bretagna professò e nessuno perseguì.", de = "Ein polnisches Königreich, unabhängig von allen drei Mächten: eine Sache, zu der sich Großbritannien bekannte und die niemand verfolgte." }
 [[clause]]
 id = "posen-prussia"
 issue = "poland"
@@ -55,8 +55,8 @@ region = "posen"
 to = "prussia"
 signers = ["prussia", "russia"]
 historical = true
-short = { en = "Posen to Prussia", it = "Posen alla Prussia" }
-text = { en = "The western part of the Duchy becomes Prussia's Grand Duchy of Posen.", it = "La parte occidentale del Ducato diventa il Granducato di Posen, prussiano." }
+short = { en = "Posen to Prussia", it = "Posen alla Prussia", de = "Posen an Preußen" }
+text = { en = "The western part of the Duchy becomes Prussia's Grand Duchy of Posen.", it = "La parte occidentale del Ducato diventa il Granducato di Posen, prussiano.", de = "Der westliche Teil des Herzogtums wird Preußens Großherzogtum Posen." }
 [[clause]]
 id = "posen-russia"
 issue = "poland"
@@ -65,7 +65,7 @@ kind = "cede"
 region = "posen"
 to = "russia"
 signers = ["prussia", "russia"]
-short = { en = "Posen to the Kingdom of Poland", it = "Posen al Regno di Polonia" }
+short = { en = "Posen to the Kingdom of Poland", it = "Posen al Regno di Polonia", de = "Posen an das Königreich Polen" }
 [[clause]]
 id = "thorn-prussia"
 issue = "poland"
@@ -75,7 +75,7 @@ region = "thorn"
 to = "prussia"
 signers = ["prussia", "russia"]
 historical = true
-short = { en = "Thorn to Prussia", it = "Thorn alla Prussia" }
+short = { en = "Thorn to Prussia", it = "Thorn alla Prussia", de = "Thorn an Preußen" }
 [[clause]]
 id = "thorn-russia"
 issue = "poland"
@@ -84,7 +84,7 @@ kind = "cede"
 region = "thorn"
 to = "russia"
 signers = ["prussia", "russia"]
-short = { en = "Thorn to the Kingdom of Poland", it = "Thorn al Regno di Polonia" }
+short = { en = "Thorn to the Kingdom of Poland", it = "Thorn al Regno di Polonia", de = "Thorn an das Königreich Polen" }
 [[clause]]
 id = "thorn-free"
 issue = "poland"
@@ -93,7 +93,7 @@ kind = "neutral"
 region = "thorn"
 signers = ["prussia", "russia", "austria"]
 compromise = true
-short = { en = "Thorn a free town", it = "Thorn città libera" }
+short = { en = "Thorn a free town", it = "Thorn città libera", de = "Thorn eine freie Stadt" }
 [[clause]]
 id = "krakow-free"
 issue = "poland"
@@ -103,8 +103,8 @@ region = "krakow"
 signers = ["russia", "austria", "prussia"]
 historical = true
 compromise = true
-short = { en = "Kraków a free city under the three powers", it = "Cracovia città libera sotto le tre potenze" }
-text = { en = "Kraków is declared 'a free, independent, and strictly neutral city' under the protection of Austria, Russia and Prussia.", it = "Cracovia è dichiarata città libera, indipendente e strettamente neutrale sotto la protezione di Austria, Russia e Prussia." }
+short = { en = "Kraków a free city under the three powers", it = "Cracovia città libera sotto le tre potenze", de = "Krakau eine freie Stadt unter den drei Mächten" }
+text = { en = "Kraków is declared 'a free, independent, and strictly neutral city' under the protection of Austria, Russia and Prussia.", it = "Cracovia è dichiarata città libera, indipendente e strettamente neutrale sotto la protezione di Austria, Russia e Prussia.", de = "Krakau wird zur freien, unabhängigen und streng neutralen Stadt unter dem Schutz Österreichs, Russlands und Preußens erklärt." }
 [[clause]]
 id = "krakow-austria"
 issue = "poland"
@@ -113,7 +113,7 @@ kind = "cede"
 region = "krakow"
 to = "austria"
 signers = ["russia", "austria"]
-short = { en = "Kraków to Austria", it = "Cracovia all'Austria" }
+short = { en = "Kraków to Austria", it = "Cracovia all'Austria", de = "Krakau an Österreich" }
 [[clause]]
 id = "krakow-russia"
 issue = "poland"
@@ -122,7 +122,7 @@ kind = "cede"
 region = "krakow"
 to = "russia"
 signers = ["russia", "austria"]
-short = { en = "Kraków to the Kingdom of Poland", it = "Cracovia al Regno di Polonia" }
+short = { en = "Kraków to the Kingdom of Poland", it = "Cracovia al Regno di Polonia", de = "Krakau an das Königreich Polen" }
 [[clause]]
 id = "tarnopol-austria"
 issue = "poland"
@@ -132,13 +132,13 @@ region = "tarnopol"
 to = "austria"
 signers = ["russia", "austria"]
 historical = true
-short = { en = "Tarnopol back to Austria", it = "Tarnopol restituita all'Austria" }
+short = { en = "Tarnopol back to Austria", it = "Tarnopol restituita all'Austria", de = "Tarnopol zurück an Österreich" }
 
 # ---- Saxony ----------------------------------------------------------------------------------
 [[issue]]
 id = "saxony"
-name = { en = "The Saxon question", it = "La questione sassone" }
-about = { en = "Saxony's king stayed with Napoleon to the end; he is a prisoner, and Prussia wants his kingdom as its reward. Austria wants no Prussian army at its gates; France speaks for legitimacy.", it = "Il re di Sassonia è rimasto con Napoleone fino alla fine; è prigioniero e la Prussia vuole il suo regno come ricompensa. L'Austria non vuole l'esercito prussiano alle porte; la Francia parla di legittimità." }
+name = { en = "The Saxon question", it = "La questione sassone", de = "Die sächsische Frage" }
+about = { en = "Saxony's king stayed with Napoleon to the end; he is a prisoner, and Prussia wants his kingdom as its reward. Austria wants no Prussian army at its gates; France speaks for legitimacy.", it = "Il re di Sassonia è rimasto con Napoleone fino alla fine; è prigioniero e la Prussia vuole il suo regno come ricompensa. L'Austria non vuole l'esercito prussiano alle porte; la Francia parla di legittimità.", de = "Der König von Sachsen blieb bis zuletzt bei Napoleon; er ist Gefangener, und Preußen will sein Königreich als Lohn. Österreich will keine preußische Armee vor seinen Toren; Frankreich spricht für die Legitimität." }
 source = "V-SAX"
 regions = ["dresden", "leipzig", "torgau"]
 order = 2
@@ -152,8 +152,8 @@ regions = ["leipzig", "torgau"]
 to = "prussia"
 signers = ["prussia", "russia", "austria", "saxony"]
 public = { prussia = 6, saxony = -7, austria = -2, france = -1 }
-short = { en = "All of Saxony to Prussia", it = "Tutta la Sassonia alla Prussia" }
-text = { en = "The Kingdom of Saxony is annexed to Prussia; its king loses his throne.", it = "Il Regno di Sassonia è annesso alla Prussia; il re perde il trono." }
+short = { en = "All of Saxony to Prussia", it = "Tutta la Sassonia alla Prussia", de = "Ganz Sachsen an Preußen" }
+text = { en = "The Kingdom of Saxony is annexed to Prussia; its king loses his throne.", it = "Il Regno di Sassonia è annesso alla Prussia; il re perde il trono.", de = "Das Königreich Sachsen wird von Preußen annektiert; sein König verliert den Thron." }
 [[clause]]
 id = "saxony-part"
 issue = "saxony"
@@ -164,8 +164,8 @@ signers = ["prussia", "russia", "austria", "saxony"]
 public = { prussia = 3, saxony = -3 }
 historical = true
 compromise = true
-short = { en = "The north of Saxony to Prussia", it = "Il nord della Sassonia alla Prussia" }
-text = { en = "Prussia takes the north and east of Saxony, with Torgau, Wittenberg and Lusatia: about three-fifths of the land and two-fifths of the people. Dresden and Leipzig stay Saxon.", it = "La Prussia prende il nord e l'est della Sassonia, con Torgau, Wittenberg e la Lusazia: circa tre quinti del territorio e due quinti degli abitanti. Dresda e Lipsia restano sassoni." }
+short = { en = "The north of Saxony to Prussia", it = "Il nord della Sassonia alla Prussia", de = "Der Norden Sachsens an Preußen" }
+text = { en = "Prussia takes the north and east of Saxony, with Torgau, Wittenberg and Lusatia: about three-fifths of the land and two-fifths of the people. Dresden and Leipzig stay Saxon.", it = "La Prussia prende il nord e l'est della Sassonia, con Torgau, Wittenberg e la Lusazia: circa tre quinti del territorio e due quinti degli abitanti. Dresda e Lipsia restano sassoni.", de = "Preußen nimmt den Norden und Osten Sachsens mit Torgau, Wittenberg und der Lausitz: etwa drei Fünftel des Landes und zwei Fünftel der Bevölkerung. Dresden und Leipzig bleiben sächsisch." }
 [[clause]]
 id = "saxony-intact"
 issue = "saxony"
@@ -175,7 +175,7 @@ regions = ["leipzig", "torgau"]
 to = "saxony"
 signers = ["prussia", "russia", "austria", "saxony"]
 public = { saxony = 2, prussia = -4, france = 1 }
-short = { en = "Saxony restored whole to its king", it = "La Sassonia restituita intera al suo re" }
+short = { en = "Saxony restored whole to its king", it = "La Sassonia restituita intera al suo re", de = "Sachsen ungeteilt seinem König zurückgegeben" }
 [[clause]]
 id = "saxony-rhine"
 issue = "saxony"
@@ -185,14 +185,14 @@ regions = ["leipzig", "torgau"]
 to = "prussia"
 signers = ["prussia", "russia", "austria", "britain", "saxony"]
 public = { prussia = 5, saxony = -4, britain = -1 }
-short = { en = "Saxony to Prussia, its king to a Rhine state", it = "La Sassonia alla Prussia, il suo re in uno Stato sul Reno" }
-text = { en = "Prussia takes all of Saxony and the Saxon king is compensated with a state on the left bank of the Rhine (Prussia's plan, rejected by Castlereagh).", it = "La Prussia prende tutta la Sassonia e il re sassone è compensato con uno Stato sulla riva sinistra del Reno (piano prussiano, respinto da Castlereagh)." }
+short = { en = "Saxony to Prussia, its king to a Rhine state", it = "La Sassonia alla Prussia, il suo re in uno Stato sul Reno", de = "Sachsen an Preußen, sein König in einen Rheinstaat" }
+text = { en = "Prussia takes all of Saxony and the Saxon king is compensated with a state on the left bank of the Rhine (Prussia's plan, rejected by Castlereagh).", it = "La Prussia prende tutta la Sassonia e il re sassone è compensato con uno Stato sulla riva sinistra del Reno (piano prussiano, respinto da Castlereagh).", de = "Preußen nimmt ganz Sachsen, und der sächsische König wird mit einem Staat auf dem linken Rheinufer entschädigt (Preußens Plan, von Castlereagh abgelehnt)." }
 
 # ---- Germany ---------------------------------------------------------------------------------
 [[issue]]
 id = "germany"
-name = { en = "The German Confederation", it = "La Confederazione germanica" }
-about = { en = "What replaces the Holy Roman Empire: a loose league of sovereigns, a strong union, or a revived empire?", it = "Che cosa sostituisce il Sacro Romano Impero: una lega di sovrani, un'unione forte o un impero restaurato?" }
+name = { en = "The German Confederation", it = "La Confederazione germanica", de = "Der Deutsche Bund" }
+about = { en = "What replaces the Holy Roman Empire: a loose league of sovereigns, a strong union, or a revived empire?", it = "Che cosa sostituisce il Sacro Romano Impero: una lega di sovrani, un'unione forte o un impero restaurato?", de = "Was tritt an die Stelle des Heiligen Römischen Reiches: ein loser Bund von Souveränen, eine starke Union oder ein wiederhergestelltes Kaiserreich?" }
 source = "V-GERMANY"
 order = 3
 
@@ -204,23 +204,23 @@ signers = ["austria", "prussia", "bavaria", "wurttemberg", "baden", "britain"]
 public = { austria = 2, bavaria = 1, wurttemberg = 1, baden = 1 }
 historical = true
 compromise = true
-short = { en = "A loose confederation, Austria presiding", it = "Una confederazione di sovrani, presieduta dall'Austria" }
-text = { en = "The sovereign princes and free towns form a confederation with a Diet at Frankfurt under Austria's presidency; members may not make war on each other.", it = "I principi sovrani e le città libere formano una confederazione con una Dieta a Francoforte presieduta dall'Austria; i membri non possono farsi guerra." }
+short = { en = "A loose confederation, Austria presiding", it = "Una confederazione di sovrani, presieduta dall'Austria", de = "Ein loser Bund unter Österreichs Vorsitz" }
+text = { en = "The sovereign princes and free towns form a confederation with a Diet at Frankfurt under Austria's presidency; members may not make war on each other.", it = "I principi sovrani e le città libere formano una confederazione con una Dieta a Francoforte presieduta dall'Austria; i membri non possono farsi guerra.", de = "Die souveränen Fürsten und freien Städte bilden einen Bund mit einer Bundesversammlung in Frankfurt unter Österreichs Vorsitz; die Mitglieder dürfen einander nicht bekriegen." }
 [[clause]]
 id = "confed-strong"
 issue = "germany"
 kind = "league"
 signers = ["austria", "prussia", "bavaria", "wurttemberg", "baden", "britain"]
 public = { prussia = 2, austria = 1, bavaria = -2, wurttemberg = -2, baden = -2 }
-short = { en = "A strong federal union in circles", it = "Un'unione federale forte, divisa in circoli" }
-text = { en = "A union with circles led by Austria and Prussia and a strong federal council (the plans of Stein and Hardenberg).", it = "Un'unione con circoli guidati da Austria e Prussia e un forte consiglio federale (i piani di Stein e Hardenberg)." }
+short = { en = "A strong federal union in circles", it = "Un'unione federale forte, divisa in circoli", de = "Eine starke Bundesunion in Kreisen" }
+text = { en = "A union with circles led by Austria and Prussia and a strong federal council (the plans of Stein and Hardenberg).", it = "Un'unione con circoli guidati da Austria e Prussia e un forte consiglio federale (i piani di Stein e Hardenberg).", de = "Eine Union mit Kreisen unter der Führung Österreichs und Preußens und einem starken Bundesrat (die Pläne Steins und Hardenbergs)." }
 [[clause]]
 id = "confed-empire"
 issue = "germany"
 kind = "league"
 signers = ["austria", "prussia", "bavaria", "wurttemberg", "baden", "britain"]
 public = { austria = 3, prussia = -4, bavaria = -1 }
-short = { en = "The empire revived under Austria", it = "L'impero restaurato sotto l'Austria" }
+short = { en = "The empire revived under Austria", it = "L'impero restaurato sotto l'Austria", de = "Das Kaiserreich unter Österreich wiederhergestellt" }
 [[clause]]
 id = "german-rights"
 issue = "germany"
@@ -229,13 +229,13 @@ kind = "principle"
 signers = ["austria", "prussia", "bavaria", "wurttemberg"]
 public = { prussia = 1, bavaria = -1, wurttemberg = -1 }
 historical = true
-short = { en = "Estates in every state, equal rights for the Christian confessions", it = "Assemblee di Stati in ogni paese, parità tra le confessioni cristiane" }
+short = { en = "Estates in every state, equal rights for the Christian confessions", it = "Assemblee di Stati in ogni paese, parità tra le confessioni cristiane", de = "Landstände in jedem Staat, gleiche Rechte für die christlichen Konfessionen" }
 
 # ---- Prussia in the west, Mainz, Bavaria -----------------------------------------------------
 [[issue]]
 id = "rhine"
-name = { en = "The Rhine and Westphalia", it = "Il Reno e la Vestfalia" }
-about = { en = "Who guards the Rhine against France? Britain wants a strong power there.", it = "Chi custodisce il Reno contro la Francia? La Gran Bretagna vuole lì una potenza forte." }
+name = { en = "The Rhine and Westphalia", it = "Il Reno e la Vestfalia", de = "Der Rhein und Westfalen" }
+about = { en = "Who guards the Rhine against France? Britain wants a strong power there.", it = "Chi custodisce il Reno contro la Francia? La Gran Bretagna vuole lì una potenza forte.", de = "Wer bewacht den Rhein gegen Frankreich? Großbritannien will dort eine starke Macht." }
 source = "V-RHINE"
 regions = ["cologne", "munster", "mainz", "speyer", "salzburg"]
 order = 4
@@ -250,8 +250,8 @@ to = "prussia"
 signers = ["prussia", "britain", "austria", "netherlands"]
 public = { prussia = 3 }
 historical = true
-short = { en = "The Rhineland and Westphalia to Prussia", it = "Renania e Vestfalia alla Prussia" }
-text = { en = "Prussia takes Westphalia and the Rhineland down to Cologne, Trier and Kreuznach: the Grand Duchy of the Lower Rhine.", it = "La Prussia prende la Vestfalia e la Renania fino a Colonia, Treviri e Kreuznach: il Granducato del Basso Reno." }
+short = { en = "The Rhineland and Westphalia to Prussia", it = "Renania e Vestfalia alla Prussia", de = "Das Rheinland und Westfalen an Preußen" }
+text = { en = "Prussia takes Westphalia and the Rhineland down to Cologne, Trier and Kreuznach: the Grand Duchy of the Lower Rhine.", it = "La Prussia prende la Vestfalia e la Renania fino a Colonia, Treviri e Kreuznach: il Granducato del Basso Reno.", de = "Preußen nimmt Westfalen und das Rheinland bis Köln, Trier und Kreuznach: das Großherzogtum Niederrhein." }
 [[clause]]
 id = "rhine-netherlands"
 issue = "rhine"
@@ -260,7 +260,7 @@ region = "cologne"
 to = "netherlands"
 signers = ["prussia", "britain", "austria", "netherlands"]
 public = { netherlands = 3, prussia = -2 }
-short = { en = "The Rhineland to a greater Holland", it = "La Renania a una grande Olanda" }
+short = { en = "The Rhineland to a greater Holland", it = "La Renania a una grande Olanda", de = "Das Rheinland an ein Groß-Holland" }
 [[clause]]
 id = "mainz-federal"
 issue = "rhine"
@@ -270,8 +270,8 @@ region = "mainz"
 signers = ["prussia", "austria", "bavaria"]
 historical = true
 compromise = true
-short = { en = "Mainz a fortress of the Confederation", it = "Magonza fortezza della Confederazione" }
-text = { en = "Mainz becomes a federal fortress with Austrian and Prussian garrisons (decided at Paris in November 1815).", it = "Magonza diventa fortezza federale con guarnigioni austriache e prussiane (deciso a Parigi nel novembre 1815)." }
+short = { en = "Mainz a fortress of the Confederation", it = "Magonza fortezza della Confederazione", de = "Mainz eine Festung des Bundes" }
+text = { en = "Mainz becomes a federal fortress with Austrian and Prussian garrisons (decided at Paris in November 1815).", it = "Magonza diventa fortezza federale con guarnigioni austriache e prussiane (deciso a Parigi nel novembre 1815).", de = "Mainz wird Bundesfestung mit österreichischen und preußischen Garnisonen (im November 1815 in Paris beschlossen)." }
 [[clause]]
 id = "mainz-prussia"
 issue = "rhine"
@@ -281,7 +281,7 @@ region = "mainz"
 to = "prussia"
 signers = ["prussia", "austria", "bavaria"]
 public = { prussia = 2, austria = -1, bavaria = -1 }
-short = { en = "Mainz to Prussia", it = "Magonza alla Prussia" }
+short = { en = "Mainz to Prussia", it = "Magonza alla Prussia", de = "Mainz an Preußen" }
 [[clause]]
 id = "mainz-bavaria"
 issue = "rhine"
@@ -291,7 +291,7 @@ region = "mainz"
 to = "bavaria"
 signers = ["prussia", "austria", "bavaria"]
 public = { bavaria = 2, prussia = -2 }
-short = { en = "Mainz to Bavaria", it = "Magonza alla Baviera" }
+short = { en = "Mainz to Bavaria", it = "Magonza alla Baviera", de = "Mainz an Bayern" }
 [[clause]]
 id = "salzburg-austria"
 issue = "rhine"
@@ -301,7 +301,7 @@ region = "salzburg"
 to = "austria"
 signers = ["austria", "bavaria"]
 historical = true
-short = { en = "Salzburg to Austria", it = "Salisburgo all'Austria" }
+short = { en = "Salzburg to Austria", it = "Salisburgo all'Austria", de = "Salzburg an Österreich" }
 [[clause]]
 id = "palatinate-bavaria"
 issue = "rhine"
@@ -312,8 +312,8 @@ to = "bavaria"
 signers = ["austria", "bavaria"]
 historical = true
 compromise = true
-short = { en = "The Palatinate to Bavaria", it = "Il Palatinato alla Baviera" }
-text = { en = "Bavaria gets the left-bank Palatinate for what it returns to Austria (the Treaty of Munich, 1816; the Final Act left the land under Austria for the time being).", it = "La Baviera riceve il Palatinato sulla riva sinistra in cambio di ciò che restituisce all'Austria (trattato di Monaco, 1816; l'Atto finale lasciò per il momento la regione all'Austria)." }
+short = { en = "The Palatinate to Bavaria", it = "Il Palatinato alla Baviera", de = "Die Pfalz an Bayern" }
+text = { en = "Bavaria gets the left-bank Palatinate for what it returns to Austria (the Treaty of Munich, 1816; the Final Act left the land under Austria for the time being).", it = "La Baviera riceve il Palatinato sulla riva sinistra in cambio di ciò che restituisce all'Austria (trattato di Monaco, 1816; l'Atto finale lasciò per il momento la regione all'Austria).", de = "Bayern erhält die linksrheinische Pfalz für das, was es an Österreich zurückgibt (Vertrag von München, 1816; die Schlussakte ließ das Land vorläufig unter Österreich)." }
 [[clause]]
 id = "palatinate-austria"
 issue = "rhine"
@@ -323,13 +323,13 @@ region = "speyer"
 to = "austria"
 signers = ["austria", "bavaria"]
 public = { bavaria = -1 }
-short = { en = "The Palatinate stays under Austria", it = "Il Palatinato resta all'Austria" }
+short = { en = "The Palatinate stays under Austria", it = "Il Palatinato resta all'Austria", de = "Die Pfalz bleibt unter Österreich" }
 
 # ---- The Low Countries ----------------------------------------------------------------------
 [[issue]]
 id = "low"
-name = { en = "The Low Countries", it = "I Paesi Bassi" }
-about = { en = "A barrier against France: Belgium joined to Holland under the House of Orange, and Luxembourg.", it = "Una barriera contro la Francia: il Belgio unito all'Olanda sotto la casa d'Orange, e il Lussemburgo." }
+name = { en = "The Low Countries", it = "I Paesi Bassi", de = "Die Niederlande" }
+about = { en = "A barrier against France: Belgium joined to Holland under the House of Orange, and Luxembourg.", it = "Una barriera contro la Francia: il Belgio unito all'Olanda sotto la casa d'Orange, e il Lussemburgo.", de = "Eine Schranke gegen Frankreich: Belgien mit Holland vereint unter dem Haus Oranien, dazu Luxemburg." }
 source = "V-LOW"
 regions = ["brussels", "luxembourg"]
 order = 5
@@ -344,8 +344,8 @@ to = "netherlands"
 signers = ["netherlands", "britain", "austria", "prussia"]
 public = { netherlands = 3, britain = 1, austria = 0 }
 historical = true
-short = { en = "Belgium joined to Holland", it = "Il Belgio unito all'Olanda" }
-text = { en = "The old United Provinces and the Belgian provinces form the Kingdom of the Netherlands under the House of Orange.", it = "Le antiche Province Unite e le province belghe formano il Regno dei Paesi Bassi sotto la casa d'Orange." }
+short = { en = "Belgium joined to Holland", it = "Il Belgio unito all'Olanda", de = "Belgien mit Holland vereint" }
+text = { en = "The old United Provinces and the Belgian provinces form the Kingdom of the Netherlands under the House of Orange.", it = "Le antiche Province Unite e le province belghe formano il Regno dei Paesi Bassi sotto la casa d'Orange.", de = "Die alten Vereinigten Provinzen und die belgischen Provinzen bilden das Königreich der Vereinigten Niederlande unter dem Haus Oranien." }
 [[clause]]
 id = "belgium-austria"
 issue = "low"
@@ -355,7 +355,7 @@ region = "brussels"
 to = "austria"
 signers = ["netherlands", "britain", "austria", "prussia"]
 public = { austria = 1, netherlands = -3, britain = -1 }
-short = { en = "Belgium back to Austria", it = "Il Belgio torna all'Austria" }
+short = { en = "Belgium back to Austria", it = "Il Belgio torna all'Austria", de = "Belgien zurück an Österreich" }
 [[clause]]
 id = "luxembourg-netherlands"
 issue = "low"
@@ -366,7 +366,7 @@ to = "netherlands"
 signers = ["netherlands", "prussia"]
 historical = true
 compromise = true
-short = { en = "Luxembourg a grand duchy for Orange, a federal fortress", it = "Il Lussemburgo granducato degli Orange, fortezza federale" }
+short = { en = "Luxembourg a grand duchy for Orange, a federal fortress", it = "Il Lussemburgo granducato degli Orange, fortezza federale", de = "Luxemburg ein Großherzogtum für Oranien, eine Bundesfestung" }
 [[clause]]
 id = "luxembourg-prussia"
 issue = "low"
@@ -375,13 +375,13 @@ kind = "cede"
 region = "luxembourg"
 to = "prussia"
 signers = ["netherlands", "prussia"]
-short = { en = "Luxembourg to Prussia", it = "Il Lussemburgo alla Prussia" }
+short = { en = "Luxembourg to Prussia", it = "Il Lussemburgo alla Prussia", de = "Luxemburg an Preußen" }
 
 # ---- The North -------------------------------------------------------------------------------
 [[issue]]
 id = "north"
-name = { en = "Scandinavia and the north", it = "La Scandinavia e il nord" }
-about = { en = "Norway was ceded to Sweden at Kiel; Denmark wants compensation; Swedish Pomerania and Hanover's lands are traded in a ring.", it = "La Norvegia fu ceduta alla Svezia a Kiel; la Danimarca vuole un compenso; la Pomerania svedese e le terre di Hannover passano di mano in un giro di scambi." }
+name = { en = "Scandinavia and the north", it = "La Scandinavia e il nord", de = "Skandinavien und der Norden" }
+about = { en = "Norway was ceded to Sweden at Kiel; Denmark wants compensation; Swedish Pomerania and Hanover's lands are traded in a ring.", it = "La Norvegia fu ceduta alla Svezia a Kiel; la Danimarca vuole un compenso; la Pomerania svedese e le terre di Hannover passano di mano in un giro di scambi.", de = "Norwegen wurde in Kiel an Schweden abgetreten; Dänemark will eine Entschädigung; Schwedisch-Pommern und Hannovers Lande wechseln im Ringtausch den Besitzer." }
 source = "V-NORTH"
 regions = ["christiania", "stralsund", "lauenburg", "emden", "hanover"]
 order = 6
@@ -395,7 +395,7 @@ region = "christiania"
 to = "sweden"
 signers = ["sweden", "denmark", "russia", "britain"]
 historical = true
-short = { en = "Norway confirmed to the King of Sweden", it = "La Norvegia confermata al re di Svezia" }
+short = { en = "Norway confirmed to the King of Sweden", it = "La Norvegia confermata al re di Svezia", de = "Norwegen dem König von Schweden bestätigt" }
 [[clause]]
 id = "norway-denmark"
 issue = "north"
@@ -404,7 +404,7 @@ kind = "cede"
 region = "christiania"
 to = "denmark"
 signers = ["sweden", "denmark", "russia", "britain"]
-short = { en = "Norway back to Denmark", it = "La Norvegia torna alla Danimarca" }
+short = { en = "Norway back to Denmark", it = "La Norvegia torna alla Danimarca", de = "Norwegen zurück an Dänemark" }
 [[clause]]
 id = "pomerania-prussia"
 issue = "north"
@@ -416,7 +416,7 @@ signers = ["sweden", "prussia", "denmark"]
 public = { sweden = 0 }
 historical = true
 compromise = true
-short = { en = "Swedish Pomerania to Prussia, for money", it = "La Pomerania svedese alla Prussia, in cambio di denaro" }
+short = { en = "Swedish Pomerania to Prussia, for money", it = "La Pomerania svedese alla Prussia, in cambio di denaro", de = "Schwedisch-Pommern an Preußen, gegen Geld" }
 [[clause]]
 id = "pomerania-denmark"
 issue = "north"
@@ -425,7 +425,7 @@ kind = "cede"
 region = "stralsund"
 to = "denmark"
 signers = ["sweden", "prussia", "denmark"]
-short = { en = "Swedish Pomerania to Denmark, as agreed at Kiel", it = "La Pomerania svedese alla Danimarca, come pattuito a Kiel" }
+short = { en = "Swedish Pomerania to Denmark, as agreed at Kiel", it = "La Pomerania svedese alla Danimarca, come pattuito a Kiel", de = "Schwedisch-Pommern an Dänemark, wie in Kiel vereinbart" }
 [[clause]]
 id = "lauenburg-denmark"
 issue = "north"
@@ -435,7 +435,7 @@ region = "lauenburg"
 to = "denmark"
 signers = ["britain", "prussia", "denmark"]
 historical = true
-short = { en = "Lauenburg and money to Denmark", it = "Lauenburg e denaro alla Danimarca" }
+short = { en = "Lauenburg and money to Denmark", it = "Lauenburg e denaro alla Danimarca", de = "Lauenburg und Geld an Dänemark" }
 [[clause]]
 id = "eastfrisia-hanover"
 issue = "north"
@@ -445,7 +445,7 @@ region = "emden"
 to = "britain"
 signers = ["britain", "prussia"]
 historical = true
-short = { en = "East Frisia to Hanover", it = "La Frisia orientale ad Hannover" }
+short = { en = "East Frisia to Hanover", it = "La Frisia orientale ad Hannover", de = "Ostfriesland an Hannover" }
 [[clause]]
 id = "hanover-kingdom"
 issue = "north"
@@ -455,13 +455,13 @@ region = "hanover"
 signers = ["britain", "prussia", "austria"]
 public = { britain = 1 }
 historical = true
-short = { en = "Hanover raised to a kingdom", it = "Hannover elevato a regno" }
+short = { en = "Hanover raised to a kingdom", it = "Hannover elevato a regno", de = "Hannover zum Königreich erhoben" }
 
 # ---- Italy -----------------------------------------------------------------------------------
 [[issue]]
 id = "italy"
-name = { en = "Italy", it = "L'Italia" }
-about = { en = "Austria holds Lombardy and Venetia; Genoa, Parma, the Legations and Naples are open; France and Spain want the Bourbons back in Naples.", it = "L'Austria tiene Lombardia e Veneto; Genova, Parma, le Legazioni e Napoli sono aperte; Francia e Spagna vogliono i Borbone di nuovo a Napoli." }
+name = { en = "Italy", it = "L'Italia", de = "Italien" }
+about = { en = "Austria holds Lombardy and Venetia; Genoa, Parma, the Legations and Naples are open; France and Spain want the Bourbons back in Naples.", it = "L'Austria tiene Lombardia e Veneto; Genova, Parma, le Legazioni e Napoli sono aperte; Francia e Spagna vogliono i Borbone di nuovo a Napoli.", de = "Österreich hält die Lombardei und Venetien; über Genua, Parma, die Legationen und Neapel ist noch nicht entschieden; Frankreich und Spanien wollen die Bourbonen wieder in Neapel." }
 source = "V-ITALY"
 regions = ["milan", "venice", "genoa", "parma", "bologna", "ancona", "naples", "chambery"]
 order = 7
@@ -477,7 +477,7 @@ to = "austria"
 signers = ["austria", "britain", "france"]
 public = { austria = 3 }
 historical = true
-short = { en = "Lombardy-Venetia to Austria", it = "Il Lombardo-Veneto all'Austria" }
+short = { en = "Lombardy-Venetia to Austria", it = "Il Lombardo-Veneto all'Austria", de = "Lombardo-Venetien an Österreich" }
 [[clause]]
 id = "genoa-sardinia"
 issue = "italy"
@@ -488,7 +488,7 @@ to = "sardinia"
 signers = ["sardinia", "britain", "austria"]
 public = { sardinia = 3 }
 historical = true
-short = { en = "Genoa to the King of Sardinia", it = "Genova al re di Sardegna" }
+short = { en = "Genoa to the King of Sardinia", it = "Genova al re di Sardegna", de = "Genua an den König von Sardinien" }
 [[clause]]
 id = "genoa-free"
 issue = "italy"
@@ -497,7 +497,7 @@ kind = "neutral"
 region = "genoa"
 signers = ["sardinia", "britain", "austria"]
 public = { sardinia = -1, britain = 1 }
-short = { en = "Genoa a republic again", it = "Genova di nuovo repubblica" }
+short = { en = "Genoa a republic again", it = "Genova di nuovo repubblica", de = "Genua wieder eine Republik" }
 [[clause]]
 id = "parma-marielouise"
 issue = "italy"
@@ -508,8 +508,8 @@ to = "austria"
 signers = ["austria", "spain", "france"]
 public = { austria = 1, spain = -2, france = -1 }
 historical = true
-short = { en = "Parma to Marie-Louise", it = "Parma a Maria Luigia" }
-text = { en = "Parma, Piacenza and Guastalla to Napoleon's Habsburg wife Marie-Louise (in practice for life; the succession settled in 1817).", it = "Parma, Piacenza e Guastalla alla moglie asburgica di Napoleone, Maria Luigia (di fatto a vita; la successione fu regolata nel 1817)." }
+short = { en = "Parma to Marie-Louise", it = "Parma a Maria Luigia", de = "Parma an Marie-Louise" }
+text = { en = "Parma, Piacenza and Guastalla to Napoleon's Habsburg wife Marie-Louise (in practice for life; the succession settled in 1817).", it = "Parma, Piacenza e Guastalla alla moglie asburgica di Napoleone, Maria Luigia (di fatto a vita; la successione fu regolata nel 1817).", de = "Parma, Piacenza und Guastalla an Napoleons habsburgische Gemahlin Marie-Louise (praktisch auf Lebenszeit; die Nachfolge wurde 1817 geregelt)." }
 [[clause]]
 id = "parma-bourbon"
 issue = "italy"
@@ -519,7 +519,7 @@ region = "parma"
 to = "spain"
 signers = ["austria", "spain", "france"]
 public = { spain = 2, austria = -1 }
-short = { en = "Parma to the Spanish Bourbons", it = "Parma ai Borbone di Spagna" }
+short = { en = "Parma to the Spanish Bourbons", it = "Parma ai Borbone di Spagna", de = "Parma an die spanischen Bourbonen" }
 [[clause]]
 id = "legations-pope"
 issue = "italy"
@@ -531,7 +531,7 @@ signers = ["austria", "papacy"]
 public = { papacy = 3 }
 historical = true
 compromise = true
-short = { en = "The Legations back to the Pope, with Austrian garrisons", it = "Le Legazioni restituite al papa, con guarnigioni austriache" }
+short = { en = "The Legations back to the Pope, with Austrian garrisons", it = "Le Legazioni restituite al papa, con guarnigioni austriache", de = "Die Legationen zurück an den Papst, mit österreichischen Garnisonen" }
 [[clause]]
 id = "legations-austria"
 issue = "italy"
@@ -541,7 +541,7 @@ region = "bologna"
 to = "austria"
 signers = ["austria", "papacy"]
 public = { austria = 2, papacy = -3 }
-short = { en = "The Legations to Austria", it = "Le Legazioni all'Austria" }
+short = { en = "The Legations to Austria", it = "Le Legazioni all'Austria", de = "Die Legationen an Österreich" }
 [[clause]]
 id = "marches-pope"
 issue = "italy"
@@ -551,7 +551,7 @@ region = "ancona"
 to = "papacy"
 signers = ["papacy", "naples", "austria"]
 historical = true
-short = { en = "The Marches back to the Pope", it = "Le Marche restituite al papa" }
+short = { en = "The Marches back to the Pope", it = "Le Marche restituite al papa", de = "Die Marken zurück an den Papst" }
 [[clause]]
 id = "marches-murat"
 issue = "italy"
@@ -560,7 +560,7 @@ kind = "cede"
 region = "ancona"
 to = "naples"
 signers = ["papacy", "naples", "austria"]
-short = { en = "The Marches to Murat", it = "Le Marche a Murat" }
+short = { en = "The Marches to Murat", it = "Le Marche a Murat", de = "Die Marken an Murat" }
 [[clause]]
 id = "naples-ferdinand"
 issue = "italy"
@@ -571,8 +571,8 @@ to = "sicily"
 signers = ["austria", "britain", "france", "sicily"]
 public = { france = 2, sicily = 3 }
 historical = true
-short = { en = "Ferdinand restored in Naples", it = "Ferdinando restaurato a Napoli" }
-text = { en = "King Ferdinand IV is restored to the throne of Naples and recognised as King of the Two Sicilies.", it = "Il re Ferdinando IV è restaurato sul trono di Napoli e riconosciuto re delle Due Sicilie." }
+short = { en = "Ferdinand restored in Naples", it = "Ferdinando restaurato a Napoli", de = "Ferdinand in Neapel wiedereingesetzt" }
+text = { en = "King Ferdinand IV is restored to the throne of Naples and recognised as King of the Two Sicilies.", it = "Il re Ferdinando IV è restaurato sul trono di Napoli e riconosciuto re delle Due Sicilie.", de = "König Ferdinand IV. wird auf den Thron von Neapel zurückgeführt und als König beider Sizilien anerkannt." }
 [[clause]]
 id = "naples-murat"
 issue = "italy"
@@ -582,7 +582,7 @@ region = "naples"
 to = "naples"
 signers = ["austria", "britain", "france", "naples"]
 public = { france = -2, naples = 3 }
-short = { en = "Murat recognised as King of Naples", it = "Murat riconosciuto re di Napoli" }
+short = { en = "Murat recognised as King of Naples", it = "Murat riconosciuto re di Napoli", de = "Murat als König von Neapel anerkannt" }
 [[clause]]
 id = "savoy-sardinia"
 issue = "italy"
@@ -593,12 +593,12 @@ to = "sardinia"
 signers = ["france", "sardinia", "britain"]
 public = { france = -1 }
 historical = true
-short = { en = "Savoy returned to the King of Sardinia", it = "La Savoia restituita al re di Sardegna" }
+short = { en = "Savoy returned to the King of Sardinia", it = "La Savoia restituita al re di Sardegna", de = "Savoyen an den König von Sardinien zurückgegeben" }
 
 # ---- Switzerland, the slave trade, precedence, rivers, France ---------------------------------
 [[issue]]
 id = "swiss"
-name = { en = "Switzerland", it = "La Svizzera" }
+name = { en = "Switzerland", it = "La Svizzera", de = "Die Schweiz" }
 source = "V-SWISS"
 regions = ["geneva"]
 order = 8
@@ -611,12 +611,12 @@ region = "geneva"
 signers = ["austria", "britain", "russia", "prussia", "france"]
 historical = true
 compromise = true
-short = { en = "Swiss neutrality; Geneva, Valais and Neuchâtel new cantons", it = "Neutralità svizzera; Ginevra, Vallese e Neuchâtel nuovi cantoni" }
+short = { en = "Swiss neutrality; Geneva, Valais and Neuchâtel new cantons", it = "Neutralità svizzera; Ginevra, Vallese e Neuchâtel nuovi cantoni", de = "Schweizer Neutralität; Genf, Wallis und Neuenburg neue Kantone" }
 
 [[issue]]
 id = "slave"
-name = { en = "The slave trade", it = "La tratta degli schiavi" }
-about = { en = "Britain, pressed by opinion at home, wants the trade abolished; Spain and Portugal live by it; France has promised to end it in five years.", it = "La Gran Bretagna, incalzata dall'opinione pubblica, vuole abolire la tratta; Spagna e Portogallo ne vivono; la Francia ha promesso di porvi fine entro cinque anni." }
+name = { en = "The slave trade", it = "La tratta degli schiavi", de = "Der Sklavenhandel" }
+about = { en = "Britain, pressed by opinion at home, wants the trade abolished; Spain and Portugal live by it; France has promised to end it in five years.", it = "La Gran Bretagna, incalzata dall'opinione pubblica, vuole abolire la tratta; Spagna e Portogallo ne vivono; la Francia ha promesso di porvi fine entro cinque anni.", de = "Großbritannien will, von der öffentlichen Meinung daheim gedrängt, den Sklavenhandel abschaffen; Spanien und Portugal leben davon; Frankreich hat versprochen, ihn binnen fünf Jahren zu beenden." }
 source = "V-SLAVE"
 order = 9
 
@@ -628,27 +628,27 @@ signers = ["britain", "france", "spain", "portugal", "austria", "russia", "pruss
 public = { britain = 2 }
 historical = true
 compromise = true
-short = { en = "A declaration condemning the trade, its end left to each power", it = "Una dichiarazione che condanna la tratta, la fine lasciata a ciascuna potenza" }
-text = { en = "The powers declare the trade 'repugnant to the principles of humanity and universal morality', leaving each to choose when to abolish it.", it = "Le potenze dichiarano la tratta contraria ai principi di umanità e di morale universale, lasciando a ciascuna di scegliere quando abolirla." }
+short = { en = "A declaration condemning the trade, its end left to each power", it = "Una dichiarazione che condanna la tratta, la fine lasciata a ciascuna potenza", de = "Eine Erklärung, die den Sklavenhandel verurteilt; sein Ende bleibt jeder Macht überlassen" }
+text = { en = "The powers declare the trade 'repugnant to the principles of humanity and universal morality', leaving each to choose when to abolish it.", it = "Le potenze dichiarano la tratta contraria ai principi di umanità e di morale universale, lasciando a ciascuna di scegliere quando abolirla.", de = "Die Mächte erklären den Sklavenhandel für unvereinbar mit den Grundsätzen der Menschlichkeit und der allgemeinen Moral und überlassen es jeder, den Zeitpunkt seiner Abschaffung zu wählen." }
 [[clause]]
 id = "slave-abolition"
 issue = "slave"
 kind = "principle"
 signers = ["britain", "france", "spain", "portugal", "austria", "russia", "prussia"]
 public = { britain = 4, france = -2, spain = -3, portugal = -3 }
-short = { en = "Immediate abolition of the trade", it = "Abolizione immediata della tratta" }
+short = { en = "Immediate abolition of the trade", it = "Abolizione immediata della tratta", de = "Sofortige Abschaffung des Sklavenhandels" }
 [[clause]]
 id = "slave-boycott"
 issue = "slave"
 kind = "principle"
 signers = ["britain", "france", "spain", "portugal", "austria", "russia", "prussia"]
 public = { britain = 2, france = -1, spain = -3, portugal = -3 }
-short = { en = "A boycott of slave-grown produce", it = "Un boicottaggio dei prodotti coltivati da schiavi" }
+short = { en = "A boycott of slave-grown produce", it = "Un boicottaggio dei prodotti coltivati da schiavi", de = "Ein Boykott der von Sklaven erzeugten Waren" }
 
 [[issue]]
 id = "rank"
-name = { en = "Precedence", it = "La precedenza" }
-about = { en = "Who signs first, who sits where: rank by power, or by date of arrival?", it = "Chi firma per primo, chi siede dove: rango secondo la potenza, o secondo la data d'arrivo?" }
+name = { en = "Precedence", it = "La precedenza", de = "Der Vorrang" }
+about = { en = "Who signs first, who sits where: rank by power, or by date of arrival?", it = "Chi firma per primo, chi siede dove: rango secondo la potenza, o secondo la data d'arrivo?", de = "Wer unterschreibt zuerst, wer sitzt wo: Rang nach Macht oder nach dem Datum der Ankunft?" }
 source = "V-RANK"
 order = 10
 
@@ -660,19 +660,19 @@ signers = ["austria", "britain", "russia", "prussia", "france", "spain", "portug
 public = { france = 1, spain = 1, portugal = 1, sweden = 1 }
 historical = true
 compromise = true
-short = { en = "Envoys rank by class and date of arrival", it = "Gli inviati per classe e per data d'arrivo" }
-text = { en = "'Diplomatic characters shall rank in their respective classes, according to the date of the official notification of their arrival.' (Règlement of 19 March 1815)", it = "I diplomatici prendono rango nella loro classe secondo la data della notifica ufficiale del loro arrivo (Regolamento del 19 marzo 1815)." }
+short = { en = "Envoys rank by class and date of arrival", it = "Gli inviati per classe e per data d'arrivo", de = "Gesandte rangieren nach Klasse und Ankunftsdatum" }
+text = { en = "'Diplomatic characters shall rank in their respective classes, according to the date of the official notification of their arrival.' (Règlement of 19 March 1815)", it = "I diplomatici prendono rango nella loro classe secondo la data della notifica ufficiale del loro arrivo (Regolamento del 19 marzo 1815).", de = "Die diplomatischen Vertreter rangieren innerhalb ihrer Klasse nach dem Datum der amtlichen Notifikation ihrer Ankunft (Règlement vom 19. März 1815)." }
 [[clause]]
 id = "rank-powers"
 issue = "rank"
 kind = "principle"
 signers = ["austria", "britain", "russia", "prussia", "france", "spain", "portugal", "sweden"]
 public = { austria = 1, britain = 1, russia = 1, prussia = 1, spain = -2, portugal = -2, sweden = -2 }
-short = { en = "States ranked in classes, the great powers first", it = "Stati divisi in classi, le grandi potenze per prime" }
+short = { en = "States ranked in classes, the great powers first", it = "Stati divisi in classi, le grandi potenze per prime", de = "Staaten in Klassen eingeteilt, die Großmächte zuerst" }
 
 [[issue]]
 id = "rivers"
-name = { en = "International rivers", it = "I fiumi internazionali" }
+name = { en = "International rivers", it = "I fiumi internazionali", de = "Internationale Flüsse" }
 source = "V-RIVERS"
 order = 11
 
@@ -683,12 +683,12 @@ kind = "trade"
 signers = ["prussia", "netherlands", "france", "austria", "britain", "bavaria"]
 public = { netherlands = -1, britain = 1 }
 historical = true
-short = { en = "Free navigation of the Rhine and other rivers", it = "Libera navigazione del Reno e degli altri fiumi" }
+short = { en = "Free navigation of the Rhine and other rivers", it = "Libera navigazione del Reno e degli altri fiumi", de = "Freie Schifffahrt auf dem Rhein und anderen Flüssen" }
 
 [[issue]]
 id = "france"
-name = { en = "France's place", it = "Il posto della Francia" }
-about = { en = "The defeated power wants to be a great power among the others; the victors want guarantees, and after a war, payment.", it = "La potenza sconfitta vuole tornare grande tra le altre; i vincitori vogliono garanzie e, dopo una guerra, un pagamento." }
+name = { en = "France's place", it = "Il posto della Francia", de = "Frankreichs Platz" }
+about = { en = "The defeated power wants to be a great power among the others; the victors want guarantees, and after a war, payment.", it = "La potenza sconfitta vuole tornare grande tra le altre; i vincitori vogliono garanzie e, dopo una guerra, un pagamento.", de = "Die besiegte Macht will eine Großmacht unter den anderen sein; die Sieger wollen Garantien und, nach einem Krieg, Bezahlung." }
 source = "V-FRANCE"
 regions = ["saar"]
 order = 12
@@ -702,7 +702,7 @@ by = ["austria", "britain", "russia", "prussia"]
 of = "france"
 public = { france = 3 }
 historical = true
-short = { en = "France admitted to the great powers' committee", it = "La Francia ammessa al comitato delle grandi potenze" }
+short = { en = "France admitted to the great powers' committee", it = "La Francia ammessa al comitato delle grandi potenze", de = "Frankreich in den Ausschuss der Großmächte aufgenommen" }
 [[clause]]
 id = "triple-alliance"
 issue = "france"
@@ -712,8 +712,8 @@ by = ["austria", "britain", "france"]
 signers = ["austria", "britain", "france"]
 public = { france = 1, russia = -1, prussia = -1 }
 historical = true
-short = { en = "A defensive treaty of Austria, Britain and France", it = "Un trattato difensivo tra Austria, Gran Bretagna e Francia" }
-text = { en = "A secret defensive treaty: each helps the others if attacked (3 January 1815, against the threat of a Russo-Prussian war over Saxony).", it = "Un trattato difensivo segreto: ciascuno aiuta gli altri se attaccati (3 gennaio 1815, contro la minaccia di una guerra russo-prussiana per la Sassonia)." }
+short = { en = "A defensive treaty of Austria, Britain and France", it = "Un trattato difensivo tra Austria, Gran Bretagna e Francia", de = "Ein Verteidigungsvertrag Österreichs, Großbritanniens und Frankreichs" }
+text = { en = "A secret defensive treaty: each helps the others if attacked (3 January 1815, against the threat of a Russo-Prussian war over Saxony).", it = "Un trattato difensivo segreto: ciascuno aiuta gli altri se attaccati (3 gennaio 1815, contro la minaccia di una guerra russo-prussiana per la Sassonia).", de = "Ein geheimer Verteidigungsvertrag: Jeder hilft den anderen, wenn sie angegriffen werden (3. Januar 1815, gegen die Drohung eines russisch-preußischen Krieges um Sachsen)." }
 [[clause]]
 id = "france-1792"
 issue = "france"
@@ -723,7 +723,7 @@ region = "saar"
 to = "france"
 signers = ["france", "prussia", "austria", "britain"]
 compromise = true
-short = { en = "France keeps the frontiers of 1792", it = "La Francia conserva le frontiere del 1792" }
+short = { en = "France keeps the frontiers of 1792", it = "La Francia conserva le frontiere del 1792", de = "Frankreich behält die Grenzen von 1792" }
 [[clause]]
 id = "france-1790"
 issue = "france"
@@ -733,8 +733,8 @@ region = "saar"
 to = "prussia"
 signers = ["france", "prussia", "austria", "britain"]
 public = { france = -2, prussia = 1 }
-short = { en = "France cut back to the frontiers of 1790", it = "La Francia ridotta alle frontiere del 1790" }
-text = { en = "France loses Saarlouis, Landau and its gains of 1792 (as the second Treaty of Paris did in November 1815, after the Hundred Days).", it = "La Francia perde Saarlouis, Landau e le conquiste del 1792 (come fece il secondo trattato di Parigi nel novembre 1815, dopo i Cento giorni)." }
+short = { en = "France cut back to the frontiers of 1790", it = "La Francia ridotta alle frontiere del 1790", de = "Frankreich auf die Grenzen von 1790 zurückgestutzt" }
+text = { en = "France loses Saarlouis, Landau and its gains of 1792 (as the second Treaty of Paris did in November 1815, after the Hundred Days).", it = "La Francia perde Saarlouis, Landau e le conquiste del 1792 (come fece il secondo trattato di Parigi nel novembre 1815, dopo i Cento giorni).", de = "Frankreich verliert Saarlouis, Landau und seine Gewinne von 1792 (wie im Zweiten Pariser Frieden vom November 1815, nach den Hundert Tagen)." }
 [[clause]]
 id = "indemnity-high"
 issue = "france"
@@ -745,7 +745,7 @@ to = "prussia"
 amount = 700
 signers = ["france", "prussia", "austria", "britain", "russia"]
 public = { france = -4, prussia = 1 }
-short = { en = "France pays the Allies 700 million francs", it = "La Francia paga agli alleati 700 milioni di franchi" }
+short = { en = "France pays the Allies 700 million francs", it = "La Francia paga agli alleati 700 milioni di franchi", de = "Frankreich zahlt den Alliierten 700 Millionen Francs" }
 [[clause]]
 id = "indemnity-low"
 issue = "france"
@@ -757,7 +757,7 @@ amount = 200
 signers = ["france", "prussia", "austria", "britain", "russia"]
 public = { france = -2 }
 compromise = true
-short = { en = "France pays a smaller indemnity", it = "La Francia paga un'indennità minore" }
+short = { en = "France pays a smaller indemnity", it = "La Francia paga un'indennità minore", de = "Frankreich zahlt eine geringere Entschädigung" }
 [[clause]]
 id = "france-occupation"
 issue = "france"
@@ -766,11 +766,11 @@ kind = "demilitarise"
 region = "saar"
 signers = ["france", "prussia", "austria", "britain", "russia"]
 public = { france = -3 }
-short = { en = "An Allied army occupies northern France", it = "Un esercito alleato occupa la Francia del nord" }
+short = { en = "An Allied army occupies northern France", it = "Un esercito alleato occupa la Francia del nord", de = "Ein alliiertes Heer besetzt Nordfrankreich" }
 
 [[issue]]
 id = "dynasties"
-name = { en = "Dynasties and titles", it = "Dinastie e titoli" }
+name = { en = "Dynasties and titles", it = "Dinastie e titoli", de = "Dynastien und Titel" }
 source = "V-DYN"
 order = 13
 
@@ -782,8 +782,8 @@ kind = "marry"
 powers = ["russia", "netherlands"]
 public = { netherlands = 1 }
 historical = true
-short = { en = "A grand duchess for the Prince of Orange", it = "Una granduchessa per il principe d'Orange" }
-text = { en = "The tsar's sister Anna Pavlovna marries the heir of Orange (they married in 1816).", it = "Anna Pavlovna, sorella dello zar, sposa l'erede degli Orange (si sposarono nel 1816)." }
+short = { en = "A grand duchess for the Prince of Orange", it = "Una granduchessa per il principe d'Orange", de = "Eine Großfürstin für den Prinzen von Oranien" }
+text = { en = "The tsar's sister Anna Pavlovna marries the heir of Orange (they married in 1816).", it = "Anna Pavlovna, sorella dello zar, sposa l'erede degli Orange (si sposarono nel 1816).", de = "Die Schwester des Zaren, Anna Pawlowna, heiratet den Erben von Oranien (die Hochzeit fand 1816 statt)." }
 [[clause]]
 id = "ionian-britain"
 issue = "dynasties"
@@ -794,4 +794,4 @@ to = "britain"
 signers = ["britain", "russia", "austria"]
 public = { britain = 1 }
 historical = true
-short = { en = "The Ionian Islands a British protectorate", it = "Le Isole Ionie protettorato britannico" }
+short = { en = "The Ionian Islands a British protectorate", it = "Le Isole Ionie protettorato britannico", de = "Die Ionischen Inseln ein britisches Protektorat" }

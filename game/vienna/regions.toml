@@ -6,7 +6,7 @@
 
 [[region]]
 id = "vienna"
-name = { en = "Vienna", it = "Vienna" }
+name = { en = "Vienna", it = "Vienna", de = "Wien" }
 lat = 48.208
 lon = 16.372
 sovereign = "austria"
@@ -14,7 +14,7 @@ value = 0
 label = "s"
 [[region]]
 id = "dresden"
-name = { en = "Dresden", it = "Dresda" }
+name = { en = "Dresden", it = "Dresda", de = "Dresden" }
 lat = 51.050
 lon = 13.740
 sovereign = "saxony"
@@ -25,7 +25,7 @@ value = 3
 label = "se"
 [[region]]
 id = "leipzig"
-name = { en = "Leipzig", it = "Lipsia" }
+name = { en = "Leipzig", it = "Lipsia", de = "Leipzig" }
 lat = 51.340
 lon = 12.375
 sovereign = "saxony"
@@ -36,7 +36,7 @@ value = 2
 label = "w"
 [[region]]
 id = "torgau"
-name = { en = "Torgau and Lusatia", it = "Torgau e Lusazia" }
+name = { en = "Torgau and Lusatia", it = "Torgau e Lusazia", de = "Torgau und die Lausitz" }
 lat = 51.560
 lon = 13.006
 sovereign = "saxony"
@@ -47,7 +47,7 @@ value = 2
 label = "n"
 [[region]]
 id = "warsaw"
-name = { en = "Warsaw", it = "Varsavia" }
+name = { en = "Warsaw", it = "Varsavia", de = "Warschau" }
 lat = 52.230
 lon = 21.011
 sovereign = "saxony"
@@ -57,7 +57,7 @@ front = "polish"
 value = 4
 [[region]]
 id = "posen"
-name = { en = "Posen", it = "Posen" }
+name = { en = "Posen", it = "Posen", de = "Posen" }
 lat = 52.408
 lon = 16.934
 sovereign = "saxony"
@@ -67,7 +67,7 @@ front = "polish"
 value = 2
 [[region]]
 id = "thorn"
-name = { en = "Thorn", it = "Thorn" }
+name = { en = "Thorn", it = "Thorn", de = "Thorn" }
 lat = 53.022
 lon = 18.611
 sovereign = "saxony"
@@ -78,7 +78,7 @@ value = 1
 label = "n"
 [[region]]
 id = "krakow"
-name = { en = "Kraków", it = "Cracovia" }
+name = { en = "Kraków", it = "Cracovia", de = "Krakau" }
 lat = 50.061
 lon = 19.937
 sovereign = "saxony"
@@ -89,7 +89,7 @@ value = 1
 label = "s"
 [[region]]
 id = "tarnopol"
-name = { en = "Tarnopol", it = "Tarnopol" }
+name = { en = "Tarnopol", it = "Tarnopol", de = "Tarnopol" }
 lat = 49.567
 lon = 25.600
 sovereign = "russia"
@@ -100,7 +100,7 @@ value = 1
 label = "s"
 [[region]]
 id = "danzig"
-name = { en = "Danzig", it = "Danzica" }
+name = { en = "Danzig", it = "Danzica", de = "Danzig" }
 lat = 54.347
 lon = 18.645
 sovereign = "prussia"
@@ -110,7 +110,7 @@ value = 1
 label = "n"
 [[region]]
 id = "stralsund"
-name = { en = "Swedish Pomerania", it = "Pomerania svedese" }
+name = { en = "Swedish Pomerania", it = "Pomerania svedese", de = "Schwedisch-Pommern" }
 lat = 54.309
 lon = 13.082
 sovereign = "sweden"
@@ -120,7 +120,7 @@ value = 1
 label = "n"
 [[region]]
 id = "lauenburg"
-name = { en = "Lauenburg", it = "Lauenburg" }
+name = { en = "Lauenburg", it = "Lauenburg", de = "Lauenburg" }
 lat = 53.383
 lon = 10.567
 sovereign = "britain"
@@ -129,7 +129,7 @@ value = 1
 label = "e"
 [[region]]
 id = "hanover"
-name = { en = "Hanover", it = "Hannover" }
+name = { en = "Hanover", it = "Hannover", de = "Hannover" }
 lat = 52.367
 lon = 9.717
 sovereign = "britain"
@@ -139,7 +139,7 @@ value = 2
 label = "s"
 [[region]]
 id = "emden"
-name = { en = "East Frisia", it = "Frisia orientale" }
+name = { en = "East Frisia", it = "Frisia orientale", de = "Ostfriesland" }
 lat = 53.367
 lon = 7.206
 sovereign = "prussia"
@@ -148,7 +148,7 @@ value = 1
 label = "n"
 [[region]]
 id = "cologne"
-name = { en = "The Rhineland", it = "La Renania" }
+name = { en = "The Rhineland", it = "La Renania", de = "Das Rheinland" }
 lat = 50.936
 lon = 6.953
 occupier = "prussia"
@@ -158,7 +158,7 @@ value = 3
 label = "w"
 [[region]]
 id = "munster"
-name = { en = "Westphalia", it = "Vestfalia" }
+name = { en = "Westphalia", it = "Vestfalia", de = "Westfalen" }
 lat = 51.962
 lon = 7.626
 occupier = "prussia"
@@ -166,7 +166,7 @@ forces = { prussia = 1 }
 value = 2
 [[region]]
 id = "mainz"
-name = { en = "Mainz", it = "Magonza" }
+name = { en = "Mainz", it = "Magonza", de = "Mainz" }
 lat = 49.999
 lon = 8.274
 occupier = "prussia"
@@ -175,7 +175,7 @@ front = "rhine"
 value = 2
 [[region]]
 id = "speyer"
-name = { en = "The Palatinate", it = "Il Palatinato" }
+name = { en = "The Palatinate", it = "Il Palatinato", de = "Die Pfalz" }
 lat = 49.319
 lon = 8.431
 occupier = "austria"
@@ -184,7 +184,7 @@ value = 1
 label = "s"
 [[region]]
 id = "luxembourg"
-name = { en = "Luxembourg", it = "Lussemburgo" }
+name = { en = "Luxembourg", it = "Lussemburgo", de = "Luxemburg" }
 lat = 49.611
 lon = 6.130
 occupier = "prussia"
@@ -194,7 +194,7 @@ value = 1
 label = "s"
 [[region]]
 id = "brussels"
-name = { en = "Belgium", it = "Belgio" }
+name = { en = "Belgium", it = "Belgio", de = "Belgien" }
 lat = 50.847
 lon = 4.353
 sovereign = "austria"
@@ -205,7 +205,7 @@ value = 3
 label = "w"
 [[region]]
 id = "amsterdam"
-name = { en = "Amsterdam", it = "Amsterdam" }
+name = { en = "Amsterdam", it = "Amsterdam", de = "Amsterdam" }
 lat = 52.373
 lon = 4.892
 sovereign = "netherlands"
@@ -213,7 +213,7 @@ value = 0
 label = "e"
 [[region]]
 id = "saar"
-name = { en = "Saarlouis and Landau", it = "Saarlouis e Landau" }
+name = { en = "Saarlouis and Landau", it = "Saarlouis e Landau", de = "Saarlouis und Landau" }
 lat = 49.313
 lon = 6.752
 sovereign = "france"
@@ -224,14 +224,14 @@ value = 1
 label = "s"
 [[region]]
 id = "paris"
-name = { en = "Paris", it = "Parigi" }
+name = { en = "Paris", it = "Parigi", de = "Paris" }
 lat = 48.857
 lon = 2.352
 sovereign = "france"
 value = 0
 [[region]]
 id = "christiania"
-name = { en = "Norway", it = "Norvegia" }
+name = { en = "Norway", it = "Norvegia", de = "Norwegen" }
 lat = 59.913
 lon = 10.739
 sovereign = "sweden"
@@ -240,7 +240,7 @@ forces = { sweden = 2 }
 value = 2
 [[region]]
 id = "stockholm"
-name = { en = "Stockholm", it = "Stoccolma" }
+name = { en = "Stockholm", it = "Stoccolma", de = "Stockholm" }
 lat = 59.329
 lon = 18.069
 sovereign = "sweden"
@@ -248,14 +248,14 @@ value = 0
 label = "w"
 [[region]]
 id = "copenhagen"
-name = { en = "Copenhagen", it = "Copenaghen" }
+name = { en = "Copenhagen", it = "Copenaghen", de = "Kopenhagen" }
 lat = 55.676
 lon = 12.568
 sovereign = "denmark"
 value = 0
 [[region]]
 id = "munich"
-name = { en = "Munich", it = "Monaco di Baviera" }
+name = { en = "Munich", it = "Monaco di Baviera", de = "München" }
 lat = 48.137
 lon = 11.575
 sovereign = "bavaria"
@@ -263,7 +263,7 @@ value = 0
 label = "w"
 [[region]]
 id = "salzburg"
-name = { en = "Salzburg", it = "Salisburgo" }
+name = { en = "Salzburg", it = "Salisburgo", de = "Salzburg" }
 lat = 47.800
 lon = 13.045
 sovereign = "bavaria"
@@ -272,7 +272,7 @@ forces = { bavaria = 1 }
 value = 1
 [[region]]
 id = "stuttgart"
-name = { en = "Stuttgart", it = "Stoccarda" }
+name = { en = "Stuttgart", it = "Stoccarda", de = "Stuttgart" }
 lat = 48.776
 lon = 9.183
 sovereign = "wurttemberg"
@@ -280,7 +280,7 @@ value = 0
 label = "w"
 [[region]]
 id = "karlsruhe"
-name = { en = "Karlsruhe", it = "Karlsruhe" }
+name = { en = "Karlsruhe", it = "Karlsruhe", de = "Karlsruhe" }
 lat = 49.009
 lon = 8.404
 sovereign = "baden"
@@ -288,14 +288,14 @@ value = 0
 label = "w"
 [[region]]
 id = "geneva"
-name = { en = "Switzerland", it = "Svizzera" }
+name = { en = "Switzerland", it = "Svizzera", de = "Die Schweiz" }
 lat = 46.948
 lon = 7.447
 value = 1
 label = "s"
 [[region]]
 id = "milan"
-name = { en = "Lombardy", it = "Lombardia" }
+name = { en = "Lombardy", it = "Lombardia", de = "Lombardei" }
 lat = 45.467
 lon = 9.190
 sovereign = "austria"
@@ -306,7 +306,7 @@ value = 3
 label = "n"
 [[region]]
 id = "venice"
-name = { en = "Venetia", it = "Veneto" }
+name = { en = "Venetia", it = "Veneto", de = "Venetien" }
 lat = 45.438
 lon = 12.336
 sovereign = "austria"
@@ -316,7 +316,7 @@ value = 2
 label = "n"
 [[region]]
 id = "turin"
-name = { en = "Piedmont", it = "Piemonte" }
+name = { en = "Piedmont", it = "Piemonte", de = "Piemont" }
 lat = 45.079
 lon = 7.676
 sovereign = "sardinia"
@@ -324,7 +324,7 @@ value = 0
 label = "w"
 [[region]]
 id = "chambery"
-name = { en = "Savoy", it = "Savoia" }
+name = { en = "Savoy", it = "Savoia", de = "Savoyen" }
 lat = 45.570
 lon = 5.912
 sovereign = "france"
@@ -333,7 +333,7 @@ value = 1
 label = "w"
 [[region]]
 id = "genoa"
-name = { en = "Genoa", it = "Genova" }
+name = { en = "Genoa", it = "Genova", de = "Genua" }
 lat = 44.407
 lon = 8.934
 occupier = "britain"
@@ -342,7 +342,7 @@ value = 2
 label = "s"
 [[region]]
 id = "parma"
-name = { en = "Parma", it = "Parma" }
+name = { en = "Parma", it = "Parma", de = "Parma" }
 lat = 44.801
 lon = 10.328
 occupier = "austria"
@@ -351,7 +351,7 @@ value = 1
 label = "w"
 [[region]]
 id = "bologna"
-name = { en = "The Legations", it = "Le Legazioni" }
+name = { en = "The Legations", it = "Le Legazioni", de = "Die Legationen" }
 lat = 44.494
 lon = 11.343
 sovereign = "papacy"
@@ -361,7 +361,7 @@ front = "italian"
 value = 2
 [[region]]
 id = "ancona"
-name = { en = "The Marches", it = "Le Marche" }
+name = { en = "The Marches", it = "Le Marche", de = "Die Marken" }
 lat = 43.617
 lon = 13.517
 sovereign = "papacy"
@@ -371,14 +371,14 @@ front = "italian"
 value = 1
 [[region]]
 id = "rome"
-name = { en = "Rome", it = "Roma" }
+name = { en = "Rome", it = "Roma", de = "Rom" }
 lat = 41.893
 lon = 12.483
 sovereign = "papacy"
 value = 0
 [[region]]
 id = "naples"
-name = { en = "Naples", it = "Napoli" }
+name = { en = "Naples", it = "Napoli", de = "Neapel" }
 lat = 40.836
 lon = 14.249
 sovereign = "naples"
@@ -388,7 +388,7 @@ front = "italian"
 value = 3
 [[region]]
 id = "corfu"
-name = { en = "The Ionian Islands", it = "Le Isole Ionie" }
+name = { en = "The Ionian Islands", it = "Le Isole Ionie", de = "Die Ionischen Inseln" }
 lat = 39.600
 lon = 19.870
 occupier = "britain"
@@ -398,19 +398,19 @@ label = "w"
 
 [[front]]
 id = "saxon"
-name = { en = "Saxony", it = "Sassonia" }
+name = { en = "Saxony", it = "Sassonia", de = "Sachsen" }
 sides = [["russia", "prussia"], ["austria", "britain", "france", "bavaria"]]
 [[front]]
 id = "polish"
-name = { en = "Poland", it = "Polonia" }
+name = { en = "Poland", it = "Polonia", de = "Polen" }
 sides = [["russia", "prussia"], ["austria", "britain", "france"]]
 [[front]]
 id = "rhine"
-name = { en = "The Rhine", it = "Il Reno" }
+name = { en = "The Rhine", it = "Il Reno", de = "Der Rhein" }
 sides = [["france"], ["prussia", "britain", "netherlands", "austria", "russia"]]
 active = false
 [[front]]
 id = "italian"
-name = { en = "Italy", it = "Italia" }
+name = { en = "Italy", it = "Italia", de = "Italien" }
 sides = [["naples"], ["austria", "britain", "sicily", "papacy"]]
 active = false

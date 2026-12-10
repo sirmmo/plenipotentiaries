@@ -15,7 +15,7 @@ power = "milan"
 kind = "dynasty"
 weight = 11
 fixed = true
-name = { en = "Recognition as Duke", it = "Il riconoscimento come duca" }
+name = { en = "Recognition as Duke", it = "Il riconoscimento come duca", de = "Die Anerkennung als Herzog" }
 forms = [{ clause = "sforza-recognised", share = 1 }]
 source = "L-SFORZA"
 
@@ -106,7 +106,7 @@ power = "milan"
 kind = "indemnity"
 weight = 3
 draw = 1
-name = { en = "Pay for no Venetian galleys", it = "Non pagare galee veneziane" }
+name = { en = "Pay for no Venetian galleys", it = "Non pagare galee veneziane", de = "Keine venezianischen Galeeren bezahlen" }
 avoid = [{ clause = "naval-subsidy", share = 1 }]
 source = "L-OTTOMAN"
 
@@ -161,7 +161,7 @@ power = "venice"
 kind = "trade"
 weight = 7
 draw = 2
-name = { en = "Peace and trade with the Sultan", it = "Pace e commerci con il sultano" }
+name = { en = "Peace and trade with the Sultan", it = "Pace e commerci con il sultano", de = "Frieden und Handel mit dem Sultan" }
 forms = [{ clause = "venice-sultan", share = 1 }]
 source = "L-OTTOMAN"
 
@@ -180,7 +180,7 @@ power = "venice"
 kind = "trade"
 weight = 4
 draw = 0.5
-name = { en = "No crusade tithe", it = "Nessuna decima per la crociata" }
+name = { en = "No crusade tithe", it = "Nessuna decima per la crociata", de = "Kein Kreuzzugszehnt" }
 avoid = [{ clause = "crusade", share = 1 }]
 source = "L-OTTOMAN"
 
@@ -235,7 +235,7 @@ power = "florence"
 kind = "indemnity"
 weight = 5
 draw = 2
-name = { en = "Pay Alfonso nothing", it = "Non pagare nulla ad Alfonso" }
+name = { en = "Pay Alfonso nothing", it = "Non pagare nulla ad Alfonso", de = "Alfons nichts bezahlen" }
 avoid = [{ clause = "war-costs", share = 1 }, { clause = "war-costs-half", share = 0.5 }]
 source = "L-TUSCANY"
 
@@ -272,7 +272,7 @@ power = "florence"
 kind = "guarantee"
 weight = 5
 draw = 1
-name = { en = "Sforza secure in Milan", it = "Sforza saldo a Milano" }
+name = { en = "Sforza secure in Milan", it = "Sforza saldo a Milano", de = "Sforza in Mailand gesichert" }
 forms = [{ clause = "sforza-recognised", share = 1 }]
 source = "L-SFORZA"
 
@@ -282,7 +282,7 @@ power = "florence"
 kind = "indemnity"
 weight = 3
 draw = 1
-name = { en = "Pay for no Venetian galleys", it = "Non pagare galee veneziane" }
+name = { en = "Pay for no Venetian galleys", it = "Non pagare galee veneziane", de = "Keine venezianischen Galeeren bezahlen" }
 avoid = [{ clause = "naval-subsidy", share = 1 }]
 source = "L-OTTOMAN"
 
@@ -310,7 +310,7 @@ power = "naples"
 kind = "principle"
 weight = 10
 fixed = true
-name = { en = "A free hand against Genoa", it = "Mano libera contro Genova" }
+name = { en = "A free hand against Genoa", it = "Mano libera contro Genova", de = "Freie Hand gegen Genua" }
 forms = [{ clause = "exclusions", share = 1 }]
 source = "L-LEAGUE"
 
@@ -347,7 +347,7 @@ power = "naples"
 kind = "dynasty"
 weight = 5
 draw = 1
-name = { en = "Keep the claim to Milan alive", it = "Tenere viva la pretesa su Milano" }
+name = { en = "Keep the claim to Milan alive", it = "Tenere viva la pretesa su Milano", de = "Den Anspruch auf Mailand am Leben halten" }
 avoid = [{ clause = "sforza-recognised", share = 0.4 }]
 source = "L-SFORZA"
 
@@ -375,7 +375,7 @@ power = "naples"
 kind = "security"
 weight = 8
 draw = 1
-name = { en = "A weaker Sforza", it = "Uno Sforza più debole" }
+name = { en = "A weaker Sforza", it = "Uno Sforza più debole", de = "Ein schwächerer Sforza" }
 forms = [{ clause = "ghiara-venice", share = 1 }]
 source = "L-LOMBARD"
 
@@ -385,7 +385,7 @@ power = "papacy"
 kind = "principle"
 weight = 12
 fixed = true
-name = { en = "The crusade", it = "La crociata" }
+name = { en = "The crusade", it = "La crociata", de = "Der Kreuzzug" }
 forms = [{ clause = "crusade", share = 1 }, { clause = "league-25", share = 0.6 }, { clause = "papal-presidency", share = 0.3 }, { clause = "naval-subsidy", share = 0.3 }]
 source = "L-OTTOMAN"
 
@@ -404,7 +404,7 @@ power = "papacy"
 kind = "guarantee"
 weight = 6
 draw = 3
-name = { en = "Peace among Christians", it = "La pace tra i cristiani" }
+name = { en = "Peace among Christians", it = "La pace tra i cristiani", de = "Frieden unter den Christen" }
 forms = [{ clause = "league-25", share = 1 }, { clause = "league-short", share = 0.5 }]
 source = "L-LEAGUE"
 
@@ -414,7 +414,7 @@ power = "papacy"
 kind = "principle"
 weight = 9
 draw = 2
-name = { en = "No Christian peace with the Sultan", it = "Nessuna pace cristiana con il sultano" }
+name = { en = "No Christian peace with the Sultan", it = "Nessuna pace cristiana con il sultano", de = "Kein christlicher Frieden mit dem Sultan" }
 avoid = [{ clause = "venice-sultan", share = 1 }]
 source = "L-OTTOMAN"
 
@@ -442,7 +442,7 @@ power = "papacy"
 kind = "guarantee"
 weight = 3
 draw = 1
-name = { en = "Please the King", it = "Accontentare il re" }
+name = { en = "Please the King", it = "Accontentare il re", de = "Den König zufriedenstellen" }
 forms = [{ clause = "pescaia-naples", share = 1 }]
 source = "L-TUSCANY"
 
@@ -578,6 +578,6 @@ power = "florence"
 kind = "guarantee"
 weight = 6
 draw = 4
-name = { en = "Genoa, our ally, inside the League", it = "Genova, nostra alleata, dentro la Lega" }
+name = { en = "Genoa, our ally, inside the League", it = "Genova, nostra alleata, dentro la Lega", de = "Genua, unser Verbündeter, in der Liga" }
 forms = [{ clause = "genoa-in-league", share = 1 }]
 source = "L-LEAGUE"
