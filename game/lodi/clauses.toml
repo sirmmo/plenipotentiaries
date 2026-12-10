@@ -375,6 +375,18 @@ signers = ["naples", "florence"]
 public = { florence = -2, naples = 2 }
 short = { en = "Florence repays Alfonso's war costs", it = "Firenze rimborsa ad Alfonso le spese di guerra" }
 [[clause]]
+id = "war-costs-half"
+issue = "tuscany"
+slot = "warcosts"
+kind = "indemnity"
+from = "florence"
+to = "naples"
+amount = 50
+signers = ["naples", "florence"]
+public = { florence = -1, naples = 1 }
+compromise = true
+short = { en = "Florence pays part of Alfonso's war costs", it = "Firenze paga parte delle spese di guerra di Alfonso" }
+[[clause]]
 id = "siena-peace"
 issue = "tuscany"
 slot = "siena"

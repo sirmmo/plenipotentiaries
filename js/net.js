@@ -42,13 +42,15 @@ export async function onlineSheet(app, opts = {}) {
   const body = h('div.online');
   const s = sheet({ title: t('online.title'), closeLabel: t('ui.close'), body, wide: true });
   const codeInput = h('input', { type: 'text', maxlength: 5, 'data-field': 'code', placeholder: 'K7Q2M', value: opts.join || '', autocapitalize: 'characters' });
+  const nameInput = h('input', { type: 'text', maxlength: 24, 'data-field': 'name', value: store.get('name', ''), placeholder: t('online.envoy'), onchange: (e) => store.set('name', e.target.value.trim()) });
   body.replaceChildren(
     h('p', t('online.about')),
+    h('label.field', t('online.name'), nameInput),
     h('div.row', h('button.primary', { type: 'button', 'data-act': 'open-room', onclick: () => connect(app, s, '') }, t('online.open', { scenario: N(app.G.scenario.name) }))),
     h('div.row', codeInput, h('button', { type: 'button', 'data-act': 'join-room', onclick: () => connect(app, s, codeInput.value.trim().toUpperCase()) }, t('online.join'))),
     h('p.hint', t('online.secrecy')),
     h('p.hint', t('online.days')));
-  if (opts.join) connect(app, s, opts.join);
+  if (opts.join && store.get('name', '')) connect(app, s, opts.join);
 }
 
 async function connect(app, s, code) {
@@ -109,7 +111,7 @@ function lobby(app, rt, oc) {
         h('label', t('setup.preset'), h('select', { 'data-field': 'preset', onchange: (e) => { settings.preset = e.target.value; } }, Object.values(G.presets).map((pr) => h('option', { value: pr.id, selected: pr.id === settings.preset }, N(pr.name))))),
         h('label', t('setup.timer'), h('select', { 'data-field': 'timer', onchange: (e) => { settings.timer = Number(e.target.value); } }, [0, 120, 180, 300, 600].map((n) => h('option', { value: n, selected: n === settings.timer }, n ? t('setup.timer.min', { n: n / 60 }) : t('setup.timer.none'))))),
         h('button.primary', { type: 'button', 'data-act': 'begin', disabled: !!oc.S, onclick: () => {
-          const toggles = settings.timer ? { timers: true } : {};
+          const toggles = { ...(settings.timer ? { timers: true } : {}), llm: app.settings.llm !== 'off' && !!createVoiceFor(app) };
           oc.begin({ seed: `${rt.room}-${Date.now().toString(36)}`, preset: settings.preset, toggles, timer: settings.timer, rounds: G.presets[settings.preset]?.rounds || undefined });
         } }, t('online.begin'))) : h('p.hint', oc.S ? t('online.dealing') : t('online.waithost')));
   };

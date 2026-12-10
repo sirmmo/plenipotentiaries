@@ -1,0 +1,24 @@
+# Plays many bot-against-bot congresses of each scenario and prints the score distribution per power
+# (tools/balance.mjs), by hand only (Actions > Balance > Run workflow), to check no power dominates
+# after a change to the scenarios.
+name: Balance
+
+on:
+  workflow_dispatch:
+    inputs:
+      runs:
+        description: Congresses per scenario and bot level
+        default: '40'
+
+permissions:
+  contents: read
+
+jobs:
+  balance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/balance.mjs "${{ inputs.runs }}"

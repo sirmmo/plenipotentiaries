@@ -23,7 +23,7 @@ source = "L-SFORZA"
 id = "mil-crema"
 power = "milan"
 kind = "territory"
-weight = 15
+weight = 10
 draw = 3
 forms = [{ clause = "crema-milan", share = 1 }]
 source = "L-LOMBARD"
@@ -32,7 +32,7 @@ source = "L-LOMBARD"
 id = "mil-bergamo"
 power = "milan"
 kind = "territory"
-weight = 12
+weight = 10
 draw = 2
 forms = [{ clause = "bergamo-milan", share = 1 }]
 source = "L-LOMBARD"
@@ -43,7 +43,7 @@ power = "milan"
 kind = "territory"
 weight = 10
 draw = 2
-forms = [{ clause = "brescia-milan", share = 1 }, { clause = "brescia-split", share = 0.5 }]
+forms = [{ clause = "brescia-milan", share = 1 }, { clause = "brescia-split", share = 0.7 }]
 source = "L-LOMBARD"
 
 [[objective]]
@@ -133,7 +133,7 @@ id = "ven-brescia"
 power = "venice"
 kind = "territory"
 weight = 15
-draw = 3
+fixed = true
 forms = [{ clause = "brescia-venice", share = 1 }, { clause = "brescia-split", share = 0.5 }]
 source = "L-LOMBARD"
 
@@ -141,7 +141,7 @@ source = "L-LOMBARD"
 id = "ven-cremona"
 power = "venice"
 kind = "territory"
-weight = 10
+weight = 8
 draw = 2
 forms = [{ clause = "cremona-venice", share = 1 }]
 source = "L-LOMBARD"
@@ -150,7 +150,7 @@ source = "L-LOMBARD"
 id = "ven-ghiara"
 power = "venice"
 kind = "territory"
-weight = 12
+weight = 8
 draw = 2
 forms = [{ clause = "ghiara-venice", share = 1 }]
 source = "L-LOMBARD"
@@ -188,7 +188,7 @@ source = "L-OTTOMAN"
 id = "ven-league"
 power = "venice"
 kind = "guarantee"
-weight = 8
+weight = 10
 draw = 1
 forms = [{ clause = "league-25", share = 1 }, { clause = "league-short", share = 0.5 }]
 source = "L-LEAGUE"
@@ -206,7 +206,7 @@ source = "L-LOMBARD"
 id = "flo-trade"
 power = "florence"
 kind = "trade"
-weight = 20
+weight = 15
 fixed = true
 forms = [{ clause = "trade-restored", share = 1 }]
 source = "L-TRADE"
@@ -215,8 +215,8 @@ source = "L-TRADE"
 id = "flo-pescaia"
 power = "florence"
 kind = "territory"
-weight = 15
-fixed = true
+weight = 12
+draw = 2
 forms = [{ clause = "pescaia-florence", share = 1 }]
 source = "L-TUSCANY"
 
@@ -225,7 +225,7 @@ id = "flo-foiano"
 power = "florence"
 kind = "territory"
 weight = 10
-draw = 2
+fixed = true
 forms = [{ clause = "foiano-florence", share = 1 }]
 source = "L-TUSCANY"
 
@@ -233,10 +233,10 @@ source = "L-TUSCANY"
 id = "flo-no-costs"
 power = "florence"
 kind = "indemnity"
-weight = 12
+weight = 8
 draw = 2
 name = { en = "Pay Alfonso nothing", it = "Non pagare nulla ad Alfonso" }
-avoid = [{ clause = "war-costs", share = 1 }]
+avoid = [{ clause = "war-costs", share = 1 }, { clause = "war-costs-half", share = 0.5 }]
 source = "L-TUSCANY"
 
 [[objective]]
@@ -318,9 +318,9 @@ source = "L-LEAGUE"
 id = "nap-costs"
 power = "naples"
 kind = "indemnity"
-weight = 15
+weight = 12
 draw = 3
-forms = [{ clause = "war-costs", share = 1 }]
+forms = [{ clause = "war-costs", share = 1 }, { clause = "war-costs-half", share = 0.5 }]
 source = "L-TUSCANY"
 
 [[objective]]
@@ -328,7 +328,7 @@ id = "nap-giglio"
 power = "naples"
 kind = "fortress"
 weight = 8
-draw = 2
+draw = 3
 forms = [{ clause = "giglio-naples", share = 1 }]
 source = "L-TUSCANY"
 
@@ -348,7 +348,7 @@ kind = "dynasty"
 weight = 8
 draw = 1
 name = { en = "Keep the claim to Milan alive", it = "Tenere viva la pretesa su Milano" }
-avoid = [{ clause = "sforza-recognised", share = 0.6 }]
+avoid = [{ clause = "sforza-recognised", share = 0.4 }]
 source = "L-SFORZA"
 
 [[objective]]
@@ -366,7 +366,7 @@ power = "naples"
 kind = "guarantee"
 weight = 6
 draw = 1
-forms = [{ clause = "league-short", share = 1 }, { clause = "league-25", share = 0.6 }]
+forms = [{ clause = "league-short", share = 1 }, { clause = "league-25", share = 0.8 }]
 source = "L-LEAGUE"
 
 [[objective]]
@@ -383,17 +383,17 @@ source = "L-LOMBARD"
 id = "pap-crusade"
 power = "papacy"
 kind = "principle"
-weight = 25
+weight = 20
 fixed = true
 name = { en = "The crusade", it = "La crociata" }
-forms = [{ clause = "crusade", share = 1 }]
+forms = [{ clause = "crusade", share = 1 }, { clause = "league-25", share = 0.5 }, { clause = "naval-subsidy", share = 0.3 }]
 source = "L-OTTOMAN"
 
 [[objective]]
 id = "pap-rome"
 power = "papacy"
 kind = "prestige"
-weight = 15
+weight = 12
 fixed = true
 forms = [{ clause = "papal-presidency", share = 1 }]
 source = "L-LEAGUE"
@@ -402,7 +402,7 @@ source = "L-LEAGUE"
 id = "pap-league"
 power = "papacy"
 kind = "guarantee"
-weight = 15
+weight = 10
 draw = 3
 name = { en = "Peace among Christians", it = "La pace tra i cristiani" }
 forms = [{ clause = "league-25", share = 1 }, { clause = "league-short", share = 0.5 }]
@@ -412,7 +412,7 @@ source = "L-LEAGUE"
 id = "pap-no-sultan"
 power = "papacy"
 kind = "principle"
-weight = 12
+weight = 8
 draw = 2
 name = { en = "No Christian peace with the Sultan", it = "Nessuna pace cristiana con il sultano" }
 avoid = [{ clause = "venice-sultan", share = 1 }]

@@ -33,7 +33,7 @@ stall_exhaustion = 1
 final_rounds = 3
 
 [score]
-durable_bonus = 10
+durable_bonus = 5
 humiliation = 7
 opinion_bonus = 5
 collapse_penalty = 15

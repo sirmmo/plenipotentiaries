@@ -43,8 +43,8 @@ async function boot() {
   setScenario(app.sid);
   const q = new URLSearchParams(location.search);
   window.WavedashHook?.ready();
-  if (q.get('room')) { await onlineSheet(app, { join: q.get('room').toUpperCase() }); return; }
   renderTitle();
+  if (q.get('room')) await onlineSheet(app, { join: q.get('room').toUpperCase() });
 }
 
 function setScenario(id) {
@@ -668,7 +668,7 @@ function paneDossier() {
       o.fixed ? h('small.fixed', t('dossier.fixed')) : null);
   };
   return [
-    h('section.dossier-head', svg(seal(P(me).colour, initial(me), 54)), h('div', h('h2', t('dossier.title', { power: pname(me) })), h('p', N(P(me).envoys) || N(P(me).envoy)), h('p.big-share', t('dossier.share', { n: share })))),
+    h('section.dossier-head', svg(seal(P(me).colour, initial(me), 54)), h('div', h('h2', t('dossier.title', { power: pname(me) })), h('p', N(P(me).envoys) || N(P(me).envoy)), h('p.attain', t('dossier.share', { n: share })))),
     h('p.hint', t('dossier.secret')),
     h('ul.objectives', hand().map(objRow)),
     h('section', h('h3', t('dossier.standing')), h('table.standing', h('thead', h('tr', h('th', ''), h('th', t('stat.money')), h('th', t('stat.opinion')), h('th', t('stat.reputation')), h('th', t('stat.capacity')))),
@@ -742,7 +742,7 @@ function plenarySheet() {
   const treaty = new Set(S0.treaty);
   sheet({
     title: t('plenary.title'), closeLabel: t('ui.later'),
-    body: [h('p', t('plenary.about')), h('p.big-share', t('dossier.share', { n: Math.round(handShare(G, hand(), treaty) * 100) })), h('p.hint', t('plenary.war'))],
+    body: [h('p', t('plenary.about')), h('p.attain', t('dossier.share', { n: Math.round(handShare(G, hand(), treaty) * 100) })), h('p.hint', t('plenary.war'))],
     actions: [
       { label: t('plenary.sign'), primary: true, onclick: (s) => { s.close(); act({ t: 'ratify', yes: true }); } },
       { label: t('plenary.refuse'), onclick: (s) => { s.close(); act({ t: 'ratify', yes: false }); } },
@@ -796,10 +796,12 @@ function renderDebrief() {
   const canvas = h('canvas.map.debrief-map');
   const scoreRow = (p) => {
     const s = R.powers[p];
-    if (!s) return h('tr', h('td', pname(p)), h('td', { colspan: 6 }, t('debrief.unrevealed')));
+    if (!s) return h('tr', h('td', pname(p)), h('td', { colspan: 3 }, t('debrief.unrevealed')));
+    const extra = r1(s.durable + s.opinion + s.refuse + s.collapse);
+    const detail = `${t('debrief.durablecol')} ${s.durable ? `+${s.durable}` : '0'} · ${t('debrief.opinion')} ${s.opinion > 0 ? '+' : ''}${s.opinion} · ${t('debrief.penalty')} ${r1(s.refuse + s.collapse)}`;
     return h(`tr${app.humans.includes(p) ? '.me' : ''}`, { 'data-score': p },
-      h('td', svg(seal(P(p).colour, initial(p), 22)), ' ', pname(p), app.humans.includes(p) ? ' ✦' : ''),
-      h('td', s.base), h('td', s.durable ? `+${s.durable}` : '—'), h('td', s.opinion > 0 ? `+${s.opinion}` : s.opinion || '—'), h('td', s.refuse || s.collapse ? `${r1(s.refuse + s.collapse)}` : '—'), h('th', s.total), h('td', s.tampered ? '⚠' : s.humiliated ? t('debrief.humiliated') : ''));
+      h('td', svg(seal(P(p).colour, initial(p), 22)), ' ', pname(p), app.humans.includes(p) ? ' ✦' : '', s.tampered ? ' ⚠' : s.humiliated ? h('small', ` (${t('debrief.humiliated')})`) : ''),
+      h('td', s.base), h('td', { title: detail }, extra > 0 ? `+${extra}` : extra || '—'), h('th', s.total));
   };
   const handBlock = (p) => {
     const s = R.powers[p];
@@ -810,8 +812,10 @@ function renderDebrief() {
   main().replaceChildren(h('section.debrief',
     h('header.screen-head', h('h1', S0.collapsed ? t('debrief.collapsed') : t('debrief.title')), h('span.dates', N(G.scenario.name))),
     h('p.lede', S0.collapsed ? t('debrief.collapsed.about') : R.durable ? t('debrief.durable') : t('debrief.notdurable')),
-    h('table.scores', h('thead', h('tr', h('th', t('debrief.power')), h('th', t('debrief.base')), h('th', t('debrief.durablecol')), h('th', t('debrief.opinion')), h('th', t('debrief.penalty')), h('th', t('debrief.total')), h('th', ''))),
-      h('tbody', R.ranking.map(scoreRow), G.minors.filter((p) => R.powers[p]).length ? h('tr.minor-head', h('td', { colspan: 7 }, t('debrief.minors'))) : null, G.minors.filter((p) => R.powers[p] && !G.powers[p].playable).map(scoreRow))),
+    h('table.scores', h('thead', h('tr', h('th', t('debrief.power')), h('th', t('debrief.base')), h('th', t('debrief.bonus')), h('th', t('debrief.total')))),
+      h('tbody', R.ranking.map(scoreRow), h('tr.minor-head', h('td', { colspan: 4 }, t('debrief.minors'))), G.minors.filter((p) => R.powers[p] && !R.ranking.includes(p)).map(scoreRow))),
+    h('p.hint', t('debrief.bonus.about', { durable: G.score.durable_bonus, opinion: G.score.opinion_bonus })),
+    R.standing?.length ? h('p.hint', t('debrief.standing', { list: R.standing.map(clauseName).join('; ') })) : null,
     ach.length ? h('section.ach-won', h('h2', t('debrief.achievements')), h('ul', ach.map((a) => h('li', t(`ach.${a}`))))) : null,
     h('section', h('h2', t('debrief.hands')), h('p.hint', t('debrief.hands.about')), G.players.map(handBlock)),
     h('section.history', h('h2', t('debrief.history')), h('p', t('debrief.similarity', { n: similarity, same, of: histAll.length })),

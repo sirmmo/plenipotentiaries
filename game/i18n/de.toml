@@ -435,7 +435,7 @@ influence = "Für Zugeständnisse schuldet man Gefälligkeiten; Geschenke kaufen
 "war.h" = "Die Kriegsuhr"
 war = "Eine Sitzung ohne Beschluss kostet alle und rückt die Kriegsuhr vor. Ab einem Punkt bewegt sich die Front; am Ende bricht der Kongress in den Krieg zusammen, und jede Macht behält nur, was ihre Armeen halten, halbiert, mit einer Strafe für alle."
 "score.h" = "Die Wertung"
-score = "Der erreichte Anteil am Gewicht deiner Instruktionen, von 100; dazu ein Bonus für alle, wenn keine Großmacht gedemütigt wird, und ein wenig dafür, wie der Vertrag daheim aufgenommen wird. Am Ende wird jede Instruktion aufgedeckt und mit der Geschichte verglichen."
+score = "Der erreichte Anteil am Gewicht deiner Instruktionen, von 100; dazu ein Bonus für alle, wenn keine Großmacht gedemütigt wird, und ein wenig dafür, wie der Vertrag daheim aufgenommen wird. Am Ende wird jede Instruktion aufgedeckt und mit der Geschichte verglichen. Länder, die der Vertrag offen lässt, bleiben bei dem, der sie hält, zur Hälfte gezählt: Die Armeen wiegen bis zum Schluss."
 "secrets.h" = "Geheimnisse"
 secrets = "Deine Instruktionen werden aus deinem eigenen geheimen Startwert gezogen, zu Beginn durch einen Hash versiegelt und am Ende gezeigt, wenn alle sie prüfen können. Online sind Briefe für ihre Empfänger verschlüsselt: Die anderen sehen nur Umschläge. Versprechen binden niemanden, aber ihre Siegel bleiben, und ein gebrochenes lässt sich allen beweisen."
 
@@ -452,6 +452,7 @@ licence = "Lizenz"
 "licence.about" = "Das Spiel ist freie Software unter der GNU GPL, Version 3 oder später."
 
 [online]
+name = "Dein Name am Tisch"
 title = "Online spielen"
 about = "Ein Raum auf dem Lilienstern-Server: 3 bis 8 Personen, der Computer auf den leeren Plätzen."
 open = "Einen Raum für {scenario} eröffnen"
@@ -499,6 +500,9 @@ rules = "Von einem Modell geschriebene Briefe sind als solche gekennzeichnet. Si
 "problem.timeout" = "Das Modell hat zu lange gebraucht: Das Regelwerk schreibt."
 
 [debrief]
+bonus = "Boni"
+"bonus.about" = "Boni: je {durable}, wenn der Friede dauerhaft ist, bis zu ±{opinion} für die Meinung daheim, abzüglich Strafen für die Ablehnung des Vertrags oder für den Krieg."
+standing = "Vom Vertrag offen gelassen, vom Besatzer gehalten (zur Hälfte gezählt, nicht anerkannt): {list}."
 title = "Der Vertrag ist unterschrieben"
 collapsed = "Der Kongress ist gescheitert"
 "collapsed.about" = "Der Krieg begann von Neuem. Jede Macht behält, was ihre Armeen hielten, halbiert, abzüglich des Preises des Krieges."

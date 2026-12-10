@@ -433,7 +433,7 @@ influence = "I favori sono dovuti per le concessioni fatte; i doni li comprano (
 "war.h" = "L'orologio della guerra"
 war = "Una sessione che non approva nulla costa a tutti e fa avanzare l'orologio della guerra. Oltre un certo punto il fronte comincia a muoversi; alla fine il congresso crolla nella guerra, e ogni potenza tiene solo ciò che i suoi eserciti occupano, dimezzato, con una penalità per tutti."
 "score.h" = "Il punteggio"
-score = "La quota del peso delle tue istruzioni raggiunta, su 100; più un premio per tutti se nessuna grande potenza è umiliata, e un poco per come il trattato è accolto in patria. Alla fine ogni istruzione è svelata e confrontata con ciò che accadde davvero."
+score = "La quota del peso delle tue istruzioni raggiunta, su 100; più un premio per tutti se nessuna grande potenza è umiliata, e un poco per come il trattato è accolto in patria. Alla fine ogni istruzione è svelata e confrontata con ciò che accadde davvero. Le terre che il trattato lascia aperte restano a chi le occupa, contate a metà: gli eserciti pesano fino alla fine."
 "secrets.h" = "I segreti"
 secrets = "Le tue istruzioni sono estratte da un tuo seme segreto, sigillato da un hash all'inizio e mostrato alla fine, quando tutti possono verificarlo. Online le lettere sono cifrate per i destinatari: gli altri vedono solo le buste. Le promesse non vincolano nessuno, ma i loro sigilli sono conservati, e una promessa tradita si può provare a tutti."
 
@@ -450,6 +450,7 @@ licence = "Licenza"
 "licence.about" = "Il gioco è software libero con licenza GNU GPL, versione 3 o successiva."
 
 [online]
+name = "Il tuo nome al tavolo"
 title = "Gioca online"
 about = "Una stanza sul server Lilienstern: da 3 a 8 persone, il computer ai posti vuoti."
 open = "Apri una stanza per {scenario}"
@@ -497,6 +498,9 @@ rules = "Le lettere scritte da un modello sono segnalate come tali. Non sono cit
 "problem.timeout" = "Il modello ci ha messo troppo: scrive il regolamento."
 
 [debrief]
+bonus = "Premi"
+"bonus.about" = "Premi: {durable} a testa se la pace è duratura, fino a ±{opinion} per l'opinione in patria, meno le penalità per il rifiuto del trattato o per la guerra."
+standing = "Lasciato aperto dal trattato, tenuto da chi lo occupa (conta a metà, non riconosciuto): {list}."
 title = "Il trattato è firmato"
 collapsed = "Il congresso è fallito"
 "collapsed.about" = "La guerra è ripresa. Ogni potenza tiene ciò che i suoi eserciti occupavano, dimezzato, meno il prezzo della guerra."

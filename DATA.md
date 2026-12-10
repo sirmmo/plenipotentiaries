@@ -405,8 +405,8 @@ Lodi made without him, then brought Alfonso in and proclaimed the League at Rome
 
 | Objective | Power | Weight | Fixed | Achieved by (share) / spoiled by | Source |
 |---|---|---|---|---|---|
-| `aus-italy` | Austria | 25 | yes | lombardy-austria (1) | [V-ITALY](#v-italy) |
-| `aus-contain-russia` | Austria | 20 | yes | poland-partition (1), poland-independent (0.8), poland-kingdom (0.3) | [V-POL](#v-pol) |
+| `aus-italy` | Austria | 20 | yes | lombardy-austria (1) | [V-ITALY](#v-italy) |
+| `aus-contain-russia` | Austria | 15 | yes | poland-partition (1), poland-independent (0.8), poland-kingdom (0.4) | [V-POL](#v-pol) |
 | `aus-saxony-buffer` | Austria | 15 | draw 3 | −saxony-all (1), −saxony-rhine (1), −saxony-part (0.4) | [V-SAX](#v-sax) |
 | `aus-tarnopol` | Austria | 8 | draw 2 | tarnopol-austria (1) | [V-POL](#v-pol) |
 | `aus-presidency` | Austria | 15 | draw 3 | confed-loose (1), confed-empire (1), confed-strong (0.4) | [V-GERMANY](#v-germany) |
@@ -416,10 +416,10 @@ Lodi made without him, then brought Alfonso in and proclaimed the League at Rome
 | `aus-salzburg` | Austria | 8 | draw 2 | salzburg-austria (1) | [V-RHINE](#v-rhine) |
 | `aus-triple` | Austria | 8 | draw 1 | triple-alliance (1) | [V-FRANCE](#v-france) |
 | `aus-krakow` | Austria | 6 | draw 1 | krakow-austria (1), krakow-free (0.7) | [V-POL](#v-pol) |
-| `bri-rhine` | Britain | 20 | yes | rhine-prussia (1), rhine-netherlands (0.5) | [V-RHINE](#v-rhine) |
-| `bri-barrier` | Britain | 20 | yes | belgium-netherlands (1) | [V-LOW](#v-low) |
-| `bri-slave` | Britain | 15 | draw 3 | slave-abolition (1), slave-boycott (0.7), slave-declaration (0.6) | [V-SLAVE](#v-slave) |
-| `bri-poland` | Britain | 12 | draw 2 | poland-partition (1), poland-independent (1), poland-kingdom (0.3) | [V-POL](#v-pol) |
+| `bri-rhine` | Britain | 15 | yes | rhine-prussia (1), rhine-netherlands (0.5) | [V-RHINE](#v-rhine) |
+| `bri-barrier` | Britain | 15 | yes | belgium-netherlands (1) | [V-LOW](#v-low) |
+| `bri-slave` | Britain | 15 | yes | slave-abolition (1), slave-boycott (0.7), slave-declaration (0.5) | [V-SLAVE](#v-slave) |
+| `bri-poland` | Britain | 12 | draw 2 | poland-partition (1), poland-independent (1), poland-kingdom (0.4) | [V-POL](#v-pol) |
 | `bri-hanover` | Britain | 6 | draw 1 | hanover-kingdom (1) | [V-NORTH](#v-north) |
 | `bri-eastfrisia` | Britain | 5 | draw 1 | eastfrisia-hanover (1) | [V-NORTH](#v-north) |
 | `bri-ionian` | Britain | 6 | draw 1 | ionian-britain (1) | [V-DYN](#v-dyn) |
@@ -427,8 +427,8 @@ Lodi made without him, then brought Alfonso in and proclaimed the League at Rome
 | `bri-luxembourg` | Britain | 6 | draw 1 | luxembourg-netherlands (1) | [V-LOW](#v-low) |
 | `bri-rivers` | Britain | 6 | draw 1 | rivers-free (1) | [V-RIVERS](#v-rivers) |
 | `bri-saxony` | Britain | 8 | draw 1 | saxony-part (1), saxony-all (0.6) | [V-SAX](#v-sax) |
-| `rus-poland` | Russia | 35 | yes | poland-kingdom (1), poland-partition (0.3) | [V-POL](#v-pol) |
-| `rus-ally` | Russia | 12 | yes | saxony-all (1), saxony-rhine (1), saxony-part (0.5) | [V-SAX](#v-sax) |
+| `rus-poland` | Russia | 20 | yes | poland-kingdom (1), poland-partition (0.4), poland-independent (0.2) | [V-POL](#v-pol) |
+| `rus-ally` | Russia | 10 | yes | saxony-all (1), saxony-rhine (1), saxony-part (0.5) | [V-SAX](#v-sax) |
 | `rus-thorn` | Russia | 5 | draw 1 | thorn-russia (1), thorn-free (0.6) | [V-POL](#v-pol) |
 | `rus-posen` | Russia | 8 | draw 2 | posen-russia (1) | [V-POL](#v-pol) |
 | `rus-krakow` | Russia | 6 | draw 1 | krakow-russia (1), krakow-free (0.6) | [V-POL](#v-pol) |
@@ -438,18 +438,18 @@ Lodi made without him, then brought Alfonso in and proclaimed the League at Rome
 | `rus-germany` | Russia | 6 | draw 1 | confed-strong (1), confed-loose (0.4) | [V-GERMANY](#v-germany) |
 | `rus-rank` | Russia | 4 | draw 1 | rank-powers (1) | [V-RANK](#v-rank) |
 | `rus-slave` | Russia | 4 | draw 1 | slave-declaration (1), slave-abolition (1) | [V-SLAVE](#v-slave) |
-| `pru-saxony` | Prussia | 30 | yes | saxony-all (1), saxony-rhine (0.9), saxony-part (0.55) | [V-SAX](#v-sax) |
-| `pru-rhine` | Prussia | 15 | yes | rhine-prussia (1) | [V-RHINE](#v-rhine) |
-| `pru-mainz` | Prussia | 10 | draw 2 | mainz-prussia (1), mainz-federal (0.4) | [V-RHINE](#v-rhine) |
+| `pru-saxony` | Prussia | 25 | yes | saxony-all (1), saxony-rhine (0.9), saxony-part (0.65) | [V-SAX](#v-sax) |
+| `pru-rhine` | Prussia | 20 | yes | rhine-prussia (1) | [V-RHINE](#v-rhine) |
+| `pru-mainz` | Prussia | 10 | draw 2 | mainz-prussia (1), mainz-federal (0.6) | [V-RHINE](#v-rhine) |
 | `pru-posen` | Prussia | 10 | draw 2 | posen-prussia (1) | [V-POL](#v-pol) |
 | `pru-thorn` | Prussia | 6 | draw 1 | thorn-prussia (1) | [V-POL](#v-pol) |
 | `pru-pomerania` | Prussia | 8 | draw 2 | pomerania-prussia (1) | [V-NORTH](#v-north) |
-| `pru-germany` | Prussia | 8 | draw 1 | confed-strong (1), confed-loose (0.4) | [V-GERMANY](#v-germany) |
-| `pru-luxembourg` | Prussia | 6 | draw 1 | luxembourg-prussia (1), luxembourg-netherlands (0.3) | [V-LOW](#v-low) |
+| `pru-germany` | Prussia | 8 | draw 1 | confed-strong (1), confed-loose (0.6) | [V-GERMANY](#v-germany) |
+| `pru-luxembourg` | Prussia | 6 | draw 1 | luxembourg-prussia (1), luxembourg-netherlands (0.5) | [V-LOW](#v-low) |
 | `pru-indemnity` | Prussia | 8 | draw 1 | indemnity-high (1), indemnity-low (0.5) | [V-FRANCE](#v-france) |
 | `pru-saar` | Prussia | 6 | draw 1 | france-1790 (1) | [V-FRANCE](#v-france) |
 | `fra-seat` | France | 20 | yes | france-equal (1) | [V-FRANCE](#v-france) |
-| `fra-legitimacy` | France | 15 | yes | saxony-intact (1), saxony-part (0.5) | [V-SAX](#v-sax) |
+| `fra-legitimacy` | France | 15 | yes | saxony-intact (1), saxony-part (0.7) | [V-SAX](#v-sax) |
 | `fra-murat` | France | 15 | draw 3 | naples-ferdinand (1) | [V-ITALY](#v-italy) |
 | `fra-1792` | France | 12 | draw 2 | france-1792 (1) | [V-FRANCE](#v-france) |
 | `fra-no-indemnity` | France | 10 | draw 2 | −indemnity-high (1), −indemnity-low (0.5) | [V-FRANCE](#v-france) |
@@ -529,9 +529,9 @@ Lodi made without him, then brought Alfonso in and proclaimed the League at Rome
 |---|---|---|---|---|---|
 | `mil-ghiara` | Milan | 20 | yes | ghiara-milan (1) | [L-LOMBARD](#l-lombard) |
 | `mil-title` | Milan | 25 | yes | sforza-recognised (1) | [L-SFORZA](#l-sforza) |
-| `mil-crema` | Milan | 15 | draw 3 | crema-milan (1) | [L-LOMBARD](#l-lombard) |
-| `mil-bergamo` | Milan | 12 | draw 2 | bergamo-milan (1) | [L-LOMBARD](#l-lombard) |
-| `mil-brescia` | Milan | 10 | draw 2 | brescia-milan (1), brescia-split (0.5) | [L-LOMBARD](#l-lombard) |
+| `mil-crema` | Milan | 10 | draw 3 | crema-milan (1) | [L-LOMBARD](#l-lombard) |
+| `mil-bergamo` | Milan | 10 | draw 2 | bergamo-milan (1) | [L-LOMBARD](#l-lombard) |
+| `mil-brescia` | Milan | 10 | draw 2 | brescia-milan (1), brescia-split (0.7) | [L-LOMBARD](#l-lombard) |
 | `mil-cremona` | Milan | 10 | draw 2 | cremona-milan (1) | [L-LOMBARD](#l-lombard) |
 | `mil-amnesty` | Milan | 6 | draw 1 | amnesty (1) | [L-LOMBARD](#l-lombard) |
 | `mil-alessandria` | Milan | 8 | draw 2 | alessandria-milan (1) | [L-MINORS](#l-minors) |
@@ -541,18 +541,18 @@ Lodi made without him, then brought Alfonso in and proclaimed the League at Rome
 | `mil-no-galleys` | Milan | 5 | draw 1 | −naval-subsidy (1) | [L-OTTOMAN](#l-ottoman) |
 | `ven-crema` | Venice | 20 | yes | crema-venice (1) | [L-LOMBARD](#l-lombard) |
 | `ven-bergamo` | Venice | 20 | yes | bergamo-venice (1) | [L-LOMBARD](#l-lombard) |
-| `ven-brescia` | Venice | 15 | draw 3 | brescia-venice (1), brescia-split (0.5) | [L-LOMBARD](#l-lombard) |
-| `ven-cremona` | Venice | 10 | draw 2 | cremona-venice (1) | [L-LOMBARD](#l-lombard) |
-| `ven-ghiara` | Venice | 12 | draw 2 | ghiara-venice (1) | [L-LOMBARD](#l-lombard) |
+| `ven-brescia` | Venice | 15 | yes | brescia-venice (1), brescia-split (0.5) | [L-LOMBARD](#l-lombard) |
+| `ven-cremona` | Venice | 8 | draw 2 | cremona-venice (1) | [L-LOMBARD](#l-lombard) |
+| `ven-ghiara` | Venice | 8 | draw 2 | ghiara-venice (1) | [L-LOMBARD](#l-lombard) |
 | `ven-sultan` | Venice | 12 | draw 2 | venice-sultan (1) | [L-OTTOMAN](#l-ottoman) |
 | `ven-galleys` | Venice | 8 | draw 2 | naval-subsidy (1) | [L-OTTOMAN](#l-ottoman) |
 | `ven-no-crusade-tax` | Venice | 6 | draw 1 | −crusade (1) | [L-OTTOMAN](#l-ottoman) |
-| `ven-league` | Venice | 8 | draw 1 | league-25 (1), league-short (0.5) | [L-LEAGUE](#l-league) |
+| `ven-league` | Venice | 10 | draw 1 | league-25 (1), league-short (0.5) | [L-LEAGUE](#l-league) |
 | `ven-captains` | Venice | 5 | draw 1 | no-poaching (1) | [L-LOMBARD](#l-lombard) |
-| `flo-trade` | Florence | 20 | yes | trade-restored (1) | [L-TRADE](#l-trade) |
-| `flo-pescaia` | Florence | 15 | yes | pescaia-florence (1) | [L-TUSCANY](#l-tuscany) |
-| `flo-foiano` | Florence | 10 | draw 2 | foiano-florence (1) | [L-TUSCANY](#l-tuscany) |
-| `flo-no-costs` | Florence | 12 | draw 2 | −war-costs (1) | [L-TUSCANY](#l-tuscany) |
+| `flo-trade` | Florence | 15 | yes | trade-restored (1) | [L-TRADE](#l-trade) |
+| `flo-pescaia` | Florence | 12 | draw 2 | pescaia-florence (1) | [L-TUSCANY](#l-tuscany) |
+| `flo-foiano` | Florence | 10 | yes | foiano-florence (1) | [L-TUSCANY](#l-tuscany) |
+| `flo-no-costs` | Florence | 8 | draw 2 | −war-costs (1), −war-costs-half (0.5) | [L-TUSCANY](#l-tuscany) |
 | `flo-league` | Florence | 12 | draw 2 | league-25 (1), league-short (0.5) | [L-LEAGUE](#l-league) |
 | `flo-giglio` | Florence | 6 | draw 1 | giglio-florence (1) | [L-TUSCANY](#l-tuscany) |
 | `flo-siena` | Florence | 6 | draw 1 | siena-peace (1) | [L-TUSCANY](#l-tuscany) |
@@ -561,17 +561,17 @@ Lodi made without him, then brought Alfonso in and proclaimed the League at Rome
 | `flo-arbitration` | Florence | 5 | draw 1 | arbitration (1) | [L-LEAGUE](#l-league) |
 | `nap-pescaia` | Naples | 20 | yes | pescaia-naples (1) | [L-TUSCANY](#l-tuscany) |
 | `nap-free-hand` | Naples | 20 | yes | exclusions (1) | [L-LEAGUE](#l-league) |
-| `nap-costs` | Naples | 15 | draw 3 | war-costs (1) | [L-TUSCANY](#l-tuscany) |
-| `nap-giglio` | Naples | 8 | draw 2 | giglio-naples (1) | [L-TUSCANY](#l-tuscany) |
+| `nap-costs` | Naples | 12 | draw 3 | war-costs (1), war-costs-half (0.5) | [L-TUSCANY](#l-tuscany) |
+| `nap-giglio` | Naples | 8 | draw 3 | giglio-naples (1) | [L-TUSCANY](#l-tuscany) |
 | `nap-foiano` | Naples | 8 | draw 1 | foiano-naples (1) | [L-TUSCANY](#l-tuscany) |
-| `nap-milan-claim` | Naples | 8 | draw 1 | −sforza-recognised (0.6) | [L-SFORZA](#l-sforza) |
+| `nap-milan-claim` | Naples | 8 | draw 1 | −sforza-recognised (0.4) | [L-SFORZA](#l-sforza) |
 | `nap-marriage` | Naples | 8 | draw 2 | aragon-marriage (1) | [L-MARRIAGES](#l-marriages) |
-| `nap-league` | Naples | 6 | draw 1 | league-short (1), league-25 (0.6) | [L-LEAGUE](#l-league) |
+| `nap-league` | Naples | 6 | draw 1 | league-short (1), league-25 (0.8) | [L-LEAGUE](#l-league) |
 | `nap-sforza-ghiara` | Naples | 5 | draw 1 | ghiara-venice (1) | [L-LOMBARD](#l-lombard) |
-| `pap-crusade` | The Papacy | 25 | yes | crusade (1) | [L-OTTOMAN](#l-ottoman) |
-| `pap-rome` | The Papacy | 15 | yes | papal-presidency (1) | [L-LEAGUE](#l-league) |
-| `pap-league` | The Papacy | 15 | draw 3 | league-25 (1), league-short (0.5) | [L-LEAGUE](#l-league) |
-| `pap-no-sultan` | The Papacy | 12 | draw 2 | −venice-sultan (1) | [L-OTTOMAN](#l-ottoman) |
+| `pap-crusade` | The Papacy | 20 | yes | crusade (1), league-25 (0.5), naval-subsidy (0.3) | [L-OTTOMAN](#l-ottoman) |
+| `pap-rome` | The Papacy | 12 | yes | papal-presidency (1) | [L-LEAGUE](#l-league) |
+| `pap-league` | The Papacy | 10 | draw 3 | league-25 (1), league-short (0.5) | [L-LEAGUE](#l-league) |
+| `pap-no-sultan` | The Papacy | 8 | draw 2 | −venice-sultan (1) | [L-OTTOMAN](#l-ottoman) |
 | `pap-sforza` | The Papacy | 6 | draw 1 | sforza-recognised (1) | [L-SFORZA](#l-sforza) |
 | `pap-arbitration` | The Papacy | 6 | draw 1 | arbitration (1) | [L-LEAGUE](#l-league) |
 | `pap-alfonso` | The Papacy | 5 | draw 1 | pescaia-naples (1) | [L-TUSCANY](#l-tuscany) |

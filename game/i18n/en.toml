@@ -434,7 +434,7 @@ influence = "Favours are owed for concessions made; gifts buy them (and may caus
 "war.h" = "The war clock"
 war = "A session that passes nothing costs everyone, and moves the war clock. Past a point the front starts to move; at the end the congress collapses into war, and each power keeps only what its armies hold, halved, with a penalty for all."
 "score.h" = "The score"
-score = "The share of your instructions' weight achieved, out of 100; plus a bonus for everyone if no great power is humiliated, and a little for how the treaty is received at home. At the end every instruction is revealed and compared with what really happened."
+score = "The share of your instructions' weight achieved, out of 100; plus a bonus for everyone if no great power is humiliated, and a little for how the treaty is received at home. At the end every instruction is revealed and compared with what really happened. Lands the treaty leaves open stay with whoever holds them, counted at one half: the armies are a bargaining chip to the end."
 "secrets.h" = "Secrets"
 secrets = "Your instructions are drawn from your own secret seed, sealed by a hash at the start and shown at the end, when everyone can check them. Online, letters are encrypted for their readers: the others see only envelopes. Promises bind no one, but their seals are kept, and a broken one can be proven to all."
 
@@ -451,6 +451,7 @@ licence = "Licence"
 "licence.about" = "The game is free software under the GNU GPL, version 3 or later."
 
 [online]
+name = "Your name at the table"
 title = "Play online"
 about = "A room on the Lilienstern server: 3 to 8 people, the computer in the empty seats."
 open = "Open a room for {scenario}"
@@ -498,6 +499,9 @@ rules = "Letters written by a model are marked as such. They are not historical 
 "problem.timeout" = "The model took too long: the rule book writes."
 
 [debrief]
+bonus = "Bonuses"
+"bonus.about" = "Bonuses: {durable} each if the peace is durable, up to ±{opinion} for opinion at home, less any penalty for refusing the treaty or for war."
+standing = "Left open by the treaty, held by the occupier (counted at one half, unrecognised): {list}."
 title = "The treaty is signed"
 collapsed = "The congress has failed"
 "collapsed.about" = "The war resumed. Each power keeps what its armies held, halved, less the price of war."

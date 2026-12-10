@@ -1,0 +1,71 @@
+// Store art: composes phone screenshots of the game (from tools/playthrough.mjs) into the store
+// images, with the title and a line of text, in the game's own look. Run in the Playwright image
+// from the game's folder, after the playthroughs:
+//   node tools/store-art.mjs <shots dir>     (it reads <dir>/vienna-phone-en, lodi-phone-it, …)
+// and writes store/cover.png (1920 × 1080), itch-cover.png (630 × 500), itch-banner.png
+// (1920 × 600), itch-banner-960.png and screenshot-1…8.png (1920 × 1080).
+import { createRequire } from 'node:module';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+
+const require = createRequire(`${process.env.NODE_PATH || process.cwd()}/`);
+const { chromium } = require('playwright');
+const dir = resolve(process.argv[2] || 'shots');
+const root = resolve('.');
+const find = (sub, pat) => {
+  const d = join(dir, sub);
+  if (!existsSync(d)) return null;
+  const f = readdirSync(d).find((x) => pat.test(x));
+  return f ? `data:image/png;base64,${readFileSync(join(d, f)).toString('base64')}` : null;
+};
+const font = (f) => `url(data:font/woff2;base64,${readFileSync(join(root, 'fonts', f)).toString('base64')})`;
+const css = `
+@font-face { font-family: 'Bodoni Moda'; src: ${font('bodoni-moda.woff2')}; font-weight: 400 700; }
+@font-face { font-family: 'Cinzel'; src: ${font('cinzel.woff2')}; font-weight: 400 900; }
+@font-face { font-family: 'Newsreader'; src: ${font('newsreader.woff2')}; }
+body { margin: 0; }
+.frame { width: var(--w); height: var(--h); position: relative; overflow: hidden; display: flex; align-items: center; gap: 48px; padding: 0 80px; box-sizing: border-box;
+  background: radial-gradient(ellipse at 30% 20%, #f8f1de, #e8dcc0 70%); color: #2b2118; font-family: 'Newsreader', serif; }
+.frame.lodi { background: radial-gradient(ellipse at 30% 20%, #f2e5c6, #dcc79c 70%); }
+.text { flex: 1.1; }
+h1 { font-family: 'Bodoni Moda', serif; font-size: 96px; line-height: 1; margin: 0 0 18px; }
+.lodi h1, h2.r { font-family: 'Cinzel', serif; }
+h2 { font-family: 'Bodoni Moda', serif; font-size: 54px; margin: 0 0 16px; line-height: 1.1; }
+p { font-size: 34px; font-style: italic; margin: 0; color: #5b4a35; line-height: 1.3; }
+.phones { flex: 1.6; display: flex; gap: 28px; justify-content: center; align-items: center; }
+.phone { width: 300px; border-radius: 34px; border: 12px solid #2b2118; box-shadow: 0 24px 60px rgba(40,25,10,.35); background: #2b2118; }
+.phone img { width: 100%; display: block; border-radius: 22px; }
+.phone.big { width: 340px; }
+.rule { height: 3px; width: 220px; background: #b8912f; margin: 20px 0; }
+`;
+const phones = (imgs, big = 1) => `<div class="phones">${imgs.filter(Boolean).map((s, i) => `<div class="phone${i === big ? ' big' : ''}"><img src="${s}"></div>`).join('')}</div>`;
+const slide = (w, h, cls, title, line, imgs, kind = 'h2') => `<html><head><style>${css}</style></head><body><div class="frame ${cls}" style="--w:${w}px;--h:${h}px">
+  <div class="text">${kind === 'h1' ? `<h1>${title}</h1>` : `<h2 class="${cls === 'lodi' ? 'r' : ''}">${title}</h2>`}<div class="rule"></div><p>${line}</p></div>${phones(imgs)}</div></body></html>`;
+
+const V = (p) => find('vienna-phone-en', p);
+const L = (p) => find('lodi-phone-it', p);
+const browser = await chromium.launch();
+const page = await browser.newPage();
+async function render(html, w, h, file) {
+  await page.setViewportSize({ width: w, height: h });
+  await page.setContent(html);
+  await page.waitForTimeout(300);
+  await page.screenshot({ path: join(root, 'store', file) });
+}
+await render(slide(1920, 1080, '', 'The Peace Table', 'The war is over. The peace is not.<br>Vienna 1815 · Lodi 1454', [V(/hall-session1/), V(/map/), L(/hall-session1/)], 'h1'), 1920, 1080, 'cover.png');
+await render(slide(1920, 600, '', 'The Peace Table', 'The war is over. The peace is not.', [V(/map/), L(/map/)], 'h1'), 1920, 600, 'itch-banner.png');
+await render(slide(960, 300, '', 'The Peace Table', 'Diplomacy at the end of a war', [], 'h1'), 960, 300, 'itch-banner-960.png');
+await render(`<html><head><style>${css} .frame{padding:0 30px;gap:20px} h1{font-size:54px} p{font-size:22px} .phone{width:170px;border-width:7px;border-radius:20px}</style></head><body><div class="frame" style="--w:630px;--h:500px"><div class="text"><h1>The Peace Table</h1><div class="rule"></div><p>Vienna 1815 · Lodi 1454</p></div>${phones([V(/hall-session1/)], 0)}</div></body></html>`, 630, 500, 'itch-cover.png');
+const slides = [
+  ['', 'Secret instructions', 'Lands, fortresses, money, principles: partial gains count partially.', [V(/instructions/), V(/hall-session1/), V(/clause-picker/)]],
+  ['', 'The front, the occupations, the treaty', 'The armies stand where the ceasefire left them.', [V(/map/), V(/session-summary/), L(/map/)]],
+  ['', '"I sign 4 if you sign 7"', 'Packages, conditional signatures, the agenda by precedence.', [V(/signatures/), V(/hall-session3/), L(/signatures/)]],
+  ['', 'Letters, sealed', 'Offers, promises that bind no one, and spies who read them.', [V(/letters/), V(/letter/), V(/write-letter/)]],
+  ['', 'The congress dances', 'Balls, gifts, favours, troops at the front.', [V(/influence-ball/), V(/plenary/), L(/influence-ball/)]],
+  ['lodi', 'Lodi, 1454', 'Sforza, Venice, Cosimo, Alfonso and the Pope, after Constantinople.', [L(/instructions/), L(/hall-session1/), L(/letter/)]],
+  ['', 'What really happened', 'Every hand revealed; your treaty against history.', [V(/debrief\.png/), L(/debrief\.png/), V(/title/)]],
+  ['lodi', 'Every rule a switch', 'Salon, Congress, Machiavelli; English, Italian, German.', [L(/setup/), L(/title/), L(/session-summary/)]],
+];
+for (const [i, [cls, title, line, imgs]] of slides.entries()) await render(slide(1920, 1080, cls, title, line, imgs), 1920, 1080, `screenshot-${i + 1}.png`);
+console.log(`store art: cover, itch cover and banners, ${slides.length} screenshots`);
+await browser.close();

@@ -17,7 +17,8 @@
 <script src="vendor/openachievements/openachievements.js"></script>
 <script>
   window.OpenAchievements && OpenAchievements.start({ manifest: 'achievements.json', wasm: 'vendor/openachievements/openachievements.wasm',
-    listTitle: (navigator.language || '').startsWith('it') ? 'Traguardi' : 'Achievements', unlockedText: (navigator.language || '').startsWith('it') ? 'Traguardo sbloccato' : 'Achievement unlocked' });
+    listTitle: (navigator.language || '').startsWith('it') ? 'Traguardi' : 'Achievements', unlockedText: (navigator.language || '').startsWith('it') ? 'Traguardo sbloccato' : 'Achievement unlocked',
+    toasts: false }); // the debrief lists unlocks itself, where they cover nothing
 </script>
 <link rel="stylesheet" href="style.css">
 </head>
