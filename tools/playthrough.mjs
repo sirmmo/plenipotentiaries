@@ -121,7 +121,7 @@ for (let guard = 0; guard < 400; guard++) {
       await p.fill('[data-field="text"]', 'Excellency, shall we settle this between us before the others do?');
       await shot('write-letter');
       await p.click('.veil .sheet-foot button.primary');
-      await p.click('.tabs [data-tab="map"]');
+      if (phone) await p.click('.tabs [data-tab="map"]');   // on a desktop the map is always in view
       await shot('map');
       await p.click('.tabs [data-tab="hall"]');
       continue;
