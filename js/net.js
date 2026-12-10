@@ -54,7 +54,7 @@ export async function onlineSheet(app, opts = {}) {
 }
 
 async function connect(app, s, code) {
-  const rt = new Realtime(server(), { game: 'peace-table', token: token(), name: store.get('name', '') || t('online.envoy'), color: '#8a6d3b', cap: 8, keep: 20000, meta: { scenario: app.sid, lang: lang() } });
+  const rt = new Realtime(server(), { game: 'plenipotentiaries', token: token(), name: store.get('name', '') || t('online.envoy'), color: '#8a6d3b', cap: 8, keep: 20000, meta: { scenario: app.sid, lang: lang() } });
   const oc = new OnlineCongress(app.G, rt, { store: { get: (k) => store.get(`oc.${k}`), set: (k, v) => store.set(`oc.${k}`, v) }, lang: lang(), onError: (e) => console.warn(e) });
   try {
     if (code) {

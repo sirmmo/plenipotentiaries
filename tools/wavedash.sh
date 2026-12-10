@@ -1,22 +1,22 @@
 #!/bin/sh
 # (Copied from Not As Advertised, tools/wavedash.sh, same author; names changed.)
-# Builds The Peace Table for Wavedash (https://wavedash.com) and uploads it as a new build:
-#   sh tools/wavedash.sh [peace-table]
+# Builds Plenipotentiaries for Wavedash (https://wavedash.com) and uploads it as a new build:
+#   sh tools/wavedash.sh [plenipotentiaries]
 # wavedash.toml (at the root) says where: _wavedash/, filled here the way the Pages workflow
 # assembles the site (index.html, style.css, the manifest and icons, achievements.json, js/, game/,
 # fonts/, vendor/opencongress and vendor/openachievements; no tests, tools, store art or docs, nor sw.js: there the game is not installed as an app). itch.io
 # takes at most 1,000 files and 1 GB: the build must stay under MAX_FILES (900) and MAX_MB (500).
 # With the `wavedash` CLI on PATH it then runs `wavedash build push` (WAVEDASH_TOKEN from the
 # environment); without it, or with WAVEDASH_DRY_RUN=1, it only says what it would push.
-# Publishing a build is a separate step. The game id: WAVEDASH_GAME_ID_PEACE_TABLE or WAVEDASH_GAME_ID,
+# Publishing a build is a separate step. The game id: WAVEDASH_GAME_ID_PLENIPOTENTIARIES or WAVEDASH_GAME_ID,
 # else game_id in wavedash.toml.
 set -e
 cd "$(dirname "$0")/.."
-GAMES="peace-table"
+GAMES="plenipotentiaries"
 only=${1:-all}
 case " all $GAMES " in
-  *" $only "*) only=peace-table ;;
-  *) echo "unknown game '$only': peace-table (the only one), or all" >&2; exit 2 ;;
+  *" $only "*) only=plenipotentiaries ;;
+  *) echo "unknown game '$only': plenipotentiaries (the only one), or all" >&2; exit 2 ;;
 esac
 
 MAX_FILES=${MAX_FILES:-900}
@@ -76,4 +76,4 @@ push() {
 rm -rf _wavedash
 mkdir _wavedash
 sh tools/assemble.sh _wavedash
-push peace-table . _wavedash
+push plenipotentiaries . _wavedash

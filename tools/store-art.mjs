@@ -52,10 +52,10 @@ async function render(html, w, h, file) {
   await page.waitForTimeout(300);
   await page.screenshot({ path: join(root, 'store', file) });
 }
-await render(slide(1920, 1080, '', 'The Peace Table', 'The war is over. The peace is not.<br>Vienna 1815 · Lodi 1454', [V(/hall-session1/), V(/map/), L(/hall-session1/)], 'h1'), 1920, 1080, 'cover.png');
-await render(slide(1920, 600, '', 'The Peace Table', 'The war is over. The peace is not.', [V(/map/), L(/map/)], 'h1'), 1920, 600, 'itch-banner.png');
-await render(slide(960, 300, '', 'The Peace Table', 'Diplomacy at the end of a war', [], 'h1'), 960, 300, 'itch-banner-960.png');
-await render(`<html><head><style>${css} .frame{padding:0 30px;gap:20px} h1{font-size:54px} p{font-size:22px} .phone{width:170px;border-width:7px;border-radius:20px}</style></head><body><div class="frame" style="--w:630px;--h:500px"><div class="text"><h1>The Peace Table</h1><div class="rule"></div><p>Vienna 1815 · Lodi 1454</p></div>${phones([V(/hall-session1/)], 0)}</div></body></html>`, 630, 500, 'itch-cover.png');
+await render(slide(1920, 1080, '', 'Plenipotentiaries', 'The war is over. The peace is not.<br>Vienna 1815 · Lodi 1454', [V(/hall-session1/), V(/map/), L(/hall-session1/)], 'h1'), 1920, 1080, 'cover.png');
+await render(slide(1920, 600, '', 'Plenipotentiaries', 'The war is over. The peace is not.', [V(/map/), L(/map/)], 'h1'), 1920, 600, 'itch-banner.png');
+await render(slide(960, 300, '', 'Plenipotentiaries', 'Diplomacy at the end of a war', [], 'h1'), 960, 300, 'itch-banner-960.png');
+await render(`<html><head><style>${css} .frame{padding:0 30px;gap:20px} h1{font-size:54px} p{font-size:22px} .phone{width:170px;border-width:7px;border-radius:20px}</style></head><body><div class="frame" style="--w:630px;--h:500px"><div class="text"><h1>Plenipotentiaries</h1><div class="rule"></div><p>Vienna 1815 · Lodi 1454</p></div>${phones([V(/hall-session1/)], 0)}</div></body></html>`, 630, 500, 'itch-cover.png');
 const slides = [
   ['', 'Secret instructions', 'Lands, fortresses, money, principles: partial gains count partially.', [V(/instructions/), V(/hall-session1/), V(/clause-picker/)]],
   ['', 'The front, the occupations, the treaty', 'The armies stand where the ceasefire left them.', [V(/map/), V(/session-summary/), L(/map/)]],

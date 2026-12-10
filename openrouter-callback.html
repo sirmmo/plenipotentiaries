@@ -33,7 +33,7 @@
       de: ['Verbunden. Du kannst dieses Fenster schließen.', 'Verbunden, aber das Spiel hat es nicht erfahren: Schließe dieses Fenster und versuch es noch einmal.', 'Die Anmeldung wurde abgebrochen. Du kannst dieses Fenster schließen.'],
     };
     var lang = 'en';
-    try { lang = JSON.parse(localStorage.getItem('peacetable.lang') || 'null') || (navigator.language || 'en').slice(0, 2).toLowerCase(); } catch (e) { /* storage off */ }
+    try { lang = JSON.parse(localStorage.getItem('plenipotentiaries.lang') || 'null') || (navigator.language || 'en').slice(0, 2).toLowerCase(); } catch (e) { /* storage off */ }
     var w = WORDS[lang] || WORDS.en;
     document.documentElement.lang = WORDS[lang] ? lang : 'en';
     document.getElementById('msg').textContent = data.code ? (sent ? w[0] : w[1]) : w[2];

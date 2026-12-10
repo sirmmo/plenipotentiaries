@@ -1,8 +1,8 @@
-# The Peace Table: store listing
+# Plenipotentiaries: store listing
 
 ## Italiano
 
-**Titolo:** Il tavolo della pace (The Peace Table)
+**Titolo:** Plenipotenziari (Plenipotentiaries)
 
 **Sottotitolo:** La guerra è finita. La pace no.
 
@@ -45,7 +45,7 @@ software libero (GPL).
 
 ## English
 
-**Title:** The Peace Table
+**Title:** Plenipotentiaries
 
 **Subtitle:** The war is over. The peace is not.
 

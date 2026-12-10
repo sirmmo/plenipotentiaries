@@ -1,6 +1,6 @@
-# The Peace Table
+# Plenipotentiaries
 
-*Il tavolo della pace* · [Italiano](README.it.md)
+*Plenipotenziari* · [Italiano](README.it.md)
 
 **The war is over. The peace is not.** A game of diplomacy at the end of a war: you are a power's
 envoy at a peace congress, with secret instructions from your sovereign, and your score is how much
@@ -17,7 +17,7 @@ Two congresses, from real, sourced history ([DATA.md](DATA.md)):
   powers, with Savoy, Montferrat, Mantua, Ferrara, Siena and Genoa. The Lombard frontier, Sforza's
   title, the Turk after Constantinople, Alfonso's war in Tuscany, the League.
 
-Play it at **https://ingmmo.com/peace-table/** (and on Wavedash and itch.io). Solo against the
+Play it at **https://ingmmo.com/plenipotentiaries/** (and on Wavedash and itch.io). Solo against the
 computer, in the hot seat on one device, or online with 3 to 8 people. Phone or desktop, English,
 Italian or German, offline once installed. No accounts, no ads, no tracking.
 
@@ -108,9 +108,9 @@ python3 -m http.server 8000      # then http://127.0.0.1:8000/ (?server=ws://127
 The browser checks run in the Playwright image (`mcr.microsoft.com/playwright:v1.49.1-noble`):
 `sh tools/blocklists.sh <dir>` then `BLOCKLIST=<dir>/blocklist-selectors.txt node tools/playthrough.mjs vienna phone en`.
 
-Publishing: `.github/workflows/pages.yml` (tests, then ingmmo.com/peace-table/ with the service
+Publishing: `.github/workflows/pages.yml` (tests, then ingmmo.com/plenipotentiaries/ with the service
 worker), `wavedash.yml` and `itch.yml` (by hand; secrets `WAVEDASH_TOKEN`, `BUTLER_API_KEY`, the
-variable `WAVEDASH_GAME_ID_PEACE_TABLE`; `game_id` in `wavedash.toml` is empty until the project exists).
+variable `WAVEDASH_GAME_ID_PLENIPOTENTIARIES`; `game_id` in `wavedash.toml` is empty until the project exists).
 
 ## Credits and licence
 

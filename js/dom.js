@@ -80,7 +80,7 @@ export function toast(text, ms = 3200) {
 
 /** Kept in localStorage, safely (private windows and Wavedash's frames may refuse it). */
 export const store = {
-  get(k, d = null) { try { const v = localStorage.getItem(`peacetable.${k}`); return v === null ? d : JSON.parse(v); } catch { return d; } },
-  set(k, v) { try { localStorage.setItem(`peacetable.${k}`, JSON.stringify(v)); } catch { /* fine */ } },
-  del(k) { try { localStorage.removeItem(`peacetable.${k}`); } catch { /* fine */ } },
+  get(k, d = null) { try { const v = localStorage.getItem(`plenipotentiaries.${k}`); return v === null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(`plenipotentiaries.${k}`, JSON.stringify(v)); } catch { /* fine */ } },
+  del(k) { try { localStorage.removeItem(`plenipotentiaries.${k}`); } catch { /* fine */ } },
 };

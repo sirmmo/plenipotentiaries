@@ -13,7 +13,7 @@ const q = new URLSearchParams(location.search);
 export const relayUrl = (app) => q.get('relay') || app.settings.relay || '';
 let openrouter = null;
 function router() {
-  if (!openrouter) openrouter = createOpenRouter({ base: q.get('openrouter') || undefined, label: 'The Peace Table', limit: 1, title: 'The Peace Table', callbackUrl: 'openrouter-callback.html', model: 'anthropic/claude-haiku-5.5' });
+  if (!openrouter) openrouter = createOpenRouter({ base: q.get('openrouter') || undefined, label: 'Plenipotentiaries', limit: 1, title: 'Plenipotentiaries', callbackUrl: 'openrouter-callback.html', model: 'anthropic/claude-haiku-5.5' });
   return openrouter;
 }
 

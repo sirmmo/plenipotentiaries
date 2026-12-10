@@ -1,9 +1,9 @@
-# Der Friedenstisch: die Wörter des Spiels auf Deutsch (dieselben Schlüssel wie en.toml). Die Texte
+# Die Bevollmächtigten: die Wörter des Spiels auf Deutsch (dieselben Schlüssel wie en.toml). Die Texte
 # der Szenarien (Mächte, Klauseln, Ereignisse) gibt es auf Englisch und Italienisch; auf Deutsch
 # erscheinen sie englisch.
 
 [game]
-title = "Der Friedenstisch"
+title = "Die Bevollmächtigten"
 tagline = "Der Krieg ist vorbei. Der Frieden nicht."
 
 [title]
@@ -440,7 +440,7 @@ score = "Der erreichte Anteil am Gewicht deiner Instruktionen, von 100; dazu ein
 secrets = "Deine Instruktionen werden aus deinem eigenen geheimen Startwert gezogen, zu Beginn durch einen Hash versiegelt und am Ende gezeigt, wenn alle sie prüfen können. Online sind Briefe für ihre Empfänger verschlüsselt: Die anderen sehen nur Umschläge. Versprechen binden niemanden, aber ihre Siegel bleiben, und ein gebrochenes lässt sich allen beweisen."
 
 [credits]
-game = "Der Friedenstisch ist ein Spiel von Marco Montanari, gemacht mit Claude. Eigene Zeichnungen, in SVG und auf Canvas."
+game = "„Die Bevollmächtigten“ ist ein Spiel von Marco Montanari, gemacht mit Claude. Eigene Zeichnungen, in SVG und auf Canvas."
 engine = "Gebaut auf OpenCongress, einer Engine für Friedenskongress-Spiele, in der alles Daten sind (GPL-3.0 oder später)."
 sources = "Geschichte"
 "sources.about" = "Jedes Ziel, jede Klausel und jedes Ereignis ist in DATA.md belegt: die Wiener Schlussakte und ihre Anlagen, die Verträge von Lodi und der Italischen Liga (Dumonts Corps universel diplomatique), Websters The Congress of Vienna (1919), Pastors Geschichte der Päpste, das Dizionario Biografico degli Italiani, und Wikipedia als Ausgangspunkt. Die Briefe der Gesandten sind Spieltext, keine historischen Zitate."

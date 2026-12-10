@@ -26,8 +26,8 @@ const blockRules = process.env.BLOCKLIST ? readFileSync(process.env.BLOCKLIST, '
 const q = new URLSearchParams();
 if (process.env.RELAY) q.set('relay', process.env.RELAY);
 await p.goto(`${base}?${q}`);
-await p.evaluate((l) => { localStorage.clear(); localStorage.setItem('peacetable.lang', JSON.stringify(l)); }, lang).catch(() => {});
-if (process.env.LLM === 'relay') await p.evaluate((u) => localStorage.setItem('peacetable.settings', JSON.stringify({ llm: 'relay', relay: u })), process.env.RELAY);
+await p.evaluate((l) => { localStorage.clear(); localStorage.setItem('plenipotentiaries.lang', JSON.stringify(l)); }, lang).catch(() => {});
+if (process.env.LLM === 'relay') await p.evaluate((u) => localStorage.setItem('plenipotentiaries.settings', JSON.stringify({ llm: 'relay', relay: u })), process.env.RELAY);
 await p.goto(`${base}?${q}`);
 await p.waitForSelector('[data-act="new"]', { timeout: 30000 });
 if (blockRules) {
@@ -76,7 +76,7 @@ await p.waitForSelector('.letter-paper');
 await shot('instructions');
 await p.click('.sheet-foot button.primary');
 
-const state = () => p.evaluate(() => { const S = window.__peace.ctl?.S; return S ? { phase: S.phase, round: S.round, me: window.__peace.me } : { phase: 'none' }; });
+const state = () => p.evaluate(() => { const S = window.__pleni.ctl?.S; return S ? { phase: S.phase, round: S.round, me: window.__pleni.me } : { phase: 'none' }; });
 let wrote = false; let balled = false; let shotsTaken = new Set();
 for (let guard = 0; guard < 400; guard++) {
   await p.waitForTimeout(200);
@@ -161,7 +161,7 @@ await shot('debrief');
 await p.screenshot({ path: `${out}/${String(++n).padStart(2, '0')}-debrief-full.png`, fullPage: true });
 await p.click('[data-act="title"]');
 await p.waitForSelector('[data-act="new"]');
-const res = await p.evaluate(() => ({ treaty: window.__peace.ctl?.S?.treaty?.length }));
+const res = await p.evaluate(() => ({ treaty: window.__pleni.ctl?.S?.treaty?.length }));
 console.log(`${scenario} ${tag} ${lang}: done; ${n} screenshots in ${out}`, res);
 for (const b of blocked) console.log(`BLOCKED ${b}`);
 for (const e of errors) console.log(`ERROR ${e}`);

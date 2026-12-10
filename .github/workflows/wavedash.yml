@@ -1,7 +1,7 @@
-# Uploads The Peace Table to Wavedash (https://wavedash.com) as a new build, by hand only
+# Uploads Plenipotentiaries to Wavedash (https://wavedash.com) as a new build, by hand only
 # (Actions > Wavedash > Run workflow). Publishing a build stays a separate step:
 # `wavedash publish <BUILD_ID>`, or the Developer Portal.
-# Needs the repository secret WAVEDASH_TOKEN and the repository variable WAVEDASH_GAME_ID_PEACE_TABLE
+# Needs the repository secret WAVEDASH_TOKEN and the repository variable WAVEDASH_GAME_ID_PLENIPOTENTIARIES
 # with the game's Wavedash project id.
 name: Wavedash
 
@@ -11,7 +11,7 @@ on:
       game:
         description: Game to upload
         type: choice
-        options: [all, peace-table]
+        options: [all, plenipotentiaries]
         default: all
 
 permissions:
@@ -44,4 +44,4 @@ jobs:
           GAME: ${{ inputs.game }}
           WAVEDASH_TOKEN: ${{ secrets.WAVEDASH_TOKEN }}
           WAVEDASH_MESSAGE: Build ${{ github.sha }}
-          WAVEDASH_GAME_ID_PEACE_TABLE: ${{ vars.WAVEDASH_GAME_ID_PEACE_TABLE }}
+          WAVEDASH_GAME_ID_PLENIPOTENTIARIES: ${{ vars.WAVEDASH_GAME_ID_PLENIPOTENTIARIES }}

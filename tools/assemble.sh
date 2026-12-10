@@ -1,5 +1,5 @@
 #!/bin/sh
-# Assembles a build of The Peace Table into a folder (for the site, Wavedash and itch.io alike):
+# Assembles a build of Plenipotentiaries into a folder (for the site, Wavedash and itch.io alike):
 #   sh tools/assemble.sh <folder>
 # the page, its code, the engine (vendor/opencongress/src), the scenarios, the fonts and icons, and the
 # achievements (their list and the openachievements library). The service worker is not copied: the

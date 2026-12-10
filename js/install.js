@@ -1,5 +1,5 @@
 // Copied from Not As Advertised (https://github.com/sirmmo/not-as-advertised, src/platform/install.js), which has it from ArchaeoDig; only the game name changed.
-// Installing The Peace Table as an app (a Progressive Web App). sw.js keeps the game's files for offline
+// Installing Plenipotentiaries as an app (a Progressive Web App). sw.js keeps the game's files for offline
 // play; it is registered only over http(s) and in the top window, never inside the frames of
 // Wavedash or itch.io, which serve the game themselves. Errors are ignored: the game runs anyway.
 //

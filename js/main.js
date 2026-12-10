@@ -1,4 +1,4 @@
-// The Peace Table: the page. Title and setup, the congress (the hall with its seating plan and
+// Plenipotentiaries: the page. Title and setup, the congress (the hall with its seating plan and
 // agenda, the map, the letters, the treaty, the dossier), the sheets for proposing, signing,
 // writing and influencing, the session summaries, the plenary and the debrief. The rules, the bots
 // and the secrets are OpenCongress's (vendor/opencongress); this file only draws and asks.
@@ -25,7 +25,7 @@ export const app = {
   tab: 'hall', seen: null, map: null, voice: null, voiceProblem: null, setup: null, debriefed: false, unlocked: [],
   settings: store.get('settings', { llm: 'off', relay: '', model: '' }),
 };
-window.__peace = app;
+window.__pleni = app;
 
 // ---------------------------------------------------------------------------------------------
 // Boot

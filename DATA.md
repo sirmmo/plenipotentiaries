@@ -1,6 +1,6 @@
 # DATA: sources, confidence and simplifications
 
-Everything historical in *The Peace Table* comes from the sources below. Each objective, issue and
+Everything historical in *Plenipotentiaries* comes from the sources below. Each objective, issue and
 event in the scenario folders (`game/vienna/`, `game/lodi/`) carries a `source` key (`V-…` for
 Vienna, `L-…` for Lodi) that points to a section of this file. The appendix at the end, made by
 `node tools/data-appendix.mjs`, lists every objective with its key; `tests/data.test.mjs` checks that

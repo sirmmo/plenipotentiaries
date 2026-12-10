@@ -1,8 +1,8 @@
-# The Peace Table: the game's own words in English. Every key must exist in it.toml and de.toml too
+# Plenipotentiaries: the game's own words in English. Every key must exist in it.toml and de.toml too
 # (tests/i18n.test.mjs). Scenario texts live in each scenario's TOML.
 
 [game]
-title = "The Peace Table"
+title = "Plenipotentiaries"
 tagline = "The war is over. The peace is not."
 
 [title]
@@ -439,7 +439,7 @@ score = "The share of your instructions' weight achieved, out of 100; plus a bon
 secrets = "Your instructions are drawn from your own secret seed, sealed by a hash at the start and shown at the end, when everyone can check them. Online, letters are encrypted for their readers: the others see only envelopes. Promises bind no one, but their seals are kept, and a broken one can be proven to all."
 
 [credits]
-game = "The Peace Table is a game by Marco Montanari, made with Claude. Original art, drawn in SVG and on canvas."
+game = "Plenipotentiaries is a game by Marco Montanari, made with Claude. Original art, drawn in SVG and on canvas."
 engine = "Built on OpenCongress, an engine for peace-conference games where everything is data (GPL-3.0-or-later)."
 sources = "History"
 "sources.about" = "Every objective, clause and event is sourced in DATA.md: the Final Act of Vienna and its annexes, the treaties of Lodi and of the Italic League (Dumont's Corps universel diplomatique), Webster's The Congress of Vienna (1919), Pastor's History of the Popes, the Dizionario Biografico degli Italiani, and Wikipedia as a start. The letters the envoys write are game text, not historical quotations."

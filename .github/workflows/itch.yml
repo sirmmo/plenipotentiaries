@@ -1,4 +1,4 @@
-# Uploads The Peace Table to itch.io as new HTML5 builds, by hand only (Actions > Itch > Run
+# Uploads Plenipotentiaries to itch.io as new HTML5 builds, by hand only (Actions > Itch > Run
 # workflow), with butler: the same files Wavedash gets (tools/itch.sh). Each game's itch.io page
 # must exist first (itch.io Dashboard > Create new project, kind HTML, named as in tools/itch.sh).
 # Needs the repository secret BUTLER_API_KEY (https://itch.io/user/settings/api-keys).
@@ -10,7 +10,7 @@ on:
       game:
         description: Game to upload
         type: choice
-        options: [all, peace-table]
+        options: [all, plenipotentiaries]
         default: all
 
 permissions:

@@ -1,18 +1,18 @@
 #!/bin/sh
 # (Copied from Not As Advertised, tools/itch.sh, same author; names changed.)
-# Uploads The Peace Table to itch.io (https://itch.io) with butler, each game as an HTML5 build:
-#   sh tools/itch.sh [game]     peace-table (the only one)
+# Uploads Plenipotentiaries to itch.io (https://itch.io) with butler, each game as an HTML5 build:
+#   sh tools/itch.sh [game]     plenipotentiaries (the only one)
 # It uploads exactly what goes to Wavedash: tools/wavedash.sh, run with WAVEDASH_DRY_RUN=1, fills
 # each game's build folder and uploads nothing; then each folder goes to its itch.io page as
 # ITCH_USER/<page>:html5 (ITCH_USER defaults to sirmmo; the pages are in PAGES below, or
-# ITCH_GAME_<GAME>, e.g. ITCH_GAME_PEACE_TABLE). Each page must exist on itch.io first (Dashboard >
+# ITCH_GAME_<GAME>, e.g. ITCH_GAME_PLENIPOTENTIARIES). Each page must exist on itch.io first (Dashboard >
 # Create new project, kind HTML). butler takes BUTLER_API_KEY from the environment, or its own
 # `butler login`. Without butler on PATH, or with ITCH_DRY_RUN=1, it only says what it would push.
 set -e
 cd "$(dirname "$0")/.."
 ITCH_USER=${ITCH_USER:-sirmmo}
 # game (as tools/wavedash.sh names it) = its itch.io page
-PAGES="peace-table=peace-table"
+PAGES="plenipotentiaries=plenipotentiaries"
 
 page() {
   eval "p=\${ITCH_GAME_$(echo "$1" | tr 'a-z-' 'A-Z_'):-}"

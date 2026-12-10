@@ -1,6 +1,6 @@
 # Store art and text
 
-What The Peace Table's store pages use, on Wavedash and on itch.io. None of it is in the game's builds
+What Plenipotentiaries's store pages use, on Wavedash and on itch.io. None of it is in the game's builds
 (`tools/assemble.sh` copies only the game's own folders). Made by `tools/store-art.mjs` from the phone
 screenshots `tools/playthrough.mjs` takes (390 × 844), composed in the game's own look and fonts.
 
@@ -26,8 +26,8 @@ publishing on Wavedash, which shows one.
 
 **Wavedash** (Developer Portal): cover `cover.png`; the eight screenshots in order; description, genre
 and tags from `listing.md`. The game id goes in `wavedash.toml` (empty now) or the repository variable
-`WAVEDASH_GAME_ID_PEACE_TABLE`.
+`WAVEDASH_GAME_ID_PLENIPOTENTIARIES`.
 
 **itch.io** (Edit game): cover `itch-cover.png`; banner `itch-banner.png`; the screenshots; the long
-description and credits; the HTML5 build pushed by `tools/itch.sh` (`sirmmo/peace-table:html5`),
+description and credits; the HTML5 build pushed by `tools/itch.sh` (`sirmmo/plenipotentiaries:html5`),
 played in the browser, portrait viewport 430 × 900, fullscreen button, mobile friendly.

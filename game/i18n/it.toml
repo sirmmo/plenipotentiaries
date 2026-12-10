@@ -1,7 +1,7 @@
-# Il tavolo della pace: le parole del gioco in italiano (le stesse chiavi di en.toml).
+# Plenipotenziari: le parole del gioco in italiano (le stesse chiavi di en.toml).
 
 [game]
-title = "Il tavolo della pace"
+title = "Plenipotenziari"
 tagline = "La guerra è finita. La pace no."
 
 [title]
@@ -438,7 +438,7 @@ score = "La quota del peso delle tue istruzioni raggiunta, su 100; più un premi
 secrets = "Le tue istruzioni sono estratte da un tuo seme segreto, sigillato da un hash all'inizio e mostrato alla fine, quando tutti possono verificarlo. Online le lettere sono cifrate per i destinatari: gli altri vedono solo le buste. Le promesse non vincolano nessuno, ma i loro sigilli sono conservati, e una promessa tradita si può provare a tutti."
 
 [credits]
-game = "Il tavolo della pace è un gioco di Marco Montanari, fatto con Claude. Disegni originali, in SVG e su canvas."
+game = "Plenipotenziari è un gioco di Marco Montanari, fatto con Claude. Disegni originali, in SVG e su canvas."
 engine = "Costruito su OpenCongress, un motore per giochi di congressi di pace dove tutto è dati (GPL-3.0 o successiva)."
 sources = "La storia"
 "sources.about" = "Ogni obiettivo, clausola ed evento ha la sua fonte in DATA.md: l'Atto finale di Vienna e i suoi allegati, i trattati di Lodi e della Lega italica (il Corps universel diplomatique di Dumont), The Congress of Vienna di Webster (1919), la Storia dei papi di Pastor, il Dizionario Biografico degli Italiani, e Wikipedia come punto di partenza. Le lettere che scrivono gli inviati sono testo di gioco, non citazioni storiche."

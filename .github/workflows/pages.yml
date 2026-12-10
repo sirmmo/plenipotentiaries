@@ -1,4 +1,4 @@
-# Tests The Peace Table, then assembles the site (https://ingmmo.com/peace-table/) and deploys it to
+# Tests Plenipotentiaries, then assembles the site (https://ingmmo.com/plenipotentiaries/) and deploys it to
 # GitHub Pages, stamping sw.js with the commit so that a deploy replaces the offline copy.
 name: Test and deploy
 

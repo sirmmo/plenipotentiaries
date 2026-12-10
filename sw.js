@@ -1,4 +1,4 @@
-// Service worker: makes The Peace Table installable and playable offline (solo and hot seat; online
+// Service worker: makes Plenipotentiaries installable and playable offline (solo and hot seat; online
 // play needs the network). The page, its code, the scenarios, the fonts and the icons are kept when
 // the worker installs, and fetched from the network first afterwards, so a new deploy shows up on
 // the next load; images, fonts and wasm come from the cache. Only this game's caches are ever
@@ -6,7 +6,7 @@
 // The Pages workflow stamps __BUILD__ with the commit; the Wavedash and itch.io builds have no worker.
 
 const BUILD = '__BUILD__';
-const PREFIX = 'peace-table-';
+const PREFIX = 'plenipotentiaries-';
 const CACHE = `${PREFIX}${BUILD}`;
 const JS = ['main.js', 'dom.js', 'lang.js', 'art.js', 'map.js', 'voice.js', 'net.js', 'achievements.js', 'install.js', 'wavedash.js'].map((f) => `js/${f}`);
 const ENGINE = ['browser.js', 'bots.js', 'congress.js', 'envoy.js', 'fingerprint.js', 'game.js', 'i18n.js', 'index.js', 'local.js', 'online.js', 'openrouter.js', 'params.js', 'realtime.js', 'rng.js', 'scenario-schema.js', 'schema.js', 'script.js', 'seal.js', 'sha256.js', 'toml.js'].map((f) => `vendor/opencongress/src/${f}`);

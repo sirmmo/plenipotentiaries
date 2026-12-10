@@ -1,6 +1,6 @@
-# Il tavolo della pace
+# Plenipotenziari
 
-*The Peace Table* · [English](README.md)
+*Plenipotentiaries* · [English](README.md)
 
 **La guerra è finita. La pace no.** Un gioco di diplomazia alla fine di una guerra: sei l'inviato di
 una potenza a un congresso di pace, con istruzioni segrete del tuo sovrano, e il tuo punteggio è
@@ -18,7 +18,7 @@ Due congressi, dalla storia vera e documentata ([DATA.md](DATA.md)):
   equilibrio, con Savoia, Monferrato, Mantova, Ferrara, Siena e Genova. La frontiera lombarda, il
   titolo di Sforza, il Turco dopo Costantinopoli, la guerra di Alfonso in Toscana, la Lega.
 
-Si gioca su **https://ingmmo.com/peace-table/** (e su Wavedash e itch.io): da soli contro il
+Si gioca su **https://ingmmo.com/plenipotentiaries/** (e su Wavedash e itch.io): da soli contro il
 computer, a turno su un solo dispositivo, oppure online da 3 a 8 persone. Telefono o computer,
 italiano, inglese o tedesco, offline una volta installato. Niente account, pubblicità o tracciamento.
 
