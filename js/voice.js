@@ -5,7 +5,7 @@
 // templates.
 import { createOpenRouter, costPerCongress, costParts } from '../vendor/opencongress/src/openrouter.js';
 import { createVoice } from '../vendor/opencongress/src/envoy.js';
-import { h, sheet, store, toast } from './dom.js';
+import { h, sheet, store, toast, fill } from './dom.js';
 import { t } from './lang.js';
 
 const q = new URLSearchParams(location.search);
@@ -33,7 +33,7 @@ export function voiceSettingsSheet(app) {
     const models = s.llm === 'own' ? await or.models() : [];
     const m = models.find((x) => x.id === or.model);
     const cost = costParts(costPerCongress(m));
-    body.replaceChildren(
+    fill(body, 
       h('p', t('envoys.about')),
       ['off', 'own', 'relay'].map((k) => h('label.toggle', h('input', { type: 'radio', name: 'llm', value: k, checked: s.llm === k, onchange: () => { s.llm = k; store.set('settings', s); draw(); } }), h('span', t(`envoys.${k}`)), h('small', t(`envoys.${k}.about`)))),
       s.llm === 'own' ? h('div.field',

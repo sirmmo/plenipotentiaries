@@ -8,7 +8,7 @@ import { Realtime, randomToken } from '../vendor/opencongress/src/realtime.js';
 import { OnlineCongress, SERVER } from '../vendor/opencongress/src/online.js';
 import { apply } from '../vendor/opencongress/src/congress.js';
 import { resolveToggles } from '../vendor/opencongress/src/game.js';
-import { h, $, sheet, closeAllSheets, toast, store, svg } from './dom.js';
+import { h, $, sheet, closeAllSheets, toast, store, svg, fill } from './dom.js';
 import { t, N, lang } from './lang.js';
 import { seal } from './art.js';
 import { begin, renderSetup } from './main.js';
@@ -43,7 +43,7 @@ export async function onlineSheet(app, opts = {}) {
   const s = sheet({ title: t('online.title'), closeLabel: t('ui.close'), body, wide: true });
   const codeInput = h('input', { type: 'text', maxlength: 5, 'data-field': 'code', placeholder: 'K7Q2M', value: opts.join || '', autocapitalize: 'characters' });
   const nameInput = h('input', { type: 'text', maxlength: 24, 'data-field': 'name', value: store.get('name', ''), placeholder: t('online.envoy'), onchange: (e) => store.set('name', e.target.value.trim()) });
-  body.replaceChildren(
+  fill(body, 
     h('p', t('online.about')),
     h('label.field', t('online.name'), nameInput),
     h('div.row', h('button.primary', { type: 'button', 'data-act': 'open-room', onclick: () => connect(app, s, '') }, t('online.open', { scenario: N(app.G.scenario.name) }))),
@@ -96,7 +96,7 @@ function lobby(app, rt, oc) {
     }
     const link = `${location.origin}${location.pathname}?room=${rt.room}${q.get('server') ? `&server=${encodeURIComponent(q.get('server'))}` : ''}`;
     const people = [...rt.peers.values()].filter((p) => p.on !== false);
-    body.replaceChildren(
+    fill(body, 
       h('p.room-code', t('online.code'), ' ', h('strong', { 'data-room': rt.room }, rt.room)),
       h('p.hint', t('online.invite'), ' ', h('a', { href: link }, link)),
       h('h3', t('online.seats')),

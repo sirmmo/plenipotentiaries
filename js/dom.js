@@ -24,6 +24,13 @@ export function h(spec, attrs, ...kids) {
   add(el, kids);
   return el;
 }
+/** Replaces an element's children, flattening lists as h() does: the DOM's own replaceChildren
+ * and append print a list as "[object HTMLDetailsElement],…" (the clause picker once did). */
+export function fill(el, ...kids) {
+  el.replaceChildren();
+  add(el, kids);
+  return el;
+}
 function add(el, kids) {
   for (const k of kids) {
     if (k === null || k === undefined || k === false) continue;

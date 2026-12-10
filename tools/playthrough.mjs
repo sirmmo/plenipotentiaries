@@ -61,6 +61,11 @@ async function check(label) {
   for (const t of trapped) errors.push(`${label}: dialog "${t}" has no visible way out`);
   const wide = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
   if (wide > 2) errors.push(`${label}: the page scrolls sideways by ${wide}px`);
+  // Text that is code, not words: a list printed by the DOM, an unfilled value or placeholder.
+  const junk = await p.evaluate(() => { const out = []; const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let x;
+    while ((x = w.nextNode())) if (/\[object |\bundefined\b|\bNaN\b|\{[a-z_]+\}/.test(x.textContent) && x.parentElement?.closest('body') && !x.parentElement.closest('script, style, textarea')) out.push(x.textContent.trim().slice(0, 80));
+    return out; });
+  for (const j of junk) errors.push(`${label}: shows "${j}"`);
 }
 let n = 0;
 const shot = async (name) => { await p.waitForTimeout(250); await check(name); await p.screenshot({ path: `${out}/${String(++n).padStart(2, '0')}-${name}.png` }); };

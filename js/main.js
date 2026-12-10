@@ -9,7 +9,7 @@ import {
   promiseBroken, humiliated,
 } from '../vendor/opencongress/src/congress.js';
 import { resolveToggles } from '../vendor/opencongress/src/game.js';
-import { h, $, svg, sheet, closeAllSheets, toast, store } from './dom.js';
+import { h, $, svg, sheet, closeAllSheets, toast, store, fill } from './dom.js';
 import { t, N, setLang, lang, preferredLang, LANGS } from './lang.js';
 import { seal, hall, ballroom, ornament, ICONS, clockDial } from './art.js';
 import { createMap } from './map.js';
@@ -522,7 +522,7 @@ function writeSheet(pre = {}) {
   const others = G.order.filter((p) => p !== app.me);
   const body = h('div.compose');
   const draw = () => {
-    body.replaceChildren(
+    fill(body, 
       h('label.field', t('write.to'), h('select', { 'data-field': 'to', onchange: (e) => { st.to = e.target.value ? [e.target.value] : []; draw(); } },
         h('option', { value: '' }, t('write.choose')), others.map((p) => h('option', { value: p, selected: st.to[0] === p }, `${pname(p)}${S0.seats[p] === 'human' ? ' ✦' : ''}`)))),
       h('label.field', t('write.text'), h('textarea', { rows: 5, maxlength: 500, 'data-field': 'text', placeholder: t('write.placeholder'), oninput: (e) => { st.text = e.target.value; } }, st.text)),
@@ -559,7 +559,7 @@ function clausePicker(chosen, done, opts = {}) {
     const signers = signersOf(G, sel);
     const eff = effectOnMe(sel);
     const net = netPublic(G, sel, app.me);
-    body.replaceChildren(
+    fill(body, 
       h('div.picker-summary',
         h('strong', t('pick.chosen', { n: sel.length, max: G.agenda.max_clauses })),
         sel.length ? h('span', ' · ', t('pick.signers', { list: signers.map(pname).join(', ') })) : null,
