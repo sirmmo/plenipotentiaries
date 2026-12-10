@@ -1,0 +1,106 @@
+{
+ "game": "peace-table",
+ "stats": [
+  {
+   "id": "congresses",
+   "name": "Congresses finished"
+  },
+  {
+   "id": "best_score",
+   "name": "Best score",
+   "kind": "best"
+  }
+ ],
+ "achievements": [
+  {
+   "id": "TALLEYRANDS_TRICK",
+   "title": "Talleyrand's trick",
+   "description": "Play the power that came to the table weakest, and finish first.",
+   "icon": "icons/achievements/talleyrands-trick.png"
+  },
+  {
+   "id": "PERPETUAL_PEACE",
+   "title": "Perpetual peace",
+   "description": "A durable peace in which every power scores above 50.",
+   "icon": "icons/achievements/perpetual-peace.png"
+  },
+  {
+   "id": "TWO_FIFTHS_OF_SAXONY",
+   "title": "Two-fifths of Saxony",
+   "description": "End the Saxon question as 1815 did: the north to Prussia, Dresden and Leipzig to their king.",
+   "icon": "icons/achievements/two-fifths-of-saxony.png"
+  },
+  {
+   "id": "THE_CONGRESS_DANCES",
+   "title": "The congress dances",
+   "description": "Give three balls in one congress.",
+   "icon": "icons/achievements/the-congress-dances.png"
+  },
+  {
+   "id": "THE_FRIARS_PEACE",
+   "title": "The friar's peace",
+   "description": "At Lodi, settle Crema, Bergamo and the Ghiara d'Adda as in 1454.",
+   "icon": "icons/achievements/the-friars-peace.png"
+  },
+  {
+   "id": "ITALIC_LEAGUE",
+   "title": "The Italic League",
+   "description": "Sign the League for twenty-five years and beyond.",
+   "icon": "icons/achievements/italic-league.png"
+  },
+  {
+   "id": "MAN_OF_HIS_WORD",
+   "title": "A man of his word",
+   "description": "Make three promises or more in one congress and break none.",
+   "icon": "icons/achievements/man-of-his-word.png"
+  },
+  {
+   "id": "CABINET_NOIR",
+   "title": "Cabinet noir",
+   "description": "Gather five reports from spies and intercepted letters in one congress.",
+   "icon": "icons/achievements/cabinet-noir.png"
+  },
+  {
+   "id": "HUNDRED_DAYS",
+   "title": "The Hundred Days",
+   "description": "Bring the Vienna congress to a treaty after Napoleon's return.",
+   "icon": "icons/achievements/hundred-days.png"
+  },
+  {
+   "id": "AS_IT_WAS",
+   "title": "As it was",
+   "description": "A treaty with seven in ten of the historical clauses.",
+   "icon": "icons/achievements/as-it-was.png"
+  },
+  {
+   "id": "ANOTHER_EUROPE",
+   "title": "Another Europe",
+   "description": "A treaty of eight clauses or more, mostly unlike history's.",
+   "icon": "icons/achievements/another-europe.png"
+  },
+  {
+   "id": "WAR_AFTER_ALL",
+   "title": "War after all",
+   "description": "Let the congress collapse into war.",
+   "icon": "icons/achievements/war-after-all.png"
+  },
+  {
+   "id": "BOTH_TABLES",
+   "title": "Both tables",
+   "description": "Finish a congress at Vienna and one at Lodi.",
+   "icon": "icons/achievements/both-tables.png"
+  },
+  {
+   "id": "HOT_SEAT",
+   "title": "Pass the papers",
+   "description": "Finish a hot-seat congress with two people or more.",
+   "icon": "icons/achievements/hot-seat.png"
+  },
+  {
+   "id": "ROOM_OF_THREE",
+   "title": "A room of envoys",
+   "description": "Finish an online congress with three people or more.",
+   "icon": "icons/achievements/room-of-three.png"
+  }
+ ]
+}

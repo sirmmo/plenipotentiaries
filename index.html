@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Peace Table</title>
+<meta name="description" content="Diplomacy at the end of a war: be an envoy at the Congress of Vienna (1814–15) or the Peace of Lodi (1454), with secret objectives, package deals, spies, balls and a war clock. Solo against bots, hot seat, or online. Real, sourced history.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#2f4a3f">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<script src="js/wavedash.js"></script>
+<!-- Achievements: achievements.json, kept and reported by openachievements (vendor/openachievements). -->
+<script src="vendor/openachievements/openachievements.js"></script>
+<script>
+  window.OpenAchievements && OpenAchievements.start({ manifest: 'achievements.json', wasm: 'vendor/openachievements/openachievements.wasm',
+    listTitle: (navigator.language || '').startsWith('it') ? 'Traguardi' : 'Achievements', unlockedText: (navigator.language || '').startsWith('it') ? 'Traguardo sbloccato' : 'Achievement unlocked' });
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-style="biedermeier" data-screen="boot">
+<main id="app">
+  <p class="boot">The envoys are arriving…</p>
+</main>
+<script type="module" src="js/install.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

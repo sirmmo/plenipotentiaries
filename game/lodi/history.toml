@@ -1,0 +1,26 @@
+# What really happened, for the debrief. Sources: DATA.md.
+[[history]]
+power = "milan"
+text = { en = "Sforza kept the Ghiara d'Adda, Cremona and the Lecco area but gave back his Brescian and Bergamasque conquests; Crema stayed Venetian. Venice, Florence, the Pope and, in January 1455, Alfonso recognised him; the Emperor never invested him. He settled with Montferrat and with Savoy, with a marriage.", it = "Sforza tenne la Ghiara d'Adda, Cremona e il Lecchese ma restituì le conquiste nel Bresciano e nel Bergamasco; Crema rimase veneziana. Venezia, Firenze, il papa e, nel gennaio 1455, Alfonso lo riconobbero; l'imperatore non lo investì mai. Si accordò con il Monferrato e con la Savoia, con un matrimonio." }
+clauses = ["ghiara-milan", "cremona-milan", "sforza-recognised", "amnesty", "alessandria-milan", "novara-milan", "savoy-marriage"]
+source = "L-LOMBARD"
+[[history]]
+power = "venice"
+text = { en = "Venice kept Bergamo, Brescia and Crema and recovered its lost places, but gave up its march towards Milan for good. It made its own treaty with Mehmed II on 18 April 1454 and kept trading in the Levant.", it = "Venezia tenne Bergamo, Brescia e Crema e recuperò i luoghi perduti, ma rinunciò per sempre alla sua marcia verso Milano. Fece un trattato tutto suo con Maometto II il 18 aprile 1454 e continuò a commerciare nel Levante." }
+clauses = ["crema-venice", "bergamo-venice", "brescia-venice", "venice-sultan", "naval-subsidy"]
+source = "L-LOMBARD"
+[[history]]
+power = "florence"
+text = { en = "Florence got peace and its trade back, and signed Lodi and the League as a principal; it lost Castiglione della Pescaia to Alfonso. The peace it wanted soon opened room for opposition to the Medici at home.", it = "Firenze riebbe la pace e i commerci, e firmò Lodi e la Lega da principale; perse Castiglione della Pescaia a favore di Alfonso. La pace che voleva aprì presto spazio all'opposizione contro i Medici." }
+clauses = ["trade-restored", "league-25", "foiano-florence", "siena-peace"]
+source = "L-TRADE"
+[[history]]
+power = "naples"
+text = { en = "Left out of Lodi, Alfonso protested and ratified late (26 January 1455), keeping Castiglione della Pescaia and a free hand against Genoa, Sigismondo Malatesta and Astorgio Manfredi. A decade of war had gained him nothing and badly damaged his finances.", it = "Escluso da Lodi, Alfonso protestò e ratificò tardi (26 gennaio 1455), tenendo Castiglione della Pescaia e mano libera contro Genova, Sigismondo Malatesta e Astorgio Manfredi. Un decennio di guerra non gli aveva fruttato nulla e aveva rovinato le sue finanze." }
+clauses = ["pescaia-naples", "exclusions", "aragon-marriage"]
+source = "L-TUSCANY"
+[[history]]
+power = "papacy"
+text = { en = "Nicholas V's congress at Rome failed and Lodi was made without him; he then sent Cardinal Capranica to bring Alfonso in, ratified the League and had it proclaimed at Rome on 2 March 1455, three weeks before his death. The crusade stalled.", it = "Il congresso romano di Niccolò V fallì e Lodi fu fatta senza di lui; mandò poi il cardinale Capranica a portare Alfonso nella Lega, la ratificò e la fece proclamare a Roma il 2 marzo 1455, tre settimane prima di morire. La crociata si arenò." }
+clauses = ["league-25", "papal-presidency", "arbitration"]
+source = "L-LEAGUE"

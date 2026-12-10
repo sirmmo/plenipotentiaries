@@ -1,0 +1,11 @@
+{
+  "style": "renaissance",
+  "underdog": "naples",
+  "statesDuring": "play",
+  "statesNote": "OpenHistoricalMap's states on 9 April 1454, the day of the Peace of Lodi.",
+  "states": {
+    "Republic of Venice": "venice", "Golden Ambrosian Republic": "milan", "Papal States": "papacy", "Republic of Genoa": "genoa",
+    "Savoyard state": "savoy", "Kingdom of Naples": "naples", "Duchy of Florence": "florence", "Margraviate of Mantua": "mantua",
+    "Duchy of Modena and Reggio": "ferrara", "Republic of Siena": "siena", "Genoese Corsica": "genoa"
+  }
+}

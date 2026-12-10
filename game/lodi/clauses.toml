@@ -1,0 +1,493 @@
+# The issues of 1453–55 and the clauses that may settle them. `historical = true`: what the Peace
+# of Lodi (9 April 1454), the League (30 August 1454) and Alfonso's ratification (26 January 1455)
+# did; article numbers and sources in DATA.md.
+
+# ---- The Lombard frontier --------------------------------------------------------------------
+[[issue]]
+id = "lombard"
+name = { en = "The Lombard frontier", it = "La frontiera lombarda" }
+about = { en = "Venice holds Bergamo, Brescia and Crema; Sforza holds much of their countryside, the Ghiara d'Adda and Cremona. Where does the Republic end and the Duchy begin?", it = "Venezia tiene Bergamo, Brescia e Crema; Sforza gran parte del loro contado, la Ghiara d'Adda e Cremona. Dove finisce la Repubblica e comincia il Ducato?" }
+source = "L-LOMBARD"
+regions = ["crema", "bergamo", "brescia", "ghiara", "cremona", "lecco", "castiglione"]
+order = 1
+
+[[clause]]
+id = "crema-venice"
+issue = "lombard"
+slot = "crema"
+kind = "keep"
+region = "crema"
+to = "venice"
+signers = ["venice", "milan"]
+public = { venice = 1, milan = -1 }
+historical = true
+short = { en = "Crema stays Venetian; Cerreto's walls razed", it = "Crema resta veneziana; abbattute le mura di Cerreto" }
+[[clause]]
+id = "crema-milan"
+issue = "lombard"
+slot = "crema"
+kind = "cede"
+region = "crema"
+to = "milan"
+signers = ["venice", "milan"]
+short = { en = "Crema to the Duke", it = "Crema al duca" }
+[[clause]]
+id = "bergamo-venice"
+issue = "lombard"
+slot = "bergamo"
+kind = "keep"
+region = "bergamo"
+to = "venice"
+signers = ["venice", "milan"]
+public = { venice = 2, milan = -1 }
+historical = true
+short = { en = "The Duke gives back the Bergamasque places", it = "Il duca restituisce i luoghi del Bergamasco" }
+[[clause]]
+id = "bergamo-milan"
+issue = "lombard"
+slot = "bergamo"
+kind = "cede"
+region = "bergamo"
+to = "milan"
+signers = ["venice", "milan"]
+short = { en = "Bergamo to the Duke", it = "Bergamo al duca" }
+[[clause]]
+id = "brescia-venice"
+issue = "lombard"
+slot = "brescia"
+kind = "keep"
+region = "brescia"
+to = "venice"
+signers = ["venice", "milan"]
+public = { venice = 2, milan = -1 }
+historical = true
+short = { en = "The Duke gives back the Brescian places", it = "Il duca restituisce i luoghi del Bresciano" }
+[[clause]]
+id = "brescia-milan"
+issue = "lombard"
+slot = "brescia"
+kind = "cede"
+region = "brescia"
+to = "milan"
+signers = ["venice", "milan"]
+short = { en = "Brescia to the Duke", it = "Brescia al duca" }
+[[clause]]
+id = "brescia-split"
+issue = "lombard"
+slot = "brescia"
+kind = "cede"
+region = "brescia"
+to = "milan"
+part = 0.5
+signers = ["venice", "milan"]
+compromise = true
+short = { en = "The Bassa Bresciana to the Duke, the city to Venice", it = "La Bassa Bresciana al duca, la città a Venezia" }
+[[clause]]
+id = "ghiara-milan"
+issue = "lombard"
+slot = "ghiara"
+kind = "keep"
+region = "ghiara"
+to = "milan"
+signers = ["venice", "milan"]
+public = { milan = 2, venice = -1 }
+historical = true
+short = { en = "The Ghiara d'Adda stays the Duke's", it = "La Ghiara d'Adda resta al duca" }
+text = { en = "The Duke keeps Caravaggio, Treviglio, Brignano, Rivolta and the other lands of the Ghiara d'Adda, and Mozzanica.", it = "Il duca tiene Caravaggio, Treviglio, Brignano, Rivolta e le altre terre della Ghiara d'Adda, e Mozzanica." }
+[[clause]]
+id = "ghiara-venice"
+issue = "lombard"
+slot = "ghiara"
+kind = "cede"
+region = "ghiara"
+to = "venice"
+signers = ["venice", "milan"]
+short = { en = "The Ghiara d'Adda to Venice", it = "La Ghiara d'Adda a Venezia" }
+[[clause]]
+id = "cremona-milan"
+issue = "lombard"
+slot = "cremona"
+kind = "keep"
+region = "cremona"
+to = "milan"
+signers = ["venice", "milan"]
+public = { milan = 1 }
+historical = true
+short = { en = "Cremona stays the Duke's", it = "Cremona resta al duca" }
+[[clause]]
+id = "cremona-venice"
+issue = "lombard"
+slot = "cremona"
+kind = "cede"
+region = "cremona"
+to = "venice"
+signers = ["venice", "milan"]
+short = { en = "Sforza evacuates Cremona: the Po and the Adda as his border", it = "Sforza sgombra Cremona: il Po e l'Adda come confine" }
+[[clause]]
+id = "adda-border"
+issue = "lombard"
+slot = "adda"
+kind = "keep"
+region = "lecco"
+to = "milan"
+signers = ["venice", "milan"]
+historical = true
+compromise = true
+short = { en = "The Adda as in the Peace of Cremona of 1441; the Brivio bastion razed", it = "L'Adda come nella pace di Cremona del 1441; abbattuto il bastione di Brivio" }
+[[clause]]
+id = "castiglione-mantua"
+issue = "lombard"
+slot = "castiglione"
+kind = "restore"
+region = "castiglione"
+to = "mantua"
+signers = ["venice", "mantua"]
+historical = true
+short = { en = "Castiglione delle Stiviere back to Mantua", it = "Castiglione delle Stiviere restituita a Mantova" }
+[[clause]]
+id = "amnesty"
+issue = "lombard"
+slot = "amnesty"
+kind = "principle"
+signers = ["venice", "milan"]
+public = { milan = 1 }
+historical = true
+short = { en = "Pardon for those who sided with the Duke", it = "Perdono per chi parteggiò per il duca" }
+[[clause]]
+id = "no-poaching"
+issue = "lombard"
+slot = "captains"
+kind = "principle"
+signers = ["venice", "milan"]
+historical = true
+short = { en = "Neither side hires the other's captains", it = "Nessuno assolda i capitani dell'altro" }
+
+# ---- Sforza's legitimacy ---------------------------------------------------------------------
+[[issue]]
+id = "sforza"
+name = { en = "Sforza's title", it = "Il titolo di Sforza" }
+about = { en = "A condottiere holds Milan by conquest and through his wife; the Emperor has not invested him, Alfonso claims Filippo Maria's inheritance.", it = "Un condottiero tiene Milano per conquista e per via della moglie; l'imperatore non l'ha investito, Alfonso rivendica l'eredità di Filippo Maria." }
+source = "L-SFORZA"
+order = 2
+
+[[clause]]
+id = "sforza-recognised"
+issue = "sforza"
+kind = "recognise"
+by = ["venice", "florence", "naples", "papacy"]
+of = "milan"
+signers = ["milan", "venice", "naples", "papacy"]
+public = { milan = 3, naples = -1 }
+historical = true
+short = { en = "Francesco Sforza recognised as Duke of Milan", it = "Francesco Sforza riconosciuto duca di Milano" }
+[[clause]]
+id = "sforza-investiture"
+issue = "sforza"
+slot = "investiture"
+kind = "title"
+signers = ["milan", "papacy", "venice"]
+public = { milan = 2 }
+short = { en = "The powers press the Emperor to invest Sforza", it = "Le potenze premono sull'imperatore perché investa Sforza" }
+
+# ---- The Turk --------------------------------------------------------------------------------
+[[issue]]
+id = "ottoman"
+name = { en = "The Turk", it = "Il Turco" }
+about = { en = "Constantinople fell on 29 May 1453. The Pope has called a crusade and ordered peace among Christians; Venice's trade lives in the Levant.", it = "Costantinopoli è caduta il 29 maggio 1453. Il papa ha bandito la crociata e ordinato la pace tra i cristiani; il commercio di Venezia vive nel Levante." }
+source = "L-OTTOMAN"
+order = 3
+
+[[clause]]
+id = "crusade"
+issue = "ottoman"
+kind = "league"
+signers = ["papacy", "venice", "milan", "florence", "naples"]
+public = { papacy = 3, venice = -1, florence = -1 }
+short = { en = "Every power pays its share of the Pope's crusade", it = "Ogni potenza paga la sua parte della crociata del papa" }
+[[clause]]
+id = "venice-sultan"
+issue = "ottoman"
+slot = "sultan"
+kind = "principle"
+signers = ["venice", "papacy"]
+public = { venice = 2, papacy = -2 }
+historical = true
+short = { en = "Venice keeps its own peace with the Sultan", it = "Venezia tiene la sua pace con il sultano" }
+[[clause]]
+id = "naval-subsidy"
+issue = "ottoman"
+slot = "naval"
+kind = "guarantee"
+by = ["milan", "florence"]
+of = "venice"
+signers = ["venice", "milan", "florence"]
+public = { venice = 1, milan = -1, florence = -1 }
+historical = true
+short = { en = "Milan and Florence pay for twenty Venetian galleys", it = "Milano e Firenze pagano venti galee veneziane" }
+text = { en = "When Venice arms a fleet against an aggressor, Milan and Florence pay it 5,000 ducats a month for twenty galleys.", it = "Quando Venezia arma una flotta contro un aggressore, Milano e Firenze le pagano 5.000 ducati al mese per venti galee." }
+
+# ---- The League ------------------------------------------------------------------------------
+[[issue]]
+id = "league"
+name = { en = "The Italic League", it = "La Lega italica" }
+about = { en = "A defensive league of the Italian powers: for how long, with whom, against whom?", it = "Una lega difensiva delle potenze italiane: per quanto, con chi, contro chi?" }
+source = "L-LEAGUE"
+order = 4
+
+[[clause]]
+id = "league-25"
+issue = "league"
+kind = "league"
+signers = ["venice", "milan", "florence", "naples", "papacy"]
+public = { papacy = 2, venice = 1, milan = 1, florence = 1 }
+historical = true
+short = { en = "A defensive league for twenty-five years and beyond", it = "Una lega difensiva per venticinque anni e oltre" }
+text = { en = "Each defends the others' Italian states against any unprovoked attacker, with fixed contingents; no separate peace, no new alliance without the consent of all.", it = "Ciascuno difende gli stati italiani degli altri contro chi li attacca senza provocazione, con contingenti fissi; nessuna pace separata, nessuna nuova alleanza senza il consenso di tutti." }
+[[clause]]
+id = "league-short"
+issue = "league"
+kind = "league"
+signers = ["venice", "milan", "florence", "naples", "papacy"]
+public = { papacy = 1 }
+compromise = true
+short = { en = "A league for five years, without fixed contingents", it = "Una lega per cinque anni, senza contingenti fissi" }
+[[clause]]
+id = "exclusions"
+issue = "league"
+slot = "exclusions"
+kind = "principle"
+signers = ["naples", "milan", "venice", "florence"]
+public = { naples = 2, genoa = -3 }
+historical = true
+short = { en = "Alfonso free to fight Genoa, Sigismondo Malatesta and Astorgio Manfredi", it = "Alfonso libero di combattere Genova, Sigismondo Malatesta e Astorgio Manfredi" }
+[[clause]]
+id = "genoa-in-league"
+issue = "league"
+slot = "exclusions"
+kind = "principle"
+signers = ["naples", "milan", "venice", "florence", "genoa"]
+public = { genoa = 3, naples = -3 }
+short = { en = "Genoa admitted to the League", it = "Genova ammessa nella Lega" }
+[[clause]]
+id = "borso-league"
+issue = "league"
+slot = "borso"
+kind = "principle"
+signers = ["ferrara", "venice", "milan", "florence"]
+public = { ferrara = 2 }
+historical = true
+short = { en = "Borso d'Este in the League with an honourable place", it = "Borso d'Este nella Lega con un posto d'onore" }
+[[clause]]
+id = "arbitration"
+issue = "league"
+slot = "arbitration"
+kind = "principle"
+signers = ["venice", "milan", "florence", "papacy"]
+historical = true
+compromise = true
+short = { en = "Disputes go to arbiters; no dispute breaks the peace", it = "Le controversie agli arbitri; nessuna controversia rompe la pace" }
+[[clause]]
+id = "papal-presidency"
+issue = "league"
+slot = "presidency"
+kind = "precedence"
+signers = ["venice", "milan", "florence", "naples", "papacy"]
+public = { papacy = 3 }
+historical = true
+short = { en = "The League proclaimed at Rome under the Pope", it = "La Lega proclamata a Roma sotto il papa" }
+
+# ---- Tuscany ---------------------------------------------------------------------------------
+[[issue]]
+id = "tuscany"
+name = { en = "Alfonso's war in Tuscany", it = "La guerra di Alfonso in Toscana" }
+about = { en = "Ferrante's army has held places in Florentine Tuscany; Alfonso wants his war costs back.", it = "L'esercito di Ferrante tiene luoghi nella Toscana fiorentina; Alfonso vuole rimborsate le spese di guerra." }
+source = "L-TUSCANY"
+regions = ["foiano", "vada", "pescaia", "giglio"]
+order = 5
+
+[[clause]]
+id = "pescaia-naples"
+issue = "tuscany"
+slot = "pescaia"
+kind = "cede"
+region = "pescaia"
+to = "naples"
+signers = ["naples", "florence"]
+historical = true
+short = { en = "Alfonso keeps Castiglione della Pescaia", it = "Alfonso tiene Castiglione della Pescaia" }
+[[clause]]
+id = "pescaia-florence"
+issue = "tuscany"
+slot = "pescaia"
+kind = "restore"
+region = "pescaia"
+to = "florence"
+signers = ["naples", "florence"]
+short = { en = "Castiglione della Pescaia back to Florence", it = "Castiglione della Pescaia restituita a Firenze" }
+[[clause]]
+id = "giglio-naples"
+issue = "tuscany"
+slot = "giglio"
+kind = "cede"
+region = "giglio"
+to = "naples"
+signers = ["naples", "florence"]
+historical = true
+short = { en = "Alfonso keeps Giglio", it = "Alfonso tiene il Giglio" }
+[[clause]]
+id = "giglio-florence"
+issue = "tuscany"
+slot = "giglio"
+kind = "restore"
+region = "giglio"
+to = "florence"
+signers = ["naples", "florence"]
+short = { en = "Giglio back to Florence", it = "Il Giglio restituito a Firenze" }
+[[clause]]
+id = "foiano-florence"
+issue = "tuscany"
+slot = "foiano"
+kind = "restore"
+region = "foiano"
+to = "florence"
+signers = ["naples", "florence"]
+historical = true
+compromise = true
+short = { en = "Alfonso's army leaves Florentine territory", it = "L'esercito di Alfonso lascia il territorio fiorentino" }
+[[clause]]
+id = "foiano-naples"
+issue = "tuscany"
+slot = "foiano"
+kind = "cede"
+region = "foiano"
+to = "naples"
+signers = ["naples", "florence"]
+short = { en = "Alfonso keeps Foiano", it = "Alfonso tiene Foiano" }
+[[clause]]
+id = "war-costs"
+issue = "tuscany"
+slot = "warcosts"
+kind = "indemnity"
+from = "florence"
+to = "naples"
+amount = 100
+signers = ["naples", "florence"]
+public = { florence = -2, naples = 2 }
+short = { en = "Florence repays Alfonso's war costs", it = "Firenze rimborsa ad Alfonso le spese di guerra" }
+[[clause]]
+id = "siena-peace"
+issue = "tuscany"
+slot = "siena"
+kind = "principle"
+signers = ["siena", "florence"]
+historical = true
+compromise = true
+short = { en = "Siena and Florence give back what each took", it = "Siena e Firenze restituiscono ciò che ciascuna ha preso" }
+
+# ---- Trade -----------------------------------------------------------------------------------
+[[issue]]
+id = "trade"
+name = { en = "Trade", it = "I commerci" }
+about = { en = "Venice and Naples expelled the Florentine merchants in 1451.", it = "Venezia e Napoli cacciarono i mercanti fiorentini nel 1451." }
+source = "L-TRADE"
+order = 6
+
+[[clause]]
+id = "trade-restored"
+issue = "trade"
+kind = "trade"
+signers = ["venice", "naples", "florence", "milan"]
+public = { florence = 2 }
+historical = true
+compromise = true
+short = { en = "Trade and tolls as before the war; the bans on Florentines lifted", it = "Commerci e pedaggi come prima della guerra; revocati i bandi contro i fiorentini" }
+
+# ---- The west: Savoy, Montferrat, Parma -------------------------------------------------------
+[[issue]]
+id = "west"
+name = { en = "Savoy, Montferrat and Parma", it = "Savoia, Monferrato e Parma" }
+source = "L-MINORS"
+regions = ["novara", "alessandria", "parma"]
+order = 7
+
+[[clause]]
+id = "alessandria-milan"
+issue = "west"
+slot = "alessandria"
+kind = "restore"
+region = "alessandria"
+to = "milan"
+signers = ["milan", "montferrat"]
+historical = true
+compromise = true
+short = { en = "Montferrat gives back the Alessandrino places", it = "Il Monferrato restituisce i luoghi dell'Alessandrino" }
+[[clause]]
+id = "alessandria-montferrat"
+issue = "west"
+slot = "alessandria"
+kind = "cede"
+region = "alessandria"
+to = "montferrat"
+signers = ["milan", "montferrat"]
+short = { en = "The Alessandrino to Montferrat", it = "L'Alessandrino al Monferrato" }
+[[clause]]
+id = "novara-milan"
+issue = "west"
+slot = "novara"
+kind = "restore"
+region = "novara"
+to = "milan"
+signers = ["milan", "savoy"]
+historical = true
+short = { en = "Savoy gives back the Novarese places", it = "La Savoia restituisce i luoghi del Novarese" }
+[[clause]]
+id = "novara-savoy"
+issue = "west"
+slot = "novara"
+kind = "cede"
+region = "novara"
+to = "savoy"
+signers = ["milan", "savoy"]
+short = { en = "The Novarese places to Savoy", it = "I luoghi del Novarese alla Savoia" }
+[[clause]]
+id = "parma-ferrara"
+issue = "west"
+slot = "parma"
+kind = "cede"
+region = "parma"
+to = "ferrara"
+signers = ["milan", "ferrara"]
+short = { en = "Parma to Borso d'Este", it = "Parma a Borso d'Este" }
+
+# ---- Marriages -------------------------------------------------------------------------------
+[[issue]]
+id = "marriages"
+name = { en = "Marriages", it = "Matrimoni" }
+source = "L-MARRIAGES"
+order = 8
+
+[[clause]]
+id = "savoy-marriage"
+issue = "marriages"
+slot = "savoy-marriage"
+kind = "marry"
+powers = ["milan", "savoy"]
+historical = true
+short = { en = "Filippo Maria Sforza betrothed to Maria of Savoy", it = "Filippo Maria Sforza promesso a Maria di Savoia" }
+[[clause]]
+id = "aragon-marriage"
+issue = "marriages"
+slot = "aragon-marriage"
+kind = "marry"
+powers = ["milan", "naples"]
+historical = true
+short = { en = "Sforza and Aragon joined by marriage", it = "Sforza e Aragona uniti da matrimoni" }
+text = { en = "Children of Sforza and of Alfonso's house are promised to each other (the Sforza–Aragon marriages that followed the League).", it = "Figli di Sforza e della casa di Alfonso sono promessi gli uni agli altri (i matrimoni Sforza–Aragona che seguirono la Lega)." }
+[[clause]]
+id = "este-marriage"
+issue = "marriages"
+slot = "este-marriage"
+kind = "marry"
+powers = ["milan", "ferrara"]
+historical = true
+short = { en = "Beatrice d'Este marries Tristano Sforza", it = "Beatrice d'Este sposa Tristano Sforza" }

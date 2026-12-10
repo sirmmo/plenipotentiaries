@@ -1,0 +1,236 @@
+# The powers of the Congress of Vienna. Five great powers are the players; the lesser states are
+# bots (three of them, Bavaria, the Netherlands and Sweden, may be played at tables of 6 to 8).
+# Envoys and their dates: DATA.md, "Powers and envoys". Money, opinion and forces are game
+# numbers, not historical figures.
+
+[[power]]
+id = "austria"
+name = { en = "Austria", it = "Austria" }
+adjective = { en = "Austrian", it = "austriaco" }
+envoy = { en = "Prince Metternich", it = "il principe di Metternich" }
+envoys = { en = "Klemens von Metternich, foreign minister and president of the congress's committees; Wessenberg, second plenipotentiary; Gentz, secretary of the congress", it = "Klemens von Metternich, ministro degli esteri e presidente dei comitati del congresso; Wessenberg, secondo plenipotenziario; Gentz, segretario del congresso" }
+title = { en = "Foreign Minister of the Emperor Francis I", it = "Ministro degli esteri dell'imperatore Francesco I" }
+colour = "#b8912f"
+rank = 1
+money = 35
+opinion = 55
+capital = "vienna"
+claims = ["lombardy-austria", "tarnopol-austria", "confed-loose", "mainz-federal", "legations-austria", "parma-marielouise"]
+persona = { en = "Host of the congress. Urbane, patient, fond of delay as a weapon; wants a balance in which Austria presides over Germany and Italy and neither Russia nor Prussia grows too strong.", it = "Padrone di casa del congresso. Mondano, paziente, usa il rinvio come un'arma; vuole un equilibrio in cui l'Austria presieda Germania e Italia e né la Russia né la Prussia crescano troppo." }
+source = "V-POWERS"
+
+[[power]]
+id = "britain"
+name = { en = "Britain", it = "Gran Bretagna" }
+adjective = { en = "British", it = "britannico" }
+envoy = { en = "Viscount Castlereagh", it = "il visconte Castlereagh" }
+envoys = { en = "Viscount Castlereagh, Foreign Secretary, until 15 February 1815; then the Duke of Wellington until late March; then the Earl of Clancarty", it = "Il visconte Castlereagh, ministro degli esteri, fino al 15 febbraio 1815; poi il duca di Wellington fino a fine marzo; poi il conte di Clancarty" }
+title = { en = "Foreign Secretary", it = "Ministro degli esteri" }
+colour = "#a23b3b"
+rank = 2
+money = 60
+opinion = 55
+claims = ["rhine-prussia", "belgium-netherlands", "slave-abolition", "genoa-sardinia", "hanover-kingdom"]
+persona = { en = "Cool, reserved and businesslike; seeks a 'just equilibrium' with a strong Prussia on the Rhine and a strong Netherlands as a barrier to France; under pressure from opinion at home to end the slave trade; his Cabinet does not want war.", it = "Freddo, riservato e pratico; cerca un 'giusto equilibrio' con una Prussia forte sul Reno e dei Paesi Bassi forti come barriera contro la Francia; l'opinione pubblica in patria lo incalza sulla tratta degli schiavi; il suo governo non vuole la guerra." }
+source = "V-POWERS"
+
+[[power]]
+id = "russia"
+name = { en = "Russia", it = "Russia" }
+adjective = { en = "Russian", it = "russo" }
+envoy = { en = "Tsar Alexander I", it = "lo zar Alessandro I" }
+envoys = { en = "Alexander I in person; Nesselrode (formally head of the delegation), Razumovsky and Stackelberg; Czartoryski on Poland, Capodistria on Switzerland, Stein on Germany", it = "Alessandro I in persona; Nesselrode (capo formale della delegazione), Razumovskij e Stackelberg; Czartoryski per la Polonia, Capodistria per la Svizzera, Stein per la Germania" }
+title = { en = "Emperor of All the Russias", it = "Imperatore di tutte le Russie" }
+colour = "#3f6a4f"
+rank = 3
+money = 35
+opinion = 60
+claims = ["poland-kingdom", "saxony-all", "swiss-neutral"]
+persona = { en = "The tsar negotiates in person: idealistic in speech, immovable on Poland, which his armies hold; loyal to his Prussian ally; given to grand principles and sudden changes of mood.", it = "Lo zar tratta di persona: idealista a parole, irremovibile sulla Polonia, che i suoi eserciti occupano; leale all'alleato prussiano; ama i grandi principi e cambia umore all'improvviso." }
+source = "V-POWERS"
+
+[[power]]
+id = "prussia"
+name = { en = "Prussia", it = "Prussia" }
+adjective = { en = "Prussian", it = "prussiano" }
+envoy = { en = "Prince Hardenberg", it = "il principe di Hardenberg" }
+envoys = { en = "Karl August von Hardenberg, State Chancellor, and Wilhelm von Humboldt; King Frederick William III present", it = "Karl August von Hardenberg, cancelliere di Stato, e Wilhelm von Humboldt; presente il re Federico Guglielmo III" }
+title = { en = "State Chancellor", it = "Cancelliere di Stato" }
+colour = "#3c4f7a"
+rank = 4
+money = 25
+opinion = 55
+claims = ["saxony-all", "mainz-prussia", "rhine-prussia", "posen-prussia"]
+persona = { en = "Hard of hearing and conciliatory in manner, firm in substance: Prussia's sacrifices against Napoleon must be repaid with Saxony; leans on the tsar; the army behind him is impatient.", it = "Duro d'orecchio e conciliante nei modi, fermo nella sostanza: i sacrifici della Prussia contro Napoleone vanno ripagati con la Sassonia; si appoggia allo zar; l'esercito alle sue spalle è impaziente." }
+source = "V-POWERS"
+
+[[power]]
+id = "france"
+name = { en = "France", it = "Francia" }
+adjective = { en = "French", it = "francese" }
+envoy = { en = "Prince Talleyrand", it = "il principe di Talleyrand" }
+envoys = { en = "Charles-Maurice de Talleyrand, foreign minister of Louis XVIII; the Duke of Dalberg; La Besnardière as drafter", it = "Charles-Maurice de Talleyrand, ministro degli esteri di Luigi XVIII; il duca di Dalberg; La Besnardière come redattore" }
+title = { en = "Foreign Minister of Louis XVIII", it = "Ministro degli esteri di Luigi XVIII" }
+colour = "#4a6fa5"
+rank = 5
+money = 25
+opinion = 45
+claims = ["saxony-intact", "naples-ferdinand", "france-equal", "rank-arrival"]
+persona = { en = "The defeated power's envoy: witty, worldly, patient; speaks for 'legitimacy' and public law to win France a seat among the great; wants Murat out of Naples.", it = "L'inviato della potenza sconfitta: arguto, mondano, paziente; parla di 'legittimità' e di diritto pubblico per riportare la Francia tra i grandi; vuole Murat fuori da Napoli." }
+source = "V-POWERS"
+
+# The lesser states (bots; Bavaria, the Netherlands and Sweden may be played).
+[[power]]
+id = "bavaria"
+name = { en = "Bavaria", it = "Baviera" }
+envoy = { en = "Field Marshal Wrede", it = "il feldmaresciallo Wrede" }
+colour = "#5f86a8"
+major = false
+playable = true
+rank = 10
+money = 15
+capital = "munich"
+claims = ["mainz-bavaria", "confed-loose"]
+persona = { en = "A soldier-diplomat who defends Bavaria's sovereignty and new territories with vigour.", it = "Un diplomatico soldato che difende con vigore la sovranità e i nuovi territori della Baviera." }
+source = "V-POWERS"
+
+[[power]]
+id = "netherlands"
+name = { en = "The Netherlands", it = "Paesi Bassi" }
+envoy = { en = "Baron van Spaen and Hans von Gagern", it = "il barone van Spaen e Hans von Gagern" }
+colour = "#d07a2f"
+major = false
+playable = true
+rank = 11
+money = 15
+capital = "amsterdam"
+claims = ["belgium-netherlands", "luxembourg-netherlands"]
+persona = { en = "The House of Orange's envoys, resentful of their secondary role, counting on Britain.", it = "Gli inviati della casa d'Orange, insofferenti del ruolo secondario, contano sulla Gran Bretagna." }
+source = "V-POWERS"
+
+[[power]]
+id = "sweden"
+name = { en = "Sweden", it = "Svezia" }
+envoy = { en = "Count Löwenhielm", it = "il conte Löwenhielm" }
+colour = "#4f8fbf"
+major = false
+playable = true
+rank = 12
+money = 15
+capital = "stockholm"
+claims = ["norway-sweden"]
+persona = { en = "Bernadotte's Sweden professes little interest in the congress, as long as Norway stays Swedish.", it = "La Svezia di Bernadotte dice di interessarsi poco al congresso, purché la Norvegia resti svedese." }
+source = "V-POWERS"
+
+[[power]]
+id = "saxony"
+name = { en = "Saxony", it = "Sassonia" }
+envoy = { en = "envoys of King Frederick Augustus", it = "gli inviati del re Federico Augusto" }
+colour = "#4e9a77"
+major = false
+rank = 13
+money = 5
+capital = "dresden"
+note = { en = "The king was a Prussian prisoner and was not admitted to the congress; he accepted the partition on 18 May 1815.", it = "Il re era prigioniero dei prussiani e non fu ammesso al congresso; accettò la spartizione il 18 maggio 1815." }
+source = "V-SAX"
+
+[[power]]
+id = "denmark"
+name = { en = "Denmark", it = "Danimarca" }
+envoy = { en = "Count Rosenkrantz", it = "il conte Rosenkrantz" }
+colour = "#b85450"
+major = false
+rank = 14
+money = 10
+capital = "copenhagen"
+source = "V-NORTH"
+
+[[power]]
+id = "spain"
+name = { en = "Spain", it = "Spagna" }
+envoy = { en = "Pedro Gómez Labrador", it = "Pedro Gómez Labrador" }
+colour = "#c49a2c"
+major = false
+rank = 15
+money = 15
+claims = ["parma-bourbon", "naples-ferdinand"]
+source = "V-ITALY"
+
+[[power]]
+id = "portugal"
+name = { en = "Portugal", it = "Portogallo" }
+envoy = { en = "the Count of Palmela", it = "il conte di Palmela" }
+colour = "#5e8c46"
+major = false
+rank = 16
+money = 15
+source = "V-SLAVE"
+
+[[power]]
+id = "papacy"
+name = { en = "The Papal States", it = "Stato pontificio" }
+envoy = { en = "Cardinal Consalvi", it = "il cardinale Consalvi" }
+colour = "#e0c55a"
+major = false
+rank = 17
+money = 10
+capital = "rome"
+claims = ["legations-pope", "marches-pope"]
+source = "V-ITALY"
+
+[[power]]
+id = "sardinia"
+name = { en = "Sardinia-Piedmont", it = "Sardegna-Piemonte" }
+envoy = { en = "the Marquis of San Marzano", it = "il marchese di San Marzano" }
+colour = "#7d5aa6"
+major = false
+rank = 18
+money = 10
+capital = "turin"
+claims = ["genoa-sardinia"]
+source = "V-ITALY"
+
+[[power]]
+id = "wurttemberg"
+name = { en = "Württemberg", it = "Württemberg" }
+envoy = { en = "Count Wintzingerode", it = "il conte Wintzingerode" }
+colour = "#8a6d4a"
+major = false
+rank = 19
+money = 8
+capital = "stuttgart"
+source = "V-GERMANY"
+
+[[power]]
+id = "baden"
+name = { en = "Baden", it = "Baden" }
+envoy = { en = "Baron Berstett", it = "il barone Berstett" }
+colour = "#a8584c"
+major = false
+rank = 20
+money = 8
+capital = "karlsruhe"
+source = "V-GERMANY"
+
+[[power]]
+id = "naples"
+name = { en = "Murat's Naples", it = "Napoli di Murat" }
+envoy = { en = "King Joachim Murat's envoys", it = "gli inviati del re Gioacchino Murat" }
+colour = "#c2672f"
+major = false
+rank = 21
+money = 10
+capital = "naples"
+note = { en = "Napoleon's marshal, king since 1808, kept on his throne by an Austrian treaty of January 1814.", it = "Maresciallo di Napoleone, re dal 1808, tenuto sul trono da un trattato austriaco del gennaio 1814." }
+source = "V-ITALY"
+
+[[power]]
+id = "sicily"
+name = { en = "Ferdinand of Sicily", it = "Ferdinando di Sicilia" }
+envoy = { en = "King Ferdinand's envoys", it = "gli inviati del re Ferdinando" }
+colour = "#9c7bb0"
+major = false
+rank = 22
+money = 5
+note = { en = "The Bourbon king of Naples, reduced to Sicily under British protection.", it = "Il re borbone di Napoli, ridotto alla Sicilia sotto protezione britannica." }
+source = "V-ITALY"

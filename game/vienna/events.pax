@@ -1,0 +1,161 @@
+# Events of the Congress of Vienna. Dates and sources: DATA.md, "Events". A session is about a
+# month: 1 October 1814 ... 9 June 1815.
+
+# 9–10 November 1814: Repnin hands Saxony over to Prussian administration.
+event repnin
+    round 2
+    once
+    do message repnin
+    do occupy dresden prussia
+    do occupy leipzig prussia
+    do occupy torgau prussia
+    do forces dresden prussia add 2
+    do affinity russia prussia add 2
+end
+
+# Late October – early November: the sovereigns' journey to Buda; Frederick William gives way to Alexander.
+event buda
+    round 2
+    once
+    do message buda
+    do affinity russia prussia add 3
+    do opinion prussia add 2
+end
+
+# December 1814: Prussia fortifies Dresden, Austria moves troops into Galicia; Hardenberg hints at war (29 December).
+event saxon-crisis
+    round 3
+    once
+    if slot.saxony is 0
+    do message saxon-crisis
+    do clock add 1
+    do forces dresden prussia add 2
+    do forces krakow austria add 2
+    do front saxon on
+end
+
+# 3 January 1815: Castlereagh drafts a defensive treaty with Austria and France.
+event secret-treaty
+    round 4
+    once
+    if slot.triple is 0
+    do message secret-treaty
+    do table triple-alliance
+end
+
+# 24 December 1814: the Peace of Ghent with the United States; the news reaches Vienna on 1 January.
+event ghent
+    round 4
+    once
+    do message ghent
+    do money britain add 10
+end
+
+# 24 December 1814 – 19 January 1815: the Statistical Committee counts 'souls'.
+event statistics
+    round 3
+    once
+    do message statistics
+    do opinion prussia add 1
+end
+
+# 31 December 1814: fire in Razumovsky's palace, during preparations for a ball for the tsar.
+event razumovsky-fire
+    round 4
+    once
+    chance 0.5
+    do message razumovsky-fire
+    do money russia add -3
+end
+
+# 1 March 1815: Napoleon lands at Golfe-Juan; 13 March, the powers' declaration; 20 March, Paris.
+event napoleon
+    toggle napoleon
+    round 6
+    once
+    do message napoleon
+    do opinion france add -12
+    do reputation france add -4
+    do money france add -8
+    do affinity austria russia add 3
+    do affinity austria prussia add 3
+    do affinity britain russia add 3
+    do affinity britain prussia add 3
+    do clock add 1
+    do deadline in 3
+end
+
+# After the Hundred Days the victors' terms harden (the second Treaty of Paris, November 1815).
+event hundred-days
+    toggle napoleon
+    after napoleon
+    round 7
+    once
+    do message hundred-days
+    do table indemnity-high
+end
+
+# 15 March 1815: Murat declares war on Austria; 30 March, the Rimini proclamation.
+event murat-war
+    toggle murat
+    round 6
+    once
+    if slot.naples is 0
+    do message murat-war
+    do front italian on
+    do forces ancona naples add 2
+    do forces bologna naples add 2
+    do affinity austria naples add -6
+    do affinity britain naples add -3
+end
+
+# 2–3 May 1815: Tolentino; 20 May, Casalanza: Ferdinand returns to Naples.
+event tolentino
+    toggle murat
+    after murat-war
+    round 8
+    once
+    do message tolentino
+    do occupy ancona austria
+    do occupy bologna austria
+    do occupy naples austria
+    do forces naples austria add 3
+    do table naples-ferdinand
+end
+
+# Balls and receptions: the congress dances. (Weighted: one random event a session at most.)
+event dances
+    weight 2
+    from 2
+    do message dances
+    do opinion austria add 1
+    do clock add -0.5
+end
+
+# The saying attributed to the Prince de Ligne (letter of 1 November 1814) goes round the salons.
+event ligne
+    weight 1
+    from 2
+    until 4
+    once
+    do message ligne
+end
+
+# Petitions against the slave trade pile up in Parliament.
+event petitions
+    weight 1
+    from 3
+    if slot.slave is 0
+    do message petitions
+    do opinion britain add -3
+end
+
+# The armies grow restless while the talks drag on.
+event restless
+    weight 1
+    from 3
+    if stalled atLeast 1
+    do message restless
+    do clock add 0.5
+    do exhaustion majors add 1
+end

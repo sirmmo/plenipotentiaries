@@ -1,0 +1,97 @@
+# The Congress of Vienna, September 1814 – June 1815, as an OpenCongress scenario. Sources and
+# the simplifications this makes: DATA.md (in the game's folder root).
+include = ["powers.toml", "regions.toml", "clauses.toml", "objectives.toml", "history.toml"]
+scripts = ["events.pax"]
+
+[scenario]
+id = "vienna"
+name = { en = "The Congress of Vienna", it = "Il Congresso di Vienna" }
+dates = { en = "October 1814 – June 1815", it = "ottobre 1814 – giugno 1815" }
+year = 1814
+map = "map.json"
+style = "biedermeier"
+language = "en"
+languages = ["en", "it"]
+rounds = $rounds
+calendar = [
+  { en = "October 1814", it = "ottobre 1814" }, { en = "November 1814", it = "novembre 1814" },
+  { en = "December 1814", it = "dicembre 1814" }, { en = "January 1815", it = "gennaio 1815" },
+  { en = "February 1815", it = "febbraio 1815" }, { en = "March 1815", it = "marzo 1815" },
+  { en = "April 1815", it = "aprile 1815" }, { en = "May 1815", it = "maggio 1815" },
+  { en = "June 1815", it = "giugno 1815" },
+]
+intro = { en = "Napoleon is on Elba. The victors and the vanquished meet in Vienna to remake Europe: who gets Poland, Saxony, the Rhine, Italy? The armies still stand where the war left them.", it = "Napoleone è all'Elba. Vincitori e vinti si riuniscono a Vienna per rifare l'Europa: a chi la Polonia, la Sassonia, il Reno, l'Italia? Gli eserciti sono ancora dove la guerra li ha lasciati." }
+seats_max = 8
+
+[war]
+resume_at = $resume_at
+collapse_at = $collapse_at
+shift = $shift
+stall_money = 2
+stall_opinion = 3
+stall_exhaustion = 1
+final_rounds = 3
+
+[score]
+durable_bonus = 10
+humiliation = 7
+opinion_bonus = 5
+collapse_penalty = 15
+collapse_share = 0.5
+
+[hand]
+draw = $draw
+
+[agenda]
+per_round = 7
+per_power = 2
+max_clauses = 3
+lapse = 2
+events_per_round = 1
+
+# Austria's secret police read the congress's letters (Webster, p. 91–93): an extra intercepted letter each session.
+[[action]]
+id = "letters"
+per_round = 1
+bonus = { austria = 1 }
+
+[[mediator]]
+id = "consalvi"
+name = { en = "Cardinal Consalvi, for the Holy See", it = "Il cardinale Consalvi, per la Santa Sede" }
+power = "papacy"
+every = 2
+about = { en = "A game convention: no one formally mediated at Vienna. The papal envoy, respected by all, tables compromises.", it = "Una convenzione del gioco: a Vienna nessuno fu mediatore ufficiale. L'inviato papale, rispettato da tutti, propone compromessi." }
+source = "V-POWERS"
+
+[[toggle]]
+id = "napoleon"
+group = "events"
+name = { en = "Napoleon's return from Elba", it = "Il ritorno di Napoleone dall'Elba" }
+needs = ["events"]
+[[toggle]]
+id = "murat"
+group = "events"
+name = { en = "Murat's war", it = "La guerra di Murat" }
+needs = ["events"]
+
+[[preset]]
+id = "salon"
+name = { en = "Salon", it = "Salotto" }
+about = { en = "Short and gentle: six sessions, helpful bots, everyone's historical aims in the open, no spies or gifts, a slow war clock.", it = "Breve e gentile: sei sessioni, bot disponibili, gli obiettivi storici di tutti allo scoperto, niente spie né doni, un orologio della guerra lento." }
+toggles = { open_aims = true, spies = false, bribes = false, letters = false, threats = false, durable = true }
+difficulty = "easy"
+rounds = 6
+speed = 0.5
+[[preset]]
+id = "congress"
+name = { en = "Congress", it = "Congresso" }
+about = { en = "The standard game: nine sessions, every tool of influence, objectives secret.", it = "La partita normale: nove sessioni, tutti gli strumenti d'influenza, obiettivi segreti." }
+toggles = { open_aims = false }
+difficulty = "normal"
+[[preset]]
+id = "machiavelli"
+name = { en = "Machiavelli", it = "Machiavelli" }
+about = { en = "Hidden objectives, spies and bribes everywhere, a fast war clock, cunning bots.", it = "Obiettivi nascosti, spie e corruzione ovunque, un orologio della guerra veloce, bot astuti." }
+toggles = { open_aims = false, spies = true, bribes = true, letters = true, threats = true }
+difficulty = "hard"
+speed = 1.5

@@ -1,0 +1,294 @@
+# Places on the map: who held them (sovereign) and who occupied them at the ceasefire of early
+# April 1454, with the forces in place (game units). Coordinates from Wikipedia; sources and
+# confidence in DATA.md, "Lodi: regions". The Ghiara d'Adda is a district; Caravaggio stands for it.
+
+[[region]]
+id = "milan"
+name = { en = "Milan", it = "Milano" }
+lat = 45.467
+lon = 9.190
+sovereign = "milan"
+value = 0
+label = "w"
+[[region]]
+id = "lodi"
+name = { en = "Lodi", it = "Lodi" }
+lat = 45.317
+lon = 9.500
+sovereign = "milan"
+value = 0
+label = "s"
+[[region]]
+id = "crema"
+name = { en = "Crema", it = "Crema" }
+lat = 45.363
+lon = 9.687
+sovereign = "venice"
+occupier = "venice"
+forces = { venice = 2, milan = 2 }
+front = "lombard"
+value = 2
+label = "se"
+[[region]]
+id = "bergamo"
+name = { en = "Bergamo", it = "Bergamo" }
+lat = 45.695
+lon = 9.670
+sovereign = "venice"
+occupier = "venice"
+forces = { venice = 2, milan = 2 }
+front = "lombard"
+value = 3
+label = "n"
+[[region]]
+id = "brescia"
+name = { en = "Brescia", it = "Brescia" }
+lat = 45.542
+lon = 10.217
+sovereign = "venice"
+occupier = "venice"
+forces = { venice = 3, milan = 3 }
+front = "lombard"
+value = 3
+label = "n"
+[[region]]
+id = "ghiara"
+name = { en = "The Ghiara d'Adda", it = "La Ghiara d'Adda" }
+lat = 45.498
+lon = 9.643
+sovereign = "milan"
+occupier = "milan"
+forces = { milan = 3, venice = 1 }
+front = "lombard"
+value = 2
+label = "w"
+[[region]]
+id = "cremona"
+name = { en = "Cremona", it = "Cremona" }
+lat = 45.133
+lon = 10.025
+sovereign = "milan"
+occupier = "milan"
+forces = { milan = 2, venice = 1 }
+front = "lombard"
+value = 2
+label = "s"
+[[region]]
+id = "lecco"
+name = { en = "Lecco and the Valsassina", it = "Lecco e la Valsassina" }
+lat = 45.850
+lon = 9.400
+sovereign = "milan"
+occupier = "milan"
+forces = { milan = 1, venice = 1 }
+front = "lombard"
+value = 1
+label = "n"
+[[region]]
+id = "castiglione"
+name = { en = "Castiglione delle Stiviere", it = "Castiglione delle Stiviere" }
+lat = 45.392
+lon = 10.489
+sovereign = "mantua"
+occupier = "venice"
+forces = { venice = 1, mantua = 1 }
+front = "lombard"
+value = 1
+label = "e"
+[[region]]
+id = "verona"
+name = { en = "Verona", it = "Verona" }
+lat = 45.439
+lon = 10.993
+sovereign = "venice"
+value = 0
+label = "e"
+[[region]]
+id = "venice"
+name = { en = "Venice", it = "Venezia" }
+lat = 45.438
+lon = 12.336
+sovereign = "venice"
+value = 0
+[[region]]
+id = "mantua"
+name = { en = "Mantua", it = "Mantova" }
+lat = 45.156
+lon = 10.792
+sovereign = "mantua"
+value = 0
+label = "s"
+[[region]]
+id = "parma"
+name = { en = "Parma", it = "Parma" }
+lat = 44.802
+lon = 10.328
+sovereign = "milan"
+occupier = "milan"
+forces = { milan = 1, ferrara = 1 }
+value = 1
+label = "w"
+[[region]]
+id = "novara"
+name = { en = "The Novarese", it = "Il Novarese" }
+lat = 45.450
+lon = 8.620
+sovereign = "milan"
+occupier = "savoy"
+forces = { savoy = 1, milan = 1 }
+front = "lombard"
+value = 1
+label = "w"
+[[region]]
+id = "alessandria"
+name = { en = "The Alessandrino", it = "L'Alessandrino" }
+lat = 44.917
+lon = 8.617
+sovereign = "milan"
+occupier = "montferrat"
+forces = { montferrat = 1, milan = 1 }
+front = "lombard"
+value = 1
+label = "s"
+[[region]]
+id = "casale"
+name = { en = "Casale", it = "Casale" }
+lat = 45.133
+lon = 8.450
+sovereign = "montferrat"
+value = 0
+label = "w"
+[[region]]
+id = "turin"
+name = { en = "Turin", it = "Torino" }
+lat = 45.079
+lon = 7.676
+sovereign = "savoy"
+value = 0
+[[region]]
+id = "genoa"
+name = { en = "Genoa", it = "Genova" }
+lat = 44.407
+lon = 8.934
+sovereign = "genoa"
+value = 0
+label = "s"
+[[region]]
+id = "ferrara"
+name = { en = "Ferrara", it = "Ferrara" }
+lat = 44.839
+lon = 11.618
+sovereign = "ferrara"
+value = 0
+[[region]]
+id = "bologna"
+name = { en = "Bologna", it = "Bologna" }
+lat = 44.494
+lon = 11.343
+sovereign = "papacy"
+value = 0
+label = "w"
+[[region]]
+id = "rimini"
+name = { en = "Rimini", it = "Rimini" }
+lat = 44.059
+lon = 12.568
+value = 0
+[[region]]
+id = "florence"
+name = { en = "Florence", it = "Firenze" }
+lat = 43.771
+lon = 11.254
+sovereign = "florence"
+value = 0
+label = "n"
+[[region]]
+id = "pisa"
+name = { en = "Pisa", it = "Pisa" }
+lat = 43.717
+lon = 10.400
+sovereign = "florence"
+value = 0
+label = "w"
+[[region]]
+id = "foiano"
+name = { en = "Foiano and the Val di Chiana", it = "Foiano e la Val di Chiana" }
+lat = 43.257
+lon = 11.816
+sovereign = "florence"
+occupier = "naples"
+forces = { naples = 2, florence = 1 }
+front = "tuscan"
+value = 2
+label = "e"
+[[region]]
+id = "vada"
+name = { en = "Vada", it = "Vada" }
+lat = 43.352
+lon = 10.456
+sovereign = "florence"
+occupier = "florence"
+forces = { florence = 1, naples = 1 }
+front = "tuscan"
+value = 1
+label = "w"
+[[region]]
+id = "pescaia"
+name = { en = "Castiglione della Pescaia", it = "Castiglione della Pescaia" }
+lat = 42.766
+lon = 10.881
+sovereign = "florence"
+occupier = "naples"
+forces = { naples = 2, florence = 1 }
+front = "tuscan"
+value = 2
+label = "w"
+[[region]]
+id = "giglio"
+name = { en = "Giglio", it = "Il Giglio" }
+lat = 42.355
+lon = 10.905
+sovereign = "florence"
+occupier = "naples"
+forces = { naples = 1 }
+front = "tuscan"
+value = 1
+label = "w"
+[[region]]
+id = "siena"
+name = { en = "Siena", it = "Siena" }
+lat = 43.319
+lon = 11.331
+sovereign = "siena"
+value = 0
+label = "w"
+[[region]]
+id = "piombino"
+name = { en = "Piombino", it = "Piombino" }
+lat = 42.917
+lon = 10.533
+value = 0
+label = "w"
+[[region]]
+id = "rome"
+name = { en = "Rome", it = "Roma" }
+lat = 41.893
+lon = 12.483
+sovereign = "papacy"
+value = 0
+[[region]]
+id = "naples"
+name = { en = "Naples", it = "Napoli" }
+lat = 40.836
+lon = 14.249
+sovereign = "naples"
+value = 0
+
+[[front]]
+id = "lombard"
+name = { en = "Lombardy", it = "Lombardia" }
+sides = [["venice", "savoy", "montferrat"], ["milan", "florence", "mantua"]]
+[[front]]
+id = "tuscan"
+name = { en = "Tuscany", it = "Toscana" }
+sides = [["naples", "siena"], ["florence", "milan"]]

@@ -1,0 +1,89 @@
+# The Peace of Lodi (9 April 1454) and the Italic League (1454–1455), as an OpenCongress scenario.
+# Sources and simplifications: DATA.md.
+include = ["powers.toml", "regions.toml", "clauses.toml", "objectives.toml", "history.toml"]
+scripts = ["events.pax"]
+
+[scenario]
+id = "lodi"
+name = { en = "The Peace of Lodi", it = "La pace di Lodi" }
+dates = { en = "October 1453 – March 1455", it = "ottobre 1453 – marzo 1455" }
+year = 1453
+map = "map.json"
+style = "renaissance"
+language = "en"
+languages = ["en", "it"]
+rounds = $rounds
+calendar = [
+  { en = "October 1453", it = "ottobre 1453" }, { en = "December 1453", it = "dicembre 1453" },
+  { en = "February 1454", it = "febbraio 1454" }, { en = "April 1454", it = "aprile 1454" },
+  { en = "June 1454", it = "giugno 1454" }, { en = "August 1454", it = "agosto 1454" },
+  { en = "November 1454", it = "novembre 1454" }, { en = "January 1455", it = "gennaio 1455" },
+]
+intro = { en = "Constantinople has fallen. Venice and Naples have fought Milan and Florence for two years, and every treasury is empty. A friar goes quietly between the Doge and the Duke; the Pope calls the powers to Rome. Can Italy make a peace that holds?", it = "Costantinopoli è caduta. Venezia e Napoli combattono Milano e Firenze da due anni, e ogni tesoro è vuoto. Un frate va in silenzio dal doge al duca; il papa chiama le potenze a Roma. Può l'Italia fare una pace che duri?" }
+seats_max = 8
+
+[war]
+resume_at = $resume_at
+collapse_at = $collapse_at
+shift = $shift
+stall_money = 2
+stall_opinion = 3
+stall_exhaustion = 1
+final_rounds = 3
+
+[score]
+durable_bonus = 10
+humiliation = 6
+opinion_bonus = 5
+collapse_penalty = 15
+collapse_share = 0.5
+
+[hand]
+draw = $draw
+
+[agenda]
+per_round = 6
+per_power = 2
+max_clauses = 3
+lapse = 2
+events_per_round = 1
+
+[[mediator]]
+id = "simone"
+name = { en = "Fra Simone da Camerino", it = "Fra Simone da Camerino" }
+every = 2
+about = { en = "An Augustinian friar trusted by the Doge and the Duke, who carried the secret talks that led to Lodi (who sent him is disputed).", it = "Un frate agostiniano di cui si fidavano il doge e il duca, che portò le trattative segrete da cui nacque Lodi (chi lo mandasse è discusso)." }
+source = "L-POWERS"
+
+[[toggle]]
+id = "ottoman"
+group = "events"
+name = { en = "The Ottoman threat", it = "La minaccia ottomana" }
+needs = ["events"]
+[[toggle]]
+id = "condottieri"
+group = "events"
+name = { en = "Unemployed condottieri", it = "Condottieri senza ingaggio" }
+needs = ["events"]
+
+[[preset]]
+id = "salon"
+name = { en = "Salon", it = "Salotto" }
+about = { en = "Short and gentle: six sessions, helpful bots, everyone's historical aims in the open, no spies or gifts, a slow war clock.", it = "Breve e gentile: sei sessioni, bot disponibili, gli obiettivi storici di tutti allo scoperto, niente spie né doni, un orologio della guerra lento." }
+toggles = { open_aims = true, spies = false, bribes = false, letters = false, threats = false, durable = true }
+difficulty = "easy"
+rounds = 6
+speed = 0.5
+[[preset]]
+id = "congress"
+name = { en = "Congress", it = "Congresso" }
+about = { en = "The standard game: eight sessions, every tool of influence, objectives secret.", it = "La partita normale: otto sessioni, tutti gli strumenti d'influenza, obiettivi segreti." }
+toggles = { open_aims = false }
+difficulty = "normal"
+[[preset]]
+id = "machiavelli"
+name = { en = "Machiavelli", it = "Machiavelli" }
+about = { en = "Hidden objectives, spies and bribes everywhere, a fast war clock, cunning bots.", it = "Obiettivi nascosti, spie e corruzione ovunque, un orologio della guerra veloce, bot astuti." }
+toggles = { open_aims = false, spies = true, bribes = true, letters = true, threats = true }
+difficulty = "hard"
+speed = 1.5

@@ -1,0 +1,26 @@
+# What really happened, for the debrief. Sources: DATA.md.
+[[history]]
+power = "austria"
+text = { en = "Austria recovered Tyrol and, in 1816, Salzburg; gained Lombardy–Venetia, Illyria and Dalmatia, and Tarnopol back from Russia; presided over the German Confederation's Diet; Habsburg princes ruled Tuscany and Modena, and Marie-Louise Parma.", it = "L'Austria recuperò il Tirolo e, nel 1816, Salisburgo; ottenne il Lombardo-Veneto, l'Illiria e la Dalmazia, e riebbe Tarnopol dalla Russia; presiedette la Dieta della Confederazione germanica; principi asburgici regnarono in Toscana e a Modena, e Maria Luigia a Parma." }
+clauses = ["lombardy-austria", "tarnopol-austria", "confed-loose", "salzburg-austria", "parma-marielouise", "legations-pope"]
+source = "V-ITALY"
+[[history]]
+power = "britain"
+text = { en = "Britain took nothing in Europe through the Final Act (Malta, the Cape and Heligoland came from other treaties); it got Prussia on the Rhine, a Netherlands with Belgium, the declaration against the slave trade (not its abolition) and, in November 1815, the Ionian Islands.", it = "La Gran Bretagna non prese nulla in Europa con l'Atto finale (Malta, il Capo e Helgoland vennero da altri trattati); ottenne la Prussia sul Reno, dei Paesi Bassi con il Belgio, la dichiarazione contro la tratta (non la sua abolizione) e, nel novembre 1815, le Isole Ionie." }
+clauses = ["rhine-prussia", "belgium-netherlands", "slave-declaration", "hanover-kingdom", "ionian-britain"]
+source = "V-LOW"
+[[history]]
+power = "russia"
+text = { en = "Russia got most of the Duchy of Warsaw as the Kingdom of Poland, with Alexander as its constitutional king; it gave up Tarnopol to Austria, Posen and Thorn to Prussia, and accepted Kraków as a free city.", it = "La Russia ottenne la maggior parte del Ducato di Varsavia come Regno di Polonia, con Alessandro re costituzionale; cedette Tarnopol all'Austria, Posen e Thorn alla Prussia, e accettò Cracovia città libera." }
+clauses = ["poland-kingdom", "krakow-free", "swiss-neutral"]
+source = "V-POL"
+[[history]]
+power = "prussia"
+text = { en = "In 1815 Prussia got about three-fifths of Saxony's land and two-fifths of its people, with Torgau and Wittenberg but not Leipzig or Dresden; and Posen, Danzig and Thorn, Swedish Pomerania, Westphalia and the Rhineland: the guardian of the Rhine against France.", it = "Nel 1815 la Prussia ottenne circa tre quinti del territorio sassone e due quinti degli abitanti, con Torgau e Wittenberg ma senza Lipsia né Dresda; e Posen, Danzica e Thorn, la Pomerania svedese, la Vestfalia e la Renania: la guardiana del Reno contro la Francia." }
+clauses = ["saxony-part", "posen-prussia", "thorn-prussia", "rhine-prussia", "pomerania-prussia"]
+source = "V-SAX"
+[[history]]
+power = "france"
+text = { en = "France was readmitted as a great power (the Committee of Five, January 1815) and signed the Final Act with its frontiers of 1792; after the Hundred Days the second Treaty of Paris cut it to 1790, imposed 700 million francs and an army of occupation until 1818.", it = "La Francia fu riammessa tra le grandi potenze (il Comitato dei cinque, gennaio 1815) e firmò l'Atto finale con le frontiere del 1792; dopo i Cento giorni il secondo trattato di Parigi la ridusse a quelle del 1790, le impose 700 milioni di franchi e un esercito d'occupazione fino al 1818." }
+clauses = ["france-equal", "triple-alliance", "naples-ferdinand", "rank-arrival"]
+source = "V-FRANCE"

@@ -1,0 +1,573 @@
+# Each power's objectives (its secret instructions); see the Vienna scenario's objectives.toml for the format.
+
+[[objective]]
+id = "mil-ghiara"
+power = "milan"
+kind = "territory"
+weight = 20
+fixed = true
+forms = [{ clause = "ghiara-milan", share = 1 }]
+source = "L-LOMBARD"
+
+[[objective]]
+id = "mil-title"
+power = "milan"
+kind = "dynasty"
+weight = 25
+fixed = true
+name = { en = "Recognition as Duke", it = "Il riconoscimento come duca" }
+forms = [{ clause = "sforza-recognised", share = 1 }]
+source = "L-SFORZA"
+
+[[objective]]
+id = "mil-crema"
+power = "milan"
+kind = "territory"
+weight = 15
+draw = 3
+forms = [{ clause = "crema-milan", share = 1 }]
+source = "L-LOMBARD"
+
+[[objective]]
+id = "mil-bergamo"
+power = "milan"
+kind = "territory"
+weight = 12
+draw = 2
+forms = [{ clause = "bergamo-milan", share = 1 }]
+source = "L-LOMBARD"
+
+[[objective]]
+id = "mil-brescia"
+power = "milan"
+kind = "territory"
+weight = 10
+draw = 2
+forms = [{ clause = "brescia-milan", share = 1 }, { clause = "brescia-split", share = 0.5 }]
+source = "L-LOMBARD"
+
+[[objective]]
+id = "mil-cremona"
+power = "milan"
+kind = "territory"
+weight = 10
+draw = 2
+forms = [{ clause = "cremona-milan", share = 1 }]
+source = "L-LOMBARD"
+
+[[objective]]
+id = "mil-amnesty"
+power = "milan"
+kind = "principle"
+weight = 6
+draw = 1
+forms = [{ clause = "amnesty", share = 1 }]
+source = "L-LOMBARD"
+
+[[objective]]
+id = "mil-alessandria"
+power = "milan"
+kind = "territory"
+weight = 8
+draw = 2
+forms = [{ clause = "alessandria-milan", share = 1 }]
+source = "L-MINORS"
+
+[[objective]]
+id = "mil-novara"
+power = "milan"
+kind = "territory"
+weight = 6
+draw = 1
+forms = [{ clause = "novara-milan", share = 1 }]
+source = "L-MINORS"
+
+[[objective]]
+id = "mil-aragon"
+power = "milan"
+kind = "marriage"
+weight = 6
+draw = 1
+forms = [{ clause = "aragon-marriage", share = 1 }]
+source = "L-MARRIAGES"
+
+[[objective]]
+id = "mil-investiture"
+power = "milan"
+kind = "prestige"
+weight = 8
+draw = 1
+forms = [{ clause = "sforza-investiture", share = 1 }]
+source = "L-SFORZA"
+
+[[objective]]
+id = "mil-no-galleys"
+power = "milan"
+kind = "indemnity"
+weight = 5
+draw = 1
+name = { en = "Pay for no Venetian galleys", it = "Non pagare galee veneziane" }
+avoid = [{ clause = "naval-subsidy", share = 1 }]
+source = "L-OTTOMAN"
+
+[[objective]]
+id = "ven-crema"
+power = "venice"
+kind = "territory"
+weight = 20
+fixed = true
+forms = [{ clause = "crema-venice", share = 1 }]
+source = "L-LOMBARD"
+
+[[objective]]
+id = "ven-bergamo"
+power = "venice"
+kind = "territory"
+weight = 20
+fixed = true
+forms = [{ clause = "bergamo-venice", share = 1 }]
+source = "L-LOMBARD"
+
+[[objective]]
+id = "ven-brescia"
+power = "venice"
+kind = "territory"
+weight = 15
+draw = 3
+forms = [{ clause = "brescia-venice", share = 1 }, { clause = "brescia-split", share = 0.5 }]
+source = "L-LOMBARD"
+
+[[objective]]
+id = "ven-cremona"
+power = "venice"
+kind = "territory"
+weight = 10
+draw = 2
+forms = [{ clause = "cremona-venice", share = 1 }]
+source = "L-LOMBARD"
+
+[[objective]]
+id = "ven-ghiara"
+power = "venice"
+kind = "territory"
+weight = 12
+draw = 2
+forms = [{ clause = "ghiara-venice", share = 1 }]
+source = "L-LOMBARD"
+
+[[objective]]
+id = "ven-sultan"
+power = "venice"
+kind = "trade"
+weight = 12
+draw = 2
+name = { en = "Peace and trade with the Sultan", it = "Pace e commerci con il sultano" }
+forms = [{ clause = "venice-sultan", share = 1 }]
+source = "L-OTTOMAN"
+
+[[objective]]
+id = "ven-galleys"
+power = "venice"
+kind = "guarantee"
+weight = 8
+draw = 2
+forms = [{ clause = "naval-subsidy", share = 1 }]
+source = "L-OTTOMAN"
+
+[[objective]]
+id = "ven-no-crusade-tax"
+power = "venice"
+kind = "trade"
+weight = 6
+draw = 1
+name = { en = "No crusade tithe", it = "Nessuna decima per la crociata" }
+avoid = [{ clause = "crusade", share = 1 }]
+source = "L-OTTOMAN"
+
+[[objective]]
+id = "ven-league"
+power = "venice"
+kind = "guarantee"
+weight = 8
+draw = 1
+forms = [{ clause = "league-25", share = 1 }, { clause = "league-short", share = 0.5 }]
+source = "L-LEAGUE"
+
+[[objective]]
+id = "ven-captains"
+power = "venice"
+kind = "security"
+weight = 5
+draw = 1
+forms = [{ clause = "no-poaching", share = 1 }]
+source = "L-LOMBARD"
+
+[[objective]]
+id = "flo-trade"
+power = "florence"
+kind = "trade"
+weight = 20
+fixed = true
+forms = [{ clause = "trade-restored", share = 1 }]
+source = "L-TRADE"
+
+[[objective]]
+id = "flo-pescaia"
+power = "florence"
+kind = "territory"
+weight = 15
+fixed = true
+forms = [{ clause = "pescaia-florence", share = 1 }]
+source = "L-TUSCANY"
+
+[[objective]]
+id = "flo-foiano"
+power = "florence"
+kind = "territory"
+weight = 10
+draw = 2
+forms = [{ clause = "foiano-florence", share = 1 }]
+source = "L-TUSCANY"
+
+[[objective]]
+id = "flo-no-costs"
+power = "florence"
+kind = "indemnity"
+weight = 12
+draw = 2
+name = { en = "Pay Alfonso nothing", it = "Non pagare nulla ad Alfonso" }
+avoid = [{ clause = "war-costs", share = 1 }]
+source = "L-TUSCANY"
+
+[[objective]]
+id = "flo-league"
+power = "florence"
+kind = "guarantee"
+weight = 12
+draw = 2
+forms = [{ clause = "league-25", share = 1 }, { clause = "league-short", share = 0.5 }]
+source = "L-LEAGUE"
+
+[[objective]]
+id = "flo-giglio"
+power = "florence"
+kind = "territory"
+weight = 6
+draw = 1
+forms = [{ clause = "giglio-florence", share = 1 }]
+source = "L-TUSCANY"
+
+[[objective]]
+id = "flo-siena"
+power = "florence"
+kind = "territory"
+weight = 6
+draw = 1
+forms = [{ clause = "siena-peace", share = 1 }]
+source = "L-TUSCANY"
+
+[[objective]]
+id = "flo-sforza"
+power = "florence"
+kind = "guarantee"
+weight = 8
+draw = 2
+name = { en = "Sforza secure in Milan", it = "Sforza saldo a Milano" }
+forms = [{ clause = "sforza-recognised", share = 1 }]
+source = "L-SFORZA"
+
+[[objective]]
+id = "flo-no-galleys"
+power = "florence"
+kind = "indemnity"
+weight = 4
+draw = 1
+name = { en = "Pay for no Venetian galleys", it = "Non pagare galee veneziane" }
+avoid = [{ clause = "naval-subsidy", share = 1 }]
+source = "L-OTTOMAN"
+
+[[objective]]
+id = "flo-arbitration"
+power = "florence"
+kind = "principle"
+weight = 5
+draw = 1
+forms = [{ clause = "arbitration", share = 1 }]
+source = "L-LEAGUE"
+
+[[objective]]
+id = "nap-pescaia"
+power = "naples"
+kind = "fortress"
+weight = 20
+fixed = true
+forms = [{ clause = "pescaia-naples", share = 1 }]
+source = "L-TUSCANY"
+
+[[objective]]
+id = "nap-free-hand"
+power = "naples"
+kind = "principle"
+weight = 20
+fixed = true
+name = { en = "A free hand against Genoa", it = "Mano libera contro Genova" }
+forms = [{ clause = "exclusions", share = 1 }]
+source = "L-LEAGUE"
+
+[[objective]]
+id = "nap-costs"
+power = "naples"
+kind = "indemnity"
+weight = 15
+draw = 3
+forms = [{ clause = "war-costs", share = 1 }]
+source = "L-TUSCANY"
+
+[[objective]]
+id = "nap-giglio"
+power = "naples"
+kind = "fortress"
+weight = 8
+draw = 2
+forms = [{ clause = "giglio-naples", share = 1 }]
+source = "L-TUSCANY"
+
+[[objective]]
+id = "nap-foiano"
+power = "naples"
+kind = "territory"
+weight = 8
+draw = 1
+forms = [{ clause = "foiano-naples", share = 1 }]
+source = "L-TUSCANY"
+
+[[objective]]
+id = "nap-milan-claim"
+power = "naples"
+kind = "dynasty"
+weight = 8
+draw = 1
+name = { en = "Keep the claim to Milan alive", it = "Tenere viva la pretesa su Milano" }
+avoid = [{ clause = "sforza-recognised", share = 0.6 }]
+source = "L-SFORZA"
+
+[[objective]]
+id = "nap-marriage"
+power = "naples"
+kind = "marriage"
+weight = 8
+draw = 2
+forms = [{ clause = "aragon-marriage", share = 1 }]
+source = "L-MARRIAGES"
+
+[[objective]]
+id = "nap-league"
+power = "naples"
+kind = "guarantee"
+weight = 6
+draw = 1
+forms = [{ clause = "league-short", share = 1 }, { clause = "league-25", share = 0.6 }]
+source = "L-LEAGUE"
+
+[[objective]]
+id = "nap-sforza-ghiara"
+power = "naples"
+kind = "security"
+weight = 5
+draw = 1
+name = { en = "A weaker Sforza", it = "Uno Sforza più debole" }
+forms = [{ clause = "ghiara-venice", share = 1 }]
+source = "L-LOMBARD"
+
+[[objective]]
+id = "pap-crusade"
+power = "papacy"
+kind = "principle"
+weight = 25
+fixed = true
+name = { en = "The crusade", it = "La crociata" }
+forms = [{ clause = "crusade", share = 1 }]
+source = "L-OTTOMAN"
+
+[[objective]]
+id = "pap-rome"
+power = "papacy"
+kind = "prestige"
+weight = 15
+fixed = true
+forms = [{ clause = "papal-presidency", share = 1 }]
+source = "L-LEAGUE"
+
+[[objective]]
+id = "pap-league"
+power = "papacy"
+kind = "guarantee"
+weight = 15
+draw = 3
+name = { en = "Peace among Christians", it = "La pace tra i cristiani" }
+forms = [{ clause = "league-25", share = 1 }, { clause = "league-short", share = 0.5 }]
+source = "L-LEAGUE"
+
+[[objective]]
+id = "pap-no-sultan"
+power = "papacy"
+kind = "principle"
+weight = 12
+draw = 2
+name = { en = "No Christian peace with the Sultan", it = "Nessuna pace cristiana con il sultano" }
+avoid = [{ clause = "venice-sultan", share = 1 }]
+source = "L-OTTOMAN"
+
+[[objective]]
+id = "pap-sforza"
+power = "papacy"
+kind = "dynasty"
+weight = 6
+draw = 1
+forms = [{ clause = "sforza-recognised", share = 1 }]
+source = "L-SFORZA"
+
+[[objective]]
+id = "pap-arbitration"
+power = "papacy"
+kind = "principle"
+weight = 6
+draw = 1
+forms = [{ clause = "arbitration", share = 1 }]
+source = "L-LEAGUE"
+
+[[objective]]
+id = "pap-alfonso"
+power = "papacy"
+kind = "guarantee"
+weight = 5
+draw = 1
+name = { en = "Please the King", it = "Accontentare il re" }
+forms = [{ clause = "pescaia-naples", share = 1 }]
+source = "L-TUSCANY"
+
+[[objective]]
+id = "pap-galleys"
+power = "papacy"
+kind = "security"
+weight = 6
+draw = 1
+forms = [{ clause = "naval-subsidy", share = 1 }]
+source = "L-OTTOMAN"
+
+[[objective]]
+id = "gen-league"
+power = "genoa"
+kind = "guarantee"
+weight = 20
+fixed = true
+forms = [{ clause = "genoa-in-league", share = 1 }]
+source = "L-LEAGUE"
+
+[[objective]]
+id = "gen-trade"
+power = "genoa"
+kind = "trade"
+weight = 8
+draw = 1
+forms = [{ clause = "trade-restored", share = 1 }]
+source = "L-TRADE"
+
+[[objective]]
+id = "gen-sforza"
+power = "genoa"
+kind = "guarantee"
+weight = 6
+draw = 1
+forms = [{ clause = "sforza-recognised", share = 1 }]
+source = "L-SFORZA"
+
+[[objective]]
+id = "sav-novara"
+power = "savoy"
+kind = "territory"
+weight = 15
+fixed = true
+forms = [{ clause = "novara-savoy", share = 1 }]
+source = "L-MINORS"
+
+[[objective]]
+id = "sav-marriage"
+power = "savoy"
+kind = "marriage"
+weight = 10
+draw = 1
+forms = [{ clause = "savoy-marriage", share = 1 }]
+source = "L-MARRIAGES"
+
+[[objective]]
+id = "sav-alessandria"
+power = "savoy"
+kind = "security"
+weight = 6
+draw = 1
+forms = [{ clause = "alessandria-montferrat", share = 1 }]
+source = "L-MINORS"
+
+[[objective]]
+id = "man-castiglione"
+power = "mantua"
+kind = "territory"
+weight = 20
+fixed = true
+forms = [{ clause = "castiglione-mantua", share = 1 }]
+source = "L-LOMBARD"
+
+[[objective]]
+id = "man-league"
+power = "mantua"
+kind = "guarantee"
+weight = 6
+draw = 1
+forms = [{ clause = "league-25", share = 1 }, { clause = "league-short", share = 0.5 }]
+source = "L-LEAGUE"
+
+[[objective]]
+id = "man-sforza"
+power = "mantua"
+kind = "guarantee"
+weight = 8
+draw = 1
+forms = [{ clause = "sforza-recognised", share = 1 }]
+source = "L-SFORZA"
+
+[[objective]]
+id = "mon-alessandria"
+power = "montferrat"
+kind = "territory"
+weight = 20
+fixed = true
+forms = [{ clause = "alessandria-montferrat", share = 1 }]
+source = "L-MINORS"
+
+[[objective]]
+id = "fer-league"
+power = "ferrara"
+kind = "prestige"
+weight = 15
+fixed = true
+forms = [{ clause = "borso-league", share = 1 }]
+source = "L-LEAGUE"
+
+[[objective]]
+id = "fer-parma"
+power = "ferrara"
+kind = "territory"
+weight = 10
+fixed = true
+forms = [{ clause = "parma-ferrara", share = 1 }]
+source = "L-MINORS"
+
+[[objective]]
+id = "sie-peace"
+power = "siena"
+kind = "territory"
+weight = 15
+fixed = true
+forms = [{ clause = "siena-peace", share = 1 }]
+source = "L-TUSCANY"

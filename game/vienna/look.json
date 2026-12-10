@@ -1,0 +1,13 @@
+{
+  "style": "biedermeier",
+  "underdog": "france",
+  "statesDuring": "debrief",
+  "statesNote": "OpenHistoricalMap's states on 9 June 1815, the day of the Final Act: shown only after the congress, as the outcome.",
+  "states": {
+    "Kingdom of Prussia": "prussia", "Austrian Empire": "austria", "Russian Empire": "russia", "Kingdom of Poland": "russia",
+    "Kingdom of France": "france", "Hanover": "britain", "Heligoland": "britain", "Kingdom of the Netherlands": "netherlands",
+    "Grand Duchy of Luxembourg": "netherlands", "Kingdom of Saxony": "saxony", "Sweden–Norway": "sweden", "Denmark": "denmark",
+    "Kingdom of Sardinia": "sardinia", "Papal States": "papacy", "Kingdom of Naples": "sicily", "Kingdom of Sicily": "sicily",
+    "Spain": "spain", "Baden": "baden", "Württemberg": "wurttemberg", "Duchy of Parma and Piacenza": "austria"
+  }
+}

@@ -1,0 +1,111 @@
+# Events of 1453–55. Dates and sources: DATA.md, "Lodi: events". A session is about two months.
+
+# Late November 1453: Cardinal Isidore reaches Venice, warning that the Sultan means to invade Italy.
+event isidore
+    toggle ottoman
+    round 2
+    once
+    do message isidore
+    do clock add 0.5
+    do affinity papacy venice add 1
+end
+
+# 4 January 1454: René of Anjou leaves Piacenza for France; Sforza's French help is gone.
+event rene-leaves
+    round 2
+    once
+    do message rene-leaves
+    do forces brescia milan add -1
+    do forces cremona milan add -1
+end
+
+# December 1453 – March 1454: the Pope, often bedridden with gout.
+event gout
+    weight 1
+    from 2
+    until 4
+    once
+    do message gout
+    do reputation papacy add -2
+end
+
+# March 1454: the congress at Rome fails; the Florentines leave on 24 March.
+event rome-fails
+    round 3
+    once
+    if treaty.count atMost 2
+    do message rome-fails
+    do reputation papacy add -3
+    do clock add 0.5
+end
+
+# 7 April 1454: the Genoese fleet sails against Naples.
+event genoa-fleet
+    round 4
+    once
+    do message genoa-fleet
+    do money naples add -3
+    do affinity naples genoa add -3
+end
+
+# 18 April 1454: Venice's own peace with Mehmed II (Bartolomeo Marcello).
+event sultan-peace
+    toggle ottoman
+    round 4
+    once
+    if slot.sultan is 0
+    do message sultan-peace
+    do money venice add 5
+    do affinity papacy venice add -2
+    do table venice-sultan
+end
+
+# Ottoman galleys in the Adriatic (a game event in the spirit of Isidore's warnings).
+event galleys
+    toggle ottoman
+    weight 1
+    from 3
+    do message galleys
+    do money venice add -3
+    do clock add 0.5
+end
+
+# October 1454: Venice will not renew Piccinino's contract; his great company looks for work.
+event piccinino
+    toggle condottieri
+    round 6
+    once
+    do message piccinino
+    do clock add 0.5
+    do exhaustion majors add 1
+end
+
+# June 1455 (here at the end): Piccinino attacks the Sienese state, protected by Alfonso.
+event piccinino-siena
+    toggle condottieri
+    after piccinino
+    round 8
+    once
+    do message piccinino-siena
+    do affinity naples florence add -2
+    do opinion naples add -2
+end
+
+# Each session the war taxes weigh on the cities.
+event taxes
+    weight 1
+    from 2
+    if stalled atLeast 1
+    do message taxes
+    do opinion florence add -2
+    do opinion venice add -2
+end
+
+# A papal call to peace among Christians, renewing the bull of 30 September 1453.
+event peace-call
+    weight 1
+    from 2
+    do message peace-call
+    do opinion papacy add 1
+    do clock add -0.5
+end
