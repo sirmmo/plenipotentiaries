@@ -542,15 +542,15 @@ Lodi made without him, then brought Alfonso in and proclaimed the League at Rome
 | `ven-crema` | Venice | 20 | yes | crema-venice (1) | [L-LOMBARD](#l-lombard) |
 | `ven-bergamo` | Venice | 20 | yes | bergamo-venice (1) | [L-LOMBARD](#l-lombard) |
 | `ven-brescia` | Venice | 15 | yes | brescia-venice (1), brescia-split (0.5) | [L-LOMBARD](#l-lombard) |
-| `ven-cremona` | Venice | 8 | draw 2 | cremona-venice (1) | [L-LOMBARD](#l-lombard) |
-| `ven-ghiara` | Venice | 8 | draw 2 | ghiara-venice (1) | [L-LOMBARD](#l-lombard) |
+| `ven-cremona` | Venice | 6 | draw 1 | cremona-venice (1) | [L-LOMBARD](#l-lombard) |
+| `ven-ghiara` | Venice | 6 | draw 1 | ghiara-venice (1) | [L-LOMBARD](#l-lombard) |
 | `ven-sultan` | Venice | 12 | draw 2 | venice-sultan (1) | [L-OTTOMAN](#l-ottoman) |
-| `ven-galleys` | Venice | 8 | draw 2 | naval-subsidy (1) | [L-OTTOMAN](#l-ottoman) |
+| `ven-galleys` | Venice | 8 | draw 3 | naval-subsidy (1) | [L-OTTOMAN](#l-ottoman) |
 | `ven-no-crusade-tax` | Venice | 6 | draw 1 | −crusade (1) | [L-OTTOMAN](#l-ottoman) |
-| `ven-league` | Venice | 10 | draw 1 | league-25 (1), league-short (0.5) | [L-LEAGUE](#l-league) |
+| `ven-league` | Venice | 10 | draw 3 | league-25 (1), league-short (0.5) | [L-LEAGUE](#l-league) |
 | `ven-captains` | Venice | 5 | draw 1 | no-poaching (1) | [L-LOMBARD](#l-lombard) |
 | `flo-trade` | Florence | 15 | yes | trade-restored (1) | [L-TRADE](#l-trade) |
-| `flo-pescaia` | Florence | 12 | draw 2 | pescaia-florence (1) | [L-TUSCANY](#l-tuscany) |
+| `flo-pescaia` | Florence | 12 | draw 1 | pescaia-florence (1) | [L-TUSCANY](#l-tuscany) |
 | `flo-foiano` | Florence | 10 | yes | foiano-florence (1) | [L-TUSCANY](#l-tuscany) |
 | `flo-no-costs` | Florence | 8 | draw 2 | −war-costs (1), −war-costs-half (0.5) | [L-TUSCANY](#l-tuscany) |
 | `flo-league` | Florence | 12 | draw 2 | league-25 (1), league-short (0.5) | [L-LEAGUE](#l-league) |
@@ -559,8 +559,8 @@ Lodi made without him, then brought Alfonso in and proclaimed the League at Rome
 | `flo-sforza` | Florence | 8 | draw 2 | sforza-recognised (1) | [L-SFORZA](#l-sforza) |
 | `flo-no-galleys` | Florence | 4 | draw 1 | −naval-subsidy (1) | [L-OTTOMAN](#l-ottoman) |
 | `flo-arbitration` | Florence | 5 | draw 1 | arbitration (1) | [L-LEAGUE](#l-league) |
-| `nap-pescaia` | Naples | 20 | yes | pescaia-naples (1) | [L-TUSCANY](#l-tuscany) |
-| `nap-free-hand` | Naples | 20 | yes | exclusions (1) | [L-LEAGUE](#l-league) |
+| `nap-pescaia` | Naples | 15 | yes | pescaia-naples (1) | [L-TUSCANY](#l-tuscany) |
+| `nap-free-hand` | Naples | 15 | yes | exclusions (1) | [L-LEAGUE](#l-league) |
 | `nap-costs` | Naples | 12 | draw 3 | war-costs (1), war-costs-half (0.5) | [L-TUSCANY](#l-tuscany) |
 | `nap-giglio` | Naples | 8 | draw 3 | giglio-naples (1) | [L-TUSCANY](#l-tuscany) |
 | `nap-foiano` | Naples | 8 | draw 1 | foiano-naples (1) | [L-TUSCANY](#l-tuscany) |

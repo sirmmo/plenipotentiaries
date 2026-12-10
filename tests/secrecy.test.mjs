@@ -10,9 +10,9 @@ import { scenario } from './helpers.mjs';
 test('online: letters and hands stay with their owners', async () => {
   const G = await scenario('vienna');
   const relay = new MockRelay();
-  const all = ['host', 'ann', 'bob'].map((n) => new OnlineCongress(G, relay.client(n)));
+  const all = ['host', 'ann', 'bob'].map((n) => new OnlineCongress(G, relay.client(n), { pace: 55 }));
   const [host, ann, bob] = all;
-  const settle = async () => { for (let i = 0; i < 100; i++) { const n = relay.wire.length; await host.rt.idle(); await Promise.all(all.map((o) => o.q)); await new Promise((r) => setImmediate(r)); if (n === relay.wire.length) return; } };
+  const settle = async () => { for (let i = 0; i < 100; i++) { const n = relay.wire.length; await host.rt.idle(); await Promise.all(all.map((o) => o.q)); await new Promise((r) => setTimeout(r, 120)); if (n === relay.wire.length && all.every((o) => !o.outbox.length)) return; } };
   const code = await host.host();
   await ann.join(code); await bob.join(code); await settle();
   await host.sit('austria'); await ann.sit('france'); await bob.sit('prussia'); await settle();
@@ -34,6 +34,7 @@ test('online: letters and hands stay with their owners', async () => {
   }
   assert.ok(host.priv.austria.intel.some((h) => h.power === 'france'), 'the spy report reached Austria only');
   assert.ok(!ann.priv.france.intel.some((h) => h.via === 'spy' && h.power === 'france'));
+  assert.equal(relay.refused || 0, 0, 'the paced queue stays within the server\'s rate limit');
   assert.equal(host.fingerprint(), ann.fingerprint());
   assert.equal(ann.fingerprint(), bob.fingerprint());
 });

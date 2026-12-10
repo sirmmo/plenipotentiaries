@@ -426,7 +426,7 @@ function paneMap() {
   const canvas = h('canvas.map', { 'aria-label': t('map.aria') });
   const legend = h('div.legend',
     h('span', h('i.tok'), t('map.legend.token')), h('span', h('i.ring'), t('map.legend.pending')), h('span', h('i.seal'), t('map.legend.treaty')), h('span', h('i.front'), t('map.legend.front')));
-  const zoom = h('div.zoom', h('button', { type: 'button', 'aria-label': t('map.zoomin'), onclick: () => app.map?.zoom(1.4) }, '+'), h('button', { type: 'button', 'aria-label': t('map.zoomout'), onclick: () => app.map?.zoom(1 / 1.4) }, '−'), h('button', { type: 'button', onclick: () => app.map?.fit() }, t('map.fit')));
+  const zoom = h('div.zoom', h('button', { type: 'button', 'aria-label': t('map.zoomin'), onclick: () => app.map?.zoom(1.4) }, '+'), h('button', { type: 'button', 'aria-label': t('map.zoomout'), onclick: () => app.map?.zoom(1 / 1.4) }, '−'), h('button', { type: 'button', 'aria-label': t('map.fit'), title: t('map.fit'), onclick: () => app.map?.fit() }, '⤢'));
   app.map = createMap(canvas, { G: app.G, look: app.look, name: (r) => N(r.name), onPick: (id) => id && regionSheet(id) });
   return [h('div.map-wrap', canvas, zoom), legend, h('p.credits-line', t('map.credits'))];
 }

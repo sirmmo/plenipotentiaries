@@ -18,8 +18,11 @@ export function createMap(canvas, opts) {
   const regions = Object.values(G.regions).map((r) => ({ ...r, xy: proj(r.lat, r.lon) }));
   const fieldRegions = regions.filter((r) => r.value > 0);
   // The view: the places' box, with a margin, fitted to the canvas.
-  const xs = regions.map((r) => r.xy[0]); const ys = regions.map((r) => r.xy[1]);
-  const box = { x0: Math.max(0, Math.min(...xs) - 60), y0: Math.max(0, Math.min(...ys) - 60), x1: Math.min(P.width, Math.max(...xs) + 60), y1: Math.min(P.height, Math.max(...ys) + 60) };
+  // The view opens on the contested places (those with a value), with a margin.
+  const inBox = fieldRegions.length ? fieldRegions : regions;
+  const xs = inBox.map((r) => r.xy[0]); const ys = inBox.map((r) => r.xy[1]);
+  const m = Math.max(40, (Math.max(...xs) - Math.min(...xs)) * 0.08);
+  const box = { x0: Math.max(0, Math.min(...xs) - m), y0: Math.max(0, Math.min(...ys) - m), x1: Math.min(P.width, Math.max(...xs) + m), y1: Math.min(P.height, Math.max(...ys) + m) };
   const view = { s: 1, x: 0, y: 0 };
   let W = 0; let H = 0; let dpr = 1;
   let field = null; let fieldKey = '';

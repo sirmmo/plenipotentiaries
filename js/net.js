@@ -111,7 +111,9 @@ function lobby(app, rt, oc) {
         h('label', t('setup.preset'), h('select', { 'data-field': 'preset', onchange: (e) => { settings.preset = e.target.value; } }, Object.values(G.presets).map((pr) => h('option', { value: pr.id, selected: pr.id === settings.preset }, N(pr.name))))),
         h('label', t('setup.timer'), h('select', { 'data-field': 'timer', onchange: (e) => { settings.timer = Number(e.target.value); } }, [0, 120, 180, 300, 600].map((n) => h('option', { value: n, selected: n === settings.timer }, n ? t('setup.timer.min', { n: n / 60 }) : t('setup.timer.none'))))),
         h('button.primary', { type: 'button', 'data-act': 'begin', disabled: !!oc.S, onclick: () => {
-          const toggles = { ...(settings.timer ? { timers: true } : {}), llm: app.settings.llm !== 'off' && !!createVoiceFor(app) };
+          app.voice = createVoiceFor(app);
+          oc.opts.voice = app.voice || undefined;
+          const toggles = { ...(settings.timer ? { timers: true } : {}), llm: app.settings.llm !== 'off' && !!app.voice };
           oc.begin({ seed: `${rt.room}-${Date.now().toString(36)}`, preset: settings.preset, toggles, timer: settings.timer, rounds: G.presets[settings.preset]?.rounds || undefined });
         } }, t('online.begin'))) : h('p.hint', oc.S ? t('online.dealing') : t('online.waithost')));
   };

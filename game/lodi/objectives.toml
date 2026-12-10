@@ -141,8 +141,8 @@ source = "L-LOMBARD"
 id = "ven-cremona"
 power = "venice"
 kind = "territory"
-weight = 8
-draw = 2
+weight = 6
+draw = 1
 forms = [{ clause = "cremona-venice", share = 1 }]
 source = "L-LOMBARD"
 
@@ -150,8 +150,8 @@ source = "L-LOMBARD"
 id = "ven-ghiara"
 power = "venice"
 kind = "territory"
-weight = 8
-draw = 2
+weight = 6
+draw = 1
 forms = [{ clause = "ghiara-venice", share = 1 }]
 source = "L-LOMBARD"
 
@@ -170,7 +170,7 @@ id = "ven-galleys"
 power = "venice"
 kind = "guarantee"
 weight = 8
-draw = 2
+draw = 3
 forms = [{ clause = "naval-subsidy", share = 1 }]
 source = "L-OTTOMAN"
 
@@ -189,7 +189,7 @@ id = "ven-league"
 power = "venice"
 kind = "guarantee"
 weight = 10
-draw = 1
+draw = 3
 forms = [{ clause = "league-25", share = 1 }, { clause = "league-short", share = 0.5 }]
 source = "L-LEAGUE"
 
@@ -216,7 +216,7 @@ id = "flo-pescaia"
 power = "florence"
 kind = "territory"
 weight = 12
-draw = 2
+draw = 1
 forms = [{ clause = "pescaia-florence", share = 1 }]
 source = "L-TUSCANY"
 
@@ -299,7 +299,7 @@ source = "L-LEAGUE"
 id = "nap-pescaia"
 power = "naples"
 kind = "fortress"
-weight = 20
+weight = 15
 fixed = true
 forms = [{ clause = "pescaia-naples", share = 1 }]
 source = "L-TUSCANY"
@@ -308,7 +308,7 @@ source = "L-TUSCANY"
 id = "nap-free-hand"
 power = "naples"
 kind = "principle"
-weight = 20
+weight = 15
 fixed = true
 name = { en = "A free hand against Genoa", it = "Mano libera contro Genova" }
 forms = [{ clause = "exclusions", share = 1 }]
