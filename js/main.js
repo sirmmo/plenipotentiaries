@@ -459,7 +459,10 @@ function regionSheet(id) {
 export function letterText(l) {
   const b = l.body || {};
   if (b.text) return b.text;
-  if (b.template) return t(`letter.${b.template}`, { clauses: (b.offer || []).map(clauseName).join('; '), from: N(P(l.from).envoy) || pname(l.from) });
+  if (b.template) {
+    const names = (ids) => (ids || []).map(clauseName).join('; ');
+    return t(`letter.${b.template}`, { clauses: names(b.offer), hurts: names(b.hurts), added: names(b.added), from: N(P(l.from).envoy) || pname(l.from) });
+  }
   return '';
 }
 
@@ -797,7 +800,8 @@ function renderDebrief() {
   const scoreRow = (p) => {
     const s = R.powers[p];
     if (!s) return h('tr', h('td', pname(p)), h('td', { colspan: 3 }, t('debrief.unrevealed')));
-    const extra = r1(s.durable + s.opinion + s.refuse + s.collapse);
+    // What the bonuses and penalties actually changed, after the score's bounds (0 to 100).
+    const extra = r1(s.total - s.base);
     const detail = `${t('debrief.durablecol')} ${s.durable ? `+${s.durable}` : '0'} · ${t('debrief.opinion')} ${s.opinion > 0 ? '+' : ''}${s.opinion} · ${t('debrief.penalty')} ${r1(s.refuse + s.collapse)}`;
     return h(`tr${app.humans.includes(p) ? '.me' : ''}`, { 'data-score': p },
       h('td', svg(seal(P(p).colour, initial(p), 22)), ' ', pname(p), app.humans.includes(p) ? ' ✦' : '', s.tampered ? ' ⚠' : s.humiliated ? h('small', ` (${t('debrief.humiliated')})`) : ''),

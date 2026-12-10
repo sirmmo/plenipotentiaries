@@ -33,14 +33,16 @@ stall_exhaustion = 1
 final_rounds = 3
 
 [score]
-durable_bonus = 5
+durable_bonus = 4
 humiliation = 7
-opinion_bonus = 5
+opinion_bonus = 4
 collapse_penalty = 15
 collapse_share = 0.5
+status_quo = 0.35
 
 [hand]
 draw = $draw
+conflict = 3
 
 [agenda]
 per_round = 7

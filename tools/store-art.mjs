@@ -27,15 +27,15 @@ body { margin: 0; }
 .frame { width: var(--w); height: var(--h); position: relative; overflow: hidden; display: flex; align-items: center; gap: 48px; padding: 0 80px; box-sizing: border-box;
   background: radial-gradient(ellipse at 30% 20%, #f8f1de, #e8dcc0 70%); color: #2b2118; font-family: 'Newsreader', serif; }
 .frame.lodi { background: radial-gradient(ellipse at 30% 20%, #f2e5c6, #dcc79c 70%); }
-.text { flex: 1.1; }
-h1 { font-family: 'Bodoni Moda', serif; font-size: 96px; line-height: 1; margin: 0 0 18px; }
+.text { flex: 0 0 auto; max-width: 600px; }
+h1 { font-family: 'Bodoni Moda', serif; font-size: 74px; line-height: 1; margin: 0 0 18px; }
 .lodi h1, h2.r { font-family: 'Cinzel', serif; }
 h2 { font-family: 'Bodoni Moda', serif; font-size: 54px; margin: 0 0 16px; line-height: 1.1; }
 p { font-size: 34px; font-style: italic; margin: 0; color: #5b4a35; line-height: 1.3; }
-.phones { flex: 1.6; display: flex; gap: 28px; justify-content: center; align-items: center; }
-.phone { width: 300px; border-radius: 34px; border: 12px solid #2b2118; box-shadow: 0 24px 60px rgba(40,25,10,.35); background: #2b2118; }
+.phones { flex: 1 1 auto; min-width: 0; display: flex; gap: 24px; justify-content: center; align-items: center; }
+.phone { width: 280px; flex: none; border-radius: 34px; border: 12px solid #2b2118; box-shadow: 0 24px 60px rgba(40,25,10,.35); background: #2b2118; }
 .phone img { width: 100%; display: block; border-radius: 22px; }
-.phone.big { width: 340px; }
+.phone.big { width: 320px; }
 .rule { height: 3px; width: 220px; background: #b8912f; margin: 20px 0; }
 `;
 const phones = (imgs, big = 1) => `<div class="phones">${imgs.filter(Boolean).map((s, i) => `<div class="phone${i === big ? ' big' : ''}"><img src="${s}"></div>`).join('')}</div>`;
@@ -55,7 +55,9 @@ async function render(html, w, h, file) {
 await render(slide(1920, 1080, '', 'Plenipotentiaries', 'The war is over. The peace is not.<br>Vienna 1815 · Lodi 1454', [V(/hall-session1/), V(/map/), L(/hall-session1/)], 'h1'), 1920, 1080, 'cover.png');
 await render(slide(1920, 600, '', 'Plenipotentiaries', 'The war is over. The peace is not.', [V(/map/), L(/map/)], 'h1'), 1920, 600, 'itch-banner.png');
 await render(slide(960, 300, '', 'Plenipotentiaries', 'Diplomacy at the end of a war', [], 'h1'), 960, 300, 'itch-banner-960.png');
-await render(`<html><head><style>${css} .frame{padding:0 30px;gap:20px} h1{font-size:54px} p{font-size:22px} .phone{width:170px;border-width:7px;border-radius:20px}</style></head><body><div class="frame" style="--w:630px;--h:500px"><div class="text"><h1>Plenipotentiaries</h1><div class="rule"></div><p>Vienna 1815 · Lodi 1454</p></div>${phones([V(/hall-session1/)], 0)}</div></body></html>`, 630, 500, 'itch-cover.png');
+await render(`<html><head><style>${css} .frame{padding:0 40px;justify-content:center;text-align:center;flex-direction:column;gap:6px} h1{font-size:62px;margin:0} p{font-size:24px} .rule{margin:14px auto}</style></head><body><div class="frame" style="--w:630px;--h:500px">
+  <svg width="120" height="120" viewBox="0 0 100 100"><polygon points="${Array.from({ length: 18 }, (_, i) => { const a = (i / 18) * Math.PI * 2; const r = 44 + (i % 2) * 4; return `${(50 + Math.cos(a) * r).toFixed(1)},${(50 + Math.sin(a) * r).toFixed(1)}`; }).join(' ')}" fill="#6e1d17"/><circle cx="50" cy="50" r="36" fill="#9b2c22"/><circle cx="50" cy="50" r="29" fill="none" stroke="#6e1d17" stroke-width="3"/><text x="50" y="63" text-anchor="middle" font-size="36" font-family="Bodoni Moda" fill="#f4ecd9">P</text></svg>
+  <h1>Plenipotentiaries</h1><div class="rule"></div><p>The war is over. The peace is not.<br>Vienna 1815 · Lodi 1454</p></div></body></html>`, 630, 500, 'itch-cover.png');
 const slides = [
   ['', 'Secret instructions', 'Lands, fortresses, money, principles: partial gains count partially.', [V(/instructions/), V(/hall-session1/), V(/clause-picker/)]],
   ['', 'The front, the occupations, the treaty', 'The armies stand where the ceasefire left them.', [V(/map/), V(/session-summary/), L(/map/)]],

@@ -8,7 +8,7 @@
 id = "aus-italy"
 power = "austria"
 kind = "territory"
-weight = 20
+weight = 10
 fixed = true
 forms = [{ clause = "lombardy-austria" }]
 source = "V-ITALY"
@@ -16,7 +16,7 @@ source = "V-ITALY"
 id = "aus-contain-russia"
 power = "austria"
 kind = "security"
-weight = 15
+weight = 10
 fixed = true
 name = { en = "Contain Russia in Poland", it = "Contenere la Russia in Polonia" }
 forms = [{ clause = "poland-partition", share = 1 }, { clause = "poland-independent", share = 0.8 }, { clause = "poland-kingdom", share = 0.4 }]
@@ -25,7 +25,7 @@ source = "V-POL"
 id = "aus-saxony-buffer"
 power = "austria"
 kind = "security"
-weight = 15
+weight = 9
 draw = 3
 name = { en = "Keep Prussia out of Dresden", it = "Tenere la Prussia fuori da Dresda" }
 avoid = [{ clause = "saxony-all", share = 1 }, { clause = "saxony-rhine", share = 1 }, { clause = "saxony-part", share = 0.4 }]
@@ -34,16 +34,16 @@ source = "V-SAX"
 id = "aus-tarnopol"
 power = "austria"
 kind = "territory"
-weight = 8
-draw = 2
+weight = 5
+draw = 1
 forms = [{ clause = "tarnopol-austria" }]
 source = "V-POL"
 [[objective]]
 id = "aus-presidency"
 power = "austria"
 kind = "prestige"
-weight = 15
-draw = 3
+weight = 6
+draw = 1.5
 name = { en = "Preside over Germany", it = "Presiedere la Germania" }
 forms = [{ clause = "confed-loose", share = 1 }, { clause = "confed-empire", share = 1 }, { clause = "confed-strong", share = 0.4 }]
 source = "V-GERMANY"
@@ -51,7 +51,7 @@ source = "V-GERMANY"
 id = "aus-mainz"
 power = "austria"
 kind = "fortress"
-weight = 8
+weight = 5
 draw = 2
 name = { en = "No Prussian Mainz", it = "Niente Magonza prussiana" }
 avoid = [{ clause = "mainz-prussia" }]
@@ -60,23 +60,23 @@ source = "V-RHINE"
 id = "aus-legations"
 power = "austria"
 kind = "fortress"
-weight = 6
-draw = 1
+weight = 4
+draw = 0.5
 forms = [{ clause = "legations-austria", share = 1 }, { clause = "legations-pope", share = 0.4 }]
 source = "V-ITALY"
 [[objective]]
 id = "aus-parma"
 power = "austria"
 kind = "dynasty"
-weight = 6
-draw = 1
+weight = 4
+draw = 0.5
 forms = [{ clause = "parma-marielouise" }]
 source = "V-ITALY"
 [[objective]]
 id = "aus-salzburg"
 power = "austria"
 kind = "territory"
-weight = 8
+weight = 5
 draw = 2
 forms = [{ clause = "salzburg-austria" }]
 source = "V-RHINE"
@@ -84,15 +84,15 @@ source = "V-RHINE"
 id = "aus-triple"
 power = "austria"
 kind = "guarantee"
-weight = 8
-draw = 1
+weight = 5
+draw = 0.5
 forms = [{ clause = "triple-alliance" }]
 source = "V-FRANCE"
 [[objective]]
 id = "aus-krakow"
 power = "austria"
 kind = "territory"
-weight = 6
+weight = 4
 draw = 1
 forms = [{ clause = "krakow-austria", share = 1 }, { clause = "krakow-free", share = 0.7 }]
 source = "V-POL"
@@ -120,16 +120,16 @@ source = "V-LOW"
 id = "bri-slave"
 power = "britain"
 kind = "principle"
-weight = 15
+weight = 24
 fixed = true
 name = { en = "End the slave trade", it = "Porre fine alla tratta" }
-forms = [{ clause = "slave-abolition", share = 1 }, { clause = "slave-boycott", share = 0.7 }, { clause = "slave-declaration", share = 0.5 }]
+forms = [{ clause = "slave-abolition", share = 1 }, { clause = "slave-boycott", share = 0.7 }, { clause = "slave-declaration", share = 0.65 }]
 source = "V-SLAVE"
 [[objective]]
 id = "bri-poland"
 power = "britain"
 kind = "security"
-weight = 12
+weight = 11
 draw = 2
 name = { en = "No Russian Poland reaching into Germany", it = "Nessuna Polonia russa fin dentro la Germania" }
 forms = [{ clause = "poland-partition", share = 1 }, { clause = "poland-independent", share = 1 }, { clause = "poland-kingdom", share = 0.4 }]
@@ -138,7 +138,7 @@ source = "V-POL"
 id = "bri-hanover"
 power = "britain"
 kind = "dynasty"
-weight = 6
+weight = 5
 draw = 1
 forms = [{ clause = "hanover-kingdom" }]
 source = "V-NORTH"
@@ -146,48 +146,48 @@ source = "V-NORTH"
 id = "bri-eastfrisia"
 power = "britain"
 kind = "territory"
-weight = 5
-draw = 1
+weight = 4
+draw = 0.5
 forms = [{ clause = "eastfrisia-hanover" }]
 source = "V-NORTH"
 [[objective]]
 id = "bri-ionian"
 power = "britain"
 kind = "territory"
-weight = 6
-draw = 1
+weight = 5
+draw = 0.5
 forms = [{ clause = "ionian-britain" }]
 source = "V-DYN"
 [[objective]]
 id = "bri-genoa"
 power = "britain"
 kind = "security"
-weight = 6
-draw = 1
+weight = 4
+draw = 0.5
 forms = [{ clause = "genoa-sardinia" }]
 source = "V-ITALY"
 [[objective]]
 id = "bri-luxembourg"
 power = "britain"
 kind = "fortress"
-weight = 6
-draw = 1
+weight = 5
+draw = 0.5
 forms = [{ clause = "luxembourg-netherlands" }]
 source = "V-LOW"
 [[objective]]
 id = "bri-rivers"
 power = "britain"
 kind = "trade"
-weight = 6
-draw = 1
+weight = 5
+draw = 0.5
 forms = [{ clause = "rivers-free" }]
 source = "V-RIVERS"
 [[objective]]
 id = "bri-saxony"
 power = "britain"
 kind = "security"
-weight = 8
-draw = 1
+weight = 6
+draw = 2
 name = { en = "Satisfy Prussia in Saxony", it = "Soddisfare la Prussia in Sassonia" }
 forms = [{ clause = "saxony-part", share = 1 }, { clause = "saxony-all", share = 0.6 }]
 source = "V-SAX"
@@ -197,7 +197,7 @@ source = "V-SAX"
 id = "rus-poland"
 power = "russia"
 kind = "territory"
-weight = 20
+weight = 10
 fixed = true
 name = { en = "A Kingdom of Poland under the tsar", it = "Un Regno di Polonia sotto lo zar" }
 forms = [{ clause = "poland-kingdom", share = 1 }, { clause = "poland-partition", share = 0.4 }, { clause = "poland-independent", share = 0.2 }]
@@ -215,7 +215,7 @@ source = "V-SAX"
 id = "rus-thorn"
 power = "russia"
 kind = "fortress"
-weight = 5
+weight = 4
 draw = 1
 forms = [{ clause = "thorn-russia", share = 1 }, { clause = "thorn-free", share = 0.6 }]
 source = "V-POL"
@@ -223,7 +223,7 @@ source = "V-POL"
 id = "rus-posen"
 power = "russia"
 kind = "territory"
-weight = 8
+weight = 5
 draw = 2
 forms = [{ clause = "posen-russia" }]
 source = "V-POL"
@@ -231,7 +231,7 @@ source = "V-POL"
 id = "rus-krakow"
 power = "russia"
 kind = "territory"
-weight = 6
+weight = 5
 draw = 1
 forms = [{ clause = "krakow-russia", share = 1 }, { clause = "krakow-free", share = 0.6 }]
 source = "V-POL"
@@ -239,8 +239,8 @@ source = "V-POL"
 id = "rus-tarnopol"
 power = "russia"
 kind = "territory"
-weight = 5
-draw = 1
+weight = 3
+draw = 2
 name = { en = "Keep Tarnopol", it = "Tenere Tarnopol" }
 avoid = [{ clause = "tarnopol-austria" }]
 source = "V-POL"
@@ -248,24 +248,24 @@ source = "V-POL"
 id = "rus-swiss"
 power = "russia"
 kind = "principle"
-weight = 6
-draw = 2
+weight = 4
+draw = 1
 forms = [{ clause = "swiss-neutral" }]
 source = "V-SWISS"
 [[objective]]
 id = "rus-marriage"
 power = "russia"
 kind = "marriage"
-weight = 5
-draw = 1
+weight = 4
+draw = 0.5
 forms = [{ clause = "orange-marriage" }]
 source = "V-DYN"
 [[objective]]
 id = "rus-germany"
 power = "russia"
 kind = "principle"
-weight = 6
-draw = 1
+weight = 8
+draw = 2
 forms = [{ clause = "confed-strong", share = 1 }, { clause = "confed-loose", share = 0.4 }]
 source = "V-GERMANY"
 [[objective]]
@@ -280,8 +280,8 @@ source = "V-RANK"
 id = "rus-slave"
 power = "russia"
 kind = "principle"
-weight = 4
-draw = 1
+weight = 6
+draw = 2
 forms = [{ clause = "slave-declaration", share = 1 }, { clause = "slave-abolition", share = 1 }]
 source = "V-SLAVE"
 
@@ -290,7 +290,7 @@ source = "V-SLAVE"
 id = "pru-saxony"
 power = "prussia"
 kind = "territory"
-weight = 25
+weight = 15
 fixed = true
 name = { en = "Saxony", it = "La Sassonia" }
 forms = [{ clause = "saxony-all", share = 1 }, { clause = "saxony-rhine", share = 0.9 }, { clause = "saxony-part", share = 0.65 }]
@@ -299,7 +299,7 @@ source = "V-SAX"
 id = "pru-rhine"
 power = "prussia"
 kind = "territory"
-weight = 20
+weight = 10
 fixed = true
 forms = [{ clause = "rhine-prussia" }]
 source = "V-RHINE"
@@ -307,31 +307,31 @@ source = "V-RHINE"
 id = "pru-mainz"
 power = "prussia"
 kind = "fortress"
-weight = 10
-draw = 2
+weight = 6
+draw = 4
 forms = [{ clause = "mainz-prussia", share = 1 }, { clause = "mainz-federal", share = 0.6 }]
 source = "V-RHINE"
 [[objective]]
 id = "pru-posen"
 power = "prussia"
 kind = "territory"
-weight = 10
-draw = 2
+weight = 16
+draw = 4
 forms = [{ clause = "posen-prussia" }]
 source = "V-POL"
 [[objective]]
 id = "pru-thorn"
 power = "prussia"
 kind = "fortress"
-weight = 6
-draw = 1
+weight = 9
+draw = 2
 forms = [{ clause = "thorn-prussia" }]
 source = "V-POL"
 [[objective]]
 id = "pru-pomerania"
 power = "prussia"
 kind = "territory"
-weight = 8
+weight = 5
 draw = 2
 forms = [{ clause = "pomerania-prussia" }]
 source = "V-NORTH"
@@ -339,7 +339,7 @@ source = "V-NORTH"
 id = "pru-germany"
 power = "prussia"
 kind = "principle"
-weight = 8
+weight = 6
 draw = 1
 forms = [{ clause = "confed-strong", share = 1 }, { clause = "confed-loose", share = 0.6 }]
 source = "V-GERMANY"
@@ -347,7 +347,7 @@ source = "V-GERMANY"
 id = "pru-luxembourg"
 power = "prussia"
 kind = "fortress"
-weight = 6
+weight = 4
 draw = 1
 forms = [{ clause = "luxembourg-prussia", share = 1 }, { clause = "luxembourg-netherlands", share = 0.5 }]
 source = "V-LOW"
@@ -355,16 +355,16 @@ source = "V-LOW"
 id = "pru-indemnity"
 power = "prussia"
 kind = "indemnity"
-weight = 8
-draw = 1
+weight = 5
+draw = 2
 forms = [{ clause = "indemnity-high", share = 1 }, { clause = "indemnity-low", share = 0.5 }]
 source = "V-FRANCE"
 [[objective]]
 id = "pru-saar"
 power = "prussia"
 kind = "territory"
-weight = 6
-draw = 1
+weight = 8
+draw = 2
 forms = [{ clause = "france-1790" }]
 source = "V-FRANCE"
 
@@ -373,7 +373,7 @@ source = "V-FRANCE"
 id = "fra-seat"
 power = "france"
 kind = "prestige"
-weight = 20
+weight = 14
 fixed = true
 name = { en = "A seat among the great powers", it = "Un posto tra le grandi potenze" }
 forms = [{ clause = "france-equal" }]
@@ -391,7 +391,7 @@ source = "V-SAX"
 id = "fra-murat"
 power = "france"
 kind = "dynasty"
-weight = 15
+weight = 12
 draw = 3
 name = { en = "Murat out of Naples", it = "Murat fuori da Napoli" }
 forms = [{ clause = "naples-ferdinand" }]
@@ -400,7 +400,7 @@ source = "V-ITALY"
 id = "fra-1792"
 power = "france"
 kind = "territory"
-weight = 12
+weight = 11
 draw = 2
 forms = [{ clause = "france-1792" }]
 source = "V-FRANCE"
@@ -408,7 +408,7 @@ source = "V-FRANCE"
 id = "fra-no-indemnity"
 power = "france"
 kind = "indemnity"
-weight = 10
+weight = 13
 draw = 2
 name = { en = "Pay nothing", it = "Non pagare nulla" }
 avoid = [{ clause = "indemnity-high", share = 1 }, { clause = "indemnity-low", share = 0.5 }]
@@ -417,7 +417,7 @@ source = "V-FRANCE"
 id = "fra-no-occupation"
 power = "france"
 kind = "security"
-weight = 8
+weight = 9
 draw = 1
 name = { en = "No foreign army on French soil", it = "Nessun esercito straniero sul suolo francese" }
 avoid = [{ clause = "france-occupation" }]
@@ -426,7 +426,7 @@ source = "V-FRANCE"
 id = "fra-parma"
 power = "france"
 kind = "dynasty"
-weight = 5
+weight = 4
 draw = 1
 forms = [{ clause = "parma-bourbon" }]
 source = "V-ITALY"
@@ -450,7 +450,7 @@ source = "V-FRANCE"
 id = "fra-slave-slow"
 power = "france"
 kind = "trade"
-weight = 6
+weight = 7
 draw = 1
 name = { en = "No immediate abolition", it = "Nessuna abolizione immediata" }
 avoid = [{ clause = "slave-abolition", share = 1 }, { clause = "slave-boycott", share = 0.6 }]
@@ -459,10 +459,67 @@ source = "V-SLAVE"
 id = "fra-poland"
 power = "france"
 kind = "security"
-weight = 5
+weight = 4
 draw = 1
 forms = [{ clause = "poland-partition", share = 1 }, { clause = "poland-independent", share = 1 }]
 source = "V-POL"
+
+[[objective]]
+id = "aus-saxony-whole"
+power = "austria"
+kind = "security"
+weight = 16
+draw = 4
+name = { en = "Saxony whole, for its king", it = "La Sassonia intera, al suo re" }
+forms = [{ clause = "saxony-intact", share = 1 }, { clause = "saxony-part", share = 0.3 }]
+source = "V-SAX"
+[[objective]]
+id = "aus-mainz-bavaria"
+power = "austria"
+kind = "fortress"
+weight = 6
+draw = 2
+name = { en = "Mainz for Bavaria", it = "Magonza alla Baviera" }
+forms = [{ clause = "mainz-bavaria", share = 1 }, { clause = "mainz-federal", share = 0.3 }]
+source = "V-RHINE"
+
+# ---- Aims that cut across the consensus (each power's instructions are not only its gains) --
+[[objective]]
+id = "aus-murat-treaty"
+power = "austria"
+kind = "dynasty"
+weight = 4
+draw = 1
+name = { en = "Honour the treaty with Murat", it = "Onorare il trattato con Murat" }
+avoid = [{ clause = "naples-ferdinand" }]
+source = "V-ITALY"
+[[objective]]
+id = "pru-no-france"
+power = "prussia"
+kind = "prestige"
+weight = 5
+draw = 1
+name = { en = "Keep France out of the inner circle", it = "Tenere la Francia fuori dal cerchio ristretto" }
+avoid = [{ clause = "france-equal" }]
+source = "V-FRANCE"
+[[objective]]
+id = "rus-no-france"
+power = "russia"
+kind = "prestige"
+weight = 4
+draw = 1
+name = { en = "The victors decide, not France", it = "Decidono i vincitori, non la Francia" }
+avoid = [{ clause = "france-equal", share = 0.6 }, { clause = "triple-alliance", share = 1 }]
+source = "V-FRANCE"
+[[objective]]
+id = "fra-italy"
+power = "france"
+kind = "security"
+weight = 8
+draw = 2
+name = { en = "Less Austria in Italy", it = "Meno Austria in Italia" }
+avoid = [{ clause = "legations-austria", share = 1 }, { clause = "lombardy-austria", share = 0.4 }, { clause = "parma-marielouise", share = 0.5 }]
+source = "V-ITALY"
 
 # ---- The lesser states -----------------------------------------------------------------------
 [[objective]]
@@ -597,7 +654,7 @@ kind = "trade"
 weight = 10
 fixed = true
 name = { en = "Keep the trade for now", it = "Tenere la tratta per ora" }
-avoid = [{ clause = "slave-abolition", share = 1 }, { clause = "slave-boycott", share = 0.7 }]
+avoid = [{ clause = "slave-abolition", share = 1 }, { clause = "slave-boycott", share = 0.7 }, { clause = "slave-declaration", share = 0.2 }]
 source = "V-SLAVE"
 [[objective]]
 id = "por-slave"
@@ -606,7 +663,7 @@ kind = "trade"
 weight = 15
 fixed = true
 name = { en = "Keep the trade south of the Equator", it = "Tenere la tratta a sud dell'Equatore" }
-avoid = [{ clause = "slave-abolition", share = 1 }, { clause = "slave-boycott", share = 0.7 }]
+avoid = [{ clause = "slave-abolition", share = 1 }, { clause = "slave-boycott", share = 0.7 }, { clause = "slave-declaration", share = 0.2 }]
 source = "V-SLAVE"
 [[objective]]
 id = "pap-legations"
