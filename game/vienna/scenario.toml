@@ -80,7 +80,7 @@ needs = ["events"]
 id = "salon"
 name = { en = "Salon", it = "Salotto" }
 about = { en = "Short and gentle: six sessions, helpful bots, everyone's historical aims in the open, no spies or gifts, a slow war clock.", it = "Breve e gentile: sei sessioni, bot disponibili, gli obiettivi storici di tutti allo scoperto, niente spie né doni, un orologio della guerra lento." }
-toggles = { open_aims = true, spies = false, bribes = false, letters = false, threats = false, durable = true }
+toggles = { open_aims = true, spies = false, bribes = false, letters = false, threats = false, durable = true, guide = true }
 difficulty = "easy"
 rounds = 6
 speed = 0.5
@@ -88,12 +88,12 @@ speed = 0.5
 id = "congress"
 name = { en = "Congress", it = "Congresso" }
 about = { en = "The standard game: nine sessions, every tool of influence, objectives secret.", it = "La partita normale: nove sessioni, tutti gli strumenti d'influenza, obiettivi segreti." }
-toggles = { open_aims = false }
+toggles = { open_aims = false, guide = true }
 difficulty = "normal"
 [[preset]]
 id = "machiavelli"
 name = { en = "Machiavelli", it = "Machiavelli" }
 about = { en = "Hidden objectives, spies and bribes everywhere, a fast war clock, cunning bots.", it = "Obiettivi nascosti, spie e corruzione ovunque, un orologio della guerra veloce, bot astuti." }
-toggles = { open_aims = false, spies = true, bribes = true, letters = true, threats = true }
+toggles = { open_aims = false, spies = true, bribes = true, letters = true, threats = true, guide = false }
 difficulty = "hard"
 speed = 1.5
