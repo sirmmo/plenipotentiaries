@@ -17,7 +17,7 @@ const base = process.env.URL || 'http://127.0.0.1:8941/';
 const out = `${outRoot}/${scenario}-${tag}-${lang}`;
 mkdirSync(out, { recursive: true });
 const browser = await chromium.launch();
-const ctx = await browser.newContext({ viewport: phone ? { width: 390, height: 844 } : { width: 1366, height: 860 }, hasTouch: phone, isMobile: phone, locale: lang });
+const ctx = await browser.newContext({ viewport: phone ? { width: 390, height: 844 } : { width: 1366, height: 768 }, hasTouch: phone, isMobile: phone, locale: lang });
 const p = await ctx.newPage();
 const errors = [];
 p.on('pageerror', (e) => errors.push(`pageerror: ${e.message}`));
@@ -80,6 +80,18 @@ await p.click('[data-act="start"]');
 await p.waitForSelector('.letter-paper');
 await shot('instructions');
 await p.click('.sheet-foot button.primary');
+// The guided first session starts on a first game: look at it, follow its first step, then skip it.
+await p.waitForSelector('.tour-bubble', { timeout: 5000 });
+await shot('tour');
+await p.click('[data-act="tour-next"]');
+await p.waitForTimeout(200);
+await shot('tour-step2');
+await p.click('[data-act="tour-skip"]');
+// Narrow screens show one view at a time (the tabs below); wide ones show the map, letters and treaty in the right column.
+const view = async (id) => {
+  if (await p.isVisible('.tabs')) await p.click(`.tabs [data-tab="${id}"]`);
+  else if (id !== 'hall' && id !== 'dossier') await p.click(`.rtabs [data-rtab="${id}"]`);
+};
 
 const state = () => p.evaluate(() => { const S = window.__pleni.ctl?.S; return S ? { phase: S.phase, round: S.round, me: window.__pleni.me } : { phase: 'none' }; });
 let wrote = false; let balled = false; let shotsTaken = new Set();
@@ -92,6 +104,11 @@ for (let guard = 0; guard < 400; guard++) {
     const kind = await veil.getAttribute('class');
     if (/gazette/.test(kind) && !shotsTaken.has('summary')) { shotsTaken.add('summary'); await shot('session-summary'); }
     if (/plenary|plenaria|Plenum/i.test(title)) { await shot('plenary'); await p.click('.veil .sheet-foot button.primary'); continue; }
+    if (await p.$('.veil [data-act="confirm-done"]')) {
+      if (!shotsTaken.has('confirm')) { shotsTaken.add('confirm'); await shot('confirm-end'); }
+      await p.click('.veil [data-act="confirm-done"]');
+      continue;
+    }
     await p.click('.veil .sheet-head .close');
     continue;
   }
@@ -115,7 +132,9 @@ for (let guard = 0; guard < 400; guard++) {
     }
     if (!wrote) {
       wrote = true;
-      await p.click('.tabs [data-tab="letters"]');
+      await view('dossier');
+      await shot('instructions-panel');
+      await view('letters');
       await shot('letters');
       const first = await p.$('.letter-row button');
       if (first) { await first.click(); await p.waitForSelector('.letter-paper'); await shot('letter'); await p.click('.veil .sheet-head .close'); }
@@ -126,9 +145,9 @@ for (let guard = 0; guard < 400; guard++) {
       await p.fill('[data-field="text"]', 'Excellency, shall we settle this between us before the others do?');
       await shot('write-letter');
       await p.click('.veil .sheet-foot button.primary');
-      if (phone) await p.click('.tabs [data-tab="map"]');   // on a desktop the map is always in view
+      await view('map');
       await shot('map');
-      await p.click('.tabs [data-tab="hall"]');
+      await view('hall');
       continue;
     }
     if (!balled && s.round >= 2) {
@@ -149,9 +168,8 @@ for (let guard = 0; guard < 400; guard++) {
       if (!shotsTaken.has('sign')) { shotsTaken.add('sign'); await shot('signatures'); }
       // Sign what is good or neutral for us; reject what harms us.
       const art = todo[0];
-      const bad = await art.$('.pkg-eff');
-      const txt = bad ? await bad.textContent() : '';
-      const btn = /−|Bad|Cattivo|Schlecht/.test(txt) ? await art.$('[data-reject]') : await art.$('[data-sign]');
+      const bad = await art.evaluate((e) => e.classList.contains('tone-bad'));
+      const btn = bad ? await art.$('[data-reject]') : await art.$('[data-sign]');
       if (btn) await btn.click(); else break;
       continue;
     }

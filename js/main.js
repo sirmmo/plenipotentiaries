@@ -6,7 +6,7 @@ import { loadGameUrl } from '../vendor/opencongress/src/browser.js';
 import { LocalCongress } from '../vendor/opencongress/src/local.js';
 import {
   waitingFor, toSign, netPublic, capacity, packageProblem, signersOf, objectiveShare, handShare, clauseOn,
-  promiseBroken, humiliated,
+  promiseBroken, humiliated, treatyFor,
 } from '../vendor/opencongress/src/congress.js';
 import { resolveToggles } from '../vendor/opencongress/src/game.js';
 import { h, $, svg, sheet, closeAllSheets, toast, store, fill } from './dom.js';
@@ -24,6 +24,7 @@ export const app = {
   scenarios: {}, sid: store.get('scenario', 'vienna'), G: null, look: null, ctl: null, mode: 'solo', humans: [], me: null,
   tab: 'hall', seen: null, map: null, voice: null, voiceProblem: null, setup: null, debriefed: false, unlocked: [],
   settings: store.get('settings', { llm: 'off', relay: '', model: '' }),
+  flags: { readInstr: false }, tour: null, rtab: 'map',
 };
 window.__pleni = app;
 
@@ -172,6 +173,8 @@ export function begin(ctl, mode, humans) {
   app.tab = 'hall';
   app.seen = { round: 0, log: 0, phase: '' };
   app.debriefed = false;
+  app.flags = { readInstr: false };
+  app.tour = null;
   app.voice = createVoiceFor(app);
   ctl.onChange = () => onChange();
   ctl.onLetter = (letter, q) => voiceLetter(letter, q);
@@ -274,8 +277,12 @@ function summaryIfNeeded() {
   if (seen.round === S0.round && seen.phase === S0.phase) return;
   const fresh = S0.log.slice(seen.log);
   const closed = seen.round && (S0.round !== seen.round || ['plenary', 'reveal'].includes(S0.phase));
-  app.seen = { round: S0.round, log: S0.log.length, phase: S0.phase };
-  if (closed && fresh.some((l) => ['passed', 'failed', 'stalled', 'front', 'event', 'collapse', 'deadline', 'mediator'].includes(l.k))) sessionSummary(fresh, seen.round);
+  const score = S0.phase === 'over' ? null : scoreSoFar();
+  app.seen = { round: S0.round, log: S0.log.length, phase: S0.phase, score: seen.score ?? score };
+  if (closed && fresh.some((l) => ['passed', 'failed', 'stalled', 'front', 'event', 'collapse', 'deadline', 'mediator'].includes(l.k))) {
+    sessionSummary(fresh, seen.round, { before: seen.score, after: score });
+    app.seen.score = score;
+  }
 }
 
 function phaseLabel(S0) {
@@ -291,32 +298,37 @@ export function renderCongress() {
   const me = app.me;
   const mine = S0.powers[me];
   const cal = app.G.scenario.calendar[S0.round - 1];
-  const waiting = waitingFor(app.G, S0);
-  const iWait = waiting.includes(me);
   const unread = myView().me.inbox.filter((l) => !l.read).length;
   const timeLeft = S0.ends ? Math.max(0, Math.round((S0.ends - Date.now()) / 1000)) : null;
+  const chip = (key, value, act) => h('button.stat', { type: 'button', 'data-stat': key, title: t(`term.${key}`), onclick: () => termSheet(key) },
+    h('span.stat-label', t(`stat.${key === 'treasury' ? 'money' : key}.short`)), ' ', h('strong', value));
   const bar = h('header.topbar',
     h('button.icon-btn', { type: 'button', 'aria-label': t('ui.menu'), 'data-act': 'menu', onclick: menuSheet }, svg(ICONS.menu)),
     h('div.tb-main',
       h('div.tb-line', svg(seal(P(me).colour, initial(me), 26)), h('strong', pname(me)), h('span.tb-sep', '·'), h('span', t('ui.session', { n: S0.round, of: S0.roundsMax })), cal ? h('span.tb-cal', N(cal)) : null),
-      h('div.tb-line.small', h('span.phase', phaseLabel(S0)), timeLeft !== null ? h('span.timer', `⏳ ${Math.floor(timeLeft / 60)}:${String(timeLeft % 60).padStart(2, '0')}`) : null,
-        h('span', { title: t('stat.money') }, '⚖ ', Math.round(mine.money)), h('span', { title: t('stat.opinion') }, '☉ ', Math.round(mine.opinion)), h('span', { title: t('stat.reputation') }, '✠ ', Math.round(mine.reputation)))),
-    S0.toggles.war_clock ? h('button.clock-btn', { type: 'button', title: t('war.clock'), onclick: warSheet }, svg(clockDial(S0.clock, app.G.war.collapse_at, app.G.war.resume_at)), h('span', `${S0.clock}/${app.G.war.collapse_at}`)) : null);
-  const doneBtn = ['talks', 'sign'].includes(S0.phase)
-    ? h('button.primary.done', { type: 'button', 'data-act': 'done', disabled: !iWait, onclick: () => act({ t: 'done' }) }, iWait ? t(`done.${S0.phase}`) : t('done.waiting', { n: waiting.length }))
-    : S0.phase === 'plenary' ? h('button.primary.done', { type: 'button', 'data-act': 'plenary', disabled: !app.G.powers[me].major || S0.powers[me].ratify !== null, onclick: plenarySheet }, app.G.powers[me].major && S0.powers[me].ratify === null ? t('plenary.open') : t('done.waiting', { n: waiting.length })) : null;
-  const tabs = [['hall', t('tab.hall')], ['map', t('tab.map')], ['letters', t('tab.letters') + (unread ? ` (${unread})` : '')], ['treaty', t('tab.treaty')], ['dossier', t('tab.dossier')]];
-  const nav = h('nav.tabs', tabs.map(([id, label]) => h(`button${app.tab === id ? '.on' : ''}`, { type: 'button', 'data-tab': id, onclick: () => { app.tab = id; renderCongress(); } }, svg(ICONS[id]), h('span', label))));
-  const panes = h('div.panes', { 'data-view': app.tab },
-    h('section.pane.pane-hall', paneHall()),
+      h('div.tb-line.small', h('span.phase', phaseLabel(S0)), timeLeft !== null ? h('span.timer', `⏳ ${Math.floor(timeLeft / 60)}:${String(timeLeft % 60).padStart(2, '0')}`) : null)),
+    h('div.stats', chip('treasury', Math.round(mine.money)), chip('opinion', Math.round(mine.opinion)), chip('reputation', Math.round(mine.reputation))),
+    S0.toggles.war_clock ? h('button.clock-btn', { type: 'button', 'data-act': 'war', title: t('term.warclock'), onclick: warSheet }, svg(clockDial(S0.clock, app.G.war.collapse_at, app.G.war.resume_at)),
+      h('span', h('small', t('war.short')), h('strong', `${S0.clock}/${app.G.war.collapse_at}`))) : null);
+  // Phone and narrow screens: one view at a time, chosen by the tabs. Wide screens: all three columns.
+  const tabs = [['hall', t('tab.hall')], ['dossier', t('tab.instructions')], ['map', t('tab.map')], ['letters', t('tab.letters') + (unread ? ` (${unread})` : '')], ['treaty', t('tab.treaty')]];
+  const nav = h('nav.tabs', tabs.map(([id, label]) => h(`button${app.tab === id ? '.on' : ''}`, { type: 'button', 'data-tab': id, onclick: () => { app.tab = id; if (id === 'dossier') app.flags.readInstr = true; renderCongress(); } }, svg(ICONS[id]), h('span', label))));
+  const rtab = ['map', 'letters', 'treaty'].includes(app.tab) ? app.tab : (app.rtab || 'map');
+  const right = h(`aside.col.col-right${app.mapBig ? '.map-big' : ''}`, { 'data-rtab': rtab },
+    h('nav.rtabs', [['map', t('tab.map')], ['letters', t('tab.letters') + (unread ? ` (${unread})` : '')], ['treaty', t('tab.treaty')]].map(([id, label]) => h(`button${rtab === id ? '.on' : ''}`, { type: 'button', 'data-rtab': id, onclick: () => { app.rtab = id; if (['map', 'letters', 'treaty'].includes(app.tab)) app.tab = id; renderCongress(); } }, label)),
+      h('button.grow', { type: 'button', 'data-act': 'grow', onclick: () => { app.mapBig = !app.mapBig; renderCongress(); } }, app.mapBig ? `✕ ${t('map.shrink')}` : `⤢ ${t('map.enlarge')}`)),
     h('section.pane.pane-map', paneMap()),
     h('section.pane.pane-letters', paneLetters()),
-    h('section.pane.pane-treaty', paneTreaty()),
-    h('section.pane.pane-dossier', paneDossier()));
+    h('section.pane.pane-treaty', paneTreaty()));
+  const workspace = h('div.workspace', { 'data-view': app.tab },
+    h('aside.col.col-left.pane', instructionsPanel(), dossierExtras()),
+    h('main.col.col-centre.pane', paneHall()),
+    right);
   const keep = [...document.querySelectorAll('.pane')].map((p) => p.scrollTop);
-  main().replaceChildren(h('section.congress', bar, h('div.actionbar', doneBtn, app.voiceProblem ? h('span.note', t(`envoys.problem.${app.voiceProblem}`)) : null), panes, nav));
+  fill(main(), h('section.congress', bar, app.voiceProblem ? h('p.note', t(`envoys.problem.${app.voiceProblem}`)) : null, workspace, nav));
   [...document.querySelectorAll('.pane')].forEach((p, i) => { p.scrollTop = keep[i] || 0; });
   if (app.map) requestAnimationFrame(() => { app.map.resize(); drawMap(); });
+  tourRender();
 }
 
 function act(c) {
@@ -325,26 +337,199 @@ function act(c) {
   return r;
 }
 
-// ---- The hall: seating plan, agenda, influence, chronicle -------------------------------------
+/** A small "?" that explains a word of the game. */
+function term(key) {
+  return h('button.q', { type: 'button', 'aria-label': t('term.help', { what: t(`term.${key}.h`) }), title: t(`term.${key}`), 'data-term': key, onclick: (e) => { e.stopPropagation(); termSheet(key); } }, '?');
+}
+function termSheet(key) {
+  sheet({ title: t(`term.${key}.h`), closeLabel: t('ui.close'), body: h('p', t(`term.${key}`)) });
+}
+
+// ---- Your instructions, always in view ---------------------------------------------------------
+
+/** Where an aim stands now: won, lost, on the table, opposed, held by an army, threatened, safe, not raised. */
+function aimStatus(o) {
+  const G = app.G; const S0 = S();
+  const inTreaty = new Set(S0.treaty);
+  const table = [...S0.drafts.map((d) => ({ ...d, draft: true })), ...S0.packages.filter((k) => k.status === 'pending')];
+  const on = (id) => table.find((k) => k.clauses.includes(id));
+  const slot = (id) => G.clauses[id].slot;
+  if (o.forms.length) {
+    const won = o.forms.filter((f) => inTreaty.has(f.clause)).sort((a, b) => b.share - a.share)[0];
+    if (won) return { k: 'won', n: Math.round(won.share * 100) };
+    const settled = o.forms.find((f) => S0.slots[slot(f.clause)]);
+    if (settled) return { k: 'lost', what: S0.slots[slot(settled.clause)] };
+    const mineOn = o.forms.map((f) => ({ f, k: on(f.clause) })).find((x) => x.k);
+    if (mineOn) return { k: 'table', pkg: mineOn.k.id, clause: mineOn.f.clause };
+    const rival = table.find((k) => k.clauses.some((c) => o.forms.some((f) => slot(f.clause) === slot(c) && f.clause !== c)));
+    if (rival) return { k: 'opposed', pkg: rival.id, by: rival.by };
+    const held = treatyFor(G, S0);
+    const h0 = o.forms.find((f) => held.get(f.clause));
+    if (h0) return { k: 'held', clause: h0.clause };
+    return { k: 'raise', clause: o.forms[0].clause };
+  }
+  const lost = o.avoid.find((f) => inTreaty.has(f.clause));
+  if (lost) return { k: 'lost', what: lost.clause };
+  const threat = o.avoid.map((f) => ({ f, k: on(f.clause) })).find((x) => x.k);
+  if (threat) return { k: 'threat', pkg: threat.k.id, clause: threat.f.clause };
+  if (o.avoid.every((f) => S0.slots[slot(f.clause)])) return { k: 'safe-settled' };
+  return { k: 'safe' };
+}
+
+function aimStatusText(st) {
+  const by = st.by ? pname(st.by) : t('agenda.event');
+  switch (st.k) {
+    case 'won': return t('aim.won', { n: st.n });
+    case 'lost': return t('aim.lost', { what: clauseName(st.what) });
+    case 'table': return t('aim.table', { n: st.pkg });
+    case 'opposed': return t('aim.opposed', { n: st.pkg, by });
+    case 'held': return t('aim.held');
+    case 'threat': return t('aim.threat', { n: st.pkg });
+    case 'safe-settled': return t('aim.safe-settled');
+    case 'safe': return t('aim.safe');
+    default: return t('aim.raise');
+  }
+}
+
+export function scoreSoFar() {
+  return Math.round(handShare(app.G, hand(), treatyFor(app.G, S())) * 100);
+}
+
+function instructionsPanel() {
+  const G = app.G; const me = app.me;
+  const aims = hand().map((id) => G.objectives[id]).sort((a, b) => b.weight - a.weight);
+  const canPropose = S().phase === 'talks' && G.powers[me].playable;
+  return h('section.instr-panel', { 'data-tour': 'instructions' },
+    h('header.instr-head', svg(seal(P(me).colour, initial(me), 36)),
+      h('div', h('h2', t('instr.title'), ' ', term('score')), h('p.attain', t('instr.sofar', { n: scoreSoFar() })))),
+    h('p.hint', t('instr.about'), S().toggles.durable ? [' ', term('durable')] : null),
+    h('ul.aims', aims.map((o) => {
+      const st = aimStatus(o);
+      return h(`li.aim.st-${st.k}`, { 'data-objective': o.id },
+        h('div.aim-head', h('span.aim-name', objectiveName(o)), h('span.aim-weight', { title: t('instr.weight.about') }, t('instr.weight', { n: o.weight }))),
+        h('div.aim-status', h('span.badge', aimStatusText(st)),
+          st.k === 'raise' && canPropose ? h('button.link', { type: 'button', 'data-propose-aim': o.id, onclick: () => clausePicker([st.clause], (list) => { const r = act({ t: 'propose', clauses: list }); if (r?.ok) toast(t('pick.tabled')); }, { title: t('pick.propose'), ok: t('pick.draft'), forDraft: true }) }, t('instr.propose')) : null,
+          (st.k === 'threat' || st.k === 'table' || st.k === 'opposed') ? h('button.link', { type: 'button', onclick: () => { app.tab = 'hall'; renderCongress(); document.querySelector(`[data-pkg="${st.pkg}"]`)?.scrollIntoView({ block: 'center' }); } }, t('instr.see', { n: st.pkg })) : null),
+        h('small.aim-forms', [...o.forms.map((f) => `✓\u00a0${clauseName(f.clause)}${f.share < 1 ? ` (${Math.round(f.share * 100)}%)` : ''}`), ...o.avoid.map((f) => `✗\u00a0${clauseName(f.clause)}`)].join('\u00a0· ')));
+    })));
+}
+
+function dossierExtras() {
+  const G = app.G; const S0 = S(); const me = app.me;
+  const side = myView().me;
+  const intel = side.intel || [];
+  return h('div.extras',
+    h('details', h('summary', t('dossier.intel'), intel.length ? ` (${intel.length})` : ''),
+      intel.length ? h('ul.intel', intel.map((x) => h('li', t(x.via === 'spy' ? 'intel.spy' : 'intel.letter', { who: pname(x.power), n: x.round }), ' ', x.objective ? h('strong', objectiveName(G.objectives[x.objective])) : h('strong', t('intel.issue', { issue: N(G.issues[x.issue]?.name), kind: t(`kind.obj.${x.kind}`) }))))) : h('p.empty', t('dossier.nointel'))),
+    h('details', h('summary', t('dossier.standing'), ' ', term('opinion')), h('table.standing', h('thead', h('tr', h('th', ''), h('th', t('stat.money')), h('th', t('stat.opinion')), h('th', t('stat.reputation')), h('th', t('stat.capacity')))),
+      h('tbody', G.players.map((p) => h(`tr${p === me ? '.me' : ''}`, h('td', pname(p), humiliated(G, S0, p) ? ' ⚠' : ''), h('td', Math.round(S0.powers[p].money)), h('td', Math.round(S0.powers[p].opinion)), h('td', Math.round(S0.powers[p].reputation)), h('td', Math.floor(capacity(G, S0, p) * 10) / 10)))))),
+    S0.toggles.open_aims ? h('details', h('summary', t('dossier.openaims')), h('ul', G.players.filter((p) => p !== me).map((p) => h('li', h('strong', pname(p)), ': ', G.powers[p].fixed.map((id) => objectiveName(G.objectives[id])).join('; '))))) : null,
+    h('details', h('summary', t('dossier.claims')), h('p.hint', t('dossier.claims.about')), h('ul', G.players.filter((p) => p !== me && G.powers[p].claims.length).map((p) => h('li', h('strong', pname(p)), ': ', G.powers[p].claims.map(clauseName).join('; '))))));
+}
+
+// ---- What to do now: the step guide --------------------------------------------------------------
+
+function sentThisSession() { return (myView().me.sent || []).filter((l) => l.round === S().round).length; }
+
+/** The powers whose signatures my drafts (or, before any, my aims) need. */
+function neededSigners() {
+  const G = app.G; const S0 = S(); const me = app.me;
+  const mineDrafts = S0.drafts.filter((d) => d.by === me);
+  const clauses = mineDrafts.length ? mineDrafts.flatMap((d) => d.clauses) : hand().flatMap((id) => G.objectives[id].forms.map((f) => f.clause)).filter((c) => !S0.slots[G.clauses[c].slot]);
+  const count = {};
+  for (const c of clauses) for (const p of G.clauses[c].signers) if (p !== me) count[p] = (count[p] || 0) + 1;
+  return Object.keys(count).sort((a, b) => count[b] - count[a]).slice(0, 3);
+}
+
+function endPhaseButton() {
+  const S0 = S(); const me = app.me;
+  const waiting = waitingFor(app.G, S0);
+  if (S0.phase === 'plenary') {
+    return app.G.powers[me].major && S0.powers[me].ratify === null
+      ? h('button.primary', { type: 'button', 'data-act': 'plenary', onclick: plenarySheet }, t('plenary.open'))
+      : h('p.waiting', t('done.waiting', { n: waiting.length }));
+  }
+  if (!['talks', 'sign'].includes(S0.phase)) return null;
+  if (!waiting.includes(me)) return h('p.waiting', t('done.waiting', { n: waiting.length }));
+  return h('button.end-phase', { type: 'button', 'data-act': 'done', onclick: () => endPhase() }, t(`done.${S0.phase}`), ' →');
+}
+
+/** Ending a phase, with a gentle word if the envoy has not done the usual things yet. */
+function endPhase() {
+  const G = app.G; const S0 = S(); const me = app.me;
+  const reasons = [];
+  if (S0.phase === 'talks') {
+    const left = G.powers[me].playable ? G.agenda.per_power - S0.drafts.filter((d) => d.by === me).length : 0;
+    if (left === G.agenda.per_power && left > 0) reasons.push(t('confirm.proposals', { n: left }));
+    if (!sentThisSession()) reasons.push(t('confirm.letters'));
+  }
+  if (S0.phase === 'sign') {
+    const n = toSign(S0, me).length;
+    if (n) reasons.push(t('confirm.undecided', { n }));
+  }
+  if (!reasons.length) { act({ t: 'done' }); return; }
+  sheet({
+    title: t(`confirm.title.${S0.phase}`), closeLabel: t('confirm.stay'),
+    body: [h('p', reasons.join(' ')), h('p.hint', t(`confirm.about.${S0.phase}`))],
+    actions: [{ label: t('confirm.stay'), primary: true, onclick: (s) => s.close() }, { label: t(`done.${S0.phase}`), onclick: (s) => { s.close(); act({ t: 'done' }); } }],
+  });
+  document.querySelector('.veil .sheet-foot button:not(.primary)')?.setAttribute('data-act', 'confirm-done');
+}
+
+function stepGuide() {
+  const G = app.G; const S0 = S(); const me = app.me;
+  const end = endPhaseButton();
+  if (S0.toggles.guide === false) {
+    const left = G.powers[me].playable ? G.agenda.per_power - S0.drafts.filter((d) => d.by === me).length : 0;
+    return h('section.guide.mini',
+      S0.phase === 'talks' && G.powers[me].playable ? h('button.primary', { type: 'button', 'data-act': 'propose', disabled: left <= 0, onclick: () => proposeSheet() }, t('hall.propose', { n: left })) : null,
+      h('button', { type: 'button', 'data-act': 'write', onclick: () => writeSheet() }, t('hall.write')),
+      ['talks', 'sign'].includes(S0.phase) ? h('button', { type: 'button', 'data-act': 'influence', onclick: influenceSheet }, t('hall.influence')) : null,
+      h('span.spacer'), end);
+  }
+  const steps = [];
+  const step = (done, text, action, opt) => steps.push(h(`li${done ? '.done' : ''}${opt ? '.opt' : ''}`, h('span.tick', done ? '✓' : ''), h('span.step-text', text), action || null));
+  if (S0.phase === 'talks') {
+    const myDrafts = S0.drafts.filter((d) => d.by === me).length;
+    const left = G.powers[me].playable ? G.agenda.per_power - myDrafts : 0;
+    const who = neededSigners().map(pname).join(', ');
+    step(app.flags.readInstr, t('guide.talks.1'), h('button.link.only-narrow', { type: 'button', onclick: () => { app.tab = 'dossier'; app.flags.readInstr = true; renderCongress(); } }, t('guide.open')));
+    if (G.powers[me].playable) step(myDrafts > 0, h('span', t('guide.talks.2', { n: left }), ' ', term('package')), h('button.primary', { type: 'button', 'data-act': 'propose', disabled: left <= 0, onclick: () => proposeSheet() }, t('hall.propose', { n: left })));
+    step(sentThisSession() > 0, t('guide.talks.3', { who: who || t('guide.anyone') }), h('button', { type: 'button', 'data-act': 'write', onclick: () => writeSheet({ to: neededSigners().slice(0, 1) }) }, t('hall.write')));
+    step(S0.acted[me] && Object.values(S0.acted[me]).includes(S0.round), h('span', t('guide.talks.4'), ' ', term('influence')), h('button', { type: 'button', 'data-act': 'influence', onclick: influenceSheet }, t('hall.influence')), true);
+  } else if (S0.phase === 'sign') {
+    const n = toSign(S0, me).length;
+    step(n === 0, h('span', t('guide.sign.1', { n }), ' ', term('signif')));
+    step(false, t('guide.sign.2'), h('button', { type: 'button', 'data-act': 'write', onclick: () => writeSheet() }, t('hall.write')), true);
+  } else if (S0.phase === 'plenary') {
+    step(S0.powers[me].ratify !== null, t('guide.plenary'));
+  }
+  return h('section.guide', { 'data-tour': 'guide' },
+    h('h2', t(`guide.title.${S0.phase}`, { n: S0.round })),
+    h('ol.steps', steps),
+    h('div.guide-end', h('span.hint', t(`guide.end.${S0.phase}`)), end));
+}
+
+// ---- The hall: what to do, the agenda, the table, the chronicle ---------------------------------
 
 function paneHall() {
   const S0 = S();
   const G = app.G;
   const seats = S0.precedence.map((p) => ({ id: p, name: pname(p), colour: P(p).colour, letter: initial(p), me: p === app.me, done: ['talks', 'sign'].includes(S0.phase) && S0.powers[p].done, human: S0.seats[p] === 'human' }));
   const drafts = S0.drafts;
-  const pending = S0.packages.filter((k) => k.status === 'pending');
-  const canPropose = S0.phase === 'talks' && G.powers[app.me].playable;
-  const myDrafts = drafts.filter((d) => d.by === app.me).length;
+  // Mine to decide first, then the rest.
+  const pending = S0.packages.filter((k) => k.status === 'pending').sort((a, b) => (b.signers.includes(app.me) ? 1 : 0) - (a.signers.includes(app.me) ? 1 : 0));
   return [
-    h('div.hall-wrap', svg(hall(app.look.style, seats, { aria: t('hall.aria') })), h('p.caption', t(S0.toggles.precedence && !S0.treaty.some((id) => G.clauses[id].kind === 'precedence') ? 'hall.rank' : 'hall.turn'))),
-    h('div.hall-actions',
-      canPropose ? h('button.primary', { type: 'button', 'data-act': 'propose', disabled: myDrafts >= G.agenda.per_power, onclick: () => proposeSheet() }, t('hall.propose', { n: G.agenda.per_power - myDrafts })) : null,
-      ['talks', 'sign'].includes(S0.phase) ? h('button', { type: 'button', 'data-act': 'influence', onclick: influenceSheet }, t('hall.influence')) : null,
-      h('button', { type: 'button', 'data-act': 'write', onclick: () => writeSheet() }, t('hall.write'))),
-    S0.phase === 'talks' ? h('section.agenda', h('h3', t('agenda.drafts'), ' ', h('small', t('agenda.drafts.about', { n: G.agenda.per_round }))),
+    h('button.instr-strip.only-narrow', { type: 'button', onclick: () => { app.tab = 'dossier'; app.flags.readInstr = true; renderCongress(); } },
+      h('span', h('strong', t('instr.title')), h('br'), t('instr.sofar', { n: scoreSoFar() })), h('span.strip-more', t('guide.open'), ' ›')),
+    stepGuide(),
+    S0.phase === 'talks' ? h('section.agenda', h('h3', t('agenda.drafts'), ' ', term('draft'), ' ', h('small', t('agenda.drafts.about', { n: G.agenda.per_round }))),
+      h('p.hint', t('agenda.drafts.help')),
       drafts.length ? drafts.map((d) => packageCard(d, true)) : h('p.empty', t('agenda.none'))) : null,
-    h('section.agenda', h('h3', S0.phase === 'sign' ? t('agenda.sign') : t('agenda.pending')),
+    h('section.agenda', h('h3', S0.phase === 'sign' ? t('agenda.sign') : t('agenda.pending'), ' ', term('agenda')),
       pending.length ? pending.map((k) => packageCard(k, false)) : h('p.empty', t('agenda.nopending'))),
+    h('details.seating', h('summary', t('hall.seating'), ' ', term('precedence')),
+      h('div.hall-wrap', svg(hall(app.look.style, seats, { aria: t('hall.aria') })), h('p.caption', t(S0.toggles.precedence && !S0.treaty.some((id) => G.clauses[id].kind === 'precedence') ? 'hall.rank' : 'hall.turn')))),
     h('section.chronicle', h('h3', t('chronicle.title')), chronicle(S0.log.slice(-14).reverse())),
   ];
 }
@@ -354,6 +539,26 @@ function effectOnMe(clauses) {
   const before = handShare(app.G, hand(), base);
   const after = handShare(app.G, hand(), new Set([...base, ...clauses]));
   return Math.round((after - before) * 100);
+}
+
+/** What a package means for me, in plain words, and what to do about it. */
+function advice(k, draft, eff) {
+  const S0 = S(); const me = app.me;
+  const hurts = k.clauses.filter((id) => objectiveMarks(id)?.classList?.contains('bad'));
+  const what = hurts.map(clauseName).join('; ') || t('advice.something');
+  if (draft && k.by === me) return t('advice.draft.mine');
+  if (draft) return eff > 0 ? t('advice.draft.good', { n: eff }) : eff < 0 || hurts.length ? t('advice.draft.bad', { what }) : t('advice.draft');
+  if (!k.signers.includes(me)) return t('advice.notmine', { who: k.signers.map(pname).join(', ') });
+  const sig = k.sigs[me];
+  if (sig === true) return t('advice.signed');
+  if (sig === false) return t('advice.rejected');
+  if (sig && sig.if) return t('advice.signedif', { list: sig.if.map((x) => `№ ${x}`).join(', ') });
+  if (S0.phase !== 'sign') return t('advice.later');
+  const no = k.signers.filter((p) => p !== me && k.sigs[p] === false);
+  if (no.length) return t('advice.blocked', { who: no.map(pname).join(', ') });
+  if (eff > 0) return t('advice.good', { n: eff });
+  if (eff < 0 || hurts.length) return t('advice.bad', { what });
+  return t('advice.neutral');
 }
 
 function packageCard(k, draft) {
@@ -367,22 +572,77 @@ function packageCard(k, draft) {
   const sig = !draft ? k.sigs[me] : undefined;
   const who = k.mediator ? (G.mediators[k.mediator] ? N(G.mediators[k.mediator].name) : t('agenda.event')) : pname(k.by);
   const calls = S0.calls.filter((c) => c.pkg === k.id && c.target === me);
-  return h(`article.pkg${mineToSign && sig === undefined ? '.todo' : ''}`, { 'data-pkg': k.id },
+  const blocked = !draft && S0.phase === 'sign' && k.signers.some((p) => p !== me && k.sigs[p] === false);
+  const tone = draft ? 'draft' : blocked ? 'blocked' : eff > 0 ? 'good' : eff < 0 ? 'bad' : 'neutral';
+  return h(`article.pkg.tone-${tone}${mineToSign && sig === undefined ? '.todo' : ''}`, { 'data-pkg': k.id },
     h('header', h('span.pkg-no', `№ ${k.id}`), h('span.pkg-by', t('agenda.by', { who })), k.round < S0.round ? h('span.tag', t('agenda.older')) : null),
     h('ol.clauses', k.clauses.map((id) => h('li', { 'data-clause': id }, clauseName(id), objectiveMarks(id)))),
-    h('div.signers', signers.map((p) => {
+    h('p.advice', advice(k, draft, eff), net ? h('small', ` · ${t('pkg.public', { n: net > 0 ? `+${net}` : net })}`) : null),
+    h('div.signers', h('small', t('pkg.signers'), ' ', term('signers'), ' '), signers.map((p) => {
       const s = draft ? undefined : k.sigs[p];
       const st = s === undefined ? 'wait' : s === false ? 'no' : s === true ? 'yes' : 'if';
       return h(`span.signer.${st}`, { title: t(`sig.${st}`) }, svg(seal(P(p).colour, initial(p), 18)), pname(p), st === 'if' ? ` (${t('sig.ifs', { list: s.if.map((x) => `№ ${x}`).join(', ') })})` : '');
     })),
-    h('p.pkg-eff', eff > 0 ? t('pkg.good', { n: eff }) : eff < 0 ? t('pkg.bad', { n: -eff }) : t('pkg.neutral'), net ? ` · ${t('pkg.public', { n: net > 0 ? `+${net}` : net })}` : ''),
     calls.length ? h('p.call', t('pkg.called', { who: calls.map((c) => pname(c.by)).join(', ') })) : null,
     mineToSign ? h('div.pkg-actions',
-      h(`button${sig === true ? '.on' : ''}`, { type: 'button', 'data-sign': k.id, onclick: () => act({ t: 'sign', pkg: k.id }) }, t('sig.sign')),
+      h(`button${sig === true ? '.on' : ''}${eff > 0 && !k.signers.some((p) => k.sigs[p] === false) ? '.primary' : ''}`, { type: 'button', 'data-sign': k.id, onclick: () => act({ t: 'sign', pkg: k.id }) }, t('sig.sign')),
       S0.toggles.package_deals ? h(`button${sig && sig.if ? '.on' : ''}`, { type: 'button', 'data-signif': k.id, onclick: () => signIfSheet(k) }, t('sig.signif')) : null,
       h(`button.warn${sig === false ? '.on' : ''}`, { type: 'button', 'data-reject': k.id, onclick: () => act({ t: 'reject', pkg: k.id }) }, t('sig.reject')),
-      -net > capacity(G, S0, me) ? h('p.why', t('why.opinion')) : null) : null,
+      -net > capacity(G, S0, me) ? h('p.why', t('why.opinion'), ' ', term('opinioncap')) : null) : null,
     draft && k.by === me && S0.phase === 'talks' ? h('div.pkg-actions', h('button', { type: 'button', onclick: () => act({ t: 'withdraw', draft: k.id }) }, t('pkg.withdraw'))) : null);
+}
+
+// ---- The first congress, shown round: a guided tour over the real controls ----------------------
+
+const TOUR = [
+  { sel: '[data-tour="instructions"]', narrow: '.instr-strip', key: 'instr', tab: 'hall', next: true },
+  { sel: '[data-act="propose"]', key: 'propose', tab: 'hall', until: () => S().drafts.some((d) => d.by === app.me) },
+  { sel: '[data-act="write"]', key: 'write', tab: 'hall', until: () => sentThisSession() > 0, next: true },
+  { sel: '[data-act="done"]', key: 'done', tab: 'hall', until: () => S().phase !== 'talks' },
+  { sel: '.pkg.todo .pkg-actions', key: 'sign', tab: 'hall', until: () => S().phase !== 'sign' || !toSign(S(), app.me).length, next: true, skipIf: () => S().phase === 'sign' && !toSign(S(), app.me).length },
+  { sel: '[data-act="done"]', key: 'close', tab: 'hall', until: () => S().phase !== 'sign' },
+];
+
+addEventListener('resize', () => { if (app.tour) tourRender(); });
+addEventListener('scroll', () => { if (app.tour) requestAnimationFrame(tourRender); }, true);
+export function startTour() { app.tour = { step: 0 }; if (app.ctl) { app.tab = 'hall'; renderCongress(); } }
+function endTour() { app.tour = null; store.set('toured', true); document.querySelector('.tour')?.remove(); }
+
+function tourRender() {
+  document.querySelector('.tour')?.remove();
+  clearTimeout(app.tourT);
+  if (!app.tour || !app.ctl || S().phase === 'over') return;
+  // A dialog is open: wait for it to close, then come back.
+  if (document.querySelector('.veil, .privacy')) { app.tourT = setTimeout(tourRender, 400); return; }
+  let st = TOUR[app.tour.step];
+  while (st && ((st.until && st.until()) || (st.skipIf && st.skipIf()))) { app.tour.step++; st = TOUR[app.tour.step]; }
+  if (!st) { endTour(); toast(t('tour.finished'), 6000); return; }
+  const narrow = innerWidth < 1100;
+  if (narrow && st.tab && app.tab !== st.tab && app.tour.shown !== app.tour.step) { app.tab = st.tab; app.tour.shown = null; renderCongress(); return; }
+  const target = document.querySelector(narrow && st.narrow ? st.narrow : st.sel);
+  if (!target || !target.offsetParent) return;
+  if (app.tour.shown !== app.tour.step) { target.scrollIntoView({ block: 'nearest', behavior: 'instant' }); app.tour.shown = app.tour.step; }
+  const r = target.getBoundingClientRect();
+  const pad = 6;
+  const spot = h('div.tour-spot', { style: { left: `${r.left - pad}px`, top: `${r.top - pad}px`, width: `${r.width + pad * 2}px`, height: `${r.height + pad * 2}px` } });
+  const bubble = h('div.tour-bubble', { role: 'dialog', 'aria-live': 'polite' },
+    h('p.tour-step', t('tour.step', { n: app.tour.step + 1, of: TOUR.length })),
+    h('p', t(`tour.${st.key}`)),
+    h('div.tour-actions',
+      st.next ? h('button.primary', { type: 'button', 'data-act': 'tour-next', onclick: () => { app.tour.step++; tourRender(); } }, t('tour.next')) : null,
+      h('button.link', { type: 'button', 'data-act': 'tour-skip', onclick: () => endTour() }, t('tour.skip'))));
+  document.body.append(h('div.tour', spot, bubble));
+  // Below the control, else above, else beside it, else at the foot of the screen; always on screen.
+  const bw = bubble.offsetWidth; const bh = bubble.offsetHeight; const gap = 14; const W = innerWidth; const H = innerHeight;
+  const clampX = (x) => Math.max(8, Math.min(W - bw - 8, x));
+  const clampY = (y) => Math.max(8, Math.min(H - bh - 8, y));
+  let x; let y;
+  if (r.bottom + gap + bh < H) { x = clampX(r.left); y = r.bottom + gap; }
+  else if (r.top - gap - bh > 0) { x = clampX(r.left); y = r.top - gap - bh; }
+  else if (r.right + gap + bw < W) { x = r.right + gap; y = clampY(r.top + 40); }
+  else if (r.left - gap - bw > 0) { x = r.left - gap - bw; y = clampY(r.top + 40); }
+  else { x = clampX((W - bw) / 2); y = H - bh - 12; }
+  bubble.style.left = `${x}px`; bubble.style.top = `${y}px`;
 }
 
 /** ✓ or ✗ beside a clause, for what it does to my own objectives (my hand is mine to know). */
@@ -399,7 +659,7 @@ function objectiveMarks(id) {
 
 function chronicle(entries) {
   if (!entries.length) return h('p.empty', '—');
-  return h('ul.log', entries.map((l) => h(`li.log-${l.k}`, h('span.log-r', l.r ? `${l.r}` : ''), ' ', logText(l))));
+  return h('ul.log', entries.map((l) => h(`li.log-${l.k}`, h('span.log-r', { title: l.r ? t('ui.session.short', { n: l.r }) : '' }, l.r ? `${l.r}` : ''), ' ', logText(l))));
 }
 
 export function logText(l) {
@@ -655,33 +915,6 @@ function paneTreaty() {
     S0.treaty.length ? h('footer.signatures', G.players.map((p) => h('span.sig', { style: { color: P(p).colour } }, N(P(p).envoy) || pname(p)))) : null);
 }
 
-function paneDossier() {
-  const G = app.G; const S0 = S(); const me = app.me;
-  const treaty = new Set(S0.treaty);
-  const share = Math.round(handShare(G, hand(), treaty) * 100);
-  const side = myView().me;
-  const intel = side.intel || [];
-  const objRow = (id) => {
-    const o = G.objectives[id];
-    const s = objectiveShare(G, o, treaty);
-    return h('li.objective', { 'data-objective': id },
-      h('div.obj-head', h('strong', objectiveName(o)), h('span.weight', t('dossier.weight', { n: o.weight })), h('span.share', `${Math.round(s * 100)}%`)),
-      h('div.bar', h('i', { style: { width: `${Math.round(s * 100)}%` } })),
-      h('ul.forms', [...o.forms.map((f) => h('li', `✓ ${clauseName(f.clause)}${f.share < 1 ? ` (${Math.round(f.share * 100)}%)` : ''}`)), ...o.avoid.map((f) => h('li.avoid', `✗ ${clauseName(f.clause)}${f.share < 1 ? ` (−${Math.round(f.share * 100)}%)` : ''}`))]),
-      o.fixed ? h('small.fixed', t('dossier.fixed')) : null);
-  };
-  return [
-    h('section.dossier-head', svg(seal(P(me).colour, initial(me), 54)), h('div', h('h2', t('dossier.title', { power: pname(me) })), h('p', N(P(me).envoys) || N(P(me).envoy)), h('p.attain', t('dossier.share', { n: share })))),
-    h('p.hint', t('dossier.secret')),
-    h('ul.objectives', hand().map(objRow)),
-    h('section', h('h3', t('dossier.standing')), h('table.standing', h('thead', h('tr', h('th', ''), h('th', t('stat.money')), h('th', t('stat.opinion')), h('th', t('stat.reputation')), h('th', t('stat.capacity')))),
-      h('tbody', G.players.map((p) => h(`tr${p === me ? '.me' : ''}`, h('td', pname(p), humiliated(G, S0, p) ? ' ⚠' : ''), h('td', Math.round(S0.powers[p].money)), h('td', Math.round(S0.powers[p].opinion)), h('td', Math.round(S0.powers[p].reputation)), h('td', Math.floor(capacity(G, S0, p) * 10) / 10)))))),
-    h('section', h('h3', t('dossier.intel')), intel.length ? h('ul.intel', intel.map((x) => h('li', t(x.via === 'spy' ? 'intel.spy' : 'intel.letter', { who: pname(x.power), n: x.round }), ' ', x.objective ? h('strong', objectiveName(G.objectives[x.objective])) : h('strong', t('intel.issue', { issue: N(G.issues[x.issue]?.name), kind: t(`kind.obj.${x.kind}`) }))))) : h('p.empty', t('dossier.nointel'))),
-    S0.toggles.open_aims ? h('section', h('h3', t('dossier.openaims')), h('ul', G.players.filter((p) => p !== me).map((p) => h('li', h('strong', pname(p)), ': ', G.powers[p].fixed.map((id) => objectiveName(G.objectives[id])).join('; '))))) : null,
-    h('section', h('h3', t('dossier.claims')), h('p.hint', t('dossier.claims.about')), h('ul', G.players.filter((p) => p !== me && G.powers[p].claims.length).map((p) => h('li', h('strong', pname(p)), ': ', G.powers[p].claims.map(clauseName).join('; '))))),
-  ];
-}
-
 export function objectiveName(o) {
   if (o.name) return N(o.name);
   const f = o.forms[0] || o.avoid[0];
@@ -695,12 +928,13 @@ function briefing(p) {
   const side = app.ctl.view(p).me;
   sheet({
     title: t('brief.title'), closeLabel: t('brief.go'), kind: 'letter-veil',
+    onclose: () => { app.flags.readInstr = true; if (app.mode !== 'hotseat' && S().toggles.guide !== false && !store.get('toured', false) && !app.tour) startTour(); else renderCongress(); },
     body: h('article.letter-paper.instructions',
       h('p.letter-date', N(G.scenario.calendar[0] || G.scenario.dates)),
       h('p', t('brief.to', { envoy: N(P(p).envoy) || pname(p) })),
       h('p', N(G.scenario.intro)),
       h('p', t('brief.aims')),
-      h('ol', (side.hand || []).map((id) => h('li', h('strong', objectiveName(G.objectives[id])), ` — ${t('dossier.weight', { n: G.objectives[id].weight })}`))),
+      h('ol', [...(side.hand || [])].sort((a, b) => G.objectives[b].weight - G.objectives[a].weight).map((id) => h('li', h('strong', objectiveName(G.objectives[id])), ` — ${t('dossier.weight', { n: G.objectives[id].weight })}`))),
       h('p.hint', t('brief.partial')),
       h('p.signature', t(`brief.sign.${app.look.style}`)),
       svg(seal(P(p).colour, initial(p), 56, { cls: 'letter-seal' }))),
@@ -719,13 +953,22 @@ function privacy(p, first = false) {
   document.body.append(el);
 }
 
-function sessionSummary(entries, round) {
+function sessionSummary(entries, round, sc = {}) {
   const keep = entries.filter((l) => l.k !== 'session' && l.k !== 'tabled');
   const S0 = S();
+  const passed = entries.some((l) => l.k === 'passed');
+  const delta = sc.before != null && sc.after != null ? sc.after - sc.before : null;
+  const forYou = sc.after == null ? null : h('section.for-you',
+    h('h3', t('summary.foryou')),
+    h('p.attain', delta ? t(delta > 0 ? 'summary.up' : 'summary.down', { n: sc.after, d: Math.abs(delta) }) : t('summary.same', { n: sc.after })),
+    delta && !passed ? h('p.hint', t('summary.why.held')) : null,
+    S0.phase === 'talks' ? h('p', h('strong', t(passed ? 'summary.next' : 'summary.meaning')), ' ', passed ? t('summary.next.talks') : t('summary.next.nothing', { money: app.G.war.stall_money * S0.speed, opinion: app.G.war.stall_opinion * S0.speed })) : null);
+  const stall = [...entries].reverse().find((l) => l.k === 'stalled');
+  const moved = stall && stall.a?.clock !== S0.clock ? t('summary.clock.events', { was: stall.a.clock }) : '';
   sheet({
     title: S0.phase === 'plenary' ? t('summary.final') : t('summary.title', { n: round, when: N(app.G.scenario.calendar[round - 1] || '') }), closeLabel: t('ui.continue'), kind: 'gazette-veil',
-    body: h('div.gazette', svg(ornament(app.look.style)), chronicle(keep),
-      S0.toggles.war_clock ? h('p.war-line', svg(clockDial(S0.clock, app.G.war.collapse_at, app.G.war.resume_at)), t('summary.clock', { n: S0.clock, max: app.G.war.collapse_at })) : null),
+    body: h('div.gazette', svg(ornament(app.look.style)), forYou, h('h3', t('summary.happened')), chronicle(keep),
+      S0.toggles.war_clock ? h('p.war-line', svg(clockDial(S0.clock, app.G.war.collapse_at, app.G.war.resume_at)), t('summary.clock', { n: S0.clock, max: app.G.war.collapse_at }), moved ? ` ${moved}` : '', ' ', term('warclock')) : null),
     actions: [{ label: t('ui.continue'), primary: true, onclick: (s) => s.close() }, { label: t('tab.map'), onclick: (s) => { s.close(); app.tab = 'map'; renderCongress(); } }],
   });
 }
@@ -767,8 +1010,11 @@ function menuSheet() {
   });
 }
 
+const GLOSSARY = ['score', 'package', 'draft', 'agenda', 'signif', 'precedence', 'influence', 'favours', 'treasury', 'opinion', 'opinioncap', 'reputation', 'warclock', 'durable'];
 export function helpSheet() {
-  sheet({ title: t('title.howto'), closeLabel: t('ui.close'), wide: true, body: h('div.help', ['goal', 'round', 'clauses', 'signing', 'influence', 'war', 'score', 'secrets'].map((k) => [h('h3', t(`help.${k}.h`)), h('p', t(`help.${k}`))])) });
+  const s = sheet({ title: t('title.howto'), closeLabel: t('ui.close'), wide: true, body: h('div.help', ['goal', 'round', 'clauses', 'signing', 'influence', 'war', 'score', 'secrets'].map((k) => [h('h3', t(`help.${k}.h`)), h('p', t(`help.${k}`))]),
+      h('h3', t('help.glossary.h')), h('dl.glossary', GLOSSARY.map((k) => [h('dt', t(`term.${k}.h`)), h('dd', t(`term.${k}`))]))),
+    actions: [{ label: t('tour.again'), onclick: () => { store.set('toured', false); s.close(); if (app.ctl && S().phase !== 'over') { closeAllSheets(); startTour(); } else toast(t('tour.next-game')); } }] });
 }
 
 function creditsSheet() {
