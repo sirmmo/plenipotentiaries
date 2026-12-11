@@ -221,7 +221,8 @@ export function createMap(canvas, opts) {
     // screen: the scenario's preferred side first, then the others; the weightiest places first.
     // A small place whose name fits nowhere goes unnamed; a valued one takes the least-bad side.
     const vis = { x0: -view.x / view.s, y0: -view.y / view.s, x1: (W - view.x) / view.s, y1: (H - view.y) / view.s };
-    const placed = [];
+    // The zoom buttons sit in the top-right corner: names keep out from under them.
+    const placed = [{ x0: (W - 64 - view.x) / view.s, y0: vis.y0, x1: vis.x1, y1: (172 - view.y) / view.s }];
     const tokens = regions.filter((r) => r.value).map((r) => ({ x: r.xy[0], y: r.xy[1], r: tok + 2 * px, id: r.id }));
     const hitBox = (b, c) => b.x0 < c.x1 && b.x1 > c.x0 && b.y0 < c.y1 && b.y1 > c.y0;
     const hitTok = (b, t) => { const cx = Math.max(b.x0, Math.min(t.x, b.x1)); const cy = Math.max(b.y0, Math.min(t.y, b.y1)); return (cx - t.x) ** 2 + (cy - t.y) ** 2 < t.r * t.r; };
@@ -244,7 +245,7 @@ export function createMap(canvas, opts) {
         const y0 = base === 'bottom' ? ly - h : base === 'top' ? ly : ly - h / 2;
         const box = { x0, y0, x1: x0 + w, y1: y0 + h };
         const off_screen = box.x0 < vis.x0 + 2 * px || box.x1 > vis.x1 - 2 * px || box.y0 < vis.y0 || box.y1 > vis.y1;
-        const bad = placed.filter((q) => hitBox(box, q)).length * 3 + tokens.filter((t) => t.id !== r.id && hitTok(box, t)).length * 2 + (off_screen ? 4 : 0);
+        const bad = placed.filter((q) => hitBox(box, q)).length * 3 + tokens.filter((t) => t.id !== r.id && hitTok(box, t)).length * 2 + (off_screen ? 50 : 0);
         if (!best || bad < best.bad) best = { bad, lx, ly, align, base, box };
         if (!bad) break;
       }

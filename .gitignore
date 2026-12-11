@@ -3,3 +3,4 @@ _site/
 _wavedash/
 blocklist-selectors.txt
 *.log
+__pycache__/

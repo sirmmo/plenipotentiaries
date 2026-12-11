@@ -7,16 +7,32 @@ una potenza a un congresso di pace, con istruzioni segrete del tuo sovrano, e il
 quanto di esse riesci a far entrare nel trattato che tutti firmano. Gli eserciti sono ancora dove il
 cessate il fuoco li ha lasciati.
 
-Due congressi, dalla storia vera e documentata ([DATA.md](DATA.md)):
+Sei congressi, dalla storia vera e documentata ([DATA.md](DATA.md)):
 
-- **Il Congresso di Vienna, 1814–1815.** Austria (Metternich), Gran Bretagna (Castlereagh), Russia
-  (Alessandro I), Prussia (Hardenberg) e Francia (Talleyrand), con tredici stati minori. Polonia e
-  Sassonia, la Confederazione germanica, il Reno, i Paesi Bassi, l'Italia, la Norvegia, la Svizzera,
-  la tratta degli schiavi, la precedenza; il ritorno di Napoleone dall'Elba e la guerra di Murat.
+- **La pace di Vestfalia, 1643–1648.** L'imperatore, la Francia, la Svezia, la Spagna e la Repubblica
+  delle Province Unite a due tavoli, Münster e Osnabrück; Venezia mediatrice; Baviera, Brandeburgo e
+  gli Stati dell'Impero; la Santa Sede che protesta da fuori. L'Alsazia, la Pomerania, l'indipendenza
+  olandese, l'anno 1624, l'ottavo elettorato.
 - **La pace di Lodi e la Lega italica, 1453–1455.** Milano (Francesco Sforza), Venezia, Firenze
   (Cosimo de' Medici), Napoli (Alfonso d'Aragona) e il Papato (Niccolò V), cinque potenze in
   equilibrio, con Savoia, Monferrato, Mantova, Ferrara, Siena e Genova. La frontiera lombarda, il
   titolo di Sforza, il Turco dopo Costantinopoli, la guerra di Alfonso in Toscana, la Lega.
+- **La pace di Utrecht, 1712–1714.** Gran Bretagna, Francia, Province Unite, Spagna e l'imperatore,
+  con Savoia, Portogallo e Prussia. La successione spagnola, Gibilterra e Minorca, la barriera, la
+  Sicilia, il Nord America, l'asiento (chiamato per quel che era: il monopolio della vendita di
+  africani ridotti in schiavitù), la pace separata britannica, i catalani abbandonati; l'imperatore
+  resiste fino a Rastatt.
+- **Il Congresso di Vienna, 1814–1815.** Austria (Metternich), Gran Bretagna (Castlereagh), Russia
+  (Alessandro I), Prussia (Hardenberg) e Francia (Talleyrand), con tredici stati minori. Polonia e
+  Sassonia, la Confederazione germanica, il Reno, i Paesi Bassi, l'Italia, la Norvegia, la Svizzera,
+  la tratta degli schiavi, la precedenza; il ritorno di Napoleone dall'Elba e la guerra di Murat.
+- **Il Congresso di Berlino, 1878.** La Germania di Bismarck «onesto sensale», Russia, Gran
+  Bretagna, Austria-Ungheria, Impero ottomano, Francia e Italia; Romania, Serbia, Montenegro e Grecia
+  sulla soglia. Le tre Bulgarie, la Bessarabia, Kars e Batum, la Bosnia, Cipro, gli Stretti.
+- **La Conferenza di pace di Parigi, 1919.** Stati Uniti, Impero britannico, Francia, Italia e
+  Giappone; la Germania non siede al tavolo, riceve il trattato e lo accetta o lo respinge. Il Reno,
+  la Saar, Danzica, le riparazioni, i mandati, la Società delle Nazioni, Fiume, lo Shandong, la
+  proposta sull'uguaglianza razziale, e se una pace dura possa durare.
 
 Si gioca su **https://ingmmo.com/plenipotentiaries/** (e su Wavedash e itch.io): da soli contro il
 computer, a turno su un solo dispositivo, oppure online da 3 a 8 persone. Telefono o computer,

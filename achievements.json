@@ -101,6 +101,60 @@
    "title": "A room of envoys",
    "description": "Finish an online congress with three people or more.",
    "icon": "icons/achievements/room-of-three.png"
+  },
+  {
+   "id": "ANNUS_NORMALIS",
+   "title": "Normal Year",
+   "description": "Settle religion as Osnabrück did: the year 1624, parity, and the Reformed included.",
+   "icon": "icons/achievements/annus-normalis.png"
+  },
+  {
+   "id": "PYRENEES_EARLY",
+   "title": "Eleven Years Early",
+   "description": "End the war of France and Spain at Westphalia, not at the Pyrenees in 1659.",
+   "icon": "icons/achievements/pyrenees-early.png"
+  },
+  {
+   "id": "CASE_OF_THE_CATALANS",
+   "title": "The Case of the Catalans",
+   "description": "As Britain at Utrecht, save the Catalan constitutions without making a separate peace.",
+   "icon": "icons/achievements/case-of-the-catalans.png"
+  },
+  {
+   "id": "ONE_TABLE",
+   "title": "Peace at One Table",
+   "description": "As the Emperor at Utrecht, settle the Rhine before Villars crosses it.",
+   "icon": "icons/achievements/one-table.png"
+  },
+  {
+   "id": "HONEST_BROKER",
+   "title": "Honest Broker",
+   "description": "As Germany at Berlin, see a treaty of at least 24 clauses signed, with no great power humiliated.",
+   "icon": "icons/achievements/honest-broker.png"
+  },
+  {
+   "id": "SAN_STEFANO_SAVED",
+   "title": "San Stefano Survives",
+   "description": "As Russia at Berlin, keep the big Bulgaria and southern Bessarabia.",
+   "icon": "icons/achievements/san-stefano-saved.png"
+  },
+  {
+   "id": "A_PEACE_THAT_HOLDS",
+   "title": "A Peace That Holds",
+   "description": "At Paris, a durable peace that Germany accepts.",
+   "icon": "icons/achievements/a-peace-that-holds.png"
+  },
+  {
+   "id": "FOURTEEN_POINTS",
+   "title": "The Fourteen Points",
+   "description": "At Paris, a Wilsonian peace: the Covenant, mandates, a plebiscite in Upper Silesia, liability for civilian damage only; no Rhenish buffer state, no Article 231.",
+   "icon": "icons/achievements/fourteen-points.png"
+  },
+  {
+   "id": "EVERY_TABLE",
+   "title": "Every Table",
+   "description": "Finish a congress in each of the six scenarios.",
+   "icon": "icons/achievements/every-table.png"
   }
  ]
 }

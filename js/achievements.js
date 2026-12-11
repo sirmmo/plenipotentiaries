@@ -5,7 +5,8 @@ import { t } from './lang.js';
 import { promiseBroken } from '../vendor/opencongress/src/congress.js';
 
 export const IDS = ['TALLEYRANDS_TRICK', 'PERPETUAL_PEACE', 'TWO_FIFTHS_OF_SAXONY', 'THE_CONGRESS_DANCES', 'THE_FRIARS_PEACE', 'ITALIC_LEAGUE',
-  'MAN_OF_HIS_WORD', 'CABINET_NOIR', 'HUNDRED_DAYS', 'AS_IT_WAS', 'ANOTHER_EUROPE', 'WAR_AFTER_ALL', 'BOTH_TABLES', 'HOT_SEAT', 'ROOM_OF_THREE'];
+  'MAN_OF_HIS_WORD', 'CABINET_NOIR', 'HUNDRED_DAYS', 'AS_IT_WAS', 'ANOTHER_EUROPE', 'WAR_AFTER_ALL', 'BOTH_TABLES', 'HOT_SEAT', 'ROOM_OF_THREE',
+  'ANNUS_NORMALIS', 'PYRENEES_EARLY', 'CASE_OF_THE_CATALANS', 'ONE_TABLE', 'HONEST_BROKER', 'SAN_STEFANO_SAVED', 'A_PEACE_THAT_HOLDS', 'FOURTEEN_POINTS', 'EVERY_TABLE'];
 
 /** The achievements this congress earned (for the humans at this device). */
 export function achievementsFor(app, R) {
@@ -30,6 +31,15 @@ export function achievementsFor(app, R) {
   if (G.scenario.id === 'vienna' && S.fired.napoleon && !S.collapsed) out.add('HUNDRED_DAYS');
   if (G.scenario.id === 'lodi' && has('crema-venice') && has('bergamo-venice') && has('ghiara-milan')) out.add('THE_FRIARS_PEACE');
   if (G.scenario.id === 'lodi' && has('league-25')) out.add('ITALIC_LEAGUE');
+  const sc = G.scenario.id; const ok = !S.collapsed; const me = (p) => humans.includes(p);
+  if (sc === 'westphalia' && ok && has('normative-1624') && has('parity') && has('calvinists')) out.add('ANNUS_NORMALIS');
+  if (sc === 'westphalia' && ok && (has('fs-peace') || has('fs-truce'))) out.add('PYRENEES_EARLY');
+  if (sc === 'utrecht' && ok && me('britain') && has('catalan-constitutions') && !has('separate-peace')) out.add('CASE_OF_THE_CATALANS');
+  if (sc === 'utrecht' && ok && me('austria') && has('netherlands-austria') && has('milan-austria') && S.slots.landau && !S.fired['rhine-campaign']) out.add('ONE_TABLE');
+  if (sc === 'berlin' && ok && me('germany') && S.treaty.length >= 24 && R.durable) out.add('HONEST_BROKER');
+  if (sc === 'berlin' && ok && me('russia') && has('bulgaria-big') && has('bessarabia-russia')) out.add('SAN_STEFANO_SAVED');
+  if (sc === 'paris' && ok && R.durable && S.vars['refused.germany'] === 0) out.add('A_PEACE_THAT_HOLDS');
+  if (sc === 'paris' && ok && ['covenant', 'mandates', 'silesia-plebiscite', 'liability-civilian'].every(has) && !has('rhine-buffer') && !has('art231')) out.add('FOURTEEN_POINTS');
   const hist = Object.values(G.clauses).filter((c) => c.historical).map((c) => c.id);
   const same = S.treaty.filter((id) => G.clauses[id].historical).length;
   if (!S.collapsed && same / hist.length >= 0.7) out.add('AS_IT_WAS');
@@ -39,6 +49,7 @@ export function achievementsFor(app, R) {
   done.add(G.scenario.id);
   store.set('finished', [...done]);
   if (done.has('vienna') && done.has('lodi')) out.add('BOTH_TABLES');
+  if (['westphalia', 'lodi', 'utrecht', 'vienna', 'berlin', 'paris'].every((x) => done.has(x))) out.add('EVERY_TABLE');
   if (app.mode === 'hotseat' && humans.length >= 2) out.add('HOT_SEAT');
   if (app.mode === 'online' && Object.values(S.seats).filter((x) => x === 'human').length >= 3) out.add('ROOM_OF_THREE');
   return [...out];

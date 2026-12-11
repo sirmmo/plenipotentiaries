@@ -426,3 +426,7 @@ tr.me td, tr.me th { background: rgba(168,129,46,.15); }
 .pkg-actions button { min-width: 90px; flex: 1 1 auto; white-space: normal; padding-left: .5em; padding-right: .5em; }
 .strip-more { white-space: nowrap; }
 .tag.venue { background: var(--paper2); border: 1px solid var(--rule); border-radius: 3px; padding: 0 5px; font-size: .78rem; margin-left: 6px; }
+.advice { word-spacing: .05em; }
+@media (max-width: 520px) {
+  .tb-line { flex-wrap: wrap; white-space: normal; row-gap: 0; }
+}

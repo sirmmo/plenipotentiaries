@@ -6,16 +6,31 @@
 envoy at a peace congress, with secret instructions from your sovereign, and your score is how much
 of them you get into the treaty everyone signs. The armies still stand where the ceasefire left them.
 
-Two congresses, from real, sourced history ([DATA.md](DATA.md)):
+Six congresses, from real, sourced history ([DATA.md](DATA.md)):
 
-- **The Congress of Vienna, 1814–1815.** Austria (Metternich), Britain (Castlereagh), Russia
-  (Alexander I), Prussia (Hardenberg) and France (Talleyrand), with thirteen lesser states. Poland
-  and Saxony, the German Confederation, the Rhine, the Low Countries, Italy, Norway, Switzerland, the
-  slave trade, precedence; Napoleon's return from Elba and Murat's war.
+- **The Peace of Westphalia, 1643–1648.** The Emperor, France, Sweden, Spain and the Dutch Republic
+  at two tables, Münster and Osnabrück; Venice mediating; Bavaria, Brandenburg and the Estates; the
+  Holy See protesting from outside. Alsace, Pomerania, Dutch independence, the year 1624, the eighth
+  electorate.
 - **The Peace of Lodi and the Italic League, 1453–1455.** Milan (Francesco Sforza), Venice, Florence
   (Cosimo de' Medici), Naples (Alfonso of Aragon) and the Papacy (Nicholas V), five evenly balanced
   powers, with Savoy, Montferrat, Mantua, Ferrara, Siena and Genoa. The Lombard frontier, Sforza's
   title, the Turk after Constantinople, Alfonso's war in Tuscany, the League.
+- **The Peace of Utrecht, 1712–1714.** Britain, France, the Dutch Republic, Spain and the Emperor,
+  with Savoy, Portugal and Prussia. The Spanish succession, Gibraltar and Minorca, the barrier,
+  Sicily, North America, the asiento (named for what it was: a monopoly on selling enslaved Africans),
+  Britain's separate peace, the Catalans abandoned; the Emperor holds out until Rastatt.
+- **The Congress of Vienna, 1814–1815.** Austria (Metternich), Britain (Castlereagh), Russia
+  (Alexander I), Prussia (Hardenberg) and France (Talleyrand), with thirteen lesser states. Poland
+  and Saxony, the German Confederation, the Rhine, the Low Countries, Italy, Norway, Switzerland, the
+  slave trade, precedence; Napoleon's return from Elba and Murat's war.
+- **The Congress of Berlin, 1878.** Bismarck's Germany as the honest broker, Russia, Britain,
+  Austria-Hungary, the Ottoman Empire, France and Italy; Romania, Serbia, Montenegro and Greece on
+  the threshold. The three Bulgarias, Bessarabia, Kars and Batum, Bosnia, Cyprus, the Straits.
+- **The Paris Peace Conference, 1919.** The United States, the British Empire, France, Italy and
+  Japan; Germany not at the table, receiving the treaty and accepting or refusing it. The Rhine, the
+  Saar, Danzig, reparations, the mandates, the League, Fiume, Shandong, the racial equality proposal,
+  and whether a harsh peace can last.
 
 Play it at **https://ingmmo.com/plenipotentiaries/** (and on Wavedash and itch.io). Solo against the
 computer, in the hot seat on one device, or online with 3 to 8 people. Phone or desktop, English,
@@ -92,7 +107,7 @@ Plain HTML, CSS and JavaScript modules, no build step. The engine is
 | | |
 |---|---|
 | `index.html`, `style.css`, `js/` | the page: `main.js` (screens), `map.js` (the canvas map), `art.js` (seals, the hall, the ballroom), `net.js` (online), `voice.js` (the model's envoys), `achievements.js`, `lang.js`, `dom.js` |
-| `game/vienna/`, `game/lodi/` | the scenarios (OpenCongress format), with `look.json` for the page and `map.json` |
+| `game/<scenario>/`, `game/scenarios.json` | the six scenarios (OpenCongress format), with `look.json` for the page and `map.json` |
 | `game/i18n/` | the page's words in English, Italian and German |
 | `DATA.md` | sources, confidence and simplifications; its appendix is written by `tools/data-appendix.mjs` |
 | `tests/` | the scenarios against the schema and DATA.md, whole congresses, replays, the front, secrecy, the texts |

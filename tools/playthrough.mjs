@@ -94,8 +94,8 @@ const view = async (id) => {
 };
 
 const state = () => p.evaluate(() => { const S = window.__pleni.ctl?.S; return S ? { phase: S.phase, round: S.round, me: window.__pleni.me } : { phase: 'none' }; });
-let wrote = false; let balled = false; let shotsTaken = new Set();
-for (let guard = 0; guard < 400; guard++) {
+let wrote = false; let balled = false; let shotsTaken = new Set(); const tried = new Map();
+for (let guard = 0; guard < 1500; guard++) {
   await p.waitForTimeout(200);
   if (await p.$('section.debrief')) break;
   const veil = await p.$('.veil');
@@ -163,14 +163,21 @@ for (let guard = 0; guard < 400; guard++) {
     continue;
   }
   if (s.phase === 'sign') {
-    const todo = await p.$$('article.pkg.todo');
+    // Packages still to decide; one we could not sign (opinion at home forbids it) is rejected, and
+    // one tried both ways is left.
+    const todo = [];
+    for (const art of await p.$$('article.pkg.todo')) {
+      const id = s.round + ':' + await art.getAttribute('data-pkg');
+      if ((tried.get(id) || 0) < 2) todo.push([art, id]);
+    }
     if (todo.length) {
       if (!shotsTaken.has('sign')) { shotsTaken.add('sign'); await shot('signatures'); }
       // Sign what is good or neutral for us; reject what harms us.
-      const art = todo[0];
-      const bad = await art.evaluate((e) => e.classList.contains('tone-bad'));
+      const [art, id] = todo[0];
+      const n = tried.get(id) || 0; tried.set(id, n + 1);
+      const bad = n > 0 || await art.evaluate((e) => e.classList.contains('tone-bad'));
       const btn = bad ? await art.$('[data-reject]') : await art.$('[data-sign]');
-      if (btn) await btn.click(); else break;
+      if (btn) await btn.click().catch(() => {}); else tried.set(id, 2);
       continue;
     }
     await p.click('[data-act="done"]:not([disabled])').catch(() => {});

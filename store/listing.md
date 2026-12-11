@@ -6,7 +6,7 @@
 
 **Sottotitolo:** La guerra è finita. La pace no.
 
-**Descrizione breve (160 caratteri):** Sei un inviato al Congresso di Vienna o alla pace di Lodi: istruzioni segrete, accordi a pacchetto, spie, balli e un orologio della guerra.
+**Descrizione breve (160 caratteri):** Sei un inviato a sei congressi di pace, da Vestfalia a Parigi: istruzioni segrete, accordi a pacchetto, spie, balli e un orologio della guerra.
 
 **Descrizione lunga:**
 
@@ -49,7 +49,7 @@ software libero (GPL).
 
 **Subtitle:** The war is over. The peace is not.
 
-**Short description (160 characters):** Be an envoy at the Congress of Vienna or the Peace of Lodi: secret instructions, package deals, spies, balls and a war clock.
+**Short description (160 characters):** Be an envoy at six peace congresses, from Westphalia to Paris: secret instructions, package deals, spies, balls and a war clock.
 
 **Long description:**
 

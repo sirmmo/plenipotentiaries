@@ -1080,7 +1080,7 @@ function renderDebrief() {
     h('table.scores', h('thead', h('tr', h('th', t('debrief.power')), h('th', t('debrief.base')), h('th', t('debrief.bonus')), h('th', t('debrief.total')))),
       h('tbody', R.ranking.map(scoreRow), h('tr.minor-head', h('td', { colspan: 4 }, t('debrief.minors'))), G.minors.filter((p) => R.powers[p] && !R.ranking.includes(p)).map(scoreRow))),
     h('p.hint', t('debrief.bonus.about', { durable: G.score.durable_bonus, opinion: G.score.opinion_bonus })),
-    R.standing?.length ? h('p.hint', t('debrief.standing', { list: R.standing.map(clauseName).join('; ') })) : null,
+    R.standing?.length ? h('p.hint', t('debrief.standing', { list: R.standing.map(clauseName).join('; '), pct: Math.round(G.score.status_quo * 100) })) : null,
     (G.absent || []).length && !S0.collapsed ? h('section.received', (G.absent || []).map((p) => {
       const l = [...S0.log].reverse().find((x) => (x.k === 'received' || x.k === 'received-refused') && x.a.p === p);
       return l ? h('p', h('strong', pname(p)), ': ', t(l.k === 'received' ? 'debrief.accepted' : 'debrief.refusedtreaty', { loss: l.a.loss })) : null;
