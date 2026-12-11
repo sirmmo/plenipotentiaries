@@ -1,0 +1,345 @@
+# Places on the map: who held them in law (sovereign) and who occupied them when the congress opened
+# (January 1712), with the forces in place (game units). Coordinates from Wikipedia; sources and
+# confidence in DATA.md, U-REGIONS. A town stands for its province. The American lands ceded at
+# Utrecht (Hudson Bay, Newfoundland, Acadia, St Kitts) lie off this map: their clauses have no place.
+
+[[region]]
+id = "london"
+name = { en = "London", it = "Londra", de = "London" }
+lat = 51.507
+lon = -0.128
+sovereign = "britain"
+value = 0
+label = "n"
+[[region]]
+id = "paris"
+name = { en = "Paris", it = "Parigi", de = "Paris" }
+lat = 48.857
+lon = 2.352
+sovereign = "france"
+value = 0
+label = "s"
+[[region]]
+id = "madrid"
+name = { en = "Madrid", it = "Madrid", de = "Madrid" }
+lat = 40.417
+lon = -3.704
+sovereign = "spain"
+value = 0
+[[region]]
+id = "vienna"
+name = { en = "Vienna", it = "Vienna", de = "Wien" }
+lat = 48.208
+lon = 16.372
+sovereign = "austria"
+value = 0
+label = "s"
+[[region]]
+id = "hague"
+name = { en = "The Hague", it = "L'Aia", de = "Den Haag" }
+lat = 52.078
+lon = 4.300
+sovereign = "dutch"
+value = 0
+label = "w"
+[[region]]
+id = "turin"
+name = { en = "Turin", it = "Torino", de = "Turin" }
+lat = 45.070
+lon = 7.686
+sovereign = "savoy"
+value = 0
+label = "s"
+[[region]]
+id = "lisbon"
+name = { en = "Lisbon", it = "Lisbona", de = "Lissabon" }
+lat = 38.722
+lon = -9.139
+sovereign = "portugal"
+value = 0
+label = "e"
+[[region]]
+id = "berlin"
+name = { en = "Berlin", it = "Berlino", de = "Berlin" }
+lat = 52.520
+lon = 13.405
+sovereign = "prussia"
+value = 0
+[[region]]
+id = "munich"
+name = { en = "Bavaria", it = "Baviera", de = "Bayern" }
+lat = 48.137
+lon = 11.575
+sovereign = "bavaria"
+occupier = "austria"
+forces = { austria = 1 }
+value = 3
+label = "s"
+note = { en = "Under imperial administration since 1705.", it = "Sotto amministrazione imperiale dal 1705.", de = "Seit 1705 unter kaiserlicher Verwaltung." }
+[[region]]
+id = "bonn"
+name = { en = "Bonn and Cologne", it = "Bonn e Colonia", de = "Bonn und Köln" }
+lat = 50.735
+lon = 7.100
+sovereign = "bavaria"
+occupier = "dutch"
+forces = { dutch = 1 }
+value = 1
+label = "e"
+note = { en = "The Electorate of Cologne of Max Emanuel's brother, Joseph Clemens; Bonn held by a Dutch garrison.", it = "L'elettorato di Colonia del fratello di Massimiliano Emanuele, Giuseppe Clemente; Bonn tenuta da una guarnigione olandese.", de = "Das Kurfürstentum Köln von Max Emanuels Bruder Joseph Clemens; Bonn von einer niederländischen Garnison gehalten." }
+
+# ---- Flanders and the Spanish Netherlands ------------------------------------------------------
+[[region]]
+id = "dunkirk"
+name = { en = "Dunkirk", it = "Dunkerque", de = "Dünkirchen" }
+lat = 51.034
+lon = 2.377
+sovereign = "france"
+occupier = "france"
+forces = { france = 1 }
+value = 1
+label = "w"
+[[region]]
+id = "lille"
+name = { en = "Lille", it = "Lilla", de = "Lille" }
+lat = 50.629
+lon = 3.057
+sovereign = "france"
+occupier = "dutch"
+forces = { dutch = 2, britain = 1, france = 1 }
+front = "flanders"
+value = 2
+label = "s"
+[[region]]
+id = "tournai"
+name = { en = "Tournai and the barrier towns", it = "Tournai e le città della barriera", de = "Tournai und die Barrierestädte" }
+lat = 50.606
+lon = 3.389
+sovereign = "france"
+occupier = "dutch"
+forces = { dutch = 1, britain = 1, france = 1 }
+front = "flanders"
+value = 2
+label = "e"
+[[region]]
+id = "brussels"
+name = { en = "The Spanish Netherlands", it = "I Paesi Bassi spagnoli", de = "Die Spanischen Niederlande" }
+lat = 50.847
+lon = 4.352
+sovereign = "spain"
+occupier = "dutch"
+forces = { dutch = 1, britain = 1 }
+value = 3
+label = "n"
+note = { en = "Governed since 1706 by an Anglo-Dutch condominium in the name of Charles.", it = "Governati dal 1706 da un condominio anglo-olandese in nome di Carlo.", de = "Seit 1706 von einem englisch-niederländischen Kondominium im Namen Karls regiert." }
+[[region]]
+id = "luxembourg"
+name = { en = "Luxembourg and Namur", it = "Lussemburgo e Namur", de = "Luxemburg und Namur" }
+lat = 49.611
+lon = 6.130
+sovereign = "spain"
+occupier = "bavaria"
+forces = { bavaria = 1, france = 1, dutch = 1 }
+front = "flanders"
+value = 1
+label = "s"
+[[region]]
+id = "geldern"
+name = { en = "Upper Guelders", it = "Gheldria superiore", de = "Obergeldern" }
+lat = 51.517
+lon = 6.322
+sovereign = "spain"
+occupier = "prussia"
+forces = { prussia = 1 }
+value = 1
+label = "e"
+
+# ---- The Rhine ---------------------------------------------------------------------------------
+[[region]]
+id = "strasbourg"
+name = { en = "Strasbourg and Alsace", it = "Strasburgo e l'Alsazia", de = "Straßburg und das Elsass" }
+lat = 48.573
+lon = 7.752
+sovereign = "france"
+occupier = "france"
+forces = { france = 1 }
+value = 2
+label = "w"
+[[region]]
+id = "landau"
+name = { en = "Landau", it = "Landau", de = "Landau" }
+lat = 49.198
+lon = 8.117
+sovereign = "austria"
+occupier = "austria"
+forces = { austria = 2, france = 1 }
+front = "rhine"
+value = 2
+label = "n"
+[[region]]
+id = "freiburg"
+name = { en = "Freiburg, Breisach and Kehl", it = "Friburgo, Breisach e Kehl", de = "Freiburg, Breisach und Kehl" }
+lat = 47.999
+lon = 7.842
+sovereign = "austria"
+occupier = "austria"
+forces = { austria = 1, france = 1 }
+front = "rhine"
+value = 1
+label = "e"
+
+# ---- Savoy, the Alps, Italy --------------------------------------------------------------------
+[[region]]
+id = "chambery"
+name = { en = "Savoy and Nice", it = "Savoia e Nizza", de = "Savoyen und Nizza" }
+lat = 45.564
+lon = 5.917
+sovereign = "savoy"
+occupier = "france"
+forces = { france = 1, savoy = 1 }
+front = "alps"
+value = 2
+label = "w"
+[[region]]
+id = "exilles"
+name = { en = "Exilles and Fenestrelle", it = "Exilles e Fenestrelle", de = "Exilles und Fenestrelle" }
+lat = 45.097
+lon = 6.930
+sovereign = "france"
+occupier = "savoy"
+forces = { savoy = 1, france = 1 }
+front = "alps"
+value = 1
+label = "n"
+[[region]]
+id = "alessandria"
+name = { en = "Montferrat and Alessandria", it = "Monferrato e Alessandria", de = "Montferrat und Alessandria" }
+lat = 44.913
+lon = 8.615
+sovereign = "spain"
+occupier = "savoy"
+forces = { savoy = 1 }
+value = 1
+label = "e"
+[[region]]
+id = "milan"
+name = { en = "Milan", it = "Milano", de = "Mailand" }
+lat = 45.464
+lon = 9.190
+sovereign = "spain"
+occupier = "austria"
+forces = { austria = 2 }
+value = 3
+label = "n"
+[[region]]
+id = "naples"
+name = { en = "Naples", it = "Napoli", de = "Neapel" }
+lat = 40.852
+lon = 14.268
+sovereign = "spain"
+occupier = "austria"
+forces = { austria = 1 }
+value = 3
+[[region]]
+id = "sardinia"
+name = { en = "Sardinia", it = "Sardegna", de = "Sardinien" }
+lat = 39.223
+lon = 9.122
+sovereign = "spain"
+occupier = "austria"
+forces = { austria = 1 }
+value = 1
+label = "e"
+[[region]]
+id = "palermo"
+name = { en = "Sicily", it = "Sicilia", de = "Sizilien" }
+lat = 38.116
+lon = 13.361
+sovereign = "spain"
+occupier = "spain"
+forces = { spain = 1 }
+value = 2
+label = "n"
+
+# ---- Spain and Portugal ------------------------------------------------------------------------
+[[region]]
+id = "barcelona"
+name = { en = "Barcelona and Catalonia", it = "Barcellona e la Catalogna", de = "Barcelona und Katalonien" }
+lat = 41.385
+lon = 2.173
+sovereign = "spain"
+occupier = "austria"
+forces = { austria = 2, spain = 2 }
+front = "spanish"
+value = 2
+label = "e"
+note = { en = "Held for Charles by Starhemberg's army; the Empress Elisabeth Christine stayed in Barcelona as regent until March 1713.", it = "Tenuta per Carlo dall'esercito di Starhemberg; l'imperatrice Elisabetta Cristina restò a Barcellona come reggente fino al marzo 1713.", de = "Für Karl von Starhembergs Armee gehalten; Kaiserin Elisabeth Christine blieb bis März 1713 als Regentin in Barcelona." }
+[[region]]
+id = "gibraltar"
+name = { en = "Gibraltar", it = "Gibilterra", de = "Gibraltar" }
+lat = 36.140
+lon = -5.353
+sovereign = "spain"
+occupier = "britain"
+forces = { britain = 1 }
+value = 2
+label = "e"
+[[region]]
+id = "minorca"
+name = { en = "Minorca", it = "Minorca", de = "Menorca" }
+lat = 39.888
+lon = 4.265
+sovereign = "spain"
+occupier = "britain"
+forces = { britain = 1 }
+value = 2
+label = "e"
+[[region]]
+id = "badajoz"
+name = { en = "Badajoz", it = "Badajoz", de = "Badajoz" }
+lat = 38.879
+lon = -6.970
+sovereign = "spain"
+occupier = "spain"
+forces = { spain = 1, portugal = 1 }
+front = "spanish"
+value = 1
+label = "s"
+
+# ---- Prussia's claims --------------------------------------------------------------------------
+[[region]]
+id = "neuchatel"
+name = { en = "Neuchâtel", it = "Neuchâtel", de = "Neuenburg" }
+lat = 46.990
+lon = 6.931
+sovereign = "prussia"
+value = 1
+label = "w"
+[[region]]
+id = "orange"
+name = { en = "Orange", it = "Orange", de = "Oranien" }
+lat = 44.138
+lon = 4.807
+sovereign = "prussia"
+occupier = "france"
+value = 1
+label = "w"
+note = { en = "The principality of William III, claimed by Frederick I as his heir; occupied by France.", it = "Il principato di Guglielmo III, rivendicato da Federico I come suo erede; occupato dalla Francia.", de = "Das Fürstentum Wilhelms III., von Friedrich I. als dessen Erbe beansprucht; von Frankreich besetzt." }
+
+[[front]]
+id = "flanders"
+name = { en = "Flanders", it = "Fiandre", de = "Flandern" }
+sides = [["france", "spain", "bavaria"], ["dutch", "britain", "austria", "prussia"]]
+[[front]]
+id = "rhine"
+name = { en = "The Rhine", it = "Il Reno", de = "Der Rhein" }
+sides = [["france", "bavaria"], ["austria", "prussia", "dutch"]]
+active = false
+[[front]]
+id = "spanish"
+name = { en = "Spain", it = "Spagna", de = "Spanien" }
+sides = [["spain", "france"], ["austria", "britain", "portugal"]]
+[[front]]
+id = "alps"
+name = { en = "The Alps", it = "Le Alpi", de = "Die Alpen" }
+sides = [["france"], ["savoy", "austria"]]

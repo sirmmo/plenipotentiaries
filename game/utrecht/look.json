@@ -1,0 +1,12 @@
+{
+  "style": "baroque",
+  "underdog": "spain",
+  "statesDuring": "debrief",
+  "statesNote": "OpenHistoricalMap's states on 11 April 1713, the day the treaties of Utrecht were signed: shown after the congress, as the outcome. OHM has no outline of the Spanish Netherlands for that date; the Holy Roman Empire is drawn in outline only.",
+  "states": {
+    "Kingdom of Great Britain": "britain", "Kingdom of Ireland": "britain", "Kingdom of France": "france", "Spain": "spain",
+    "Republic of the Seven United Netherlands": "dutch", "Austrian Circle": "austria", "Duchy of Milan": "austria",
+    "Kingdom of Naples": "austria", "Kingdom of Sardinia": "austria", "Savoyard state": "savoy", "Kingdom of Sicily": "savoy",
+    "Kingdom of Portugal": "portugal", "Kingdom of Prussia": "prussia", "Electorate of Bavaria": "bavaria"
+  }
+}

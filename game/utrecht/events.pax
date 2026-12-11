@@ -1,0 +1,182 @@
+# Events of the Utrecht scenario. Dates and sources: DATA.md, U-EVENTS. A session is about three
+# months: January 1712 ... March 1714.
+
+# 17 April 1711: the Emperor Joseph I dies; his brother Charles, the allies' King of Spain, succeeds.
+event joseph
+    round 1
+    once
+    do message joseph
+    do affinity britain austria add -2
+    do opinion britain add 2
+end
+
+# 29 January 1712: the congress opens on the basis of the secret London preliminaries (8 October 1711).
+event preliminaries
+    toggle separate_peace
+    round 1
+    once
+    do message preliminaries
+    do table separate-peace
+    do affinity britain dutch add -1
+end
+
+# 12 February – 8 March 1712: the Duchess and Duke of Burgundy and their elder son die; Philip V
+# stands next to the infant Louis in the French succession.
+event dauphins
+    round 2
+    once
+    do message dauphins
+    do clock add 0.5
+    do table renunciations
+end
+
+# The betrayal. If the Anglo-French clause passes: Bolingbroke's "restraining orders" to Ormonde
+# (May 1712), the British leave Eugene's army (July), Dunkirk is handed over as a pledge.
+event restraining-orders
+    toggle separate_peace
+    on passed
+    once
+    if treaty.has.separate-peace is 1
+    do message restraining-orders
+    do forces lille britain add -1
+    do forces tournai britain add -1
+    do forces brussels britain add -1
+    do occupy dunkirk britain
+    do forces dunkirk britain add 1
+    do affinity britain dutch add -4
+    do affinity britain austria add -4
+    do affinity britain france add 2
+    do opinion dutch add -5
+    do opinion austria add -4
+    do opinion britain add 2
+    do reputation britain add -4
+end
+
+# 24 July 1712: Villars beats Albemarle at Denain; Douai, Le Quesnoy and Bouchain are retaken.
+event denain
+    toggle separate_peace
+    after restraining-orders
+    from 2
+    once
+    do message denain
+    do forces lille france add 2
+    do forces tournai france add 2
+    do money dutch add -4
+    do exhaustion dutch add 1
+    do opinion dutch add -3
+    do opinion france add 4
+    do clock add -0.5
+end
+
+# January–February 1713: James Stuart's son leaves France for Lorraine, as the treaty requires.
+event pretender-leaves
+    on passed
+    once
+    if treaty.has.protestant-succession is 1
+    do message pretender-leaves
+    do opinion britain add 2
+end
+
+# 14 March 1713: the convention for the evacuation of Catalonia and the neutrality of Italy.
+event evacuation
+    round 5
+    once
+    if slot.evacuation is 0
+    do message evacuation
+    do table catalonia-evacuation
+end
+
+# 18 June 1713: the Commons throw out articles VIII and IX of the commerce treaty with France.
+event commons
+    round 7
+    once
+    if treaty.has.commerce-france is 1
+    do message commons
+    do opinion britain add -3
+end
+
+# July–November 1713: the Emperor fights on alone; Villars takes Landau (20 August) and Freiburg.
+event rhine-campaign
+    toggle rhine_war
+    round 7
+    once
+    if slot.landau is 0
+    do message rhine-campaign
+    do front rhine on
+    do forces landau france add 3
+    do forces freiburg france add 2
+    do money austria add -5
+    do exhaustion austria add 1
+    do clock add 0.5
+end
+
+# 26 November 1713: Villars and Eugene meet at Rastatt.
+event rastatt
+    toggle rhine_war
+    after rhine-campaign
+    round 8
+    once
+    do message rastatt
+    do table landau-france freiburg-austria
+    do table electors-restored
+end
+
+# July 1713: the Junta de Braços votes to resist; Philip's army closes on Barcelona.
+event catalan-junta
+    from 6
+    once
+    if treaty.has.catalonia-evacuation is 1 and slot.catalan-rights is 0
+    do message catalan-junta
+    do forces barcelona spain add 2
+    do opinion britain add -1
+end
+
+# The servants of Ménager and of the Dutch deputy Rechteren come to blows; Louis XIV demands satisfaction.
+event lackeys
+    weight 1
+    from 1
+    until 4
+    once
+    do message lackeys
+    do affinity france dutch add -2
+    do clock add 0.5
+end
+
+# The Dutch debt: the Republic can barely pay its troops.
+event dutch-debt
+    weight 1
+    from 2
+    if stalled atLeast 1
+    do message dutch-debt
+    do money dutch add -3
+    do exhaustion dutch add 1
+end
+
+# Swift's "The Conduct of the Allies" and the Tory press: the public wants peace.
+event conduct
+    weight 1
+    from 1
+    until 5
+    do message conduct
+    do opinion britain add 2
+    do clock add -0.5
+end
+
+# The Catalans refuse the treaty (they were not at the table): Barcelona resists until 11 September 1714.
+event catalans-resist
+    on refused
+    once
+    if var.refused.catalonia is 1
+    do message catalans-resist
+    do opinion britain add -3
+    do reputation britain add -3
+    do occupy barcelona spain
+end
+
+# The treaty says nothing of the Catalans: Philip will settle it by arms.
+event catalan-silence
+    on end
+    once
+    if slot.catalan-rights is 0
+    do message catalan-silence
+end

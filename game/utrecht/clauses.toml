@@ -1,0 +1,977 @@
+# The issues before the congress and the clauses that may settle them. Clauses sharing a `slot`
+# exclude each other. `historical = true` marks what the treaties of Utrecht (11 April and 13 July
+# 1713), Rastatt (6 March 1714) and the later Spanish treaties actually did; DATA.md gives the article
+# and the source for each issue. `public` is how a clause looks to each power's public at home.
+# Issues at Rastatt (venue "rastatt") cannot share a package with issues at Utrecht.
+
+# ---- The crown of Spain and the renunciations --------------------------------------------------
+[[issue]]
+id = "succession"
+name = { en = "The Spanish succession", it = "La successione spagnola", de = "Die spanische Erbfolge" }
+about = { en = "Philip V holds Spain and the Indies; the Emperor Charles VI still claims them. The allies fought to keep the crowns of France and Spain apart, and since 1711 Philip stands close to the French throne too.", it = "Filippo V tiene la Spagna e le Indie; l'imperatore Carlo VI le rivendica ancora. Gli alleati hanno combattuto per tenere separate le corone di Francia e di Spagna, e dal 1711 Filippo è vicino anche al trono francese.", de = "Philipp V. hält Spanien und die Indien; Kaiser Karl VI. beansprucht sie weiterhin. Die Alliierten kämpften, um die Kronen Frankreichs und Spaniens getrennt zu halten, und seit 1711 steht Philipp auch dem französischen Thron nahe." }
+source = "U-SUCCESSION"
+venue = "utrecht"
+order = 1
+
+[[clause]]
+id = "philip-spain"
+issue = "succession"
+slot = "crown"
+kind = "recognise"
+by = ["britain", "dutch", "savoy", "portugal", "prussia"]
+of = "spain"
+public = { spain = 3, france = 2, austria = -3 }
+historical = true
+short = { en = "Philip V recognised as King of Spain and the Indies", it = "Filippo V riconosciuto re di Spagna e delle Indie", de = "Philipp V. als König von Spanien und Indien anerkannt" }
+text = { en = "The allies make peace with Philip V as King of Spain and the Indies (the Emperor only in 1720).", it = "Gli alleati fanno la pace con Filippo V come re di Spagna e delle Indie (l'imperatore solo nel 1720).", de = "Die Alliierten schließen Frieden mit Philipp V. als König von Spanien und Indien (der Kaiser erst 1720)." }
+[[clause]]
+id = "charles-spain"
+issue = "succession"
+slot = "crown"
+kind = "principle"
+signers = ["britain", "france", "austria", "dutch", "spain"]
+public = { austria = 5, spain = -8, france = -4, britain = -1 }
+short = { en = "No peace without Spain: Spain and the Indies to Charles", it = "Nessuna pace senza la Spagna: Spagna e Indie a Carlo", de = "Kein Friede ohne Spanien: Spanien und Indien an Karl" }
+text = { en = "The Grand Alliance's old war aim: Philip leaves Spain, and Charles, now Emperor, takes the whole Spanish monarchy.", it = "Il vecchio scopo della Grande Alleanza: Filippo lascia la Spagna, e Carlo, ora imperatore, prende tutta la monarchia spagnola.", de = "Das alte Kriegsziel der Großen Allianz: Philipp verlässt Spanien, und Karl, nun Kaiser, erhält die ganze spanische Monarchie." }
+[[clause]]
+id = "philip-exchange"
+issue = "succession"
+slot = "crown"
+kind = "principle"
+signers = ["britain", "france", "spain", "savoy", "austria"]
+public = { spain = -4, savoy = 4, france = 1, austria = -1 }
+short = { en = "The exchange: Philip to Savoy and Sicily, Victor Amadeus to Madrid", it = "Lo scambio: Filippo in Savoia e Sicilia, Vittorio Amedeo a Madrid", de = "Der Tausch: Philipp nach Savoyen und Sizilien, Viktor Amadeus nach Madrid" }
+text = { en = "The plan of 1712 that Philip refused: he keeps his right to France and takes Savoy, Piedmont and Sicily; the Duke of Savoy becomes King of Spain.", it = "Il piano del 1712 che Filippo rifiutò: conserva il suo diritto alla Francia e prende Savoia, Piemonte e Sicilia; il duca di Savoia diventa re di Spagna.", de = "Der Plan von 1712, den Philipp ablehnte: Er behält sein Recht auf Frankreich und erhält Savoyen, Piemont und Sizilien; der Herzog von Savoyen wird König von Spanien." }
+[[clause]]
+id = "renunciations"
+issue = "succession"
+slot = "renunciation"
+kind = "principle"
+signers = ["britain", "france", "spain", "dutch"]
+public = { britain = 2, france = -1, spain = -1 }
+historical = true
+compromise = true
+short = { en = "The renunciations: France and Spain never under one king", it = "Le rinunce: Francia e Spagna mai sotto un solo re", de = "Die Verzichte: Frankreich und Spanien nie unter einem König" }
+text = { en = "Philip renounces the crown of France for himself and his line (5 November 1712, before the Cortes); the Dukes of Berry and Orléans renounce Spain; the treaties make it a fundamental law.", it = "Filippo rinuncia alla corona di Francia per sé e la sua discendenza (5 novembre 1712, davanti alle Cortes); i duchi di Berry e d'Orléans rinunciano alla Spagna; i trattati ne fanno una legge fondamentale.", de = "Philipp verzichtet für sich und seine Linie auf die Krone Frankreichs (5. November 1712, vor den Cortes); die Herzöge von Berry und Orléans verzichten auf Spanien; die Verträge machen dies zum Grundgesetz." }
+[[clause]]
+id = "renunciation-none"
+issue = "succession"
+slot = "renunciation"
+kind = "principle"
+signers = ["britain", "france", "spain", "dutch"]
+public = { france = 1, spain = 1, britain = -3, dutch = -2 }
+short = { en = "No renunciation: the law of France's succession cannot be set aside", it = "Nessuna rinuncia: la legge di successione francese non si può derogare", de = "Kein Verzicht: Frankreichs Thronfolgegesetz ist unabänderlich" }
+[[clause]]
+id = "savoy-spanish-succession"
+issue = "succession"
+slot = "savoy-succession"
+kind = "principle"
+signers = ["spain", "savoy", "britain"]
+public = { savoy = 1 }
+historical = true
+short = { en = "If Philip's line fails, Spain passes to the House of Savoy", it = "Se si estingue la linea di Filippo, la Spagna passa a casa Savoia", de = "Stirbt Philipps Linie aus, fällt Spanien an das Haus Savoyen" }
+
+# ---- Britain's terms: the Protestant succession and Dunkirk -------------------------------------
+[[issue]]
+id = "britain"
+name = { en = "The Protestant succession and Dunkirk", it = "La successione protestante e Dunkerque", de = "Die protestantische Thronfolge und Dünkirchen" }
+about = { en = "London wants Louis XIV to recognise the Hanoverian succession and send James Stuart's son out of France, and Dunkirk, the privateers' harbour, destroyed.", it = "Londra vuole che Luigi XIV riconosca la successione hannoveriana e allontani dalla Francia il figlio di Giacomo Stuart, e che Dunkerque, il porto dei corsari, sia distrutto.", de = "London verlangt, dass Ludwig XIV. die hannoversche Thronfolge anerkennt und den Sohn Jakobs II. Stuart aus Frankreich weist, und dass Dünkirchen, der Hafen der Kaperer, zerstört wird." }
+source = "U-BRITAIN"
+venue = "utrecht"
+regions = ["dunkirk"]
+order = 2
+
+[[clause]]
+id = "protestant-succession"
+issue = "britain"
+slot = "protestant"
+kind = "recognise"
+by = ["france", "spain"]
+of = "britain"
+public = { britain = 2, france = -1 }
+historical = true
+short = { en = "The Hanoverian succession recognised; the Pretender leaves France", it = "La successione hannoveriana riconosciuta; il Pretendente lascia la Francia", de = "Die hannoversche Thronfolge anerkannt; der Prätendent verlässt Frankreich" }
+text = { en = "Louis XIV acknowledges the succession limited to the Protestant line of Hanover and promises that James Stuart's son will stay out of France (art. IV).", it = "Luigi XIV riconosce la successione limitata alla linea protestante di Hannover e promette che il figlio di Giacomo Stuart resterà fuori dalla Francia (art. IV).", de = "Ludwig XIV. erkennt die auf die protestantische Linie Hannover beschränkte Thronfolge an und verspricht, dass Jakob Stuarts Sohn Frankreich fernbleibt (Art. IV)." }
+[[clause]]
+id = "pretender-stays"
+issue = "britain"
+slot = "protestant"
+kind = "principle"
+signers = ["britain", "france"]
+public = { britain = -3, france = 1 }
+short = { en = "James Stuart's son stays at Saint-Germain", it = "Il figlio di Giacomo Stuart resta a Saint-Germain", de = "Jakob Stuarts Sohn bleibt in Saint-Germain" }
+[[clause]]
+id = "dunkirk-razed"
+issue = "britain"
+slot = "dunkirk"
+kind = "demilitarise"
+region = "dunkirk"
+signers = ["france", "britain", "dutch"]
+public = { france = -2, britain = 2, dutch = 1 }
+historical = true
+short = { en = "Dunkirk's fortifications razed and its harbour filled", it = "Fortificazioni di Dunkerque rase al suolo e porto colmato", de = "Dünkirchens Festungswerke geschleift, der Hafen zugeschüttet" }
+text = { en = "France razes Dunkirk's fortifications, fills the harbour and levels the sluices at its own expense, never to be repaired (art. IX).", it = "La Francia abbatte le fortificazioni di Dunkerque, colma il porto e spiana le chiuse a proprie spese, senza mai ripararle (art. IX).", de = "Frankreich schleift auf eigene Kosten Dünkirchens Befestigungen, schüttet den Hafen zu und ebnet die Schleusen ein, ohne sie je wieder herzustellen (Art. IX)." }
+[[clause]]
+id = "dunkirk-kept"
+issue = "britain"
+slot = "dunkirk"
+kind = "keep"
+region = "dunkirk"
+to = "france"
+signers = ["france", "britain", "dutch"]
+public = { france = 1, britain = -2 }
+short = { en = "Dunkirk stays French and fortified", it = "Dunkerque resta francese e fortificata", de = "Dünkirchen bleibt französisch und befestigt" }
+[[clause]]
+id = "dunkirk-british"
+issue = "britain"
+slot = "dunkirk"
+kind = "cede"
+region = "dunkirk"
+to = "britain"
+signers = ["france", "britain", "dutch"]
+public = { france = -3, britain = 2, dutch = -1 }
+short = { en = "Dunkirk kept by a British garrison", it = "Dunkerque tenuta da una guarnigione britannica", de = "Dünkirchen bleibt in britischer Hand" }
+
+# ---- America and the fisheries -----------------------------------------------------------------
+[[issue]]
+id = "america"
+name = { en = "America and the fisheries", it = "L'America e le pesche", de = "Amerika und die Fischerei" }
+about = { en = "Hudson Bay, Acadia, Newfoundland and its cod banks, St Kitts: what France gives up across the Atlantic (these lands lie off the map).", it = "La baia di Hudson, l'Acadia, Terranova e i suoi banchi di merluzzo, Saint Kitts: ciò che la Francia cede al di là dell'Atlantico (queste terre sono fuori dalla carta).", de = "Hudson Bay, Akadien, Neufundland mit seinen Kabeljaubänken, St. Kitts: was Frankreich jenseits des Atlantiks abtritt (diese Gebiete liegen außerhalb der Karte)." }
+source = "U-AMERICA"
+venue = "utrecht"
+order = 3
+
+[[clause]]
+id = "hudson-britain"
+issue = "america"
+slot = "hudson"
+kind = "principle"
+signers = ["britain", "france"]
+public = { britain = 1, france = -1 }
+historical = true
+short = { en = "Hudson Bay and its straits restored to Britain", it = "La baia e gli stretti di Hudson restituiti alla Gran Bretagna", de = "Hudson Bay und ihre Meerengen an Großbritannien zurückgegeben" }
+[[clause]]
+id = "hudson-france"
+issue = "america"
+slot = "hudson"
+kind = "principle"
+signers = ["britain", "france"]
+public = { britain = -1, france = 1 }
+compromise = true
+short = { en = "France keeps its posts on Hudson Bay", it = "La Francia conserva i suoi posti sulla baia di Hudson", de = "Frankreich behält seine Posten an der Hudson Bay" }
+[[clause]]
+id = "acadia-britain"
+issue = "america"
+slot = "acadia"
+kind = "principle"
+signers = ["britain", "france"]
+public = { britain = 1, france = -1 }
+historical = true
+short = { en = "Nova Scotia or Acadia, with Port Royal, to Britain", it = "La Nuova Scozia o Acadia, con Port Royal, alla Gran Bretagna", de = "Neuschottland oder Akadien mit Port Royal an Großbritannien" }
+[[clause]]
+id = "acadia-france"
+issue = "america"
+slot = "acadia"
+kind = "principle"
+signers = ["britain", "france"]
+public = { britain = -1, france = 1 }
+short = { en = "Acadia returned to France", it = "L'Acadia restituita alla Francia", de = "Akadien an Frankreich zurück" }
+[[clause]]
+id = "newfoundland-britain"
+issue = "america"
+slot = "newfoundland"
+kind = "principle"
+signers = ["britain", "france"]
+public = { britain = 1, france = -1 }
+historical = true
+compromise = true
+short = { en = "Newfoundland British; the French fish on its northern shore and keep Cape Breton", it = "Terranova britannica; i francesi pescano sulla costa nord e tengono Capo Bretone", de = "Neufundland britisch; die Franzosen fischen an der Nordküste und behalten Kap Breton" }
+text = { en = "Newfoundland and Placentia to Britain; French subjects may catch and dry fish from Cape Bonavista round the north to Point Riche; Cape Breton and the islands in the Gulf of St Lawrence stay French (art. XIII).", it = "Terranova e Placentia alla Gran Bretagna; i sudditi francesi possono pescare ed essiccare il pesce da Capo Bonavista, girando a nord, fino a Point Riche; Capo Bretone e le isole del golfo di San Lorenzo restano francesi (art. XIII).", de = "Neufundland und Placentia an Großbritannien; französische Untertanen dürfen von Kap Bonavista um die Nordspitze bis Point Riche fischen und den Fisch trocknen; Kap Breton und die Inseln im Sankt-Lorenz-Golf bleiben französisch (Art. XIII)." }
+[[clause]]
+id = "newfoundland-whole"
+issue = "america"
+slot = "newfoundland"
+kind = "principle"
+signers = ["britain", "france"]
+public = { britain = 2, france = -3 }
+short = { en = "Newfoundland wholly British, no French fishery", it = "Terranova interamente britannica, senza pesca francese", de = "Neufundland ganz britisch, ohne französische Fischerei" }
+[[clause]]
+id = "placentia-france"
+issue = "america"
+slot = "newfoundland"
+kind = "principle"
+signers = ["britain", "france"]
+public = { britain = -1, france = 1 }
+short = { en = "France keeps Placentia on Newfoundland", it = "La Francia conserva Placentia a Terranova", de = "Frankreich behält Placentia auf Neufundland" }
+[[clause]]
+id = "stkitts-britain"
+issue = "america"
+slot = "stkitts"
+kind = "principle"
+signers = ["britain", "france"]
+public = { britain = 1 }
+historical = true
+short = { en = "The French half of St Kitts to Britain", it = "La metà francese di Saint Kitts alla Gran Bretagna", de = "Die französische Hälfte von St. Kitts an Großbritannien" }
+
+# ---- Trade and the asiento ---------------------------------------------------------------------
+[[issue]]
+id = "trade"
+name = { en = "Trade and the asiento", it = "Il commercio e l'asiento", de = "Handel und Asiento" }
+about = { en = "Who may trade with Spain's empire? The asiento was the Spanish crown's contract to deliver enslaved Africans to its American colonies, held by a French company since 1701; the British government wants it for the new South Sea Company. The Dutch want their old tariffs back.", it = "Chi può commerciare con l'impero spagnolo? L'asiento era il contratto della corona spagnola per la consegna di africani ridotti in schiavitù alle sue colonie americane, dal 1701 in mano a una compagnia francese; il governo britannico lo vuole per la nuova Compagnia dei Mari del Sud. Gli olandesi rivogliono le vecchie tariffe.", de = "Wer darf mit Spaniens Weltreich handeln? Der Asiento war der Vertrag der spanischen Krone über die Lieferung versklavter Afrikaner in ihre amerikanischen Kolonien, seit 1701 in der Hand einer französischen Gesellschaft; die britische Regierung will ihn für die neue Südseekompanie. Die Niederländer wollen ihre alten Zolltarife zurück." }
+source = "U-ASIENTO"
+venue = "utrecht"
+order = 4
+
+[[clause]]
+id = "asiento-britain"
+issue = "trade"
+slot = "asiento"
+kind = "trade"
+from = "spain"
+to = "britain"
+signers = ["spain", "britain"]
+public = { britain = 1 }
+historical = true
+short = { en = "The asiento to the South Sea Company: thirty years of shipping enslaved Africans to Spanish America", it = "L'asiento alla Compagnia dei Mari del Sud: trent'anni di trasporto di africani schiavizzati nell'America spagnola", de = "Der Asiento für die Südseekompanie: dreißig Jahre Verschleppung versklavter Afrikaner nach Spanisch-Amerika" }
+text = { en = "Spain grants Britain and its South Sea Company the exclusive right to sell enslaved Africans in Spanish America for thirty years from 1 May 1713 (4,800 people a year under the Madrid contract of 26 March 1713), with one trading ship a year (art. XII). Human beings counted as cargo: this is what the clause was.", it = "La Spagna concede alla Gran Bretagna e alla sua Compagnia dei Mari del Sud il diritto esclusivo di vendere africani ridotti in schiavitù nell'America spagnola per trent'anni dal 1° maggio 1713 (4.800 persone l'anno secondo il contratto di Madrid del 26 marzo 1713), con una nave di commercio all'anno (art. XII). Esseri umani contati come merce: questo era la clausola.", de = "Spanien gewährt Großbritannien und seiner Südseekompanie für dreißig Jahre ab dem 1. Mai 1713 das ausschließliche Recht, versklavte Afrikaner in Spanisch-Amerika zu verkaufen (4.800 Menschen im Jahr nach dem Madrider Vertrag vom 26. März 1713), dazu ein Handelsschiff im Jahr (Art. XII). Menschen als Fracht gezählt: Das war diese Klausel." }
+[[clause]]
+id = "asiento-france"
+issue = "trade"
+slot = "asiento"
+kind = "trade"
+from = "spain"
+to = "france"
+signers = ["spain", "britain", "france"]
+public = { britain = -1 }
+short = { en = "The asiento stays with the French Guinea Company", it = "L'asiento resta alla Compagnia francese di Guinea", de = "Der Asiento bleibt bei der französischen Guinea-Kompanie" }
+[[clause]]
+id = "asiento-none"
+issue = "trade"
+slot = "asiento"
+kind = "principle"
+signers = ["spain", "britain", "france"]
+public = { britain = -1 }
+short = { en = "No foreign company holds the asiento", it = "Nessuna compagnia straniera detiene l'asiento", de = "Keine ausländische Gesellschaft erhält den Asiento" }
+[[clause]]
+id = "trade-1700"
+issue = "trade"
+slot = "indies-trade"
+kind = "trade"
+signers = ["spain", "britain", "france", "dutch"]
+public = { britain = 1, dutch = 1, france = -1 }
+historical = true
+compromise = true
+short = { en = "The trade of the Indies as under Charles II; no French privileges", it = "Il commercio delle Indie come sotto Carlo II; nessun privilegio francese", de = "Der Indienhandel wie unter Karl II.; keine französischen Vorrechte" }
+text = { en = "Navigation and trade with the Spanish Indies stay as they were under Charles II; Spain grants the French or any other nation no licence to trade there, and gives up no land in America (art. VIII).", it = "La navigazione e il commercio con le Indie spagnole restano com'erano sotto Carlo II; la Spagna non concede ai francesi né ad altre nazioni licenza di commerciarvi, e non cede terre in America (art. VIII).", de = "Schifffahrt und Handel mit den spanischen Indien bleiben wie unter Karl II.; Spanien gewährt weder Franzosen noch einer anderen Nation eine Handelslizenz dort und tritt kein Land in Amerika ab (Art. VIII)." }
+[[clause]]
+id = "trade-french"
+issue = "trade"
+slot = "indies-trade"
+kind = "trade"
+signers = ["spain", "britain", "france", "dutch"]
+public = { france = 2, britain = -2, dutch = -2 }
+short = { en = "French merchants keep their privileges in the Indies", it = "I mercanti francesi conservano i loro privilegi nelle Indie", de = "Französische Kaufleute behalten ihre Vorrechte in den Indien" }
+[[clause]]
+id = "commerce-france"
+issue = "trade"
+slot = "anglo-french-commerce"
+kind = "trade"
+from = "france"
+to = "britain"
+signers = ["france", "britain"]
+public = { britain = -1, france = 1 }
+historical = true
+short = { en = "An Anglo-French treaty of commerce, most favoured nation", it = "Un trattato di commercio anglo-francese, nazione più favorita", de = "Ein englisch-französischer Handelsvertrag mit Meistbegünstigung" }
+text = { en = "Signed at Utrecht with the peace; its articles VIII and IX, lowering the duties on French goods, were thrown out by the House of Commons in June 1713.", it = "Firmato a Utrecht con la pace; gli articoli VIII e IX, che abbassavano i dazi sulle merci francesi, furono respinti dalla Camera dei Comuni nel giugno 1713.", de = "Mit dem Frieden in Utrecht unterzeichnet; seine Artikel VIII und IX, die die Zölle auf französische Waren senkten, verwarf das Unterhaus im Juni 1713." }
+[[clause]]
+id = "tariff-1664"
+issue = "trade"
+slot = "dutch-tariff"
+kind = "trade"
+from = "france"
+to = "dutch"
+signers = ["france", "dutch"]
+public = { dutch = 2, france = -1 }
+historical = true
+short = { en = "France grants the Dutch the tariff of 1664", it = "La Francia concede agli olandesi la tariffa del 1664", de = "Frankreich gewährt den Niederländern den Tarif von 1664" }
+[[clause]]
+id = "tariff-high"
+issue = "trade"
+slot = "dutch-tariff"
+kind = "trade"
+from = "france"
+to = "dutch"
+signers = ["france", "dutch"]
+public = { dutch = -1, france = 1 }
+short = { en = "France keeps its high duties on Dutch goods", it = "La Francia mantiene alti dazi sulle merci olandesi", de = "Frankreich behält seine hohen Zölle auf niederländische Waren" }
+
+# ---- Gibraltar and Minorca ---------------------------------------------------------------------
+[[issue]]
+id = "med"
+name = { en = "Gibraltar and Minorca", it = "Gibilterra e Minorca", de = "Gibraltar und Menorca" }
+about = { en = "British forces took Gibraltar in 1704 and Minorca with Port Mahon in 1708, in Charles's name. Britain now wants them for itself.", it = "Le forze britanniche presero Gibilterra nel 1704 e Minorca con Porto Mahón nel 1708, in nome di Carlo. Ora la Gran Bretagna le vuole per sé.", de = "Britische Truppen nahmen 1704 Gibraltar und 1708 Menorca mit Port Mahón, im Namen Karls. Nun will Großbritannien sie für sich." }
+source = "U-MED"
+venue = "utrecht"
+regions = ["gibraltar", "minorca"]
+order = 5
+
+[[clause]]
+id = "gibraltar-britain"
+issue = "med"
+slot = "gibraltar"
+kind = "cede"
+region = "gibraltar"
+to = "britain"
+signers = ["spain", "britain"]
+public = { britain = 2, spain = -2 }
+historical = true
+short = { en = "Gibraltar ceded to Britain", it = "Gibilterra ceduta alla Gran Bretagna", de = "Gibraltar an Großbritannien abgetreten" }
+text = { en = "Spain yields 'the full and entire propriety' of the town and castle of Gibraltar, with its port and fortifications, without territorial jurisdiction or open communication by land; if Britain ever gives it up, Spain is offered it first (art. X).", it = "La Spagna cede la piena e intera proprietà della città e del castello di Gibilterra, con il porto e le fortificazioni, senza giurisdizione territoriale né comunicazione aperta per terra; se la Gran Bretagna vi rinunciasse, la Spagna avrebbe la precedenza (art. X).", de = "Spanien tritt das volle Eigentum an Stadt und Burg Gibraltar mit Hafen und Befestigungen ab, ohne Gebietshoheit und ohne offene Landverbindung; gibt Britannien es je auf, wird es zuerst Spanien angeboten (Art. X)." }
+[[clause]]
+id = "gibraltar-spain"
+issue = "med"
+slot = "gibraltar"
+kind = "restore"
+region = "gibraltar"
+to = "spain"
+signers = ["spain", "britain"]
+public = { britain = -3, spain = 2 }
+short = { en = "Gibraltar returned to Spain", it = "Gibilterra restituita alla Spagna", de = "Gibraltar an Spanien zurückgegeben" }
+[[clause]]
+id = "minorca-britain"
+issue = "med"
+slot = "minorca"
+kind = "cede"
+region = "minorca"
+to = "britain"
+signers = ["spain", "britain"]
+public = { britain = 2, spain = -2 }
+historical = true
+short = { en = "Minorca and Port Mahon ceded to Britain", it = "Minorca e Porto Mahón cedute alla Gran Bretagna", de = "Menorca und Port Mahón an Großbritannien abgetreten" }
+[[clause]]
+id = "minorca-spain"
+issue = "med"
+slot = "minorca"
+kind = "restore"
+region = "minorca"
+to = "spain"
+signers = ["spain", "britain"]
+public = { britain = -2, spain = 2 }
+compromise = true
+short = { en = "Minorca returned to Spain", it = "Minorca restituita alla Spagna", de = "Menorca an Spanien zurückgegeben" }
+
+# ---- The Dutch barrier and the Spanish Netherlands ---------------------------------------------
+[[issue]]
+id = "barrier"
+name = { en = "The barrier and the Spanish Netherlands", it = "La barriera e i Paesi Bassi spagnoli", de = "Die Barriere und die Spanischen Niederlande" }
+about = { en = "The Dutch want a line of garrisoned fortresses against France; the Spanish Netherlands are wanted by the Emperor, and Philip has promised them to the Elector of Bavaria.", it = "Gli olandesi vogliono una linea di fortezze presidiate contro la Francia; i Paesi Bassi spagnoli li vuole l'imperatore, e Filippo li ha promessi all'elettore di Baviera.", de = "Die Niederländer wollen eine Kette besetzter Festungen gegen Frankreich; die Spanischen Niederlande will der Kaiser, und Philipp hat sie dem Kurfürsten von Bayern versprochen." }
+source = "U-BARRIER"
+venue = "utrecht"
+regions = ["lille", "tournai", "brussels", "luxembourg"]
+order = 6
+
+[[clause]]
+id = "lille-france"
+issue = "barrier"
+slot = "lille"
+kind = "restore"
+region = "lille"
+to = "france"
+signers = ["france", "dutch", "britain"]
+public = { france = 2, dutch = -2 }
+historical = true
+compromise = true
+short = { en = "Lille, Aire, Béthune and Saint-Venant back to France", it = "Lilla, Aire, Béthune e Saint-Venant restituite alla Francia", de = "Lille, Aire, Béthune und Saint-Venant an Frankreich zurück" }
+[[clause]]
+id = "lille-barrier"
+issue = "barrier"
+slot = "lille"
+kind = "keep"
+region = "lille"
+to = "dutch"
+signers = ["france", "dutch", "britain"]
+public = { france = -3, dutch = 2 }
+short = { en = "Lille stays a Dutch barrier town", it = "Lilla resta città della barriera olandese", de = "Lille bleibt niederländische Barrierestadt" }
+[[clause]]
+id = "barrier-towns"
+issue = "barrier"
+slot = "barrier"
+kind = "cede"
+region = "tournai"
+to = "dutch"
+signers = ["france", "dutch", "britain", "austria"]
+public = { dutch = 2, france = -1 }
+historical = true
+short = { en = "Tournai, Menin, Ypres and Furnes for the barrier, with Dutch garrisons", it = "Tournai, Menin, Ypres e Furnes per la barriera, con guarnigioni olandesi", de = "Tournai, Menen, Ypern und Veurne für die Barriere, mit niederländischen Garnisonen" }
+text = { en = "France gives up Tournai, Menin, Ypres and Furnes; with Namur and other towns of the Netherlands they are garrisoned by the Dutch, at the Emperor's cost (the Barrier Treaty of 15 November 1715).", it = "La Francia cede Tournai, Menin, Ypres e Furnes; con Namur e altre città dei Paesi Bassi sono presidiate dagli olandesi, a spese dell'imperatore (trattato della Barriera del 15 novembre 1715).", de = "Frankreich gibt Tournai, Menen, Ypern und Veurne ab; mit Namur und anderen Städten der Niederlande werden sie von den Niederländern besetzt, auf Kosten des Kaisers (Barrierevertrag vom 15. November 1715)." }
+[[clause]]
+id = "barrier-small"
+issue = "barrier"
+slot = "barrier"
+kind = "cede"
+region = "tournai"
+to = "dutch"
+part = 0.5
+signers = ["france", "dutch", "britain", "austria"]
+public = { dutch = 1, france = -1 }
+compromise = true
+short = { en = "A smaller barrier: Tournai and Ypres only", it = "Una barriera minore: solo Tournai e Ypres", de = "Eine kleinere Barriere: nur Tournai und Ypern" }
+[[clause]]
+id = "barrier-france"
+issue = "barrier"
+slot = "barrier"
+kind = "restore"
+region = "tournai"
+to = "france"
+signers = ["france", "dutch", "britain", "austria"]
+public = { france = 1, dutch = -3 }
+short = { en = "France keeps Tournai and the frontier towns", it = "La Francia conserva Tournai e le città di frontiera", de = "Frankreich behält Tournai und die Grenzstädte" }
+[[clause]]
+id = "netherlands-austria"
+issue = "barrier"
+slot = "netherlands"
+kind = "cede"
+region = "brussels"
+to = "austria"
+signers = ["dutch", "france", "spain", "austria", "britain"]
+public = { austria = 3, spain = -1, dutch = 1 }
+historical = true
+short = { en = "The Spanish Netherlands to the Emperor, through the Dutch", it = "I Paesi Bassi spagnoli all'imperatore, tramite gli olandesi", de = "Die Spanischen Niederlande an den Kaiser, über die Generalstaaten" }
+[[clause]]
+id = "netherlands-bavaria"
+issue = "barrier"
+slot = "netherlands"
+kind = "cede"
+region = "brussels"
+to = "bavaria"
+signers = ["dutch", "france", "spain", "austria", "britain"]
+public = { bavaria = 3, austria = -3, dutch = -2, france = 1 }
+short = { en = "The Netherlands a sovereignty for the Elector of Bavaria", it = "I Paesi Bassi sovranità dell'elettore di Baviera", de = "Die Niederlande als Souveränität für den Kurfürsten von Bayern" }
+text = { en = "Philip's cession of January 1712 stands: Max Emanuel rules the Spanish Netherlands as sovereign.", it = "Vale la cessione di Filippo del gennaio 1712: Massimiliano Emanuele governa i Paesi Bassi spagnoli da sovrano.", de = "Philipps Abtretung vom Januar 1712 gilt: Max Emanuel regiert die Spanischen Niederlande als Souverän." }
+[[clause]]
+id = "netherlands-spain"
+issue = "barrier"
+slot = "netherlands"
+kind = "restore"
+region = "brussels"
+to = "spain"
+signers = ["dutch", "france", "spain", "austria", "britain"]
+public = { spain = 2, austria = -3, dutch = -2 }
+short = { en = "The Netherlands returned to Philip", it = "I Paesi Bassi restituiti a Filippo", de = "Die Niederlande an Philipp zurück" }
+[[clause]]
+id = "luxembourg-austria"
+issue = "barrier"
+slot = "luxembourg"
+kind = "cede"
+region = "luxembourg"
+to = "austria"
+signers = ["dutch", "france", "austria", "bavaria"]
+public = { austria = 1, bavaria = -1 }
+historical = true
+short = { en = "Max Emanuel gives up Luxembourg and Namur", it = "Massimiliano Emanuele rinuncia a Lussemburgo e Namur", de = "Max Emanuel gibt Luxemburg und Namur ab" }
+[[clause]]
+id = "luxembourg-bavaria"
+issue = "barrier"
+slot = "luxembourg"
+kind = "keep"
+region = "luxembourg"
+to = "bavaria"
+signers = ["dutch", "france", "austria", "bavaria"]
+public = { bavaria = 1, austria = -1 }
+compromise = true
+short = { en = "Max Emanuel keeps Luxembourg and Namur until he is restored", it = "Massimiliano Emanuele tiene Lussemburgo e Namur finché non è restaurato", de = "Max Emanuel behält Luxemburg und Namur bis zu seiner Wiedereinsetzung" }
+[[clause]]
+id = "ursins-limburg"
+issue = "barrier"
+slot = "ursins"
+kind = "principle"
+signers = ["spain", "dutch", "austria", "britain"]
+public = { spain = 1, dutch = -1, austria = -1 }
+short = { en = "A principality in Limburg for the Princess des Ursins", it = "Un principato nel Limburgo per la principessa degli Orsini", de = "Ein Fürstentum in Limburg für die Princesse des Ursins" }
+text = { en = "A separate article of the Anglo-Spanish treaty: a sovereignty worth 30,000 crowns a year for Philip's favourite. The Dutch and the Emperor never let it happen.", it = "Un articolo separato del trattato anglo-spagnolo: una sovranità da 30.000 scudi l'anno per la favorita di Filippo. Olandesi e imperatore non lo permisero mai.", de = "Ein Separatartikel des englisch-spanischen Vertrags: eine Souveränität mit 30.000 Talern im Jahr für Philipps Vertraute. Die Niederländer und der Kaiser ließen es nie zu." }
+
+# ---- Savoy and Sicily --------------------------------------------------------------------------
+[[issue]]
+id = "savoy"
+name = { en = "Savoy, the Alps and Sicily", it = "La Savoia, le Alpi e la Sicilia", de = "Savoyen, die Alpen und Sizilien" }
+about = { en = "France has held Savoy and Nice for years; Victor Amadeus wants them back, the passes on his side of the Alps, his gains in Lombardy and a crown.", it = "La Francia tiene da anni Savoia e Nizza; Vittorio Amedeo le rivuole, insieme ai passi sul suo versante delle Alpi, alle conquiste in Lombardia e a una corona.", de = "Frankreich hält seit Jahren Savoyen und Nizza; Viktor Amadeus will sie zurück, dazu die Pässe auf seiner Seite der Alpen, seine Gewinne in der Lombardei und eine Krone." }
+source = "U-SAVOY"
+venue = "utrecht"
+regions = ["chambery", "exilles", "alessandria", "palermo"]
+order = 7
+
+[[clause]]
+id = "sicily-savoy"
+issue = "savoy"
+slot = "sicily"
+kind = "cede"
+region = "palermo"
+to = "savoy"
+signers = ["spain", "savoy", "britain", "austria"]
+public = { savoy = 4, spain = -1, austria = -1 }
+historical = true
+short = { en = "Sicily, with a royal crown, to Victor Amadeus", it = "La Sicilia, con la corona regia, a Vittorio Amedeo", de = "Sizilien mit der Königskrone an Viktor Amadeus" }
+text = { en = "Philip cedes the Kingdom of Sicily to the Duke of Savoy; it returns to Spain if the male line of Savoy fails, and may never be given to another prince (art. XIV).", it = "Filippo cede il Regno di Sicilia al duca di Savoia; torna alla Spagna se si estingue la linea maschile dei Savoia, e non può mai essere dato a un altro principe (art. XIV).", de = "Philipp tritt das Königreich Sizilien an den Herzog von Savoyen ab; es fällt an Spanien zurück, wenn die männliche Linie Savoyens erlischt, und darf nie einem anderen Fürsten gegeben werden (Art. XIV)." }
+[[clause]]
+id = "sicily-austria"
+issue = "savoy"
+slot = "sicily"
+kind = "cede"
+region = "palermo"
+to = "austria"
+signers = ["spain", "savoy", "britain", "austria"]
+public = { austria = 2, spain = -2, savoy = -1 }
+short = { en = "Sicily to the Emperor, with Naples", it = "La Sicilia all'imperatore, con Napoli", de = "Sizilien an den Kaiser, zusammen mit Neapel" }
+[[clause]]
+id = "sicily-spain"
+issue = "savoy"
+slot = "sicily"
+kind = "keep"
+region = "palermo"
+to = "spain"
+signers = ["spain", "savoy", "britain", "austria"]
+public = { spain = 1, savoy = -1 }
+short = { en = "Sicily stays Spanish", it = "La Sicilia resta spagnola", de = "Sizilien bleibt spanisch" }
+[[clause]]
+id = "savoy-restored"
+issue = "savoy"
+slot = "savoy-nice"
+kind = "restore"
+region = "chambery"
+to = "savoy"
+signers = ["france", "savoy"]
+public = { savoy = 2, france = -1 }
+historical = true
+short = { en = "Savoy and Nice returned to the Duke", it = "Savoia e Nizza restituite al duca", de = "Savoyen und Nizza an den Herzog zurück" }
+[[clause]]
+id = "alps-savoy"
+issue = "savoy"
+slot = "alps"
+kind = "cede"
+region = "exilles"
+to = "savoy"
+signers = ["france", "savoy"]
+public = { savoy = 1, france = -1 }
+historical = true
+compromise = true
+short = { en = "The Alpine watershed: Exilles, Fenestrelle and Château-Dauphin to Savoy, Barcelonnette to France", it = "Lo spartiacque alpino: Exilles, Fenestrelle e Casteldelfino alla Savoia, Barcellonetta alla Francia", de = "Die Wasserscheide der Alpen: Exilles, Fenestrelle und Château-Dauphin an Savoyen, Barcelonnette an Frankreich" }
+[[clause]]
+id = "alps-france"
+issue = "savoy"
+slot = "alps"
+kind = "restore"
+region = "exilles"
+to = "france"
+signers = ["france", "savoy"]
+public = { savoy = -1, france = 1 }
+short = { en = "France keeps its valleys east of the Alps", it = "La Francia conserva le sue valli a est delle Alpi", de = "Frankreich behält seine Täler östlich der Alpen" }
+[[clause]]
+id = "montferrat-savoy"
+issue = "savoy"
+slot = "montferrat"
+kind = "keep"
+region = "alessandria"
+to = "savoy"
+signers = ["savoy", "austria", "france", "spain"]
+public = { savoy = 2, spain = -1 }
+historical = true
+short = { en = "Montferrat, Alessandria, Valenza and the Lomellina stay with Savoy", it = "Monferrato, Alessandria, Valenza e Lomellina restano ai Savoia", de = "Montferrat, Alessandria, Valenza und die Lomellina bleiben bei Savoyen" }
+[[clause]]
+id = "montferrat-austria"
+issue = "savoy"
+slot = "montferrat"
+kind = "cede"
+region = "alessandria"
+to = "austria"
+signers = ["savoy", "austria", "france", "spain"]
+public = { austria = 1, savoy = -2 }
+short = { en = "The Emperor takes back the Alessandrine lands", it = "L'imperatore riprende le terre alessandrine", de = "Der Kaiser nimmt die Gebiete um Alessandria zurück" }
+
+# ---- The Emperor's Italy (at Rastatt) ----------------------------------------------------------
+[[issue]]
+id = "italy"
+name = { en = "Milan, Naples and Sardinia", it = "Milano, Napoli e la Sardegna", de = "Mailand, Neapel und Sardinien" }
+about = { en = "The Emperor's armies hold Milan (1706), Naples (1707) and Sardinia (1708), all Spanish in law. France recognised them as his only at Rastatt.", it = "Gli eserciti dell'imperatore tengono Milano (1706), Napoli (1707) e la Sardegna (1708), tutte spagnole di diritto. La Francia gliele riconobbe solo a Rastatt.", de = "Die kaiserlichen Armeen halten Mailand (1706), Neapel (1707) und Sardinien (1708), alle rechtlich spanisch. Frankreich erkannte sie ihm erst in Rastatt zu." }
+source = "U-ITALY"
+venue = "rastatt"
+regions = ["milan", "naples", "sardinia"]
+order = 8
+
+[[clause]]
+id = "milan-austria"
+issue = "italy"
+slot = "milan"
+kind = "cede"
+region = "milan"
+to = "austria"
+signers = ["austria", "france"]
+public = { austria = 3, spain = -1 }
+historical = true
+short = { en = "Milan to the Emperor", it = "Milano all'imperatore", de = "Mailand an den Kaiser" }
+[[clause]]
+id = "milan-spain"
+issue = "italy"
+slot = "milan"
+kind = "restore"
+region = "milan"
+to = "spain"
+signers = ["austria", "france"]
+also = ["spain"]
+public = { spain = 2, austria = -3 }
+short = { en = "Milan returned to Philip", it = "Milano restituita a Filippo", de = "Mailand an Philipp zurück" }
+[[clause]]
+id = "naples-austria"
+issue = "italy"
+slot = "naples"
+kind = "cede"
+region = "naples"
+to = "austria"
+signers = ["austria", "france"]
+public = { austria = 3, spain = -2 }
+historical = true
+short = { en = "Naples and the Tuscan presidios to the Emperor", it = "Napoli e i presidi toscani all'imperatore", de = "Neapel und die toskanischen Presidi an den Kaiser" }
+[[clause]]
+id = "naples-spain"
+issue = "italy"
+slot = "naples"
+kind = "restore"
+region = "naples"
+to = "spain"
+signers = ["austria", "france"]
+also = ["spain"]
+public = { spain = 2, austria = -3 }
+short = { en = "Naples returned to Philip", it = "Napoli restituita a Filippo", de = "Neapel an Philipp zurück" }
+[[clause]]
+id = "sardinia-austria"
+issue = "italy"
+slot = "sardinia"
+kind = "cede"
+region = "sardinia"
+to = "austria"
+signers = ["austria", "france"]
+public = { austria = 1, spain = -1 }
+historical = true
+compromise = true
+short = { en = "Sardinia to the Emperor", it = "La Sardegna all'imperatore", de = "Sardinien an den Kaiser" }
+[[clause]]
+id = "sardinia-bavaria"
+issue = "italy"
+slot = "sardinia"
+kind = "cede"
+region = "sardinia"
+to = "bavaria"
+signers = ["austria", "france", "bavaria"]
+public = { bavaria = 3, austria = -2, france = 1 }
+short = { en = "Sardinia a kingdom for the Elector of Bavaria", it = "La Sardegna regno per l'elettore di Baviera", de = "Sardinien als Königreich für den Kurfürsten von Bayern" }
+
+# ---- The Rhine (at Rastatt) --------------------------------------------------------------------
+[[issue]]
+id = "rhine"
+name = { en = "The Rhine frontier", it = "La frontiera del Reno", de = "Die Rheingrenze" }
+about = { en = "The Empire wants back what Louis XIV took: Strasbourg above all. France wants Landau and its conquests across the Rhine as pledges.", it = "L'Impero vuole riavere ciò che Luigi XIV gli ha preso: prima di tutto Strasburgo. La Francia vuole Landau e le conquiste oltre il Reno come pegni.", de = "Das Reich will zurück, was Ludwig XIV. genommen hat, vor allem Straßburg. Frankreich will Landau und seine Eroberungen jenseits des Rheins als Pfand." }
+source = "U-RASTATT"
+venue = "rastatt"
+regions = ["landau", "freiburg", "strasbourg"]
+order = 9
+
+[[clause]]
+id = "landau-france"
+issue = "rhine"
+slot = "landau"
+kind = "cede"
+region = "landau"
+to = "france"
+signers = ["austria", "france"]
+public = { france = 2, austria = -2 }
+historical = true
+compromise = true
+short = { en = "Landau to France", it = "Landau alla Francia", de = "Landau an Frankreich" }
+[[clause]]
+id = "landau-empire"
+issue = "rhine"
+slot = "landau"
+kind = "keep"
+region = "landau"
+to = "austria"
+signers = ["austria", "france"]
+public = { austria = 1, france = -1 }
+short = { en = "Landau stays an imperial fortress", it = "Landau resta fortezza imperiale", de = "Landau bleibt Reichsfestung" }
+[[clause]]
+id = "strasbourg-france"
+issue = "rhine"
+slot = "alsace"
+kind = "keep"
+region = "strasbourg"
+to = "france"
+signers = ["austria", "france"]
+public = { france = 1, austria = -1 }
+historical = true
+short = { en = "Strasbourg and Alsace stay French", it = "Strasburgo e l'Alsazia restano francesi", de = "Straßburg und das Elsass bleiben französisch" }
+[[clause]]
+id = "alsace-empire"
+issue = "rhine"
+slot = "alsace"
+kind = "cede"
+region = "strasbourg"
+to = "austria"
+signers = ["austria", "france"]
+public = { france = -4, austria = 3 }
+short = { en = "Strasbourg returned to the Empire", it = "Strasburgo restituita all'Impero", de = "Straßburg an das Reich zurück" }
+[[clause]]
+id = "freiburg-austria"
+issue = "rhine"
+slot = "freiburg"
+kind = "restore"
+region = "freiburg"
+to = "austria"
+signers = ["austria", "france"]
+public = { austria = 1 }
+historical = true
+compromise = true
+short = { en = "France gives back Freiburg, Breisach and Kehl", it = "La Francia restituisce Friburgo, Breisach e Kehl", de = "Frankreich gibt Freiburg, Breisach und Kehl zurück" }
+[[clause]]
+id = "freiburg-france"
+issue = "rhine"
+slot = "freiburg"
+kind = "cede"
+region = "freiburg"
+to = "france"
+signers = ["austria", "france"]
+public = { france = 1, austria = -2 }
+short = { en = "France keeps Freiburg and Breisach across the Rhine", it = "La Francia tiene Friburgo e Breisach oltre il Reno", de = "Frankreich behält Freiburg und Breisach jenseits des Rheins" }
+
+# ---- The Wittelsbach electors (at Rastatt) -----------------------------------------------------
+[[issue]]
+id = "electors"
+name = { en = "The Wittelsbach electors", it = "Gli elettori Wittelsbach", de = "Die wittelsbachischen Kurfürsten" }
+about = { en = "Max Emanuel of Bavaria and his brother of Cologne sided with Louis XIV and were put under the imperial ban. Louis will not abandon them.", it = "Massimiliano Emanuele di Baviera e suo fratello di Colonia si schierarono con Luigi XIV e furono messi al bando dell'Impero. Luigi non li abbandonerà.", de = "Max Emanuel von Bayern und sein Bruder von Köln standen zu Ludwig XIV. und verfielen der Reichsacht. Ludwig wird sie nicht fallen lassen." }
+source = "U-ELECTORS"
+venue = "rastatt"
+regions = ["munich", "bonn"]
+order = 10
+
+[[clause]]
+id = "electors-restored"
+issue = "electors"
+slot = "electors"
+kind = "restore"
+region = "munich"
+regions = ["bonn"]
+to = "bavaria"
+signers = ["austria", "france", "bavaria"]
+public = { bavaria = 4, france = 1, austria = -1 }
+historical = true
+compromise = true
+short = { en = "The Electors of Bavaria and Cologne restored to their lands and dignities", it = "Gli elettori di Baviera e di Colonia restituiti alle loro terre e dignità", de = "Die Kurfürsten von Bayern und Köln in Länder und Würden wiedereingesetzt" }
+[[clause]]
+id = "electors-banned"
+issue = "electors"
+slot = "electors"
+kind = "keep"
+region = "munich"
+to = "austria"
+signers = ["austria", "france", "bavaria"]
+public = { austria = 2, bavaria = -5, france = -2 }
+short = { en = "The electors stay under the imperial ban, their lands under the Emperor", it = "Gli elettori restano al bando, le loro terre all'imperatore", de = "Die Kurfürsten bleiben in der Acht, ihre Länder beim Kaiser" }
+
+# ---- The Catalans ------------------------------------------------------------------------------
+[[issue]]
+id = "catalans"
+name = { en = "The Catalans", it = "I catalani", de = "Die Katalanen" }
+about = { en = "Catalonia rose for Charles and was promised British support for its constitutions. The Emperor's troops still hold Barcelona; Philip means to rule it by the laws of Castile.", it = "La Catalogna si sollevò per Carlo e le fu promesso l'appoggio britannico per le sue costituzioni. Le truppe dell'imperatore tengono ancora Barcellona; Filippo intende governarla con le leggi di Castiglia.", de = "Katalonien erhob sich für Karl, und man versprach ihm britische Unterstützung für seine Verfassungen. Die Truppen des Kaisers halten noch Barcelona; Philipp will es nach den Gesetzen Kastiliens regieren." }
+source = "U-CATALANS"
+venue = "utrecht"
+regions = ["barcelona"]
+order = 11
+
+[[clause]]
+id = "catalan-castile"
+issue = "catalans"
+slot = "catalan-rights"
+kind = "principle"
+signers = ["spain", "britain"]
+public = { catalonia = -6, spain = 1 }
+historical = true
+short = { en = "The Catalans abandoned: an amnesty, and only the privileges of Castilians", it = "I catalani abbandonati: un'amnistia, e solo i privilegi dei castigliani", de = "Die Katalanen preisgegeben: eine Amnestie und nur die Privilegien der Kastilier" }
+text = { en = "Philip grants the Catalans an amnesty and their property, and 'all those privileges' the inhabitants of the two Castiles enjoy: not their own constitutions, which Britain had asked to keep (art. XIII).", it = "Filippo concede ai catalani l'amnistia e i loro beni, e tutti quei privilegi di cui godono gli abitanti delle due Castiglie: non le loro costituzioni, che la Gran Bretagna aveva chiesto di conservare (art. XIII).", de = "Philipp gewährt den Katalanen Amnestie und ihren Besitz und all jene Privilegien, die die Bewohner beider Kastilien genießen: nicht ihre eigenen Verfassungen, deren Erhalt Großbritannien verlangt hatte (Art. XIII)." }
+[[clause]]
+id = "catalan-constitutions"
+issue = "catalans"
+slot = "catalan-rights"
+kind = "principle"
+signers = ["spain", "britain", "austria"]
+public = { catalonia = 3, spain = -3, austria = 1, britain = 1 }
+short = { en = "The Catalan constitutions kept, under a British guarantee", it = "Le costituzioni catalane conservate, con garanzia britannica", de = "Die katalanischen Verfassungen bleiben, unter britischer Garantie" }
+[[clause]]
+id = "catalonia-evacuation"
+issue = "catalans"
+slot = "evacuation"
+kind = "restore"
+region = "barcelona"
+to = "spain"
+signers = ["austria", "spain", "britain", "france"]
+public = { austria = -1, spain = 2, catalonia = -2 }
+historical = true
+short = { en = "The Imperial troops leave Catalonia; truce in Italy", it = "Le truppe imperiali lasciano la Catalogna; tregua in Italia", de = "Die kaiserlichen Truppen räumen Katalonien; Waffenruhe in Italien" }
+text = { en = "The convention of 14 March 1713: the Empress and Starhemberg's army leave Catalonia, Majorca and Ibiza; Italy is neutral.", it = "La convenzione del 14 marzo 1713: l'imperatrice e l'esercito di Starhemberg lasciano Catalogna, Maiorca e Ibiza; l'Italia è neutrale.", de = "Die Konvention vom 14. März 1713: die Kaiserin und Starhembergs Armee verlassen Katalonien, Mallorca und Ibiza; Italien wird neutral." }
+[[clause]]
+id = "barcelona-austria"
+issue = "catalans"
+slot = "evacuation"
+kind = "keep"
+region = "barcelona"
+to = "austria"
+signers = ["austria", "spain", "britain", "france"]
+public = { austria = 1, spain = -4, catalonia = 2 }
+short = { en = "Barcelona held for Charles", it = "Barcellona tenuta per Carlo", de = "Barcelona bleibt in Karls Hand" }
+
+# ---- Portugal ----------------------------------------------------------------------------------
+[[issue]]
+id = "portugal"
+name = { en = "Portugal's frontiers", it = "Le frontiere del Portogallo", de = "Portugals Grenzen" }
+about = { en = "Portugal joined the allies in 1703 for promises of Spanish border towns; it wants its frontiers in Brazil secured against France and Spain (these lie off the map).", it = "Il Portogallo si unì agli alleati nel 1703 per promesse di città di confine spagnole; vuole le sue frontiere in Brasile al sicuro da Francia e Spagna (fuori dalla carta).", de = "Portugal trat 1703 für Versprechen spanischer Grenzstädte den Alliierten bei; es will seine Grenzen in Brasilien gegen Frankreich und Spanien gesichert (außerhalb der Karte)." }
+source = "U-PORTUGAL"
+venue = "utrecht"
+regions = ["badajoz"]
+order = 12
+
+[[clause]]
+id = "amazon-portugal"
+issue = "portugal"
+slot = "amazon"
+kind = "principle"
+signers = ["portugal", "france"]
+public = { portugal = 2 }
+historical = true
+short = { en = "France gives up the lands between the Amazon and the Oyapock", it = "La Francia rinuncia alle terre tra il Rio delle Amazzoni e l'Oyapock", de = "Frankreich verzichtet auf die Gebiete zwischen Amazonas und Oyapock" }
+[[clause]]
+id = "amazon-france"
+issue = "portugal"
+slot = "amazon"
+kind = "principle"
+signers = ["portugal", "france"]
+public = { portugal = -1, france = 1 }
+short = { en = "French Guiana reaches the Amazon", it = "La Guyana francese arriva al Rio delle Amazzoni", de = "Französisch-Guayana reicht bis zum Amazonas" }
+[[clause]]
+id = "sacramento-portugal"
+issue = "portugal"
+slot = "sacramento"
+kind = "principle"
+signers = ["portugal", "spain"]
+public = { portugal = 2, spain = -1 }
+historical = true
+short = { en = "Colonia del Sacramento returned to Portugal", it = "Colonia del Sacramento restituita al Portogallo", de = "Colonia del Sacramento an Portugal zurück" }
+[[clause]]
+id = "badajoz-portugal"
+issue = "portugal"
+slot = "badajoz"
+kind = "cede"
+region = "badajoz"
+to = "portugal"
+signers = ["portugal", "spain", "britain"]
+public = { portugal = 2, spain = -2 }
+short = { en = "Badajoz to Portugal, as promised in 1703", it = "Badajoz al Portogallo, come promesso nel 1703", de = "Badajoz an Portugal, wie 1703 versprochen" }
+
+# ---- Prussia -----------------------------------------------------------------------------------
+[[issue]]
+id = "prussia"
+name = { en = "Prussia's crown and claims", it = "La corona e le pretese della Prussia", de = "Preußens Krone und Ansprüche" }
+about = { en = "Frederick I crowned himself King in Prussia in 1701; France and Spain have not recognised it. Prussia holds Upper Guelders and claims Neuchâtel and William III's Orange.", it = "Federico I si incoronò re in Prussia nel 1701; Francia e Spagna non lo hanno riconosciuto. La Prussia tiene la Gheldria superiore e rivendica Neuchâtel e l'Orange di Guglielmo III.", de = "Friedrich I. krönte sich 1701 zum König in Preußen; Frankreich und Spanien haben das nicht anerkannt. Preußen hält Obergeldern und beansprucht Neuenburg und Oranien, das Erbe Wilhelms III." }
+source = "U-PRUSSIA"
+venue = "utrecht"
+regions = ["geldern", "neuchatel", "orange"]
+order = 13
+
+[[clause]]
+id = "prussia-royal"
+issue = "prussia"
+slot = "prussian-crown"
+kind = "recognise"
+by = ["france", "spain"]
+of = "prussia"
+public = { prussia = 2 }
+historical = true
+short = { en = "France and Spain recognise the King in Prussia", it = "Francia e Spagna riconoscono il re in Prussia", de = "Frankreich und Spanien erkennen den König in Preußen an" }
+[[clause]]
+id = "guelders-prussia"
+issue = "prussia"
+slot = "guelders"
+kind = "cede"
+region = "geldern"
+to = "prussia"
+signers = ["prussia", "dutch", "austria", "spain"]
+public = { prussia = 2, spain = 0 }
+historical = true
+compromise = true
+short = { en = "Upper Guelders to Prussia", it = "La Gheldria superiore alla Prussia", de = "Obergeldern an Preußen" }
+[[clause]]
+id = "guelders-dutch"
+issue = "prussia"
+slot = "guelders"
+kind = "cede"
+region = "geldern"
+to = "dutch"
+signers = ["prussia", "dutch", "austria", "spain"]
+public = { dutch = 1, prussia = -2, spain = 0 }
+short = { en = "Upper Guelders to the Dutch Republic", it = "La Gheldria superiore alle Province Unite", de = "Obergeldern an die Generalstaaten" }
+[[clause]]
+id = "neuchatel-prussia"
+issue = "prussia"
+slot = "neuchatel"
+kind = "keep"
+region = "neuchatel"
+to = "prussia"
+signers = ["prussia", "france"]
+public = { prussia = 1 }
+historical = true
+short = { en = "France recognises the King of Prussia in Neuchâtel", it = "La Francia riconosce il re di Prussia a Neuchâtel", de = "Frankreich erkennt den König von Preußen in Neuenburg an" }
+[[clause]]
+id = "orange-france"
+issue = "prussia"
+slot = "orange"
+kind = "cede"
+region = "orange"
+to = "france"
+signers = ["prussia", "france"]
+public = { france = 1, prussia = -1 }
+historical = true
+short = { en = "Prussia gives up Orange to France", it = "La Prussia cede Orange alla Francia", de = "Preußen tritt Oranien an Frankreich ab" }
+[[clause]]
+id = "orange-prussia"
+issue = "prussia"
+slot = "orange"
+kind = "restore"
+region = "orange"
+to = "prussia"
+signers = ["prussia", "france"]
+public = { france = -1, prussia = 1 }
+short = { en = "Orange restored to the King of Prussia", it = "Orange restituita al re di Prussia", de = "Oranien an den König von Preußen zurück" }
+
+# ---- A separate peace --------------------------------------------------------------------------
+[[issue]]
+id = "separate"
+name = { en = "A separate peace", it = "Una pace separata", de = "Ein Sonderfrieden" }
+about = { en = "Since the secret preliminaries of London (8 October 1711) Britain and France have their own understanding. Will London make peace alone and take its troops out of the allied army?", it = "Dai preliminari segreti di Londra (8 ottobre 1711) Gran Bretagna e Francia hanno una loro intesa. Londra farà la pace da sola, ritirando le truppe dall'esercito alleato?", de = "Seit den geheimen Londoner Präliminarien (8. Oktober 1711) haben Großbritannien und Frankreich ihre eigene Verständigung. Wird London allein Frieden schließen und seine Truppen aus dem alliierten Heer abziehen?" }
+source = "U-SEPARATE"
+venue = "utrecht"
+toggle = "separate_peace"
+order = 14
+
+[[clause]]
+id = "separate-peace"
+issue = "separate"
+slot = "separate"
+kind = "principle"
+signers = ["britain", "france"]
+public = { britain = 1, dutch = -2, austria = -2 }
+historical = true
+short = { en = "Britain and France settle apart: a suspension of arms, Dunkirk as a pledge", it = "Gran Bretagna e Francia si accordano a parte: sospensione d'armi, Dunkerque in pegno", de = "Großbritannien und Frankreich einigen sich allein: Waffenstillstand, Dünkirchen als Pfand" }
+text = { en = "Britain agrees its terms with France without its allies: the British army stops fighting and leaves Prince Eugene's camp; Dunkirk is handed to British troops as a pledge (July–August 1712).", it = "La Gran Bretagna concorda le sue condizioni con la Francia senza gli alleati: l'esercito britannico smette di combattere e lascia il campo del principe Eugenio; Dunkerque è consegnata alle truppe britanniche in pegno (luglio–agosto 1712).", de = "Großbritannien vereinbart seine Bedingungen mit Frankreich ohne seine Verbündeten: Die britische Armee stellt die Kämpfe ein und verlässt das Lager des Prinzen Eugen; Dünkirchen wird britischen Truppen als Pfand übergeben (Juli–August 1712)." }
+[[clause]]
+id = "no-separate-peace"
+issue = "separate"
+slot = "separate"
+kind = "league"
+signers = ["britain", "dutch", "austria"]
+public = { dutch = 1, austria = 1 }
+short = { en = "No ally makes peace without the others", it = "Nessun alleato fa la pace senza gli altri", de = "Kein Verbündeter schließt Frieden ohne die anderen" }

@@ -1,0 +1,100 @@
+# The Peace of Utrecht (January 1712 – April 1713), with Rastatt (6 March 1714) and Baden
+# (7 September 1714), as an OpenCongress scenario. Sources and simplifications: DATA.md, the U-… sections.
+include = ["powers.toml", "regions.toml", "clauses.toml", "objectives.toml", "history.toml"]
+scripts = ["events.pax"]
+
+[scenario]
+id = "utrecht"
+name = { en = "The Peace of Utrecht", it = "La pace di Utrecht", de = "Der Friede von Utrecht" }
+dates = { en = "January 1712 – March 1714", it = "gennaio 1712 – marzo 1714", de = "Januar 1712 – März 1714" }
+year = 1712
+map = "map.json"
+style = "baroque"
+language = "en"
+languages = ["en", "it", "de"]
+rounds = $rounds
+calendar = [
+  { en = "January 1712", it = "gennaio 1712", de = "Januar 1712" }, { en = "April 1712", it = "aprile 1712", de = "April 1712" },
+  { en = "July 1712", it = "luglio 1712", de = "Juli 1712" }, { en = "October 1712", it = "ottobre 1712", de = "Oktober 1712" },
+  { en = "January 1713", it = "gennaio 1713", de = "Januar 1713" }, { en = "April 1713", it = "aprile 1713", de = "April 1713" },
+  { en = "July 1713", it = "luglio 1713", de = "Juli 1713" }, { en = "November 1713", it = "novembre 1713", de = "November 1713" },
+  { en = "March 1714", it = "marzo 1714", de = "März 1714" },
+]
+intro = { en = "Eleven years of war over the Spanish crown. The Emperor Joseph is dead and his brother Charles, who claims Spain, is now Emperor too; in London the Tories want peace and have already agreed its outline with France in secret. The congress opens at Utrecht. Who gets Spain, the Indies, Flanders, Italy? And who will be left to fight on alone?", it = "Undici anni di guerra per la corona di Spagna. L'imperatore Giuseppe è morto e suo fratello Carlo, che pretende la Spagna, è ora anche imperatore; a Londra i tory vogliono la pace e ne hanno già concordato in segreto le linee con la Francia. Il congresso si apre a Utrecht. A chi la Spagna, le Indie, le Fiandre, l'Italia? E chi resterà a combattere da solo?", de = "Elf Jahre Krieg um die spanische Krone. Kaiser Joseph ist tot, und sein Bruder Karl, der Spanien beansprucht, ist nun auch Kaiser; in London wollen die Tories Frieden und haben dessen Grundzüge insgeheim schon mit Frankreich vereinbart. In Utrecht wird der Kongress eröffnet. Wer bekommt Spanien, die Indien, Flandern, Italien? Und wer wird allein weiterkämpfen müssen?" }
+seats_max = 8
+
+[war]
+resume_at = $resume_at
+collapse_at = $collapse_at
+shift = $shift
+stall_money = 2
+stall_opinion = 3
+stall_exhaustion = 1
+final_rounds = 3
+
+[score]
+durable_bonus = 3
+humiliation = 7
+opinion_bonus = 4
+collapse_penalty = 15
+collapse_share = 0.5
+status_quo = 0.35
+
+[hand]
+draw = $draw
+conflict = 2
+
+[agenda]
+per_round = 7
+per_power = 2
+max_clauses = 3
+lapse = 2
+events_per_round = 1
+
+# Two tables, as in history: the general congress at Utrecht, and the Franco-Imperial peace that
+# Villars and Eugene made at Rastatt once the Emperor had fought on alone (DATA.md, U-RASTATT).
+[[venue]]
+id = "utrecht"
+name = { en = "Utrecht", it = "Utrecht", de = "Utrecht" }
+about = { en = "The general congress in the town hall of Utrecht, from 29 January 1712.", it = "Il congresso generale nel municipio di Utrecht, dal 29 gennaio 1712.", de = "Der allgemeine Kongress im Rathaus von Utrecht, ab dem 29. Januar 1712." }
+source = "U-POWERS"
+[[venue]]
+id = "rastatt"
+name = { en = "Rastatt", it = "Rastatt", de = "Rastatt" }
+about = { en = "The Emperor's own peace with France: the Rhine, the Wittelsbach electors and Italy, settled by Villars and Prince Eugene in the margrave's palace at Rastatt (6 March 1714).", it = "La pace dell'imperatore con la Francia: il Reno, gli elettori Wittelsbach e l'Italia, regolati da Villars e dal principe Eugenio nel castello del margravio a Rastatt (6 marzo 1714).", de = "Der eigene Friede des Kaisers mit Frankreich: Rhein, wittelsbachische Kurfürsten und Italien, ausgehandelt von Villars und Prinz Eugen im Schloss des Markgrafen zu Rastatt (6. März 1714)." }
+source = "U-RASTATT"
+
+[[toggle]]
+id = "separate_peace"
+group = "events"
+name = { en = "Britain's separate peace and Denain", it = "La pace separata inglese e Denain", de = "Englands Sonderfrieden und Denain" }
+about = { en = "The Anglo-French preliminaries are on the table; if they pass, Ormonde's 'restraining orders' take the British out of the war and Villars strikes at Denain.", it = "I preliminari anglo-francesi sono sul tavolo; se passano, gli 'ordini restrittivi' a Ormonde tolgono gli inglesi dalla guerra e Villars colpisce a Denain.", de = "Die englisch-französischen Präliminarien liegen auf dem Tisch; werden sie angenommen, ziehen Ormondes 'restraining orders' die Briten aus dem Krieg, und Villars schlägt bei Denain zu." }
+needs = ["events"]
+[[toggle]]
+id = "rhine_war"
+group = "events"
+name = { en = "The Emperor fights on", it = "L'imperatore continua a combattere", de = "Der Kaiser kämpft weiter" }
+about = { en = "If the Rhine is still open in the summer of 1713, Villars takes Landau and Freiburg, and the talks move to Rastatt.", it = "Se nell'estate del 1713 la questione del Reno è ancora aperta, Villars prende Landau e Friburgo e le trattative si spostano a Rastatt.", de = "Ist die Rheinfrage im Sommer 1713 noch offen, nimmt Villars Landau und Freiburg, und die Verhandlungen wandern nach Rastatt." }
+needs = ["events"]
+
+[[preset]]
+id = "salon"
+name = { en = "Salon", it = "Salotto", de = "Salon" }
+about = { en = "Short and gentle: six sessions, helpful bots, everyone's historical aims in the open, no spies or gifts, a slow war clock.", it = "Breve e gentile: sei sessioni, bot disponibili, gli obiettivi storici di tutti allo scoperto, niente spie né doni, un orologio della guerra lento.", de = "Kurz und sanft: sechs Sitzungen, hilfsbereite Bots, alle historischen Ziele offen, keine Spione und Geschenke, eine langsame Kriegsuhr." }
+toggles = { open_aims = true, spies = false, bribes = false, letters = false, threats = false, durable = true, guide = true }
+difficulty = "easy"
+rounds = 6
+speed = 0.5
+[[preset]]
+id = "congress"
+name = { en = "Congress", it = "Congresso", de = "Kongress" }
+about = { en = "The standard game: nine sessions, every tool of influence, objectives secret.", it = "La partita normale: nove sessioni, tutti gli strumenti d'influenza, obiettivi segreti.", de = "Das normale Spiel: neun Sitzungen, alle Mittel der Einflussnahme, geheime Ziele." }
+toggles = { open_aims = false, guide = true }
+difficulty = "normal"
+[[preset]]
+id = "machiavelli"
+name = { en = "Machiavelli", it = "Machiavelli", de = "Machiavelli" }
+about = { en = "Hidden objectives, spies and bribes everywhere, a fast war clock, cunning bots.", it = "Obiettivi nascosti, spie e corruzione ovunque, un orologio della guerra veloce, bot astuti.", de = "Verborgene Ziele, überall Spione und Bestechung, eine schnelle Kriegsuhr, gerissene Bots." }
+toggles = { open_aims = false, spies = true, bribes = true, letters = true, threats = true, guide = false }
+difficulty = "hard"
+speed = 1.5

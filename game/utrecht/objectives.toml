@@ -1,0 +1,723 @@
+# Each power's objectives: its secret instructions. A hand is the fixed (historical) aims plus `draw`
+# more drawn by weight from the pool. `forms` achieve an objective (with partial shares); `avoid`
+# spoil it. Sources: DATA.md, the `source` key's section. The asiento is one of Britain's drawn aims,
+# never a fixed one, and named for what it was (DATA.md, U-ASIENTO).
+
+# ---- Great Britain (Bolingbroke) ---------------------------------------------------------------
+[[objective]]
+id = "bri-separation"
+power = "britain"
+kind = "security"
+weight = 12
+fixed = true
+name = { en = "France and Spain never under one king", it = "Francia e Spagna mai sotto un solo re", de = "Frankreich und Spanien nie unter einem König" }
+forms = [{ clause = "renunciations", share = 1 }]
+avoid = [{ clause = "renunciation-none", share = 1 }]
+source = "U-SUCCESSION"
+[[objective]]
+id = "bri-succession"
+power = "britain"
+kind = "dynasty"
+weight = 8
+fixed = true
+name = { en = "The Protestant succession secured", it = "La successione protestante garantita", de = "Die protestantische Thronfolge gesichert" }
+forms = [{ clause = "protestant-succession" }]
+source = "U-BRITAIN"
+[[objective]]
+id = "bri-gibraltar"
+power = "britain"
+kind = "fortress"
+weight = 9
+fixed = true
+forms = [{ clause = "gibraltar-britain" }]
+source = "U-MED"
+[[objective]]
+id = "bri-trade"
+power = "britain"
+kind = "trade"
+weight = 7
+fixed = true
+name = { en = "No French privileges in the Spanish Indies", it = "Nessun privilegio francese nelle Indie spagnole", de = "Keine französischen Vorrechte in den spanischen Indien" }
+forms = [{ clause = "trade-1700" }]
+avoid = [{ clause = "trade-french" }]
+source = "U-ASIENTO"
+[[objective]]
+id = "bri-minorca"
+power = "britain"
+kind = "fortress"
+weight = 7
+draw = 2
+forms = [{ clause = "minorca-britain" }]
+source = "U-MED"
+[[objective]]
+id = "bri-dunkirk"
+power = "britain"
+kind = "security"
+weight = 8
+draw = 2
+name = { en = "No more privateers from Dunkirk", it = "Basta corsari da Dunkerque", de = "Keine Kaperer mehr aus Dünkirchen" }
+forms = [{ clause = "dunkirk-razed", share = 1 }, { clause = "dunkirk-british", share = 1 }]
+source = "U-BRITAIN"
+[[objective]]
+id = "bri-asiento"
+power = "britain"
+kind = "trade"
+weight = 6
+draw = 1
+name = { en = "The asiento for the South Sea Company (the trade in enslaved Africans)", it = "L'asiento per la Compagnia dei Mari del Sud (la tratta di africani schiavizzati)", de = "Der Asiento für die Südseekompanie (der Handel mit versklavten Afrikanern)" }
+hint = { en = "Harley's government had founded the South Sea Company on the promise of this contract. It was a monopoly on selling enslaved people.", it = "Il governo di Harley aveva fondato la Compagnia dei Mari del Sud sulla promessa di questo contratto. Era un monopolio sulla vendita di persone ridotte in schiavitù.", de = "Harleys Regierung hatte die Südseekompanie auf das Versprechen dieses Vertrags gegründet. Es war ein Monopol auf den Verkauf versklavter Menschen." }
+forms = [{ clause = "asiento-britain" }]
+source = "U-ASIENTO"
+[[objective]]
+id = "bri-newfoundland"
+power = "britain"
+kind = "territory"
+weight = 7
+draw = 1.5
+forms = [{ clause = "newfoundland-whole", share = 1 }, { clause = "newfoundland-britain", share = 0.8 }]
+source = "U-AMERICA"
+[[objective]]
+id = "bri-hudson"
+power = "britain"
+kind = "territory"
+weight = 6
+draw = 1.5
+forms = [{ clause = "hudson-britain" }]
+source = "U-AMERICA"
+[[objective]]
+id = "bri-acadia"
+power = "britain"
+kind = "territory"
+weight = 6
+draw = 1.5
+forms = [{ clause = "acadia-britain" }]
+source = "U-AMERICA"
+[[objective]]
+id = "bri-stkitts"
+power = "britain"
+kind = "territory"
+weight = 4
+draw = 0.5
+forms = [{ clause = "stkitts-britain" }]
+source = "U-AMERICA"
+[[objective]]
+id = "bri-separate"
+power = "britain"
+kind = "prestige"
+weight = 7
+draw = 1
+name = { en = "Peace now, with the allies or without them", it = "La pace subito, con gli alleati o senza", de = "Frieden jetzt, mit den Verbündeten oder ohne sie" }
+forms = [{ clause = "separate-peace" }]
+source = "U-SEPARATE"
+[[objective]]
+id = "bri-commerce"
+power = "britain"
+kind = "trade"
+weight = 4
+draw = 0.5
+forms = [{ clause = "commerce-france" }]
+source = "U-ASIENTO"
+[[objective]]
+id = "bri-sicily"
+power = "britain"
+kind = "security"
+weight = 5
+draw = 2
+name = { en = "Sicily for Savoy, not for the Emperor", it = "La Sicilia ai Savoia, non all'imperatore", de = "Sizilien für Savoyen, nicht für den Kaiser" }
+forms = [{ clause = "sicily-savoy" }]
+avoid = [{ clause = "sicily-austria" }]
+source = "U-SAVOY"
+[[objective]]
+id = "bri-catalans"
+power = "britain"
+kind = "principle"
+weight = 5
+draw = 2
+name = { en = "Honour the promise to the Catalans", it = "Mantenere la promessa ai catalani", de = "Das Versprechen an die Katalanen halten" }
+forms = [{ clause = "catalan-constitutions", share = 1 }, { clause = "catalan-castile", share = 0.3 }]
+source = "U-CATALANS"
+
+# ---- France (Torcy) ----------------------------------------------------------------------------
+[[objective]]
+id = "fra-philip"
+power = "france"
+kind = "dynasty"
+weight = 9
+fixed = true
+name = { en = "Philip keeps Spain and the Indies", it = "Filippo conserva la Spagna e le Indie", de = "Philipp behält Spanien und Indien" }
+forms = [{ clause = "philip-spain", share = 1 }, { clause = "philip-exchange", share = 0.6 }]
+avoid = [{ clause = "charles-spain" }]
+source = "U-SUCCESSION"
+[[objective]]
+id = "fra-lille"
+power = "france"
+kind = "fortress"
+weight = 7
+fixed = true
+forms = [{ clause = "lille-france" }]
+source = "U-BARRIER"
+[[objective]]
+id = "fra-electors"
+power = "france"
+kind = "guarantee"
+weight = 7
+draw = 3
+name = { en = "Do not abandon the Wittelsbach electors", it = "Non abbandonare gli elettori Wittelsbach", de = "Die wittelsbachischen Kurfürsten nicht fallen lassen" }
+forms = [{ clause = "electors-restored" }]
+source = "U-ELECTORS"
+[[objective]]
+id = "fra-fishery"
+power = "france"
+kind = "trade"
+weight = 8
+draw = 3
+name = { en = "Keep a foothold in the Newfoundland fishery", it = "Conservare un piede nella pesca di Terranova", de = "Einen Fuß in der Neufundlandfischerei behalten" }
+forms = [{ clause = "placentia-france", share = 1 }, { clause = "newfoundland-britain", share = 0.8 }]
+avoid = [{ clause = "newfoundland-whole" }]
+source = "U-AMERICA"
+[[objective]]
+id = "fra-dunkirk"
+power = "france"
+kind = "fortress"
+weight = 7
+draw = 2
+name = { en = "Save Dunkirk", it = "Salvare Dunkerque", de = "Dünkirchen retten" }
+forms = [{ clause = "dunkirk-kept" }]
+avoid = [{ clause = "dunkirk-razed", share = 1 }, { clause = "dunkirk-british", share = 1 }]
+source = "U-BRITAIN"
+[[objective]]
+id = "fra-landau"
+power = "france"
+kind = "fortress"
+weight = 7
+draw = 2
+forms = [{ clause = "landau-france" }]
+source = "U-RASTATT"
+[[objective]]
+id = "fra-strasbourg"
+power = "france"
+kind = "territory"
+weight = 9
+draw = 2
+name = { en = "Strasbourg stays French", it = "Strasburgo resta francese", de = "Straßburg bleibt französisch" }
+forms = [{ clause = "strasbourg-france" }]
+avoid = [{ clause = "alsace-empire" }]
+source = "U-RASTATT"
+[[objective]]
+id = "fra-orange"
+power = "france"
+kind = "territory"
+weight = 4
+draw = 1
+forms = [{ clause = "orange-france" }]
+source = "U-PRUSSIA"
+[[objective]]
+id = "fra-pretender"
+power = "france"
+kind = "dynasty"
+weight = 5
+draw = 1
+name = { en = "Keep the king's word to the exiled Stuarts", it = "Mantenere la parola del re agli Stuart in esilio", de = "Des Königs Wort an die exilierten Stuarts halten" }
+forms = [{ clause = "pretender-stays" }]
+source = "U-BRITAIN"
+[[objective]]
+id = "fra-law"
+power = "france"
+kind = "principle"
+weight = 5
+draw = 1
+name = { en = "The fundamental laws of the kingdom", it = "Le leggi fondamentali del regno", de = "Die Grundgesetze des Königreichs" }
+forms = [{ clause = "renunciation-none", share = 1 }, { clause = "renunciations", share = 0.4 }]
+source = "U-SUCCESSION"
+[[objective]]
+id = "fra-indies"
+power = "france"
+kind = "trade"
+weight = 5
+draw = 1
+forms = [{ clause = "trade-french" }]
+source = "U-ASIENTO"
+[[objective]]
+id = "fra-tariff"
+power = "france"
+kind = "trade"
+weight = 4
+draw = 1
+name = { en = "No return to the tariff of 1664", it = "Nessun ritorno alla tariffa del 1664", de = "Keine Rückkehr zum Tarif von 1664" }
+forms = [{ clause = "tariff-high" }]
+avoid = [{ clause = "tariff-1664" }]
+source = "U-ASIENTO"
+[[objective]]
+id = "fra-barrier"
+power = "france"
+kind = "fortress"
+weight = 8
+fixed = true
+name = { en = "As small a barrier as possible", it = "Una barriera il più piccola possibile", de = "Eine möglichst kleine Barriere" }
+forms = [{ clause = "barrier-france", share = 1 }, { clause = "barrier-small", share = 0.5 }]
+source = "U-BARRIER"
+[[objective]]
+id = "fra-bavaria"
+power = "france"
+kind = "guarantee"
+weight = 5
+draw = 1
+name = { en = "A crown for the Elector of Bavaria", it = "Una corona per l'elettore di Baviera", de = "Eine Krone für den Kurfürsten von Bayern" }
+forms = [{ clause = "netherlands-bavaria", share = 1 }, { clause = "sardinia-bavaria", share = 1 }, { clause = "luxembourg-bavaria", share = 0.4 }]
+source = "U-ELECTORS"
+[[objective]]
+id = "fra-alps"
+power = "france"
+kind = "fortress"
+weight = 4
+draw = 0.5
+forms = [{ clause = "alps-france" }]
+source = "U-SAVOY"
+
+# ---- The Emperor (Sinzendorf, then Eugene) -----------------------------------------------------
+[[objective]]
+id = "aus-netherlands"
+power = "austria"
+kind = "territory"
+weight = 10
+fixed = true
+forms = [{ clause = "netherlands-austria" }]
+source = "U-BARRIER"
+[[objective]]
+id = "aus-milan"
+power = "austria"
+kind = "territory"
+weight = 7
+fixed = true
+forms = [{ clause = "milan-austria" }]
+source = "U-ITALY"
+[[objective]]
+id = "aus-spain"
+power = "austria"
+kind = "dynasty"
+weight = 7
+fixed = true
+name = { en = "Spain for Charles, its lawful king", it = "La Spagna a Carlo, suo re legittimo", de = "Spanien für Karl, seinen rechtmäßigen König" }
+forms = [{ clause = "charles-spain" }]
+source = "U-SUCCESSION"
+[[objective]]
+id = "aus-naples"
+power = "austria"
+kind = "territory"
+weight = 8
+draw = 3
+forms = [{ clause = "naples-austria" }]
+source = "U-ITALY"
+[[objective]]
+id = "aus-sardinia"
+power = "austria"
+kind = "territory"
+weight = 4
+draw = 1.5
+forms = [{ clause = "sardinia-austria" }]
+source = "U-ITALY"
+[[objective]]
+id = "aus-sicily"
+power = "austria"
+kind = "territory"
+weight = 7
+draw = 2
+forms = [{ clause = "sicily-austria" }]
+source = "U-SAVOY"
+[[objective]]
+id = "aus-alsace"
+power = "austria"
+kind = "territory"
+weight = 8
+draw = 2.5
+name = { en = "Strasbourg back to the Empire", it = "Strasburgo restituita all'Impero", de = "Straßburg zurück ans Reich" }
+forms = [{ clause = "alsace-empire" }]
+source = "U-RASTATT"
+[[objective]]
+id = "aus-landau"
+power = "austria"
+kind = "fortress"
+weight = 6
+draw = 2
+name = { en = "Keep Landau", it = "Tenere Landau", de = "Landau halten" }
+forms = [{ clause = "landau-empire" }]
+avoid = [{ clause = "landau-france" }]
+source = "U-RASTATT"
+[[objective]]
+id = "aus-freiburg"
+power = "austria"
+kind = "fortress"
+weight = 5
+draw = 1
+forms = [{ clause = "freiburg-austria" }]
+avoid = [{ clause = "freiburg-france" }]
+source = "U-RASTATT"
+[[objective]]
+id = "aus-electors"
+power = "austria"
+kind = "security"
+weight = 7
+draw = 2.5
+name = { en = "The traitor electors stay banned", it = "Gli elettori traditori restano al bando", de = "Die verräterischen Kurfürsten bleiben geächtet" }
+forms = [{ clause = "electors-banned" }]
+source = "U-ELECTORS"
+[[objective]]
+id = "aus-catalans"
+power = "austria"
+kind = "principle"
+weight = 5
+draw = 1.5
+name = { en = "Do not abandon the Catalans", it = "Non abbandonare i catalani", de = "Die Katalanen nicht preisgeben" }
+forms = [{ clause = "catalan-constitutions", share = 1 }, { clause = "barcelona-austria", share = 0.6 }]
+source = "U-CATALANS"
+[[objective]]
+id = "aus-no-separate"
+power = "austria"
+kind = "security"
+weight = 6
+draw = 2
+name = { en = "No separate peace behind our back", it = "Nessuna pace separata alle nostre spalle", de = "Kein Sonderfrieden hinter unserem Rücken" }
+avoid = [{ clause = "separate-peace" }]
+source = "U-SEPARATE"
+[[objective]]
+id = "aus-luxembourg"
+power = "austria"
+kind = "territory"
+weight = 4
+draw = 1
+forms = [{ clause = "luxembourg-austria" }]
+source = "U-BARRIER"
+[[objective]]
+id = "aus-montferrat"
+power = "austria"
+kind = "territory"
+weight = 3
+draw = 0.5
+forms = [{ clause = "montferrat-austria" }]
+source = "U-SAVOY"
+
+# ---- The Dutch Republic (Buys) -----------------------------------------------------------------
+[[objective]]
+id = "dut-barrier"
+power = "dutch"
+kind = "security"
+weight = 15
+fixed = true
+name = { en = "A barrier against France", it = "Una barriera contro la Francia", de = "Eine Barriere gegen Frankreich" }
+forms = [{ clause = "barrier-towns", share = 1 }, { clause = "barrier-small", share = 0.5 }]
+source = "U-BARRIER"
+[[objective]]
+id = "dut-tariff"
+power = "dutch"
+kind = "trade"
+weight = 8
+fixed = true
+forms = [{ clause = "tariff-1664" }]
+source = "U-ASIENTO"
+[[objective]]
+id = "dut-trade"
+power = "dutch"
+kind = "trade"
+weight = 8
+fixed = true
+name = { en = "Trade with Spain on equal terms", it = "Commerciare con la Spagna a parità di condizioni", de = "Handel mit Spanien zu gleichen Bedingungen" }
+forms = [{ clause = "trade-1700" }]
+avoid = [{ clause = "trade-french" }]
+source = "U-ASIENTO"
+[[objective]]
+id = "dut-lille"
+power = "dutch"
+kind = "fortress"
+weight = 7
+draw = 2
+forms = [{ clause = "lille-barrier" }]
+source = "U-BARRIER"
+[[objective]]
+id = "dut-no-separate"
+power = "dutch"
+kind = "security"
+weight = 8
+draw = 3
+name = { en = "London must not make peace alone", it = "Londra non deve fare la pace da sola", de = "London darf nicht allein Frieden schließen" }
+avoid = [{ clause = "separate-peace" }]
+source = "U-SEPARATE"
+[[objective]]
+id = "dut-netherlands"
+power = "dutch"
+kind = "security"
+weight = 7
+draw = 2
+name = { en = "A weak Habsburg neighbour, not a French client", it = "Un debole vicino asburgico, non un cliente della Francia", de = "Ein schwacher habsburgischer Nachbar, kein Klient Frankreichs" }
+forms = [{ clause = "netherlands-austria" }]
+avoid = [{ clause = "netherlands-bavaria" }]
+source = "U-BARRIER"
+[[objective]]
+id = "dut-guelders"
+power = "dutch"
+kind = "territory"
+weight = 5
+draw = 1.5
+forms = [{ clause = "guelders-dutch" }]
+source = "U-PRUSSIA"
+[[objective]]
+id = "dut-dunkirk"
+power = "dutch"
+kind = "security"
+weight = 5
+draw = 1
+forms = [{ clause = "dunkirk-razed" }]
+source = "U-BRITAIN"
+[[objective]]
+id = "dut-ursins"
+power = "dutch"
+kind = "security"
+weight = 3
+draw = 0.3
+name = { en = "No principality for the Princess des Ursins", it = "Nessun principato per la principessa degli Orsini", de = "Kein Fürstentum für die Princesse des Ursins" }
+avoid = [{ clause = "ursins-limburg" }]
+source = "U-BARRIER"
+[[objective]]
+id = "dut-peace"
+power = "dutch"
+kind = "prestige"
+weight = 6
+draw = 1.5
+name = { en = "Peace at last: the Republic's debts are crushing", it = "Pace, finalmente: i debiti della Repubblica sono schiaccianti", de = "Endlich Frieden: die Schulden der Republik erdrücken sie" }
+measure = "progress"
+of = 22
+source = "U-POWERS"
+
+# ---- Spain (Philip V) --------------------------------------------------------------------------
+[[objective]]
+id = "spa-crown"
+power = "spain"
+kind = "dynasty"
+weight = 13
+fixed = true
+name = { en = "The king keeps his crown and stays in Spain", it = "Il re conserva la corona e resta in Spagna", de = "Der König behält seine Krone und bleibt in Spanien" }
+forms = [{ clause = "philip-spain" }]
+avoid = [{ clause = "charles-spain", share = 1 }, { clause = "philip-exchange", share = 1 }]
+source = "U-SUCCESSION"
+[[objective]]
+id = "spa-gibraltar"
+power = "spain"
+kind = "territory"
+weight = 9
+fixed = true
+name = { en = "Keep Gibraltar", it = "Tenere Gibilterra", de = "Gibraltar behalten" }
+avoid = [{ clause = "gibraltar-britain" }]
+source = "U-MED"
+[[objective]]
+id = "spa-barcelona"
+power = "spain"
+kind = "territory"
+weight = 10
+fixed = true
+name = { en = "The Emperor's troops out of Catalonia", it = "Le truppe dell'imperatore fuori dalla Catalogna", de = "Die Truppen des Kaisers raus aus Katalonien" }
+forms = [{ clause = "catalonia-evacuation" }]
+source = "U-CATALANS"
+[[objective]]
+id = "spa-minorca"
+power = "spain"
+kind = "territory"
+weight = 7
+draw = 2.5
+name = { en = "Keep Minorca", it = "Tenere Minorca", de = "Menorca behalten" }
+avoid = [{ clause = "minorca-britain" }]
+source = "U-MED"
+[[objective]]
+id = "spa-catalans"
+power = "spain"
+kind = "principle"
+weight = 6
+draw = 2
+name = { en = "Catalonia under the laws of Castile", it = "La Catalogna sotto le leggi di Castiglia", de = "Katalonien unter den Gesetzen Kastiliens" }
+forms = [{ clause = "catalan-castile" }]
+avoid = [{ clause = "catalan-constitutions" }]
+source = "U-CATALANS"
+[[objective]]
+id = "spa-naples"
+power = "spain"
+kind = "territory"
+weight = 8
+draw = 1
+name = { en = "Win back Naples", it = "Riconquistare Napoli", de = "Neapel zurückgewinnen" }
+forms = [{ clause = "naples-spain" }]
+source = "U-ITALY"
+[[objective]]
+id = "spa-sicily"
+power = "spain"
+kind = "territory"
+weight = 6
+draw = 2
+name = { en = "Sicily kept, or at least not the Emperor's", it = "La Sicilia conservata, o almeno non all'imperatore", de = "Sizilien behalten oder wenigstens nicht beim Kaiser" }
+forms = [{ clause = "sicily-spain", share = 1 }, { clause = "sicily-savoy", share = 0.5 }]
+source = "U-SAVOY"
+[[objective]]
+id = "spa-ursins"
+power = "spain"
+kind = "dynasty"
+weight = 4
+draw = 1
+forms = [{ clause = "ursins-limburg" }]
+source = "U-BARRIER"
+[[objective]]
+id = "spa-bavaria"
+power = "spain"
+kind = "guarantee"
+weight = 5
+draw = 1
+name = { en = "Honour the gift of the Netherlands to Max Emanuel", it = "Onorare il dono dei Paesi Bassi a Massimiliano Emanuele", de = "Die Schenkung der Niederlande an Max Emanuel einhalten" }
+forms = [{ clause = "netherlands-bavaria", share = 1 }, { clause = "luxembourg-bavaria", share = 0.6 }]
+source = "U-ELECTORS"
+[[objective]]
+id = "spa-portugal"
+power = "spain"
+kind = "territory"
+weight = 5
+draw = 1
+name = { en = "Not an inch to Portugal", it = "Neanche un palmo al Portogallo", de = "Keinen Fußbreit für Portugal" }
+avoid = [{ clause = "badajoz-portugal", share = 1 }, { clause = "sacramento-portugal", share = 0.6 }]
+source = "U-PORTUGAL"
+[[objective]]
+id = "spa-milan"
+power = "spain"
+kind = "territory"
+weight = 6
+draw = 0.5
+forms = [{ clause = "milan-spain" }]
+source = "U-ITALY"
+[[objective]]
+id = "spa-netherlands"
+power = "spain"
+kind = "territory"
+weight = 4
+draw = 0.5
+forms = [{ clause = "netherlands-spain" }]
+source = "U-BARRIER"
+
+# ---- The lesser states -------------------------------------------------------------------------
+[[objective]]
+id = "sav-sicily"
+power = "savoy"
+kind = "territory"
+weight = 20
+fixed = true
+name = { en = "Sicily and a royal crown", it = "La Sicilia e una corona regia", de = "Sizilien und eine Königskrone" }
+forms = [{ clause = "sicily-savoy" }]
+source = "U-SAVOY"
+[[objective]]
+id = "sav-restored"
+power = "savoy"
+kind = "territory"
+weight = 12
+fixed = true
+forms = [{ clause = "savoy-restored" }]
+source = "U-SAVOY"
+[[objective]]
+id = "sav-alps"
+power = "savoy"
+kind = "fortress"
+weight = 8
+draw = 1
+forms = [{ clause = "alps-savoy" }]
+source = "U-SAVOY"
+[[objective]]
+id = "sav-montferrat"
+power = "savoy"
+kind = "territory"
+weight = 8
+draw = 1
+forms = [{ clause = "montferrat-savoy" }]
+source = "U-SAVOY"
+[[objective]]
+id = "sav-succession"
+power = "savoy"
+kind = "dynasty"
+weight = 5
+draw = 1
+forms = [{ clause = "savoy-spanish-succession" }]
+source = "U-SUCCESSION"
+[[objective]]
+id = "por-amazon"
+power = "portugal"
+kind = "territory"
+weight = 15
+fixed = true
+forms = [{ clause = "amazon-portugal" }]
+source = "U-PORTUGAL"
+[[objective]]
+id = "por-sacramento"
+power = "portugal"
+kind = "territory"
+weight = 12
+fixed = true
+forms = [{ clause = "sacramento-portugal" }]
+source = "U-PORTUGAL"
+[[objective]]
+id = "por-badajoz"
+power = "portugal"
+kind = "territory"
+weight = 8
+draw = 1
+forms = [{ clause = "badajoz-portugal" }]
+source = "U-PORTUGAL"
+[[objective]]
+id = "por-philip"
+power = "portugal"
+kind = "security"
+weight = 5
+draw = 1
+name = { en = "Peace with Philip, if Spain is to be his", it = "La pace con Filippo, se la Spagna deve essere sua", de = "Frieden mit Philipp, wenn Spanien ihm gehören soll" }
+forms = [{ clause = "philip-spain" }]
+source = "U-PORTUGAL"
+[[objective]]
+id = "pru-crown"
+power = "prussia"
+kind = "prestige"
+weight = 15
+fixed = true
+forms = [{ clause = "prussia-royal" }]
+source = "U-PRUSSIA"
+[[objective]]
+id = "pru-guelders"
+power = "prussia"
+kind = "territory"
+weight = 12
+fixed = true
+forms = [{ clause = "guelders-prussia" }]
+source = "U-PRUSSIA"
+[[objective]]
+id = "pru-neuchatel"
+power = "prussia"
+kind = "territory"
+weight = 8
+draw = 1
+forms = [{ clause = "neuchatel-prussia" }]
+source = "U-PRUSSIA"
+[[objective]]
+id = "pru-orange"
+power = "prussia"
+kind = "dynasty"
+weight = 6
+draw = 1
+forms = [{ clause = "orange-prussia" }]
+source = "U-PRUSSIA"
+[[objective]]
+id = "bav-restored"
+power = "bavaria"
+kind = "territory"
+weight = 20
+fixed = true
+name = { en = "Home to Munich and Bonn", it = "Il ritorno a Monaco e a Bonn", de = "Heimkehr nach München und Bonn" }
+forms = [{ clause = "electors-restored" }]
+source = "U-ELECTORS"
+[[objective]]
+id = "bav-crown"
+power = "bavaria"
+kind = "dynasty"
+weight = 10
+fixed = true
+name = { en = "A royal crown", it = "Una corona regia", de = "Eine Königskrone" }
+forms = [{ clause = "netherlands-bavaria", share = 1 }, { clause = "sardinia-bavaria", share = 1 }, { clause = "luxembourg-bavaria", share = 0.5 }]
+source = "U-ELECTORS"

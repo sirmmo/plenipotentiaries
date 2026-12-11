@@ -1,0 +1,154 @@
+# The powers of the Peace of Utrecht. Five great powers are the players: Britain, France, Spain,
+# the Emperor and the Dutch Republic. Savoy, Portugal and Prussia, who signed their own treaties on
+# 11 April 1713, may be played at tables of 6 to 8. The Elector of Bavaria is a bot; the Catalans are
+# not at the table (seated = false) and receive the treaty at the end. Negotiators and dates: DATA.md,
+# U-POWERS. Money, opinion and forces are game numbers, not historical figures.
+
+[[power]]
+id = "britain"
+name = { en = "Great Britain", it = "Gran Bretagna", de = "Großbritannien" }
+adjective = { en = "British", it = "britannico", de = "britisch" }
+envoy = { en = "Viscount Bolingbroke", it = "il visconte Bolingbroke", de = "Viscount Bolingbroke" }
+envoys = { en = "Henry St John, Viscount Bolingbroke, Secretary of State, and Robert Harley, Earl of Oxford, for Queen Anne; at Utrecht John Robinson, Bishop of Bristol, and the Earl of Strafford; Matthew Prior in Paris", it = "Henry St John, visconte Bolingbroke, segretario di Stato, e Robert Harley, conte di Oxford, per la regina Anna; a Utrecht John Robinson, vescovo di Bristol, e il conte di Strafford; Matthew Prior a Parigi", de = "Henry St John, Viscount Bolingbroke, Staatssekretär, und Robert Harley, Earl of Oxford, für Königin Anna; in Utrecht John Robinson, Bischof von Bristol, und der Earl of Strafford; Matthew Prior in Paris" }
+title = { en = "Secretary of State of Queen Anne", it = "Segretario di Stato della regina Anna", de = "Staatssekretär Königin Annas" }
+colour = "#a23b3b"
+rank = 1
+money = 55
+opinion = 50
+capital = "london"
+claims = ["renunciations", "protestant-succession", "gibraltar-britain", "minorca-britain", "dunkirk-razed", "trade-1700", "separate-peace"]
+persona = { en = "A brilliant, impatient Tory minister who wants peace before the Whigs and the allies can stop it; ready to treat with France behind the allies' backs; bent on Britain's gains at sea and in trade, and on the Protestant succession.", it = "Un ministro tory brillante e impaziente, che vuole la pace prima che whig e alleati possano impedirla; pronto a trattare con la Francia alle spalle degli alleati; deciso a ottenere vantaggi per la Gran Bretagna sui mari e nei commerci, e la successione protestante.", de = "Ein glänzender, ungeduldiger Tory-Minister, der Frieden will, bevor Whigs und Verbündete ihn verhindern können; bereit, hinter dem Rücken der Alliierten mit Frankreich zu verhandeln; auf Britanniens Gewinne zur See und im Handel bedacht und auf die protestantische Thronfolge." }
+source = "U-POWERS"
+
+[[power]]
+id = "france"
+name = { en = "France", it = "Francia", de = "Frankreich" }
+adjective = { en = "French", it = "francese", de = "französisch" }
+envoy = { en = "The Marquis de Torcy", it = "il marchese di Torcy", de = "der Marquis de Torcy" }
+envoys = { en = "Jean-Baptiste Colbert, Marquis de Torcy, foreign minister of Louis XIV; at Utrecht Marshal d'Huxelles, the Abbé de Polignac and Nicolas Ménager; Marshal Villars at Rastatt", it = "Jean-Baptiste Colbert, marchese di Torcy, ministro degli esteri di Luigi XIV; a Utrecht il maresciallo d'Huxelles, l'abate di Polignac e Nicolas Ménager; il maresciallo Villars a Rastatt", de = "Jean-Baptiste Colbert, Marquis de Torcy, Außenminister Ludwigs XIV.; in Utrecht Marschall d'Huxelles, der Abbé de Polignac und Nicolas Ménager; Marschall Villars in Rastatt" }
+title = { en = "Foreign Minister of Louis XIV", it = "Ministro degli esteri di Luigi XIV", de = "Außenminister Ludwigs XIV." }
+colour = "#4a6fa5"
+rank = 2
+money = 30
+opinion = 45
+capital = "paris"
+claims = ["philip-spain", "lille-france", "electors-restored", "strasbourg-france", "landau-france", "newfoundland-britain"]
+persona = { en = "The old king's patient, exact minister: France is exhausted and has lost battles, but Torcy knows the allies are divided; he gives up what is far away to keep Philip on his throne and the frontier whole.", it = "Il ministro paziente e preciso del vecchio re: la Francia è esausta e ha perso battaglie, ma Torcy sa che gli alleati sono divisi; cede ciò che è lontano per tenere Filippo sul trono e intatta la frontiera.", de = "Der geduldige, genaue Minister des alten Königs: Frankreich ist erschöpft und hat Schlachten verloren, doch Torcy weiß, dass die Alliierten uneins sind; er gibt Fernes preis, um Philipp auf dem Thron und die Grenze unversehrt zu halten." }
+source = "U-POWERS"
+
+[[power]]
+id = "austria"
+name = { en = "The Emperor", it = "L'imperatore", de = "Der Kaiser" }
+adjective = { en = "Imperial", it = "imperiale", de = "kaiserlich" }
+envoy = { en = "Count Sinzendorf", it = "il conte di Sinzendorf", de = "Graf Sinzendorf" }
+envoys = { en = "Philipp Ludwig von Sinzendorf, the Emperor's plenipotentiary at Utrecht, for Charles VI (Charles III to his partisans in Spain); Prince Eugene of Savoy, his general, who made the peace at Rastatt", it = "Philipp Ludwig von Sinzendorf, plenipotenziario dell'imperatore a Utrecht, per Carlo VI (Carlo III per i suoi partigiani in Spagna); il principe Eugenio di Savoia, suo generale, che fece la pace a Rastatt", de = "Philipp Ludwig von Sinzendorf, kaiserlicher Bevollmächtigter in Utrecht, für Karl VI. (Karl III. für seine Anhänger in Spanien); Prinz Eugen von Savoyen, sein Feldherr, der in Rastatt den Frieden schloss" }
+title = { en = "Plenipotentiary of the Emperor Charles VI", it = "Plenipotenziario dell'imperatore Carlo VI", de = "Bevollmächtigter Kaiser Karls VI." }
+colour = "#7a6a3a"
+rank = 3
+money = 30
+opinion = 55
+capital = "vienna"
+claims = ["charles-spain", "netherlands-austria", "milan-austria", "naples-austria", "alsace-empire", "electors-banned", "catalan-constitutions"]
+persona = { en = "The proud envoy of a Habsburg who was King of Spain in Barcelona and is now Emperor: he will not give up Spain or his Catalans, distrusts the British, and would rather fight on than sign a peace made without him.", it = "L'orgoglioso inviato di un Asburgo che fu re di Spagna a Barcellona e ora è imperatore: non vuole rinunciare alla Spagna né ai suoi catalani, diffida degli inglesi e preferisce continuare a combattere piuttosto che firmare una pace fatta senza di lui.", de = "Der stolze Gesandte eines Habsburgers, der in Barcelona König von Spanien war und nun Kaiser ist: Spanien und seine Katalanen will er nicht aufgeben, den Briten misstraut er, und lieber kämpft er weiter, als einen ohne ihn gemachten Frieden zu unterschreiben." }
+source = "U-POWERS"
+
+[[power]]
+id = "dutch"
+name = { en = "The Dutch Republic", it = "Le Province Unite", de = "Die Generalstaaten" }
+adjective = { en = "Dutch", it = "olandese", de = "niederländisch" }
+envoy = { en = "Willem Buys", it = "Willem Buys", de = "Willem Buys" }
+envoys = { en = "Willem Buys, pensionary of Amsterdam, and Bruno van der Dussen, with the other deputies of the States General; Anthonie Heinsius, Grand Pensionary of Holland, at The Hague", it = "Willem Buys, pensionario di Amsterdam, e Bruno van der Dussen, con gli altri deputati degli Stati Generali; Anthonie Heinsius, Gran Pensionario d'Olanda, all'Aia", de = "Willem Buys, Pensionär von Amsterdam, und Bruno van der Dussen mit den übrigen Deputierten der Generalstaaten; Anthonie Heinsius, Ratspensionär von Holland, in Den Haag" }
+title = { en = "Deputy of the States General", it = "Deputato degli Stati Generali", de = "Deputierter der Generalstaaten" }
+colour = "#d07a2f"
+rank = 4
+money = 35
+opinion = 50
+capital = "hague"
+claims = ["barrier-towns", "tariff-1664", "trade-1700", "lille-barrier", "no-separate-peace", "netherlands-austria"]
+persona = { en = "The host Republic's merchants and regents: careful, legal, heavily in debt after the war; they want a barrier of fortresses against France and trade on equal terms, and fear being left alone by London.", it = "Mercanti e reggenti della Repubblica ospite: cauti, legalisti, carichi di debiti dopo la guerra; vogliono una barriera di fortezze contro la Francia e commerci a parità di condizioni, e temono di essere lasciati soli da Londra.", de = "Kaufleute und Regenten der gastgebenden Republik: vorsichtig, rechtskundig, nach dem Krieg tief verschuldet; sie wollen eine Barriere von Festungen gegen Frankreich und Handel zu gleichen Bedingungen und fürchten, von London im Stich gelassen zu werden." }
+source = "U-POWERS"
+
+[[power]]
+id = "spain"
+name = { en = "Spain", it = "Spagna", de = "Spanien" }
+adjective = { en = "Spanish", it = "spagnolo", de = "spanisch" }
+envoy = { en = "The Duke of Osuna", it = "il duca di Osuna", de = "der Herzog von Osuna" }
+envoys = { en = "For Philip V, the Duke of Osuna and the Marquis of Monteleón, admitted to the congress only in 1713; the Princess des Ursins, at the king's court", it = "Per Filippo V, il duca di Osuna e il marchese di Monteleón, ammessi al congresso solo nel 1713; la principessa degli Orsini, alla corte del re", de = "Für Philipp V. der Herzog von Osuna und der Marqués de Monteleón, erst 1713 zum Kongress zugelassen; die Princesse des Ursins am Hof des Königs" }
+title = { en = "Plenipotentiary of Philip V", it = "Plenipotenziario di Filippo V", de = "Bevollmächtigter Philipps V." }
+colour = "#c49a2c"
+rank = 5
+money = 20
+opinion = 55
+capital = "madrid"
+claims = ["philip-spain", "catalonia-evacuation", "catalan-castile", "naples-spain", "ursins-limburg"]
+persona = { en = "The envoys of a young Bourbon king who has won his crown in Spain by arms; proud and touchy about every piece of the monarchy given away, unbending towards the rebels of Catalonia, and pressed by Versailles to yield.", it = "Gli inviati di un giovane re Borbone che ha conquistato la corona in Spagna con le armi; fieri e suscettibili per ogni pezzo della monarchia ceduto, inflessibili verso i ribelli di Catalogna, e incalzati da Versailles a cedere.", de = "Die Gesandten eines jungen Bourbonenkönigs, der seine Krone in Spanien mit Waffen errungen hat; stolz und empfindlich bei jedem Stück der Monarchie, das abgegeben wird, unnachgiebig gegenüber den Aufständischen Kataloniens und von Versailles zum Nachgeben gedrängt." }
+source = "U-POWERS"
+
+# The lesser states (Savoy, Portugal and Prussia may be played).
+[[power]]
+id = "savoy"
+name = { en = "Savoy", it = "Savoia", de = "Savoyen" }
+envoy = { en = "Count Maffei and the Marquis del Borgo", it = "il conte Maffei e il marchese del Borgo", de = "Graf Maffei und der Marchese del Borgo" }
+colour = "#7d5aa6"
+major = false
+playable = true
+rank = 10
+money = 15
+capital = "turin"
+claims = ["sicily-savoy", "savoy-restored", "alps-savoy"]
+persona = { en = "Victor Amadeus II's envoys: the duke changed sides in 1703 and wants a crown and a frontier on the Alps for it.", it = "Gli inviati di Vittorio Amedeo II: il duca ha cambiato campo nel 1703 e per questo vuole una corona e una frontiera sulle Alpi.", de = "Die Gesandten Viktor Amadeus' II.: Der Herzog wechselte 1703 die Seiten und will dafür eine Krone und eine Grenze auf dem Alpenkamm." }
+source = "U-SAVOY"
+
+[[power]]
+id = "portugal"
+name = { en = "Portugal", it = "Portogallo", de = "Portugal" }
+envoy = { en = "The Count of Tarouca and Dom Luís da Cunha", it = "il conte di Tarouca e Dom Luís da Cunha", de = "der Graf von Tarouca und Dom Luís da Cunha" }
+colour = "#5e8c46"
+major = false
+playable = true
+rank = 11
+money = 15
+capital = "lisbon"
+claims = ["amazon-portugal", "sacramento-portugal"]
+persona = { en = "John V's envoys: Britain's ally since the Methuen treaties, afraid of being abandoned to Spain, watching the frontiers of Brazil.", it = "Gli inviati di Giovanni V: alleato della Gran Bretagna dai trattati di Methuen, teme di essere abbandonato alla Spagna e guarda alle frontiere del Brasile.", de = "Die Gesandten Johanns V.: seit den Methuen-Verträgen mit Britannien verbündet, in Sorge, Spanien preisgegeben zu werden, mit dem Blick auf die Grenzen Brasiliens." }
+source = "U-PORTUGAL"
+
+[[power]]
+id = "prussia"
+name = { en = "Prussia", it = "Prussia", de = "Preußen" }
+envoy = { en = "Count Dönhoff and Ernst von Metternich", it = "il conte Dönhoff ed Ernst von Metternich", de = "Graf Dönhoff und Ernst von Metternich" }
+colour = "#3c4f7a"
+major = false
+playable = true
+rank = 12
+money = 15
+capital = "berlin"
+claims = ["prussia-royal", "guelders-prussia", "neuchatel-prussia"]
+persona = { en = "The envoys of a new kingdom (1701) whose troops served the allies: they want the royal title recognised and a share of the Spanish Netherlands.", it = "Gli inviati di un regno nuovo (1701) le cui truppe servirono gli alleati: vogliono il titolo regio riconosciuto e una parte dei Paesi Bassi spagnoli.", de = "Die Gesandten eines neuen Königreichs (1701), dessen Truppen den Alliierten dienten: Sie wollen den Königstitel anerkannt und einen Teil der Spanischen Niederlande." }
+source = "U-PRUSSIA"
+
+[[power]]
+id = "bavaria"
+name = { en = "The Elector of Bavaria", it = "L'elettore di Baviera", de = "Der Kurfürst von Bayern" }
+envoy = { en = "Max Emanuel's envoys", it = "gli inviati di Massimiliano Emanuele", de = "die Gesandten Max Emanuels" }
+colour = "#5f86a8"
+major = false
+rank = 13
+money = 5
+capital = "munich"
+claims = ["electors-restored", "netherlands-bavaria"]
+note = { en = "France's ally, under the imperial ban since 1706, his land occupied by the Emperor; his brother Joseph Clemens, Elector of Cologne, shared his fate.", it = "Alleato della Francia, al bando dell'Impero dal 1706, con le sue terre occupate dall'imperatore; suo fratello Giuseppe Clemente, elettore di Colonia, ne condivise la sorte.", de = "Frankreichs Verbündeter, seit 1706 in der Reichsacht, sein Land vom Kaiser besetzt; sein Bruder Joseph Clemens, Kurfürst von Köln, teilte sein Los." }
+source = "U-ELECTORS"
+
+[[power]]
+id = "catalonia"
+name = { en = "The Catalans", it = "I catalani", de = "Die Katalanen" }
+envoy = { en = "Pau Ignasi de Dalmases, envoy of the Catalan institutions in London", it = "Pau Ignasi de Dalmases, inviato delle istituzioni catalane a Londra", de = "Pau Ignasi de Dalmases, Gesandter der katalanischen Institutionen in London" }
+colour = "#c25b7a"
+major = false
+seated = false
+tolerance = 3
+defiance = 1
+rank = 20
+note = { en = "Not at the table. The Principality had taken Charles's side; its envoys pleaded in London for its constitutions. It receives the treaty at the end: if it is abandoned, it may refuse and fight on.", it = "Non siede al tavolo. Il Principato aveva preso le parti di Carlo; i suoi inviati supplicarono a Londra per le sue costituzioni. Riceve il trattato alla fine: se è abbandonato, può rifiutarlo e continuare a combattere.", de = "Nicht am Verhandlungstisch. Das Fürstentum hatte für Karl Partei ergriffen; seine Gesandten baten in London um seine Verfassungen. Es erhält den Vertrag am Ende: Wird es preisgegeben, kann es ablehnen und weiterkämpfen." }
+source = "U-CATALANS"
