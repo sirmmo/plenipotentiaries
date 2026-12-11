@@ -1,0 +1,8 @@
+# Numbers of the Berlin scenario, used as $name in its files (a run may override them).
+rounds = 8
+resume_at = 2
+collapse_at = 8
+shift = 0.25
+draw = 5
+mediator_every = 1
+progress_of = 34

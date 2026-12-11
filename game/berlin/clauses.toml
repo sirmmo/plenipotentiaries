@@ -1,0 +1,837 @@
+# The issues before the congress and the clauses that may settle them. Clauses sharing a `slot`
+# exclude each other. `historical = true` marks what the Treaty of Berlin (13 July 1878) or the
+# agreements made beside it actually settled; DATA.md gives the article and the source for each
+# issue. `public` is how a clause looks at home (gains +, losses −), measured against San Stefano,
+# which had already granted much of what Berlin confirmed. Romania, Serbia and Montenegro are not
+# at the table: they sign nothing, but their public values decide whether they accept the treaty.
+
+# ---- Bulgaria ----------------------------------------------------------------------------------
+[[issue]]
+id = "bulgaria"
+name = { en = "Bulgaria", it = "La Bulgaria", de = "Bulgarien" }
+about = { en = "San Stefano made one Bulgaria from the Danube to the Aegean, Macedonia included, under a Russian commissary and two years of Russian occupation. Britain and Austria-Hungary will not have it.", it = "Santo Stefano ha fatto una sola Bulgaria dal Danubio all'Egeo, Macedonia compresa, sotto un commissario russo e due anni di occupazione russa. Gran Bretagna e Austria-Ungheria non la vogliono.", de = "San Stefano schuf ein einziges Bulgarien von der Donau bis zur Ägäis, Makedonien eingeschlossen, unter einem russischen Kommissar und zwei Jahren russischer Besetzung. Großbritannien und Österreich-Ungarn wollen das nicht hinnehmen." }
+source = "B-BULGARIA"
+regions = ["bulgaria", "rumelia", "macedonia", "sofia"]
+order = 1
+
+[[clause]]
+id = "bulgaria-big"
+issue = "bulgaria"
+kind = "principle"
+region = "bulgaria"
+regions = ["rumelia", "macedonia"]
+public = { russia = 4, britain = -4, austria = -3, ottoman = -5, greece = -3 }
+short = { en = "A Big Bulgaria, as at San Stefano", it = "Una Grande Bulgaria, come a Santo Stefano", de = "Ein Großbulgarien wie in San Stefano" }
+text = { en = "One autonomous principality from the Danube to the Aegean and from the Black Sea to the Albanian mountains, Macedonia included (San Stefano, Arts. VI–VII).", it = "Un solo principato autonomo dal Danubio all'Egeo e dal Mar Nero ai monti albanesi, Macedonia compresa (Santo Stefano, artt. VI–VII).", de = "Ein einziges autonomes Fürstentum von der Donau bis zur Ägäis und vom Schwarzen Meer bis zu den albanischen Bergen, Makedonien eingeschlossen (San Stefano, Art. VI–VII)." }
+[[clause]]
+id = "bulgaria-two"
+issue = "bulgaria"
+kind = "principle"
+region = "bulgaria"
+regions = ["rumelia"]
+public = { russia = 1, britain = -2, austria = -2, ottoman = -1 }
+short = { en = "Bulgaria and Rumelia united, Macedonia back to the Porte", it = "Bulgaria e Rumelia unite, la Macedonia restituita alla Porta", de = "Bulgarien und Rumelien vereint, Makedonien zurück an die Pforte" }
+text = { en = "One principality on both sides of the Balkans, without Macedonia: what the Bulgarians achieved for themselves in 1885.", it = "Un principato sui due versanti dei Balcani, senza la Macedonia: ciò che i bulgari ottennero da sé nel 1885.", de = "Ein Fürstentum diesseits und jenseits des Balkans, ohne Makedonien: was die Bulgaren 1885 selbst erreichten." }
+[[clause]]
+id = "bulgaria-three"
+issue = "bulgaria"
+kind = "principle"
+region = "bulgaria"
+regions = ["rumelia", "macedonia"]
+public = { russia = -3, britain = 3, austria = 2, ottoman = 4, greece = 1 }
+historical = true
+compromise = true
+short = { en = "Bulgaria cut in three: a principality, Eastern Rumelia, Macedonia back to the Sultan", it = "La Bulgaria tagliata in tre: un principato, la Rumelia orientale, la Macedonia al sultano", de = "Bulgarien gedrittelt: ein Fürstentum, Ostrumelien, Makedonien zurück an den Sultan" }
+text = { en = "North of the Balkans, 'an autonomous and tributary Principality under the suzerainty' of the Sultan; south of them, Eastern Rumelia, under his 'direct political and military authority' with a Christian governor; Macedonia returned to the Porte (Arts. I, XIII).", it = "A nord dei Balcani un principato autonomo e tributario sotto la sovranità del sultano; a sud la Rumelia orientale, sotto la sua diretta autorità politica e militare, con un governatore cristiano; la Macedonia restituita alla Porta (artt. I, XIII).", de = "Nördlich des Balkans ein autonomes, tributpflichtiges Fürstentum unter der Suzeränität des Sultans; südlich davon Ostrumelien unter seiner unmittelbaren politischen und militärischen Gewalt mit einem christlichen Generalgouverneur; Makedonien zurück an die Pforte (Art. I, XIII)." }
+[[clause]]
+id = "bulgaria-reforms"
+issue = "bulgaria"
+kind = "principle"
+region = "bulgaria"
+regions = ["rumelia", "macedonia"]
+public = { russia = -6, ottoman = 4, britain = 1, austria = 1 }
+short = { en = "No Bulgarian state: reforms under the Sultan", it = "Nessuno Stato bulgaro: riforme sotto il sultano", de = "Kein bulgarischer Staat: Reformen unter dem Sultan" }
+text = { en = "The Bulgarian lands stay under the Porte with the reforms of the Constantinople Conference of 1876–77: the Ottoman position.", it = "Le terre bulgare restano alla Porta con le riforme della Conferenza di Costantinopoli del 1876–77: la posizione ottomana.", de = "Die bulgarischen Gebiete bleiben bei der Pforte, mit den Reformen der Konstantinopler Konferenz von 1876/77: die osmanische Position." }
+
+[[clause]]
+id = "sofia-bulgaria"
+issue = "bulgaria"
+slot = "sofia"
+kind = "principle"
+region = "sofia"
+public = { russia = 1 }
+historical = true
+compromise = true
+short = { en = "The sanjak of Sofia to Bulgaria, for a rectified western frontier", it = "Il sangiaccato di Sofia alla Bulgaria, con una frontiera occidentale rettificata", de = "Der Sandschak Sofia an Bulgarien, gegen eine berichtigte Westgrenze" }
+text = { en = "Sofia goes to the principality; the basins of the Mesta and the Struma stay outside Eastern Rumelia (Protocols 4–5).", it = "Sofia va al principato; i bacini della Mesta e dello Struma restano fuori dalla Rumelia orientale (protocolli 4–5).", de = "Sofia fällt an das Fürstentum; die Becken von Mesta und Struma bleiben außerhalb Ostrumeliens (Protokolle 4–5)." }
+[[clause]]
+id = "sofia-varna"
+issue = "bulgaria"
+slot = "sofia"
+kind = "principle"
+region = "sofia"
+public = { russia = -1, ottoman = 1, britain = 1 }
+short = { en = "Sofia to Bulgaria, Varna kept by the Sultan", it = "Sofia alla Bulgaria, Varna al sultano", de = "Sofia an Bulgarien, Warna bleibt beim Sultan" }
+text = { en = "Britain's other price for Sofia, refused by Russia on 22 June: the Black Sea fortress of Varna stays Ottoman.", it = "L'altro prezzo britannico per Sofia, rifiutato dalla Russia il 22 giugno: la fortezza di Varna sul Mar Nero resta ottomana.", de = "Der andere britische Preis für Sofia, von Russland am 22. Juni abgelehnt: die Schwarzmeerfestung Warna bleibt osmanisch." }
+
+[[clause]]
+id = "rumelia-garrisons"
+issue = "bulgaria"
+slot = "rumelia-army"
+kind = "principle"
+region = "rumelia"
+public = { ottoman = 2, britain = 2, russia = -2 }
+historical = true
+compromise = true
+short = { en = "The Sultan may fortify and garrison Rumelia's frontiers", it = "Il sultano può fortificare e presidiare le frontiere della Rumelia", de = "Der Sultan darf Rumeliens Grenzen befestigen und besetzen" }
+text = { en = "The Sultan may defend the land and sea frontiers of Eastern Rumelia 'by erecting fortifications on those frontiers, and maintaining troops there'; no irregulars, no billeting (Art. XV).", it = "Il sultano può difendere le frontiere di terra e di mare della Rumelia orientale erigendovi fortificazioni e mantenendovi truppe; niente irregolari, niente alloggi presso gli abitanti (art. XV).", de = "Der Sultan darf die Land- und Seegrenzen Ostrumeliens durch Befestigungen und dort stationierte Truppen verteidigen; keine Irregulären, keine Einquartierung (Art. XV)." }
+[[clause]]
+id = "rumelia-commission"
+issue = "bulgaria"
+slot = "rumelia-army"
+kind = "principle"
+region = "rumelia"
+public = { ottoman = -2, britain = -2, russia = 1 }
+short = { en = "Ottoman troops in Rumelia only where a European commission allows", it = "Truppe ottomane in Rumelia solo dove lo consente una commissione europea", de = "Osmanische Truppen in Rumelien nur, wo eine europäische Kommission es erlaubt" }
+text = { en = "Shuvalov's amendment of 22 June: a European commission fixes where the Sultan's troops may stand and how many.", it = "L'emendamento di Šuvalov del 22 giugno: una commissione europea stabilisce dove e quante truppe del sultano possano stare.", de = "Schuwalows Änderungsantrag vom 22. Juni: eine europäische Kommission bestimmt, wo und wie viele Truppen des Sultans stehen dürfen." }
+
+[[clause]]
+id = "occupation-nine"
+issue = "bulgaria"
+slot = "occupation"
+kind = "principle"
+region = "bulgaria"
+regions = ["rumelia"]
+public = { russia = -1, austria = 1 }
+historical = true
+compromise = true
+short = { en = "Russian occupation for nine months, 50,000 men at most", it = "Occupazione russa per nove mesi, al massimo 50.000 uomini", de = "Russische Besetzung für neun Monate, höchstens 50 000 Mann" }
+text = { en = "Russian troops occupy Bulgaria and Eastern Rumelia for nine months from the ratifications, and leave Romania within three more (Art. XXII).", it = "Le truppe russe occupano Bulgaria e Rumelia orientale per nove mesi dalle ratifiche e lasciano la Romania entro altri tre (art. XXII).", de = "Russische Truppen besetzen Bulgarien und Ostrumelien neun Monate ab den Ratifikationen und verlassen Rumänien binnen weiterer drei (Art. XXII)." }
+[[clause]]
+id = "occupation-two-years"
+issue = "bulgaria"
+slot = "occupation"
+kind = "principle"
+region = "bulgaria"
+regions = ["rumelia"]
+public = { russia = 2, austria = -2, britain = -2 }
+short = { en = "Russian occupation for two years, as at San Stefano", it = "Occupazione russa per due anni, come a Santo Stefano", de = "Russische Besetzung für zwei Jahre wie in San Stefano" }
+[[clause]]
+id = "occupation-six"
+issue = "bulgaria"
+slot = "occupation"
+kind = "principle"
+region = "bulgaria"
+regions = ["rumelia"]
+public = { russia = -3, austria = 2, britain = 1 }
+short = { en = "Six months, then a European contingent", it = "Sei mesi, poi un contingente europeo", de = "Sechs Monate, dann ein europäisches Kontingent" }
+text = { en = "Andrássy's proposal of 24 June: six months of Russian occupation, and if the Russians stay, 10,000–15,000 European troops under the European Commission.", it = "La proposta di Andrássy del 24 giugno: sei mesi di occupazione russa e, se i russi restano, 10.000–15.000 soldati europei sotto la Commissione europea.", de = "Andrássys Vorschlag vom 24. Juni: sechs Monate russischer Besetzung, und bleiben die Russen, 10 000 bis 15 000 europäische Soldaten unter der Europäischen Kommission." }
+
+[[clause]]
+id = "prince-elected"
+issue = "bulgaria"
+slot = "prince"
+kind = "principle"
+region = "bulgaria"
+public = { russia = 1 }
+historical = true
+compromise = true
+short = { en = "An elected prince; a Russian commissary until then", it = "Un principe elettivo; fino ad allora un commissario russo", de = "Ein gewählter Fürst; bis dahin ein russischer Kommissar" }
+text = { en = "The prince 'freely elected by the population', no member of a great power's dynasty; an Assembly of Notables at Tirnovo; a Russian commissary runs the provisional regime, with Ottoman and consular assessors (Arts. III–VII).", it = "Il principe liberamente eletto dalla popolazione, nessun membro delle dinastie delle grandi potenze; un'Assemblea di notabili a Tărnovo; un commissario russo guida il regime provvisorio, con assessori ottomani e consolari (artt. III–VII).", de = "Der Fürst von der Bevölkerung frei gewählt, kein Mitglied einer Dynastie der Großmächte; eine Notabelnversammlung in Tarnowo; ein russischer Kommissar führt die vorläufige Verwaltung, mit osmanischen und konsularischen Beisitzern (Art. III–VII)." }
+[[clause]]
+id = "prince-european"
+issue = "bulgaria"
+slot = "prince"
+kind = "principle"
+region = "bulgaria"
+public = { russia = -2, austria = 1, britain = 1 }
+short = { en = "European commissioners, not a Russian one, in Bulgaria", it = "Commissari europei, non russi, in Bulgaria", de = "Europäische statt russischer Kommissare in Bulgarien" }
+text = { en = "Austria-Hungary's proposal, pressed by Salisbury on 25 June: the Russian commissaries of San Stefano replaced by European ones.", it = "La proposta austro-ungarica, sostenuta da Salisbury il 25 giugno: i commissari russi di Santo Stefano sostituiti da commissari europei.", de = "Der österreichisch-ungarische Vorschlag, von Salisbury am 25. Juni unterstützt: die russischen Kommissare von San Stefano durch europäische ersetzt." }
+
+# ---- Romania, Bessarabia, the Dobruja ---------------------------------------------------------
+[[issue]]
+id = "romania"
+name = { en = "Romania, Bessarabia and the Dobruja", it = "Romania, Bessarabia e Dobrugia", de = "Rumänien, Bessarabien und die Dobrudscha" }
+about = { en = "Russia wants back the strip of Bessarabia lost in 1856, though Romania fought beside it at Plevna; Romania is to be paid with the Dobruja and its independence.", it = "La Russia rivuole la striscia di Bessarabia perduta nel 1856, benché la Romania abbia combattuto al suo fianco a Plevna; la Romania sarà ripagata con la Dobrugia e l'indipendenza.", de = "Russland will den 1856 verlorenen Streifen Bessarabiens zurück, obwohl Rumänien bei Plewna an seiner Seite kämpfte; Rumänien soll mit der Dobrudscha und der Unabhängigkeit entschädigt werden." }
+source = "B-ROMANIA"
+regions = ["bessarabia", "dobruja"]
+order = 2
+
+[[clause]]
+id = "bessarabia-russia"
+issue = "romania"
+slot = "bessarabia"
+kind = "cede"
+region = "bessarabia"
+to = "russia"
+signers = ["russia", "britain", "austria"]
+public = { russia = 3, britain = -1, romania = -4 }
+historical = true
+short = { en = "Southern Bessarabia back to Russia", it = "La Bessarabia meridionale torna alla Russia", de = "Südbessarabien zurück an Russland" }
+text = { en = "Romania 'restores' to the Tsar the part of Bessarabia detached by the Treaty of Paris of 1856, to the Pruth and the Kilia mouth (Art. XLV).", it = "La Romania restituisce allo zar la parte di Bessarabia staccata dalla Russia con il trattato di Parigi del 1856, fino al Prut e al braccio di Chilia (art. XLV).", de = "Rumänien gibt dem Zaren den 1856 im Pariser Frieden abgetrennten Teil Bessarabiens zurück, bis zum Pruth und zum Kilia-Arm (Art. XLV)." }
+[[clause]]
+id = "bessarabia-romania"
+issue = "romania"
+slot = "bessarabia"
+kind = "keep"
+region = "bessarabia"
+to = "romania"
+signers = ["russia", "britain", "austria"]
+public = { russia = -4, britain = 1, romania = 2 }
+short = { en = "Romania keeps southern Bessarabia", it = "La Romania conserva la Bessarabia meridionale", de = "Rumänien behält Südbessarabien" }
+
+[[clause]]
+id = "dobruja-romania"
+issue = "romania"
+slot = "dobruja"
+kind = "cede"
+region = "dobruja"
+to = "romania"
+public = { ottoman = 0, romania = 2 }
+historical = true
+compromise = true
+short = { en = "The Dobruja, the Delta and Snake Island to Romania", it = "La Dobrugia, il Delta e l'Isola dei Serpenti alla Romania", de = "Die Dobrudscha, das Delta und die Schlangeninsel an Rumänien" }
+text = { en = "The Danube Delta, the Isle of Serpents and the sanjak of Tulcea, with a line from east of Silistria to south of Mangalia (Art. XLVI).", it = "Il delta del Danubio, l'Isola dei Serpenti e il sangiaccato di Tulcea, con una linea da est di Silistra a sud di Mangalia (art. XLVI).", de = "Das Donaudelta, die Schlangeninsel und der Sandschak Tulcea, mit einer Linie von östlich Silistra bis südlich Mangalia (Art. XLVI)." }
+[[clause]]
+id = "dobruja-ottoman"
+issue = "romania"
+slot = "dobruja"
+kind = "restore"
+region = "dobruja"
+to = "ottoman"
+public = { ottoman = 1, russia = -1, romania = -1 }
+short = { en = "The Dobruja back to the Porte", it = "La Dobrugia restituita alla Porta", de = "Die Dobrudscha zurück an die Pforte" }
+
+[[clause]]
+id = "romania-independence"
+issue = "romania"
+slot = "romania-independence"
+kind = "recognise"
+by = ["germany", "austria", "france", "britain", "italy", "russia", "ottoman"]
+of = "romania"
+public = { romania = 3 }
+historical = true
+short = { en = "Romania's independence recognised, on conditions", it = "L'indipendenza della Romania riconosciuta, a certe condizioni", de = "Rumäniens Unabhängigkeit anerkannt, unter Bedingungen" }
+text = { en = "The powers recognise the independence of Romania 'subject to the conditions' of the following articles: equal rights regardless of religion and the retrocession of Bessarabia (Art. XLIII).", it = "Le potenze riconoscono l'indipendenza della Romania alle condizioni degli articoli seguenti: uguali diritti senza distinzione di religione e la retrocessione della Bessarabia (art. XLIII).", de = "Die Mächte erkennen die Unabhängigkeit Rumäniens unter den Bedingungen der folgenden Artikel an: gleiche Rechte ohne Unterschied der Religion und die Rückgabe Bessarabiens (Art. XLIII)." }
+
+# ---- Serbia and Montenegro ---------------------------------------------------------------------
+[[issue]]
+id = "serbia-montenegro"
+name = { en = "Serbia and Montenegro", it = "Serbia e Montenegro", de = "Serbien und Montenegro" }
+about = { en = "Both are to be independent; the question is how far they grow, whether they touch, and who watches Montenegro's new coast.", it = "Entrambi saranno indipendenti; la questione è quanto si ingrandiscono, se si toccano e chi sorveglia la nuova costa montenegrina.", de = "Beide sollen unabhängig werden; die Frage ist, wie weit sie wachsen, ob sie aneinandergrenzen und wer Montenegros neue Küste überwacht." }
+source = "B-SERBMONT"
+regions = ["nis", "pirot", "antivari", "podgorica"]
+order = 3
+
+[[clause]]
+id = "serbia-independence"
+issue = "serbia-montenegro"
+slot = "serbia-independence"
+kind = "recognise"
+by = ["germany", "austria", "france", "britain", "italy", "russia", "ottoman"]
+of = "serbia"
+public = { serbia = 3 }
+historical = true
+compromise = true
+short = { en = "Serbia's independence recognised", it = "L'indipendenza della Serbia riconosciuta", de = "Serbiens Unabhängigkeit anerkannt" }
+[[clause]]
+id = "nis-serbia"
+issue = "serbia-montenegro"
+slot = "nis"
+kind = "cede"
+region = "nis"
+to = "serbia"
+signers = ["ottoman", "russia", "austria"]
+public = { ottoman = -1, serbia = 2 }
+historical = true
+short = { en = "Niš to Serbia", it = "Niš alla Serbia", de = "Nisch an Serbien" }
+[[clause]]
+id = "nis-ottoman"
+issue = "serbia-montenegro"
+slot = "nis"
+kind = "restore"
+region = "nis"
+to = "ottoman"
+signers = ["ottoman", "russia", "austria"]
+public = { ottoman = 1, russia = -1, serbia = -3 }
+short = { en = "Niš back to the Porte", it = "Niš restituita alla Porta", de = "Nisch zurück an die Pforte" }
+[[clause]]
+id = "pirot-serbia"
+issue = "serbia-montenegro"
+slot = "pirot"
+kind = "cede"
+region = "pirot"
+to = "serbia"
+signers = ["ottoman", "russia", "austria", "britain"]
+public = { ottoman = -1, austria = 1, serbia = 2 }
+historical = true
+compromise = true
+short = { en = "Pirot and Vranje to Serbia", it = "Pirot e Vranje alla Serbia", de = "Pirot und Vranje an Serbien" }
+text = { en = "Pirot and Vranje, given to Bulgaria at San Stefano, go to Serbia (Art. XXXVI); Salisbury protested about Vranje on 8 July.", it = "Pirot e Vranje, date alla Bulgaria a Santo Stefano, vanno alla Serbia (art. XXXVI); Salisbury protestò per Vranje l'8 luglio.", de = "Pirot und Vranje, in San Stefano Bulgarien zugesprochen, fallen an Serbien (Art. XXXVI); Salisbury protestierte am 8. Juli gegen Vranje." }
+[[clause]]
+id = "pirot-bulgaria"
+issue = "serbia-montenegro"
+slot = "pirot"
+kind = "principle"
+region = "pirot"
+public = { russia = 1, austria = -1, serbia = -2 }
+short = { en = "Pirot and Vranje to Bulgaria, as at San Stefano", it = "Pirot e Vranje alla Bulgaria, come a Santo Stefano", de = "Pirot und Vranje an Bulgarien wie in San Stefano" }
+[[clause]]
+id = "montenegro-independence"
+issue = "serbia-montenegro"
+slot = "montenegro-independence"
+kind = "recognise"
+by = ["germany", "austria", "france", "britain", "italy", "russia", "ottoman"]
+of = "montenegro"
+public = { montenegro = 2 }
+historical = true
+compromise = true
+short = { en = "Montenegro's independence recognised", it = "L'indipendenza del Montenegro riconosciuta", de = "Montenegros Unabhängigkeit anerkannt" }
+[[clause]]
+id = "antivari-montenegro"
+issue = "serbia-montenegro"
+slot = "antivari"
+kind = "cede"
+region = "antivari"
+to = "montenegro"
+signers = ["austria", "ottoman", "russia"]
+public = { austria = 1, ottoman = -1, montenegro = 1 }
+historical = true
+compromise = true
+short = { en = "Antivari to Montenegro, without warships; Austria polices the coast", it = "Antivari al Montenegro, senza navi da guerra; l'Austria sorveglia la costa", de = "Antivari an Montenegro, ohne Kriegsschiffe; Österreich überwacht die Küste" }
+text = { en = "Antivari and its sea-board to Montenegro; Dulcigno back to Turkey, Spizza to Dalmatia; Montenegro to have 'neither ships of war nor flag of war', its waters closed to all warships, Austria-Hungary keeping the maritime and sanitary police (Art. XXIX).", it = "Antivari e il suo litorale al Montenegro; Dulcigno torna alla Turchia, Spizza alla Dalmazia; il Montenegro non avrà né navi né bandiera da guerra, le sue acque chiuse a tutte le navi da guerra, la polizia marittima e sanitaria all'Austria-Ungheria (art. XXIX).", de = "Antivari und sein Küstenstrich an Montenegro; Dulcigno zurück an die Türkei, Spizza an Dalmatien; Montenegro darf weder Kriegsschiffe noch Kriegsflagge haben, seine Gewässer sind allen Kriegsschiffen verschlossen, die See- und Gesundheitspolizei übt Österreich-Ungarn aus (Art. XXIX)." }
+[[clause]]
+id = "antivari-free"
+issue = "serbia-montenegro"
+slot = "antivari"
+kind = "cede"
+region = "antivari"
+to = "montenegro"
+signers = ["austria", "ottoman", "russia"]
+public = { austria = -2, ottoman = -1, russia = 1, montenegro = 3 }
+short = { en = "Antivari and Dulcigno to Montenegro, without conditions", it = "Antivari e Dulcigno al Montenegro, senza condizioni", de = "Antivari und Dulcigno an Montenegro, ohne Bedingungen" }
+[[clause]]
+id = "antivari-ottoman"
+issue = "serbia-montenegro"
+slot = "antivari"
+kind = "restore"
+region = "antivari"
+to = "ottoman"
+signers = ["austria", "ottoman", "russia"]
+public = { ottoman = 1, russia = -1, montenegro = -2 }
+short = { en = "Antivari back to the Porte", it = "Antivari restituita alla Porta", de = "Antivari zurück an die Pforte" }
+[[clause]]
+id = "podgorica-montenegro"
+issue = "serbia-montenegro"
+slot = "podgorica"
+kind = "cede"
+region = "podgorica"
+to = "montenegro"
+signers = ["austria", "ottoman", "russia"]
+public = { ottoman = -1, montenegro = 2 }
+historical = true
+compromise = true
+short = { en = "Montenegro doubled: Podgorica and Nikšić, but no common border with Serbia", it = "Il Montenegro raddoppiato: Podgorica e Nikšić, ma nessun confine con la Serbia", de = "Montenegro verdoppelt: Podgorica und Nikšić, aber keine gemeinsame Grenze mit Serbien" }
+text = { en = "Nikšić, Podgorica, Žabljak, Kolašin and the upper Tara go to Montenegro, less than San Stefano gave (Art. XXVIII).", it = "Nikšić, Podgorica, Žabljak, Kolašin e l'alta Tara vanno al Montenegro, meno di quanto desse Santo Stefano (art. XXVIII).", de = "Nikšić, Podgorica, Žabljak, Kolašin und die obere Tara fallen an Montenegro, weniger als in San Stefano (Art. XXVIII)." }
+[[clause]]
+id = "montenegro-big"
+issue = "serbia-montenegro"
+slot = "podgorica"
+kind = "cede"
+region = "podgorica"
+to = "montenegro"
+signers = ["austria", "ottoman", "russia"]
+public = { ottoman = -2, austria = -2, russia = 1, montenegro = 4 }
+short = { en = "Montenegro trebled, as at San Stefano", it = "Il Montenegro triplicato, come a Santo Stefano", de = "Montenegro verdreifacht wie in San Stefano" }
+
+# ---- Bosnia-Herzegovina and the Sanjak -------------------------------------------------------
+[[issue]]
+id = "bosnia"
+name = { en = "Bosnia-Herzegovina", it = "La Bosnia-Erzegovina", de = "Bosnien-Herzegowina" }
+about = { en = "The rising of 1875 began here. Russia promised Austria-Hungary a free hand in 1877; Britain agreed on 6 June. The Ottomans have not been asked.", it = "Qui cominciò la rivolta del 1875. La Russia promise mano libera all'Austria-Ungheria nel 1877; la Gran Bretagna acconsentì il 6 giugno. Agli ottomani nessuno l'ha chiesto.", de = "Hier begann der Aufstand von 1875. Russland versprach Österreich-Ungarn 1877 freie Hand; Großbritannien stimmte am 6. Juni zu. Die Osmanen hat niemand gefragt." }
+source = "B-BOSNIA"
+regions = ["bosnia", "herzegovina", "novipazar"]
+order = 4
+
+[[clause]]
+id = "bosnia-occupy"
+issue = "bosnia"
+slot = "bosnia"
+kind = "cede"
+region = "bosnia"
+regions = ["herzegovina"]
+to = "austria"
+signers = ["austria", "ottoman", "russia", "britain"]
+public = { austria = 3, ottoman = -3, italy = -1 }
+historical = true
+compromise = true
+short = { en = "Bosnia-Herzegovina occupied and administered by Austria-Hungary", it = "La Bosnia-Erzegovina occupata e amministrata dall'Austria-Ungheria", de = "Bosnien-Herzegowina von Österreich-Ungarn besetzt und verwaltet" }
+text = { en = "'The Provinces of Bosnia and Herzegovina shall be occupied and administered by Austria-Hungary' (Art. XXV): the Sultan's sovereignty is not mentioned, and not ended.", it = "Le province di Bosnia ed Erzegovina saranno occupate e amministrate dall'Austria-Ungheria (art. XXV): la sovranità del sultano non è menzionata, né abolita.", de = "Die Provinzen Bosnien und Herzegowina werden von Österreich-Ungarn besetzt und verwaltet (Art. XXV): die Souveränität des Sultans wird weder erwähnt noch aufgehoben." }
+[[clause]]
+id = "bosnia-annex"
+issue = "bosnia"
+slot = "bosnia"
+kind = "cede"
+region = "bosnia"
+regions = ["herzegovina"]
+to = "austria"
+signers = ["austria", "ottoman", "russia", "britain"]
+public = { austria = 3, ottoman = -6, russia = -2, italy = -3 }
+short = { en = "Bosnia-Herzegovina annexed to Austria-Hungary", it = "La Bosnia-Erzegovina annessa all'Austria-Ungheria", de = "Bosnien-Herzegowina von Österreich-Ungarn annektiert" }
+text = { en = "Outright annexation, which Andrássy did not want in 1878 and Vienna carried out in 1908.", it = "L'annessione pura e semplice, che Andrássy non voleva nel 1878 e Vienna compì nel 1908.", de = "Die offene Annexion, die Andrássy 1878 nicht wollte und die Wien 1908 vollzog." }
+[[clause]]
+id = "bosnia-autonomy"
+issue = "bosnia"
+slot = "bosnia"
+kind = "principle"
+region = "bosnia"
+regions = ["herzegovina"]
+public = { russia = 1, austria = -2, ottoman = -1 }
+short = { en = "An autonomous Bosnia-Herzegovina under the Sultan", it = "Una Bosnia-Erzegovina autonoma sotto il sultano", de = "Ein autonomes Bosnien-Herzegowina unter dem Sultan" }
+text = { en = "The reforms of the Constantinople Conference, as San Stefano provided (Art. XIV), with no foreign army.", it = "Le riforme della Conferenza di Costantinopoli, come prevedeva Santo Stefano (art. XIV), senza eserciti stranieri.", de = "Die Reformen der Konstantinopler Konferenz, wie San Stefano vorsah (Art. XIV), ohne fremdes Heer." }
+[[clause]]
+id = "bosnia-ottoman"
+issue = "bosnia"
+slot = "bosnia"
+kind = "keep"
+region = "bosnia"
+regions = ["herzegovina"]
+to = "ottoman"
+signers = ["austria", "ottoman", "russia", "britain"]
+public = { ottoman = 2, austria = -3 }
+short = { en = "Bosnia-Herzegovina stays under the Sultan's direct rule", it = "La Bosnia-Erzegovina resta sotto il governo diretto del sultano", de = "Bosnien-Herzegowina bleibt unter der direkten Herrschaft des Sultans" }
+
+[[clause]]
+id = "novipazar-garrisons"
+issue = "bosnia"
+slot = "novipazar"
+kind = "principle"
+region = "novipazar"
+public = { austria = 1, ottoman = -1, russia = -1 }
+historical = true
+compromise = true
+short = { en = "Austrian garrisons in the sanjak of Novi Pazar, Ottoman administration", it = "Guarnigioni austriache nel sangiaccato di Novi Pazar, amministrazione ottomana", de = "Österreichische Garnisonen im Sandschak Novi Pazar, osmanische Verwaltung" }
+text = { en = "The Ottoman administration continues in the sanjak between Serbia and Montenegro, but Austria-Hungary may keep garrisons and military and commercial roads there (Art. XXV).", it = "L'amministrazione ottomana continua nel sangiaccato tra Serbia e Montenegro, ma l'Austria-Ungheria può tenervi guarnigioni e strade militari e commerciali (art. XXV).", de = "Die osmanische Verwaltung bleibt im Sandschak zwischen Serbien und Montenegro, doch Österreich-Ungarn darf dort Garnisonen sowie Militär- und Handelsstraßen halten (Art. XXV)." }
+[[clause]]
+id = "novipazar-split"
+issue = "bosnia"
+slot = "novipazar"
+kind = "principle"
+region = "novipazar"
+public = { austria = -3, ottoman = -2, russia = 1, serbia = 1, montenegro = 1 }
+short = { en = "The sanjak shared out: Serbia and Montenegro touch", it = "Il sangiaccato spartito: Serbia e Montenegro confinano", de = "Der Sandschak geteilt: Serbien und Montenegro grenzen aneinander" }
+
+# ---- Turkey in Asia ---------------------------------------------------------------------------
+[[issue]]
+id = "asia"
+name = { en = "Kars, Batum and Armenia", it = "Kars, Batumi e l'Armenia", de = "Kars, Batum und Armenien" }
+about = { en = "Russia took Kars and Ardahan in the war and was given Batum, Bayazid and the Alashkerd at San Stefano. Britain has promised the Sultan to defend what remains.", it = "La Russia ha preso Kars e Ardahan in guerra e ha ottenuto Batumi, Bayazid e l'Alashkerd a Santo Stefano. La Gran Bretagna ha promesso al sultano di difendere il resto.", de = "Russland nahm im Krieg Kars und Ardahan und erhielt in San Stefano Batum, Bajasid und das Alaschkert-Tal. Großbritannien hat dem Sultan versprochen, den Rest zu verteidigen." }
+source = "B-ASIA"
+regions = ["kars", "batum", "bayazid"]
+order = 5
+
+[[clause]]
+id = "kars-russia"
+issue = "asia"
+slot = "kars"
+kind = "cede"
+region = "kars"
+to = "russia"
+signers = ["russia", "ottoman", "britain"]
+public = { russia = 2, ottoman = -1, britain = -1 }
+historical = true
+short = { en = "Kars and Ardahan to Russia", it = "Kars e Ardahan alla Russia", de = "Kars und Ardahan an Russland" }
+[[clause]]
+id = "kars-restored"
+issue = "asia"
+slot = "kars"
+kind = "restore"
+region = "kars"
+to = "ottoman"
+signers = ["russia", "ottoman", "britain"]
+public = { russia = -4, ottoman = 3, britain = 1 }
+short = { en = "Kars and Ardahan back to the Porte", it = "Kars e Ardahan restituite alla Porta", de = "Kars und Ardahan zurück an die Pforte" }
+[[clause]]
+id = "batum-freeport"
+issue = "asia"
+slot = "batum"
+kind = "cede"
+region = "batum"
+to = "russia"
+signers = ["russia", "ottoman", "britain"]
+public = { russia = 1, ottoman = -1, britain = -1 }
+historical = true
+compromise = true
+short = { en = "Batum to Russia, a free port 'essentially commercial'", it = "Batumi alla Russia, porto franco 'essenzialmente commerciale'", de = "Batum an Russland, ein Freihafen, 'wesentlich kommerziell'" }
+text = { en = "Batum is ceded with Kars and Ardahan (Art. LVIII); the Tsar 'declares that it is his intention to constitute Batoum a free port, essentially commercial' (Art. LIX).", it = "Batumi è ceduta con Kars e Ardahan (art. LVIII); lo zar dichiara di voler fare di Batumi un porto franco, essenzialmente commerciale (art. LIX).", de = "Batum wird mit Kars und Ardahan abgetreten (Art. LVIII); der Zar erklärt, Batum zu einem Freihafen machen zu wollen, der wesentlich dem Handel dient (Art. LIX)." }
+[[clause]]
+id = "batum-russia"
+issue = "asia"
+slot = "batum"
+kind = "cede"
+region = "batum"
+to = "russia"
+signers = ["russia", "ottoman", "britain"]
+public = { russia = 2, ottoman = -2, britain = -3 }
+short = { en = "Batum to Russia as a naval base", it = "Batumi alla Russia come base navale", de = "Batum an Russland als Kriegshafen" }
+[[clause]]
+id = "batum-ottoman"
+issue = "asia"
+slot = "batum"
+kind = "keep"
+region = "batum"
+to = "ottoman"
+signers = ["russia", "ottoman", "britain"]
+public = { russia = -2, ottoman = 2, britain = 1 }
+short = { en = "Batum stays Ottoman", it = "Batumi resta ottomana", de = "Batum bleibt osmanisch" }
+[[clause]]
+id = "bayazid-ottoman"
+issue = "asia"
+slot = "bayazid"
+kind = "restore"
+region = "bayazid"
+to = "ottoman"
+signers = ["russia", "ottoman", "britain"]
+public = { russia = -1, ottoman = 1, britain = 1 }
+historical = true
+compromise = true
+short = { en = "Bayazid and the Alashkerd valley back to the Porte", it = "Bayazid e la valle dell'Alashkerd restituite alla Porta", de = "Bajasid und das Alaschkert-Tal zurück an die Pforte" }
+text = { en = "The valley of Alashkerd and the town of Bayazid, with the trade road to Persia, are restored to Turkey (Art. LX).", it = "La valle dell'Alashkerd e la città di Bayazid, con la strada commerciale verso la Persia, sono restituite alla Turchia (art. LX).", de = "Das Alaschkert-Tal und die Stadt Bajasid mit der Handelsstraße nach Persien werden der Türkei zurückgegeben (Art. LX)." }
+[[clause]]
+id = "bayazid-russia"
+issue = "asia"
+slot = "bayazid"
+kind = "cede"
+region = "bayazid"
+to = "russia"
+signers = ["russia", "ottoman", "britain"]
+public = { russia = 1, ottoman = -1, britain = -1 }
+short = { en = "Bayazid and the Alashkerd to Russia, as at San Stefano", it = "Bayazid e l'Alashkerd alla Russia, come a Santo Stefano", de = "Bajasid und das Alaschkert-Tal an Russland wie in San Stefano" }
+
+[[clause]]
+id = "armenia-reforms"
+issue = "asia"
+slot = "armenia"
+kind = "principle"
+public = { ottoman = -1, britain = 1 }
+historical = true
+compromise = true
+short = { en = "Reforms in the Armenian provinces, under the powers' eye", it = "Riforme nelle province armene, sotto lo sguardo delle potenze", de = "Reformen in den armenischen Provinzen unter Aufsicht der Mächte" }
+text = { en = "The Porte undertakes to carry out 'without further delay' the reforms required in the provinces inhabited by Armenians and to guarantee their security 'against the Circassians and Kurds', reporting to the powers, 'who will superintend their application' (Art. LXI). Russian troops leave regardless.", it = "La Porta s'impegna ad attuare senza ulteriori indugi le riforme richieste nelle province abitate dagli armeni e a garantirne la sicurezza contro circassi e curdi, riferendone alle potenze, che ne sorveglieranno l'applicazione (art. LXI). Le truppe russe partono comunque.", de = "Die Pforte verpflichtet sich, ohne weiteren Verzug die nötigen Reformen in den von Armeniern bewohnten Provinzen durchzuführen und ihre Sicherheit gegen Tscherkessen und Kurden zu gewährleisten, und berichtet den Mächten, die ihre Anwendung überwachen (Art. LXI). Die russischen Truppen ziehen trotzdem ab." }
+[[clause]]
+id = "armenia-occupation"
+issue = "asia"
+slot = "armenia"
+kind = "principle"
+public = { ottoman = -3, russia = 1, britain = -1 }
+short = { en = "Russian troops stay until the Armenian reforms are made", it = "Le truppe russe restano finché non si fanno le riforme armene", de = "Russische Truppen bleiben, bis die armenischen Reformen umgesetzt sind" }
+text = { en = "San Stefano's Article XVI: the evacuation of the Armenian provinces depends on the reforms being carried out.", it = "L'articolo XVI di Santo Stefano: lo sgombero delle province armene dipende dall'attuazione delle riforme.", de = "Artikel XVI von San Stefano: die Räumung der armenischen Provinzen hängt von der Durchführung der Reformen ab." }
+
+# ---- Cyprus -----------------------------------------------------------------------------------
+[[issue]]
+id = "cyprus"
+name = { en = "Cyprus and the defence of Asiatic Turkey", it = "Cipro e la difesa della Turchia asiatica", de = "Zypern und die Verteidigung der asiatischen Türkei" }
+about = { en = "On 4 June Britain and the Sultan signed a secret defensive alliance: Britain would defend his Asian lands if Russia kept Batum, Ardahan or Kars, and would occupy Cyprus to do it.", it = "Il 4 giugno Gran Bretagna e sultano firmarono un'alleanza difensiva segreta: la Gran Bretagna avrebbe difeso le sue terre asiatiche se la Russia avesse tenuto Batumi, Ardahan o Kars, e per farlo avrebbe occupato Cipro.", de = "Am 4. Juni schlossen Großbritannien und der Sultan ein geheimes Verteidigungsbündnis: Großbritannien würde seine asiatischen Gebiete verteidigen, falls Russland Batum, Ardahan oder Kars behielte, und dafür Zypern besetzen." }
+source = "B-CYPRUS"
+regions = ["cyprus"]
+order = 6
+
+[[clause]]
+id = "cyprus-convention"
+issue = "cyprus"
+slot = "cyprus"
+kind = "cede"
+region = "cyprus"
+to = "britain"
+signers = ["britain", "ottoman"]
+public = { britain = 3, ottoman = -1, france = -1 }
+historical = true
+short = { en = "Cyprus occupied and administered by Britain, for a defensive alliance", it = "Cipro occupata e amministrata dalla Gran Bretagna, per un'alleanza difensiva", de = "Zypern von Großbritannien besetzt und verwaltet, für ein Verteidigungsbündnis" }
+text = { en = "The Cyprus Convention of 4 June 1878: Britain will join the Sultan in defending his Asian lands by force of arms; he promises reforms; and he 'consents to assign the Island of Cyprus to be occupied and administered by England'. A separate treaty, outside the Treaty of Berlin.", it = "La Convenzione di Cipro del 4 giugno 1878: la Gran Bretagna difenderà con le armi le terre asiatiche del sultano; lui promette riforme e consente che l'isola di Cipro sia occupata e amministrata dall'Inghilterra. Un trattato separato, fuori dal Trattato di Berlino.", de = "Die Zypern-Konvention vom 4. Juni 1878: Großbritannien verteidigt die asiatischen Gebiete des Sultans mit Waffengewalt; er verspricht Reformen und überlässt die Insel Zypern England zur Besetzung und Verwaltung. Ein eigener Vertrag, außerhalb des Berliner Vertrags." }
+[[clause]]
+id = "asia-guarantee"
+issue = "cyprus"
+slot = "cyprus"
+kind = "guarantee"
+by = ["britain"]
+of = "ottoman"
+signers = ["britain", "ottoman"]
+public = { ottoman = 2, britain = 0 }
+short = { en = "A British guarantee of Asiatic Turkey, without Cyprus", it = "Una garanzia britannica della Turchia asiatica, senza Cipro", de = "Eine britische Garantie der asiatischen Türkei, ohne Zypern" }
+
+# ---- Greece -----------------------------------------------------------------------------------
+[[issue]]
+id = "greece"
+name = { en = "The Greek frontier and Crete", it = "La frontiera greca e Creta", de = "Die griechische Grenze und Kreta" }
+about = { en = "Greece stayed out of the war and wants Epirus, Thessaly and Crete. France and Italy speak for it; the Porte will give nothing.", it = "La Grecia è rimasta fuori dalla guerra e vuole Epiro, Tessaglia e Creta. Francia e Italia parlano per lei; la Porta non vuole dare nulla.", de = "Griechenland blieb dem Krieg fern und will Epirus, Thessalien und Kreta. Frankreich und Italien sprechen für es; die Pforte will nichts geben." }
+source = "B-GREECE"
+regions = ["thessaly", "epirus", "crete"]
+order = 7
+
+[[clause]]
+id = "greek-mediation"
+issue = "greece"
+slot = "greek-frontier"
+kind = "principle"
+region = "thessaly"
+regions = ["epirus"]
+public = { greece = 1, ottoman = -1, france = 1 }
+historical = true
+compromise = true
+short = { en = "A new Greek frontier recommended, with the powers' mediation", it = "Una nuova frontiera greca raccomandata, con la mediazione delle potenze", de = "Eine neue griechische Grenze empfohlen, unter Vermittlung der Mächte" }
+text = { en = "The congress invites the Porte to rectify the frontier along the Salamvrias and the Kalamas (Protocol 13); if Greece and the Porte cannot agree, the powers 'reserve to themselves to offer their mediation' (Art. XXIV). Settled in 1881: Thessaly and Arta.", it = "Il congresso invita la Porta a rettificare la frontiera lungo il Salamvrias e il Kalamas (protocollo 13); se Grecia e Porta non si accordano, le potenze si riservano di offrire la loro mediazione (art. XXIV). Risolto nel 1881: la Tessaglia e Arta.", de = "Der Kongress lädt die Pforte ein, die Grenze entlang Salamvrias und Kalamas zu berichtigen (Protokoll 13); einigen sich Griechenland und die Pforte nicht, behalten sich die Mächte ihre Vermittlung vor (Art. XXIV). Erledigt 1881: Thessalien und Arta." }
+[[clause]]
+id = "greek-thessaly"
+issue = "greece"
+slot = "greek-frontier"
+kind = "cede"
+region = "thessaly"
+to = "greece"
+signers = ["ottoman", "greece", "britain", "france"]
+public = { greece = 3, ottoman = -3, france = 1 }
+short = { en = "Thessaly and Arta to Greece now", it = "Tessaglia e Arta alla Grecia subito", de = "Thessalien und Arta sofort an Griechenland" }
+text = { en = "What the Convention of Constantinople gave Greece in 1881, granted at once.", it = "Ciò che la Convenzione di Costantinopoli diede alla Grecia nel 1881, concesso subito.", de = "Was die Konvention von Konstantinopel Griechenland 1881 gab, sofort gewährt." }
+[[clause]]
+id = "greek-kalamas"
+issue = "greece"
+slot = "greek-frontier"
+kind = "cede"
+region = "thessaly"
+regions = ["epirus"]
+to = "greece"
+signers = ["ottoman", "greece", "britain", "france"]
+public = { greece = 5, ottoman = -5, france = 1 }
+short = { en = "Thessaly and Epirus to Greece, to the Kalamas", it = "Tessaglia ed Epiro alla Grecia, fino al Kalamas", de = "Thessalien und Epirus an Griechenland, bis zum Kalamas" }
+[[clause]]
+id = "crete-law"
+issue = "greece"
+slot = "crete"
+kind = "principle"
+region = "crete"
+public = { greece = -1 }
+historical = true
+compromise = true
+short = { en = "The Organic Law of 1868 for Crete, and like laws for the other provinces", it = "La Legge organica del 1868 per Creta, e leggi simili per le altre province", de = "Das Organische Gesetz von 1868 für Kreta und ähnliche Gesetze für die übrigen Provinzen" }
+text = { en = "The Porte applies 'scrupulously' in Crete the Organic Law of 1868, and similar laws in the other parts of Turkey in Europe, Macedonia among them (Art. XXIII).", it = "La Porta applica scrupolosamente a Creta la Legge organica del 1868, e leggi simili nelle altre parti della Turchia europea, Macedonia compresa (art. XXIII).", de = "Die Pforte wendet auf Kreta das Organische Gesetz von 1868 gewissenhaft an, und ähnliche Gesetze in den übrigen Teilen der europäischen Türkei, auch in Makedonien (Art. XXIII)." }
+[[clause]]
+id = "crete-greece"
+issue = "greece"
+slot = "crete"
+kind = "cede"
+region = "crete"
+to = "greece"
+signers = ["ottoman", "greece", "britain", "france"]
+public = { greece = 3, ottoman = -3 }
+short = { en = "Crete united with Greece", it = "Creta unita alla Grecia", de = "Kreta mit Griechenland vereint" }
+
+# ---- The Straits and the Danube ----------------------------------------------------------------
+[[issue]]
+id = "straits"
+name = { en = "The Straits and the Danube", it = "Gli Stretti e il Danubio", de = "Die Meerengen und die Donau" }
+about = { en = "Closed to warships by the treaties of 1841, 1856 and 1871; but whose rule is it, Europe's or the Sultan's? And who keeps the Danube free?", it = "Chiusi alle navi da guerra dai trattati del 1841, 1856 e 1871; ma la regola è dell'Europa o del sultano? E chi tiene libero il Danubio?", de = "Durch die Verträge von 1841, 1856 und 1871 für Kriegsschiffe geschlossen; doch wessen Regel ist das, Europas oder des Sultans? Und wer hält die Donau frei?" }
+source = "B-STRAITS"
+order = 8
+
+[[clause]]
+id = "straits-1871"
+issue = "straits"
+slot = "straits"
+kind = "principle"
+historical = true
+compromise = true
+short = { en = "The treaties of 1856 and 1871 maintained", it = "I trattati del 1856 e del 1871 mantenuti", de = "Die Verträge von 1856 und 1871 bleiben in Kraft" }
+text = { en = "The Treaty of Paris of 1856 and the Treaty of London of 1871 are maintained wherever the new treaty does not change them (Art. LXIII): the Straits stay closed.", it = "Il trattato di Parigi del 1856 e il trattato di Londra del 1871 sono mantenuti dove il nuovo trattato non li modifica (art. LXIII): gli Stretti restano chiusi.", de = "Der Pariser Vertrag von 1856 und der Londoner Vertrag von 1871 bleiben in Kraft, soweit der neue Vertrag sie nicht ändert (Art. LXIII): die Meerengen bleiben geschlossen." }
+[[clause]]
+id = "straits-salisbury"
+issue = "straits"
+slot = "straits"
+kind = "principle"
+public = { britain = 1, russia = -2 }
+short = { en = "Britain bound only to the Sultan's own decisions on the Straits", it = "La Gran Bretagna vincolata solo alle decisioni del sultano sugli Stretti", de = "Großbritannien in der Meerengenfrage nur an die Entscheidungen des Sultans gebunden" }
+text = { en = "Salisbury's declaration of 11 July made the rule: Britain's obligation is to respect the Sultan's 'independent determinations', not a European principle. Shuvalov answered the next day that the closure is a European principle binding on all.", it = "La dichiarazione di Salisbury dell'11 luglio diventa regola: l'obbligo britannico è rispettare le decisioni indipendenti del sultano, non un principio europeo. Šuvalov rispose il giorno dopo che la chiusura è un principio europeo che vincola tutti.", de = "Salisburys Erklärung vom 11. Juli wird zur Regel: Großbritanniens Pflicht ist, die unabhängigen Entschließungen des Sultans zu achten, nicht ein europäisches Prinzip. Schuwalow antwortete tags darauf, die Schließung sei ein europäisches, alle bindendes Prinzip." }
+[[clause]]
+id = "straits-open"
+issue = "straits"
+slot = "straits"
+kind = "principle"
+public = { russia = 3, britain = -4, austria = -1, ottoman = -2 }
+short = { en = "The Straits open to the Black Sea powers' warships", it = "Gli Stretti aperti alle navi da guerra delle potenze del Mar Nero", de = "Die Meerengen offen für Kriegsschiffe der Schwarzmeermächte" }
+
+[[clause]]
+id = "danube-commission"
+issue = "straits"
+slot = "danube"
+kind = "trade"
+signers = ["germany", "austria", "france", "britain", "italy", "russia", "ottoman"]
+public = { austria = 1, romania = 1 }
+historical = true
+compromise = true
+short = { en = "The Danube freed: fortresses razed, the European Commission to Galatz", it = "Il Danubio libero: fortezze rase al suolo, la Commissione europea fino a Galați", de = "Die Donau frei: Festungen geschleift, die Europäische Kommission bis Galatz" }
+text = { en = "All fortresses from the Iron Gates to the mouths razed; no warships below the Iron Gates; the European Commission, with Romania, extended to Galatz; Austria-Hungary entrusted with clearing the Iron Gates (Arts. LII–LVII).", it = "Tutte le fortezze dalle Porte di Ferro alle foci rase al suolo; niente navi da guerra a valle delle Porte di Ferro; la Commissione europea, con la Romania, estesa fino a Galați; all'Austria-Ungheria i lavori alle Porte di Ferro (artt. LII–LVII).", de = "Alle Festungen vom Eisernen Tor bis zur Mündung geschleift; keine Kriegsschiffe unterhalb des Eisernen Tors; die Europäische Kommission mit Rumänien bis Galatz erweitert; Österreich-Ungarn mit der Räumung des Eisernen Tors betraut (Art. LII–LVII)." }
+[[clause]]
+id = "danube-riparian"
+issue = "straits"
+slot = "danube"
+kind = "trade"
+signers = ["germany", "austria", "france", "britain", "italy", "russia", "ottoman"]
+public = { austria = 1, russia = 1, britain = -1, france = -1 }
+short = { en = "The Danube left to the states on its banks", it = "Il Danubio lasciato agli Stati rivieraschi", de = "Die Donau den Uferstaaten überlassen" }
+
+# ---- Religious liberty and equal rights ----------------------------------------------------------
+[[issue]]
+id = "rights"
+name = { en = "Religious liberty and equal rights", it = "Libertà religiosa e uguaglianza dei diritti", de = "Religionsfreiheit und gleiche Rechte" }
+about = { en = "France proposes, and the congress debates, that the new states may not deny civil and political rights on grounds of religion. In Romania this means above all the Jews, most of whom are treated as foreigners and cannot become citizens.", it = "La Francia propone, e il congresso discute, che i nuovi Stati non possano negare i diritti civili e politici per motivi di religione. In Romania ciò riguarda soprattutto gli ebrei, per lo più trattati da stranieri e senza accesso alla cittadinanza.", de = "Frankreich schlägt vor, und der Kongress berät, dass die neuen Staaten niemandem wegen seiner Religion bürgerliche und politische Rechte verweigern dürfen. In Rumänien betrifft das vor allem die Juden, die meist als Ausländer gelten und nicht Staatsbürger werden können." }
+source = "B-RIGHTS"
+order = 9
+
+[[clause]]
+id = "religion-equality"
+issue = "rights"
+slot = "religion"
+kind = "principle"
+public = { france = 1, romania = -2, serbia = -1 }
+historical = true
+short = { en = "Equal rights regardless of religion, as a condition of recognition", it = "Uguali diritti senza distinzione di religione, come condizione del riconoscimento", de = "Gleiche Rechte ohne Unterschied der Religion als Bedingung der Anerkennung" }
+text = { en = "In Bulgaria, Montenegro, Serbia and Romania 'the difference of religious creeds and confessions shall not be alleged against any person as a ground for exclusion or incapacity' in civil and political rights, public office or any trade (Arts. V, XXVII, XXXV, XLIV).", it = "In Bulgaria, Montenegro, Serbia e Romania la differenza di credo e di confessione religiosa non potrà essere opposta ad alcuno come motivo di esclusione o di incapacità nei diritti civili e politici, negli impieghi pubblici o in qualsiasi professione (artt. V, XXVII, XXXV, XLIV).", de = "In Bulgarien, Montenegro, Serbien und Rumänien darf der Unterschied der religiösen Bekenntnisse niemandem als Grund des Ausschlusses oder der Unfähigkeit entgegengehalten werden, weder bei bürgerlichen und politischen Rechten noch bei öffentlichen Ämtern oder Gewerben (Art. V, XXVII, XXXV, XLIV)." }
+[[clause]]
+id = "religion-wish"
+issue = "rights"
+slot = "religion"
+kind = "principle"
+public = { romania = 0 }
+short = { en = "A wish for religious tolerance, binding no one", it = "Un auspicio di tolleranza religiosa, che non vincola nessuno", de = "Ein Wunsch nach religiöser Toleranz, der niemanden bindet" }
+[[clause]]
+id = "ottoman-liberty"
+issue = "rights"
+slot = "ottoman-liberty"
+kind = "principle"
+public = { ottoman = -1, britain = 1 }
+historical = true
+short = { en = "Religious liberty throughout the Ottoman Empire", it = "Libertà religiosa in tutto l'Impero ottomano", de = "Religionsfreiheit im ganzen Osmanischen Reich" }
+text = { en = "The powers take note of the Porte's declaration: no one excluded from civil and political rights for his religion, all admitted to give evidence in court, the monks of Mount Athos kept in their possessions (Art. LXII).", it = "Le potenze prendono atto della dichiarazione della Porta: nessuno escluso dai diritti civili e politici per la sua religione, tutti ammessi a testimoniare in tribunale, i monaci del Monte Athos mantenuti nei loro beni (art. LXII).", de = "Die Mächte nehmen die Erklärung der Pforte zur Kenntnis: niemand wird wegen seiner Religion von bürgerlichen und politischen Rechten ausgeschlossen, alle werden vor Gericht als Zeugen zugelassen, die Mönche des Athos behalten ihre Besitzungen (Art. LXII)." }
+[[clause]]
+id = "holy-france"
+issue = "rights"
+slot = "holy-places"
+kind = "principle"
+public = { france = 2, italy = -1, russia = -1 }
+historical = true
+compromise = true
+short = { en = "France's rights in the Holy Places reserved; the status quo kept", it = "Riservati i diritti della Francia nei Luoghi Santi; mantenuto lo status quo", de = "Frankreichs Rechte an den Heiligen Stätten vorbehalten; der Status quo bleibt" }
+text = { en = "'The rights possessed by France are expressly reserved, and it is well understood that no alterations can be made in the status quo in the Holy Places' (Art. LXII).", it = "I diritti posseduti dalla Francia sono espressamente riservati, ed è ben inteso che nessun mutamento può essere apportato allo status quo nei Luoghi Santi (art. LXII).", de = "Die Rechte Frankreichs bleiben ausdrücklich vorbehalten, und es versteht sich, dass am Status quo der Heiligen Stätten nichts geändert werden darf (Art. LXII)." }
+[[clause]]
+id = "holy-all"
+issue = "rights"
+slot = "holy-places"
+kind = "principle"
+public = { italy = 1, france = -2 }
+short = { en = "The status quo in the Holy Places kept for all the powers alike", it = "Lo status quo nei Luoghi Santi mantenuto per tutte le potenze", de = "Der Status quo an den Heiligen Stätten für alle Mächte gleich" }
+text = { en = "Corti's amendment of 10 July, overruled: not France's rights alone, but every power's.", it = "L'emendamento di Corti del 10 luglio, respinto: non i diritti della sola Francia, ma di tutte le potenze.", de = "Cortis Änderungsantrag vom 10. Juli, abgelehnt: nicht nur Frankreichs Rechte, sondern die aller Mächte." }
+
+# ---- Debt, tribute, indemnity ------------------------------------------------------------------
+[[issue]]
+id = "money"
+name = { en = "Debt, tribute and indemnity", it = "Debito, tributo e indennità", de = "Schulden, Tribut und Kriegsentschädigung" }
+about = { en = "The Porte has been bankrupt since 1875; its creditors sit in London and Paris. Who bears its debt in the lands it loses, and does Russia's war indemnity come before the bondholders?", it = "La Porta è in bancarotta dal 1875; i suoi creditori sono a Londra e a Parigi. Chi si fa carico del debito nelle terre che perde, e l'indennità di guerra russa viene prima dei portatori di titoli?", de = "Die Pforte ist seit 1875 bankrott; ihre Gläubiger sitzen in London und Paris. Wer trägt ihre Schulden in den Gebieten, die sie verliert, und geht Russlands Kriegsentschädigung den Anleihegläubigern vor?" }
+source = "B-MONEY"
+order = 10
+
+[[clause]]
+id = "debt-shares"
+issue = "money"
+slot = "debt"
+kind = "principle"
+public = { ottoman = 1, france = 1, britain = 1, serbia = -1, montenegro = -1 }
+historical = true
+compromise = true
+short = { en = "Bulgaria, Serbia and Montenegro take a share of the Ottoman debt", it = "Bulgaria, Serbia e Montenegro si accollano una quota del debito ottomano", de = "Bulgarien, Serbien und Montenegro übernehmen einen Teil der osmanischen Schuld" }
+text = { en = "Bulgaria pays a tribute and bears 'a portion of the public debt of the Empire'; Serbia and Montenegro a share for their new lands, fixed with the Porte 'on an equitable basis' (Arts. IX, XXXIII, XLII).", it = "La Bulgaria paga un tributo e sopporta una parte del debito pubblico dell'Impero; Serbia e Montenegro una quota per le nuove terre, fissata con la Porta su base equa (artt. IX, XXXIII, XLII).", de = "Bulgarien zahlt Tribut und trägt einen Teil der Staatsschuld des Reiches; Serbien und Montenegro einen Anteil für ihre neuen Gebiete, mit der Pforte nach Billigkeit festgesetzt (Art. IX, XXXIII, XLII)." }
+[[clause]]
+id = "debt-none"
+issue = "money"
+slot = "debt"
+kind = "principle"
+public = { ottoman = -2, france = -1, britain = -1, russia = 1, serbia = 1, montenegro = 1 }
+short = { en = "The new states take on no Ottoman debt", it = "I nuovi Stati non si accollano debito ottomano", de = "Die neuen Staaten übernehmen keine osmanische Schuld" }
+[[clause]]
+id = "indemnity-bondholders"
+issue = "money"
+slot = "indemnity"
+kind = "principle"
+public = { britain = 1, france = 1, russia = -1, ottoman = 1 }
+historical = true
+compromise = true
+short = { en = "Russia's indemnity never paid in land, and no prior claim over the bondholders", it = "L'indennità russa mai pagata in territori, e senza precedenza sui portatori di titoli", de = "Russlands Entschädigung nie in Land, und kein Vorrang vor den Anleihegläubigern" }
+text = { en = "Russia's declaration of 2 July, entered in the protocol: the indemnity will never be turned into territory, and Russia will not interfere with the guaranteed or ordinary loans (Protocol 11).", it = "La dichiarazione russa del 2 luglio, messa a protocollo: l'indennità non sarà mai convertita in territori, e la Russia non toccherà i prestiti garantiti o ordinari (protocollo 11).", de = "Die russische Erklärung vom 2. Juli, zu Protokoll genommen: die Entschädigung wird nie in Gebiet umgewandelt, und Russland greift nicht in die garantierten oder gewöhnlichen Anleihen ein (Protokoll 11)." }
+[[clause]]
+id = "indemnity-priority"
+issue = "money"
+slot = "indemnity"
+kind = "principle"
+public = { russia = 2, britain = -2, france = -2, ottoman = -2 }
+short = { en = "Russia's war indemnity paid before the Porte's other creditors", it = "L'indennità di guerra russa pagata prima degli altri creditori della Porta", de = "Russlands Kriegsentschädigung vor den übrigen Gläubigern der Pforte" }
+[[clause]]
+id = "tribute-ended"
+issue = "money"
+slot = "tribute"
+kind = "principle"
+public = { ottoman = -1, serbia = 1, romania = 1 }
+historical = true
+short = { en = "Serbia and Romania owe nothing for their old tribute", it = "Serbia e Romania non devono nulla per il vecchio tributo", de = "Serbien und Rumänien schulden nichts für ihren alten Tribut" }
+text = { en = "The majority refuses to make Serbia and Romania buy out the tribute they paid the Porte (Protocol 18, 11 July).", it = "La maggioranza rifiuta di imporre a Serbia e Romania il riscatto del tributo che pagavano alla Porta (protocollo 18, 11 luglio).", de = "Die Mehrheit lehnt es ab, Serbien und Rumänien den Loskauf ihres Tributs an die Pforte aufzuerlegen (Protokoll 18, 11. Juli)." }
+[[clause]]
+id = "tribute-capitalised"
+issue = "money"
+slot = "tribute"
+kind = "principle"
+public = { ottoman = 1, britain = 1, serbia = -1, romania = -1 }
+short = { en = "Serbia and Romania buy out their tribute, for the Porte's creditors", it = "Serbia e Romania riscattano il tributo, a beneficio dei creditori della Porta", de = "Serbien und Rumänien lösen ihren Tribut ab, zugunsten der Gläubiger der Pforte" }
+
+# ---- Compensations and the treaty's guarantee ---------------------------------------------------
+[[issue]]
+id = "compensations"
+name = { en = "Compensations and guarantees", it = "Compensi e garanzie", de = "Kompensationen und Garantien" }
+about = { en = "Talk in the corridors: Tunis for France, the Trentino for Italy if Austria gains Bosnia; and Russia asks who will make the treaty keep.", it = "Voci nei corridoi: Tunisi per la Francia, il Trentino per l'Italia se l'Austria ottiene la Bosnia; e la Russia chiede chi farà rispettare il trattato.", de = "Gespräche auf den Gängen: Tunis für Frankreich, das Trentino für Italien, wenn Österreich Bosnien erhält; und Russland fragt, wer den Vertrag durchsetzen wird." }
+source = "B-COMPENSATIONS"
+regions = ["trento"]
+order = 11
+
+[[clause]]
+id = "tunisia-france"
+issue = "compensations"
+slot = "tunis"
+kind = "principle"
+signers = ["france", "britain", "germany"]
+public = { france = 2, italy = -3 }
+historical = true
+short = { en = "A free hand for France in Tunis", it = "Mano libera alla Francia a Tunisi", de = "Freie Hand für Frankreich in Tunis" }
+text = { en = "Salisbury and Bismarck let Waddington understand that France may take Tunis when it likes: a private understanding of July 1878, never in the treaty. France occupied Tunisia in 1881.", it = "Salisbury e Bismarck fanno capire a Waddington che la Francia può prendersi Tunisi quando vuole: un'intesa privata del luglio 1878, mai nel trattato. La Francia occupò la Tunisia nel 1881.", de = "Salisbury und Bismarck geben Waddington zu verstehen, dass Frankreich Tunis nehmen kann, wann es will: eine private Verständigung vom Juli 1878, nie im Vertrag. Frankreich besetzte Tunesien 1881." }
+[[clause]]
+id = "tunis-partition"
+issue = "compensations"
+slot = "tunis"
+kind = "principle"
+signers = ["france", "britain", "germany", "italy", "ottoman"]
+public = { france = 1, italy = 1, ottoman = -3 }
+short = { en = "Tunis for France, Tripoli for Italy", it = "Tunisi alla Francia, Tripoli all'Italia", de = "Tunis für Frankreich, Tripolis für Italien" }
+text = { en = "The idea Waddington and Salisbury floated and Corti refused: the Ottoman coast of Africa shared out.", it = "L'idea ventilata da Waddington e Salisbury e rifiutata da Corti: la costa ottomana d'Africa spartita.", de = "Die von Waddington und Salisbury erwogene, von Corti abgelehnte Idee: die osmanische Küste Afrikas aufgeteilt." }
+[[clause]]
+id = "trentino-italy"
+issue = "compensations"
+slot = "trentino"
+kind = "cede"
+region = "trento"
+to = "italy"
+signers = ["austria", "italy"]
+public = { italy = 4, austria = -4 }
+short = { en = "The Trentino to Italy, as compensation for Bosnia", it = "Il Trentino all'Italia, a compenso della Bosnia", de = "Das Trentino an Italien als Ausgleich für Bosnien" }
+text = { en = "What Italian opinion hoped for and Corti never asked: no one put it to the congress.", it = "Ciò che l'opinione italiana sperava e Corti non chiese mai: nessuno lo propose al congresso.", de = "Was die italienische Öffentlichkeit erhoffte und Corti nie verlangte: niemand legte es dem Kongress vor." }
+[[clause]]
+id = "execution-guarantee"
+issue = "compensations"
+slot = "execution"
+kind = "principle"
+public = { russia = 1, britain = -1 }
+short = { en = "The powers guarantee together that the treaty is carried out", it = "Le potenze garantiscono insieme l'esecuzione del trattato", de = "Die Mächte garantieren gemeinsam die Ausführung des Vertrags" }
+text = { en = "Gorchakov's proposal of 8–11 July, rejected: the powers to agree on what to do if the treaty is not carried out.", it = "La proposta di Gorčakov dell'8–11 luglio, respinta: le potenze si accordano su cosa fare se il trattato non è eseguito.", de = "Gortschakows Vorschlag vom 8.–11. Juli, abgelehnt: die Mächte verständigen sich, was zu tun ist, wenn der Vertrag nicht ausgeführt wird." }

@@ -1,0 +1,19 @@
+{
+  "style": "modern",
+  "underdog": "ottoman",
+  "statesDuring": "debrief",
+  "statesNote": "OpenHistoricalMap's states from 13 July 1878, the day the Treaty of Berlin was signed: shown only after the congress, as the outcome. Bosnia-Herzegovina, occupied but not annexed, is drawn as Ottoman; the autonomous Principality of Bulgaria, which belongs to no power, is left uncoloured.",
+  "states": {
+    "Ottoman Empire": "ottoman",
+    "Austria-Hungary": "austria",
+    "Russian Empire": "russia",
+    "Italy": "italy",
+    "Kingdom of Greece": "greece",
+    "United Romanian Principalities": "romania",
+    "Principality of Serbia": "serbia",
+    "Principality of Montenegro": "montenegro",
+    "Cyprus Protectorate": "britain",
+    "Crown Colony of Malta": "britain",
+    "Eastern Rumelia": "ottoman"
+  }
+}

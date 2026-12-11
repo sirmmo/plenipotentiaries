@@ -1,0 +1,768 @@
+# Each power's objectives: its secret instructions. A hand is the power's fixed (historical) aims
+# plus `draw` more drawn by weight from its pool. `forms` are the clauses that achieve an objective
+# (with partial shares); `avoid` the clauses that spoil it. A `measure` objective counts the treaty
+# as a whole: `peace` the share of great powers it does not humiliate, `progress` the clauses signed
+# out of `of`. Sources: DATA.md, the `source` key's section. Weights are the game's.
+
+# ---- Germany (Bismarck) ------------------------------------------------------------------------
+[[objective]]
+id = "ger-peace"
+power = "germany"
+kind = "security"
+weight = 6
+fixed = true
+measure = "peace"
+name = { en = "A balance no great power can call a defeat", it = "Un equilibrio che nessuna grande potenza possa chiamare sconfitta", de = "Ein Gleichgewicht, das keine Großmacht eine Niederlage nennen kann" }
+hint = { en = "Counts the great powers the treaty does not humiliate at home.", it = "Conta le grandi potenze che il trattato non umilia in patria.", de = "Zählt die Großmächte, die der Vertrag daheim nicht demütigt." }
+avoid = [{ clause = "bosnia-annex", share = 0.5 }, { clause = "straits-open", share = 0.5 }, { clause = "batum-russia", share = 0.3 }]
+source = "B-POWERS"
+[[objective]]
+id = "ger-settlement"
+power = "germany"
+kind = "prestige"
+weight = 14
+fixed = true
+measure = "progress"
+of = $progress_of
+name = { en = "A treaty, and quickly", it = "Un trattato, e presto", de = "Ein Vertrag, und zwar rasch" }
+hint = { en = "Counts the clauses signed, up to a full treaty.", it = "Conta le clausole firmate, fino a un trattato completo.", de = "Zählt die unterzeichneten Klauseln bis zu einem vollständigen Vertrag." }
+source = "B-POWERS"
+[[objective]]
+id = "ger-bosnia"
+power = "germany"
+kind = "security"
+weight = 5
+draw = 2
+name = { en = "Austria-Hungary in Bosnia", it = "L'Austria-Ungheria in Bosnia", de = "Österreich-Ungarn in Bosnien" }
+forms = [{ clause = "bosnia-occupy", share = 1 }, { clause = "bosnia-annex", share = 0.7 }]
+source = "B-BOSNIA"
+[[objective]]
+id = "ger-bessarabia"
+power = "germany"
+kind = "security"
+weight = 3
+draw = 1
+name = { en = "Russia's point of honour: Bessarabia", it = "Il punto d'onore russo: la Bessarabia", de = "Russlands Ehrensache: Bessarabien" }
+forms = [{ clause = "bessarabia-russia", share = 1 }]
+source = "B-ROMANIA"
+[[objective]]
+id = "ger-tunis"
+power = "germany"
+kind = "security"
+weight = 3
+draw = 1.5
+name = { en = "Turn France's eyes to Tunis", it = "Volgere lo sguardo della Francia a Tunisi", de = "Frankreichs Blick nach Tunis lenken" }
+forms = [{ clause = "tunisia-france", share = 1 }, { clause = "tunis-partition", share = 0.7 }]
+source = "B-COMPENSATIONS"
+[[objective]]
+id = "ger-religion"
+power = "germany"
+kind = "principle"
+weight = 3
+draw = 1
+name = { en = "Equal rights in the new states", it = "Uguali diritti nei nuovi Stati", de = "Gleiche Rechte in den neuen Staaten" }
+forms = [{ clause = "religion-equality", share = 1 }, { clause = "religion-wish", share = 0.3 }]
+source = "B-RIGHTS"
+[[objective]]
+id = "ger-rumelia"
+power = "germany"
+kind = "security"
+weight = 6
+draw = 2
+name = { en = "Support Russia's amendments on Rumelia", it = "Sostenere gli emendamenti russi sulla Rumelia", de = "Russlands Änderungen zu Rumelien unterstützen" }
+forms = [{ clause = "rumelia-commission", share = 1 }, { clause = "rumelia-garrisons", share = 0.5 }]
+source = "B-BULGARIA"
+[[objective]]
+id = "ger-occupation"
+power = "germany"
+kind = "security"
+weight = 5
+draw = 2
+name = { en = "No European army in Bulgaria", it = "Nessun esercito europeo in Bulgaria", de = "Kein europäisches Heer in Bulgarien" }
+forms = [{ clause = "occupation-nine", share = 1 }, { clause = "occupation-two-years", share = 0.7 }]
+source = "B-BULGARIA"
+[[objective]]
+id = "ger-no-policing"
+power = "germany"
+kind = "security"
+weight = 4
+draw = 0.5
+name = { en = "No duty to enforce the treaty by arms", it = "Nessun obbligo di imporre il trattato con le armi", de = "Keine Pflicht, den Vertrag mit Waffen durchzusetzen" }
+avoid = [{ clause = "execution-guarantee", share = 1 }]
+source = "B-COMPENSATIONS"
+[[objective]]
+id = "ger-straits"
+power = "germany"
+kind = "principle"
+weight = 4
+draw = 1
+forms = [{ clause = "straits-1871", share = 1 }]
+source = "B-STRAITS"
+[[objective]]
+id = "ger-commissary"
+power = "germany"
+kind = "principle"
+weight = 5
+draw = 2
+name = { en = "A Russian commissary, watched by the ambassadors", it = "Un commissario russo, sorvegliato dagli ambasciatori", de = "Ein russischer Kommissar unter Aufsicht der Botschafter" }
+forms = [{ clause = "prince-elected", share = 1 }]
+source = "B-BULGARIA"
+# ---- Austria-Hungary (Andrássy) ----------------------------------------------------------------
+[[objective]]
+id = "aus-bosnia"
+power = "austria"
+kind = "territory"
+weight = 10
+fixed = true
+name = { en = "Occupy and administer Bosnia-Herzegovina", it = "Occupare e amministrare la Bosnia-Erzegovina", de = "Bosnien-Herzegowina besetzen und verwalten" }
+forms = [{ clause = "bosnia-occupy", share = 1 }, { clause = "bosnia-annex", share = 0.8 }]
+source = "B-BOSNIA"
+[[objective]]
+id = "aus-bulgaria"
+power = "austria"
+kind = "security"
+weight = 5
+fixed = true
+name = { en = "No great Slav state in the Balkans", it = "Nessun grande Stato slavo nei Balcani", de = "Kein großer slawischer Staat auf dem Balkan" }
+forms = [{ clause = "bulgaria-three", share = 1 }, { clause = "bulgaria-reforms", share = 1 }, { clause = "bulgaria-two", share = 0.5 }]
+source = "B-BULGARIA"
+[[objective]]
+id = "aus-novipazar"
+power = "austria"
+kind = "fortress"
+weight = 6
+draw = 2
+name = { en = "Garrisons in the sanjak: keep Serbia and Montenegro apart", it = "Guarnigioni nel sangiaccato: tenere separate Serbia e Montenegro", de = "Garnisonen im Sandschak: Serbien und Montenegro getrennt halten" }
+forms = [{ clause = "novipazar-garrisons", share = 1 }]
+source = "B-BOSNIA"
+[[objective]]
+id = "aus-occupation"
+power = "austria"
+kind = "security"
+weight = 7
+draw = 2
+name = { en = "A short Russian occupation", it = "Un'occupazione russa breve", de = "Eine kurze russische Besetzung" }
+forms = [{ clause = "occupation-six", share = 1 }, { clause = "occupation-nine", share = 0.7 }]
+source = "B-BULGARIA"
+[[objective]]
+id = "aus-danube"
+power = "austria"
+kind = "trade"
+weight = 5
+draw = 2
+name = { en = "The Danube free, the Iron Gates in Austrian hands", it = "Il Danubio libero, le Porte di Ferro in mani austriache", de = "Die Donau frei, das Eiserne Tor in österreichischer Hand" }
+forms = [{ clause = "danube-commission", share = 1 }, { clause = "danube-riparian", share = 0.5 }]
+source = "B-STRAITS"
+[[objective]]
+id = "aus-antivari"
+power = "austria"
+kind = "security"
+weight = 5
+draw = 2
+name = { en = "No Montenegrin navy", it = "Nessuna marina montenegrina", de = "Keine montenegrinische Flotte" }
+forms = [{ clause = "antivari-montenegro", share = 1 }, { clause = "antivari-ottoman", share = 0.7 }]
+source = "B-SERBMONT"
+[[objective]]
+id = "aus-commissioners"
+power = "austria"
+kind = "principle"
+weight = 5
+draw = 2
+forms = [{ clause = "prince-european", share = 1 }]
+source = "B-BULGARIA"
+[[objective]]
+id = "aus-pirot"
+power = "austria"
+kind = "territory"
+weight = 5
+draw = 2
+name = { en = "Turn Serbia south-east, away from Bosnia", it = "Volgere la Serbia a sud-est, lontano dalla Bosnia", de = "Serbien nach Südosten lenken, weg von Bosnien" }
+forms = [{ clause = "pirot-serbia", share = 1 }]
+source = "B-SERBMONT"
+[[objective]]
+id = "aus-trentino"
+power = "austria"
+kind = "territory"
+weight = 4
+draw = 0.5
+name = { en = "Not an inch of the Trentino", it = "Non un palmo del Trentino", de = "Keinen Fußbreit vom Trentino" }
+avoid = [{ clause = "trentino-italy", share = 1 }]
+source = "B-COMPENSATIONS"
+[[objective]]
+id = "aus-small-montenegro"
+power = "austria"
+kind = "security"
+weight = 4
+draw = 0.5
+name = { en = "No Greater Montenegro", it = "Nessun Grande Montenegro", de = "Kein Großmontenegro" }
+avoid = [{ clause = "montenegro-big", share = 1 }, { clause = "novipazar-split", share = 1 }]
+source = "B-SERBMONT"
+[[objective]]
+id = "aus-religion"
+power = "austria"
+kind = "principle"
+weight = 3
+draw = 0.5
+forms = [{ clause = "religion-equality", share = 1 }]
+source = "B-RIGHTS"
+# ---- France (Waddington) -----------------------------------------------------------------------
+[[objective]]
+id = "fra-religion"
+power = "france"
+kind = "principle"
+weight = 7
+fixed = true
+name = { en = "Religious liberty in the new states", it = "La libertà religiosa nei nuovi Stati", de = "Religionsfreiheit in den neuen Staaten" }
+forms = [{ clause = "religion-equality", share = 1 }, { clause = "religion-wish", share = 0.3 }]
+source = "B-RIGHTS"
+[[objective]]
+id = "fra-holy"
+power = "france"
+kind = "prestige"
+weight = 7
+draw = 2.5
+name = { en = "France's rights in the Holy Places", it = "I diritti della Francia nei Luoghi Santi", de = "Frankreichs Rechte an den Heiligen Stätten" }
+forms = [{ clause = "holy-france", share = 1 }, { clause = "holy-all", share = 0.3 }]
+source = "B-RIGHTS"
+[[objective]]
+id = "fra-greece"
+power = "france"
+kind = "territory"
+weight = 9
+fixed = true
+name = { en = "A better frontier for Greece", it = "Una frontiera migliore per la Grecia", de = "Eine bessere Grenze für Griechenland" }
+forms = [{ clause = "greek-thessaly", share = 1 }, { clause = "greek-kalamas", share = 1 }, { clause = "greek-mediation", share = 0.6 }]
+source = "B-GREECE"
+[[objective]]
+id = "fra-tunis"
+power = "france"
+kind = "territory"
+weight = 9
+draw = 2.5
+name = { en = "Tunis, one day", it = "Tunisi, un giorno", de = "Tunis, eines Tages" }
+forms = [{ clause = "tunisia-france", share = 1 }, { clause = "tunis-partition", share = 0.7 }]
+source = "B-COMPENSATIONS"
+[[objective]]
+id = "fra-bondholders"
+power = "france"
+kind = "trade"
+weight = 6
+draw = 2
+name = { en = "Protect the French holders of Ottoman bonds", it = "Proteggere i portatori francesi di titoli ottomani", de = "Die französischen Inhaber osmanischer Anleihen schützen" }
+forms = [{ clause = "indemnity-bondholders", share = 1 }]
+source = "B-MONEY"
+[[objective]]
+id = "fra-debt"
+power = "france"
+kind = "trade"
+weight = 5
+draw = 1.5
+forms = [{ clause = "debt-shares", share = 1 }]
+source = "B-MONEY"
+[[objective]]
+id = "fra-no-cyprus"
+power = "france"
+kind = "security"
+weight = 5
+draw = 1.5
+name = { en = "No British base in the Levant", it = "Nessuna base britannica nel Levante", de = "Kein britischer Stützpunkt in der Levante" }
+avoid = [{ clause = "cyprus-convention", share = 1 }]
+source = "B-CYPRUS"
+[[objective]]
+id = "fra-ottoman-liberty"
+power = "france"
+kind = "principle"
+weight = 4
+draw = 1
+forms = [{ clause = "ottoman-liberty", share = 1 }]
+source = "B-RIGHTS"
+[[objective]]
+id = "fra-danube"
+power = "france"
+kind = "trade"
+weight = 4
+draw = 1
+forms = [{ clause = "danube-commission", share = 1 }]
+source = "B-STRAITS"
+[[objective]]
+id = "fra-peace"
+power = "france"
+kind = "security"
+weight = 6
+draw = 1
+measure = "peace"
+name = { en = "No war while France recovers", it = "Nessuna guerra mentre la Francia si riprende", de = "Kein Krieg, solange Frankreich sich erholt" }
+source = "B-POWERS"
+# ---- Britain (Beaconsfield, Salisbury) ---------------------------------------------------------
+[[objective]]
+id = "bri-bulgaria"
+power = "britain"
+kind = "security"
+weight = 15
+fixed = true
+name = { en = "No Bulgaria on the Aegean", it = "Nessuna Bulgaria sull'Egeo", de = "Kein Bulgarien an der Ägäis" }
+forms = [{ clause = "bulgaria-three", share = 1 }, { clause = "bulgaria-reforms", share = 1 }, { clause = "bulgaria-two", share = 0.5 }]
+source = "B-BULGARIA"
+[[objective]]
+id = "bri-rumelia"
+power = "britain"
+kind = "fortress"
+weight = 10
+fixed = true
+name = { en = "A real frontier for the Sultan on the Balkans", it = "Una vera frontiera del sultano sui Balcani", de = "Eine wirkliche Grenze des Sultans am Balkan" }
+forms = [{ clause = "rumelia-garrisons", share = 1 }]
+source = "B-BULGARIA"
+[[objective]]
+id = "bri-cyprus"
+power = "britain"
+kind = "fortress"
+weight = 10
+fixed = true
+name = { en = "Cyprus, a place of arms in the Levant", it = "Cipro, una piazza d'armi nel Levante", de = "Zypern, ein Waffenplatz in der Levante" }
+forms = [{ clause = "cyprus-convention", share = 1 }, { clause = "asia-guarantee", share = 0.4 }]
+source = "B-CYPRUS"
+[[objective]]
+id = "bri-batum"
+power = "britain"
+kind = "fortress"
+weight = 7
+draw = 2
+name = { en = "No Russian naval base at Batum", it = "Nessuna base navale russa a Batumi", de = "Kein russischer Kriegshafen in Batum" }
+forms = [{ clause = "batum-ottoman", share = 1 }, { clause = "batum-freeport", share = 0.6 }]
+source = "B-ASIA"
+[[objective]]
+id = "bri-bayazid"
+power = "britain"
+kind = "territory"
+weight = 5
+draw = 2
+name = { en = "Keep Russia off the road to Persia", it = "Tenere la Russia lontana dalla strada per la Persia", de = "Russland von der Straße nach Persien fernhalten" }
+forms = [{ clause = "bayazid-ottoman", share = 1 }]
+source = "B-ASIA"
+[[objective]]
+id = "bri-straits"
+power = "britain"
+kind = "security"
+weight = 6
+draw = 1.5
+name = { en = "The Straits: Britain bound only to the Sultan", it = "Gli Stretti: la Gran Bretagna vincolata solo al sultano", de = "Die Meerengen: Großbritannien nur dem Sultan verpflichtet" }
+forms = [{ clause = "straits-salisbury", share = 1 }, { clause = "straits-1871", share = 0.6 }]
+source = "B-STRAITS"
+[[objective]]
+id = "bri-bondholders"
+power = "britain"
+kind = "trade"
+weight = 5
+draw = 1.5
+name = { en = "The bondholders before Russia's indemnity", it = "I portatori di titoli prima dell'indennità russa", de = "Die Anleihegläubiger vor Russlands Entschädigung" }
+forms = [{ clause = "indemnity-bondholders", share = 1 }]
+source = "B-MONEY"
+[[objective]]
+id = "bri-occupation"
+power = "britain"
+kind = "security"
+weight = 5
+draw = 1.5
+forms = [{ clause = "occupation-six", share = 1 }, { clause = "occupation-nine", share = 0.7 }]
+source = "B-BULGARIA"
+[[objective]]
+id = "bri-commissioners"
+power = "britain"
+kind = "principle"
+weight = 4
+draw = 1
+forms = [{ clause = "prince-european", share = 1 }]
+source = "B-BULGARIA"
+[[objective]]
+id = "bri-armenia"
+power = "britain"
+kind = "principle"
+weight = 4
+draw = 1
+forms = [{ clause = "armenia-reforms", share = 1 }]
+source = "B-ASIA"
+[[objective]]
+id = "bri-greeks"
+power = "britain"
+kind = "principle"
+weight = 4
+draw = 1
+forms = [{ clause = "greek-mediation", share = 1 }]
+source = "B-GREECE"
+[[objective]]
+id = "bri-tribute"
+power = "britain"
+kind = "trade"
+weight = 3
+draw = 0.5
+forms = [{ clause = "tribute-capitalised", share = 1 }]
+source = "B-MONEY"
+# ---- Italy (Corti) -----------------------------------------------------------------------------
+[[objective]]
+id = "ita-hands"
+power = "italy"
+kind = "prestige"
+weight = 10
+fixed = true
+measure = "peace"
+name = { en = "Clean hands: peace, and no commitments", it = "Mani nette: la pace, e nessun impegno", de = "Saubere Hände: Frieden und keine Verpflichtungen" }
+hint = { en = "Counts the great powers the treaty does not humiliate at home.", it = "Conta le grandi potenze che il trattato non umilia in patria.", de = "Zählt die Großmächte, die der Vertrag daheim nicht demütigt." }
+source = "B-POWERS"
+[[objective]]
+id = "ita-greece"
+power = "italy"
+kind = "principle"
+weight = 9
+fixed = true
+name = { en = "Nationality: a fair frontier for Greece", it = "La nazionalità: una frontiera giusta per la Grecia", de = "Das Nationalitätsprinzip: eine gerechte Grenze für Griechenland" }
+forms = [{ clause = "greek-thessaly", share = 1 }, { clause = "greek-kalamas", share = 1 }, { clause = "greek-mediation", share = 0.7 }]
+source = "B-GREECE"
+[[objective]]
+id = "ita-no-annex"
+power = "italy"
+kind = "security"
+weight = 8
+draw = 2
+name = { en = "Nothing for Austria in the Balkans", it = "Niente all'Austria nei Balcani", de = "Nichts für Österreich auf dem Balkan" }
+avoid = [{ clause = "bosnia-annex", share = 1 }, { clause = "bosnia-occupy", share = 0.5 }]
+source = "B-BOSNIA"
+[[objective]]
+id = "ita-trentino"
+power = "italy"
+kind = "territory"
+weight = 8
+draw = 1.5
+name = { en = "The Trentino as compensation", it = "Il Trentino come compenso", de = "Das Trentino als Ausgleich" }
+forms = [{ clause = "trentino-italy", share = 1 }]
+source = "B-COMPENSATIONS"
+[[objective]]
+id = "ita-tunis"
+power = "italy"
+kind = "security"
+weight = 8
+draw = 2
+name = { en = "Keep France out of Tunis", it = "Tenere la Francia fuori da Tunisi", de = "Frankreich aus Tunis heraushalten" }
+avoid = [{ clause = "tunisia-france", share = 1 }, { clause = "tunis-partition", share = 0.3 }]
+source = "B-COMPENSATIONS"
+[[objective]]
+id = "ita-holy"
+power = "italy"
+kind = "prestige"
+weight = 4
+draw = 1.5
+forms = [{ clause = "holy-all", share = 1 }]
+source = "B-RIGHTS"
+[[objective]]
+id = "ita-adriatic"
+power = "italy"
+kind = "security"
+weight = 5
+draw = 1.5
+name = { en = "Montenegro on the sea, free of Austria", it = "Il Montenegro sul mare, libero dall'Austria", de = "Montenegro am Meer, frei von Österreich" }
+forms = [{ clause = "antivari-free", share = 1 }, { clause = "antivari-montenegro", share = 0.4 }]
+source = "B-SERBMONT"
+[[objective]]
+id = "ita-religion"
+power = "italy"
+kind = "principle"
+weight = 5
+draw = 1.5
+forms = [{ clause = "religion-equality", share = 1 }]
+source = "B-RIGHTS"
+[[objective]]
+id = "ita-debt"
+power = "italy"
+kind = "trade"
+weight = 4
+draw = 1
+forms = [{ clause = "debt-shares", share = 1 }]
+source = "B-MONEY"
+[[objective]]
+id = "ita-occupation"
+power = "italy"
+kind = "security"
+weight = 4
+draw = 1
+forms = [{ clause = "occupation-nine", share = 1 }, { clause = "occupation-six", share = 0.7 }]
+source = "B-BULGARIA"
+# ---- Russia (Gorchakov, Shuvalov) --------------------------------------------------------------
+[[objective]]
+id = "rus-bessarabia"
+power = "russia"
+kind = "territory"
+weight = 14
+fixed = true
+name = { en = "Southern Bessarabia: a point of honour", it = "La Bessarabia meridionale: una questione d'onore", de = "Südbessarabien: eine Ehrensache" }
+forms = [{ clause = "bessarabia-russia", share = 1 }]
+source = "B-ROMANIA"
+[[objective]]
+id = "rus-kars"
+power = "russia"
+kind = "territory"
+weight = 12
+fixed = true
+forms = [{ clause = "kars-russia", share = 1 }]
+source = "B-ASIA"
+[[objective]]
+id = "rus-bulgaria"
+power = "russia"
+kind = "security"
+weight = 14
+fixed = true
+name = { en = "Save what can be saved of San Stefano's Bulgaria", it = "Salvare il salvabile della Bulgaria di Santo Stefano", de = "Retten, was von San Stefanos Bulgarien zu retten ist" }
+forms = [{ clause = "bulgaria-big", share = 1 }, { clause = "bulgaria-two", share = 0.75 }, { clause = "bulgaria-three", share = 0.5 }]
+source = "B-BULGARIA"
+[[objective]]
+id = "rus-batum"
+power = "russia"
+kind = "fortress"
+weight = 8
+draw = 3
+name = { en = "Batum", it = "Batumi", de = "Batum" }
+forms = [{ clause = "batum-russia", share = 1 }, { clause = "batum-freeport", share = 0.8 }]
+source = "B-ASIA"
+[[objective]]
+id = "rus-bayazid"
+power = "russia"
+kind = "territory"
+weight = 4
+draw = 1
+forms = [{ clause = "bayazid-russia", share = 1 }]
+source = "B-ASIA"
+[[objective]]
+id = "rus-rumelia"
+power = "russia"
+kind = "security"
+weight = 7
+draw = 2
+name = { en = "No Ottoman army south of the Balkans", it = "Nessun esercito ottomano a sud dei Balcani", de = "Kein osmanisches Heer südlich des Balkans" }
+forms = [{ clause = "rumelia-commission", share = 1 }]
+source = "B-BULGARIA"
+[[objective]]
+id = "rus-occupation"
+power = "russia"
+kind = "security"
+weight = 6
+draw = 2
+name = { en = "Time to organise Bulgaria", it = "Il tempo di organizzare la Bulgaria", de = "Zeit, Bulgarien einzurichten" }
+forms = [{ clause = "occupation-two-years", share = 1 }, { clause = "occupation-nine", share = 0.7 }]
+source = "B-BULGARIA"
+[[objective]]
+id = "rus-commissary"
+power = "russia"
+kind = "principle"
+weight = 5
+draw = 2
+name = { en = "A Russian commissary in Bulgaria", it = "Un commissario russo in Bulgaria", de = "Ein russischer Kommissar in Bulgarien" }
+forms = [{ clause = "prince-elected", share = 1 }]
+source = "B-BULGARIA"
+[[objective]]
+id = "rus-slavs"
+power = "russia"
+kind = "territory"
+weight = 6
+draw = 2
+name = { en = "A larger Montenegro", it = "Un Montenegro più grande", de = "Ein größeres Montenegro" }
+forms = [{ clause = "montenegro-big", share = 1 }, { clause = "novipazar-split", share = 1 }, { clause = "podgorica-montenegro", share = 0.6 }]
+source = "B-SERBMONT"
+[[objective]]
+id = "rus-pirot"
+power = "russia"
+kind = "territory"
+weight = 3
+draw = 1
+forms = [{ clause = "pirot-bulgaria", share = 1 }]
+source = "B-SERBMONT"
+[[objective]]
+id = "rus-straits"
+power = "russia"
+kind = "security"
+weight = 5
+draw = 1.5
+name = { en = "The closure of the Straits, Europe's law", it = "La chiusura degli Stretti, legge dell'Europa", de = "Die Schließung der Meerengen als Europas Gesetz" }
+forms = [{ clause = "straits-1871", share = 1 }, { clause = "straits-open", share = 0.8 }]
+avoid = [{ clause = "straits-salisbury", share = 1 }]
+source = "B-STRAITS"
+[[objective]]
+id = "rus-indemnity"
+power = "russia"
+kind = "indemnity"
+weight = 6
+draw = 2
+name = { en = "The war indemnity first", it = "Prima l'indennità di guerra", de = "Zuerst die Kriegsentschädigung" }
+forms = [{ clause = "indemnity-priority", share = 1 }]
+source = "B-MONEY"
+[[objective]]
+id = "rus-guarantee"
+power = "russia"
+kind = "guarantee"
+weight = 4
+draw = 1
+forms = [{ clause = "execution-guarantee", share = 1 }]
+source = "B-COMPENSATIONS"
+[[objective]]
+id = "rus-exchange"
+power = "russia"
+kind = "territory"
+weight = 4
+draw = 1
+name = { en = "Pay Romania with the Dobruja", it = "Ripagare la Romania con la Dobrugia", de = "Rumänien mit der Dobrudscha entschädigen" }
+forms = [{ clause = "dobruja-romania", share = 1 }]
+source = "B-ROMANIA"
+[[objective]]
+id = "rus-serbia"
+power = "russia"
+kind = "principle"
+weight = 4
+draw = 1
+forms = [{ clause = "serbia-independence", share = 1 }]
+source = "B-SERBMONT"
+[[objective]]
+id = "rus-montenegro"
+power = "russia"
+kind = "principle"
+weight = 4
+draw = 1
+forms = [{ clause = "montenegro-independence", share = 1 }]
+source = "B-SERBMONT"
+# ---- The Ottoman Empire (Karatheodori) ---------------------------------------------------------
+[[objective]]
+id = "ott-macedonia"
+power = "ottoman"
+kind = "territory"
+weight = 14
+fixed = true
+name = { en = "Macedonia back to the Sultan", it = "La Macedonia di nuovo al sultano", de = "Makedonien zurück an den Sultan" }
+forms = [{ clause = "bulgaria-reforms", share = 1 }, { clause = "bulgaria-three", share = 1 }, { clause = "bulgaria-two", share = 0.7 }]
+source = "B-BULGARIA"
+[[objective]]
+id = "ott-rumelia"
+power = "ottoman"
+kind = "fortress"
+weight = 10
+fixed = true
+name = { en = "Troops on the Balkan passes", it = "Truppe sui passi dei Balcani", de = "Truppen an den Balkanpässen" }
+forms = [{ clause = "rumelia-garrisons", share = 1 }]
+source = "B-BULGARIA"
+[[objective]]
+id = "ott-bosnia"
+power = "ottoman"
+kind = "territory"
+weight = 10
+fixed = true
+name = { en = "Keep Bosnia", it = "Tenere la Bosnia", de = "Bosnien behalten" }
+forms = [{ clause = "bosnia-ottoman", share = 1 }, { clause = "bosnia-autonomy", share = 0.6 }, { clause = "bosnia-occupy", share = 0.25 }]
+source = "B-BOSNIA"
+[[objective]]
+id = "ott-bayazid"
+power = "ottoman"
+kind = "territory"
+weight = 6
+draw = 2
+forms = [{ clause = "bayazid-ottoman", share = 1 }]
+source = "B-ASIA"
+[[objective]]
+id = "ott-batum"
+power = "ottoman"
+kind = "territory"
+weight = 7
+draw = 2
+forms = [{ clause = "batum-ottoman", share = 1 }]
+source = "B-ASIA"
+[[objective]]
+id = "ott-kars"
+power = "ottoman"
+kind = "territory"
+weight = 6
+draw = 1
+forms = [{ clause = "kars-restored", share = 1 }]
+source = "B-ASIA"
+[[objective]]
+id = "ott-greece"
+power = "ottoman"
+kind = "territory"
+weight = 6
+draw = 2
+name = { en = "Not a village for Greece", it = "Non un villaggio alla Grecia", de = "Kein Dorf für Griechenland" }
+avoid = [{ clause = "greek-kalamas", share = 1 }, { clause = "greek-thessaly", share = 0.7 }, { clause = "greek-mediation", share = 0.3 }]
+source = "B-GREECE"
+[[objective]]
+id = "ott-crete"
+power = "ottoman"
+kind = "territory"
+weight = 4
+draw = 1
+name = { en = "Keep Crete", it = "Tenere Creta", de = "Kreta behalten" }
+avoid = [{ clause = "crete-greece", share = 1 }]
+source = "B-GREECE"
+[[objective]]
+id = "ott-alliance"
+power = "ottoman"
+kind = "guarantee"
+weight = 6
+draw = 1.5
+name = { en = "Britain's guarantee of Asiatic Turkey", it = "La garanzia britannica della Turchia asiatica", de = "Britanniens Garantie der asiatischen Türkei" }
+forms = [{ clause = "asia-guarantee", share = 1 }, { clause = "cyprus-convention", share = 0.7 }]
+source = "B-CYPRUS"
+[[objective]]
+id = "ott-debt"
+power = "ottoman"
+kind = "trade"
+weight = 5
+draw = 1.5
+name = { en = "The lost provinces take their share of the debt", it = "Le province perdute si prendono la loro parte di debito", de = "Die verlorenen Provinzen übernehmen ihren Teil der Schuld" }
+forms = [{ clause = "debt-shares", share = 1 }]
+source = "B-MONEY"
+[[objective]]
+id = "ott-tribute"
+power = "ottoman"
+kind = "indemnity"
+weight = 4
+draw = 1
+forms = [{ clause = "tribute-capitalised", share = 1 }]
+source = "B-MONEY"
+[[objective]]
+id = "ott-armenia"
+power = "ottoman"
+kind = "security"
+weight = 4
+draw = 1
+name = { en = "No Russian army waiting on reforms", it = "Nessun esercito russo in attesa delle riforme", de = "Kein russisches Heer, das auf Reformen wartet" }
+avoid = [{ clause = "armenia-occupation", share = 1 }]
+source = "B-ASIA"
+[[objective]]
+id = "ott-indemnity"
+power = "ottoman"
+kind = "indemnity"
+weight = 5
+draw = 1
+name = { en = "Never pay the indemnity in land", it = "Mai pagare l'indennità in territori", de = "Die Entschädigung nie in Land bezahlen" }
+forms = [{ clause = "indemnity-bondholders", share = 1 }]
+source = "B-MONEY"
+# ---- Greece (a bot; may be played) -------------------------------------------------------------
+[[objective]]
+id = "gre-frontier"
+power = "greece"
+kind = "territory"
+weight = 14
+fixed = true
+name = { en = "Epirus and Thessaly", it = "Epiro e Tessaglia", de = "Epirus und Thessalien" }
+forms = [{ clause = "greek-kalamas", share = 1 }, { clause = "greek-thessaly", share = 0.8 }, { clause = "greek-mediation", share = 0.3 }]
+source = "B-GREECE"
+[[objective]]
+id = "gre-crete"
+power = "greece"
+kind = "territory"
+weight = 8
+draw = 1
+forms = [{ clause = "crete-greece", share = 1 }]
+source = "B-GREECE"
+[[objective]]
+id = "gre-macedonia"
+power = "greece"
+kind = "security"
+weight = 8
+draw = 1
+name = { en = "No Bulgarian Macedonia", it = "Nessuna Macedonia bulgara", de = "Kein bulgarisches Makedonien" }
+avoid = [{ clause = "bulgaria-big", share = 1 }, { clause = "bulgaria-two", share = 0.3 }]
+source = "B-GREECE"

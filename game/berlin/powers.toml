@@ -1,0 +1,176 @@
+# The powers of the Congress of Berlin. The seven signatories of the treaty are the great powers,
+# in the order of the protocols (French alphabetical: Allemagne, Autriche-Hongrie, France,
+# Grande-Bretagne, Italie, Russie, Turquie). Greece was heard (29 June) and is a bot that may be
+# played at a table of eight. Romania, Serbia and Montenegro were not seated: they have no hand,
+# sign nothing, and receive the treaty at the end (seated = false). Envoys: the treaty's preamble
+# (AJIL 1908) and DATA.md, "B-POWERS". Money, opinion and forces are game numbers.
+
+[[power]]
+id = "germany"
+name = { en = "Germany", it = "Germania", de = "Deutschland" }
+adjective = { en = "German", it = "tedesco", de = "deutsch" }
+envoy = { en = "Prince Bismarck", it = "il principe di Bismarck", de = "Fürst Bismarck" }
+envoys = { en = "Otto von Bismarck, Chancellor, president of the congress; Bernhard Ernst von Bülow, State Secretary for Foreign Affairs; Prince Chlodwig zu Hohenlohe-Schillingsfürst, ambassador in Paris", it = "Otto von Bismarck, cancelliere, presidente del congresso; Bernhard Ernst von Bülow, segretario di Stato agli esteri; il principe Chlodwig zu Hohenlohe-Schillingsfürst, ambasciatore a Parigi", de = "Otto von Bismarck, Reichskanzler, Präsident des Kongresses; Bernhard Ernst von Bülow, Staatssekretär des Auswärtigen Amts; Fürst Chlodwig zu Hohenlohe-Schillingsfürst, Botschafter in Paris" }
+title = { en = "Chancellor of the German Empire", it = "Cancelliere dell'Impero germanico", de = "Kanzler des Deutschen Reiches" }
+colour = "#4d4d57"
+rank = 1
+money = 40
+opinion = 60
+claims = ["straits-1871", "bosnia-occupy", "religion-equality", "occupation-nine"]
+persona = { en = "Presides in person, briskly and in French; wants a settlement that keeps both Russia and Austria-Hungary his friends and Germany out of their quarrel; impatient with detail, quick to call a vote or send a dispute into private talks; content to see others take land as long as none of them goes to war.", it = "Presiede di persona, sbrigativo, in francese; vuole un assetto che gli conservi l'amicizia della Russia e dell'Austria-Ungheria e tenga la Germania fuori dalla loro contesa; insofferente dei dettagli, pronto a mettere ai voti o a rinviare una lite a colloqui privati; lascia volentieri che altri prendano terre, purché nessuno faccia la guerra.", de = "Führt selbst den Vorsitz, knapp und auf Französisch; will eine Ordnung, die ihm Russland und Österreich-Ungarn zugleich als Freunde erhält und Deutschland aus ihrem Streit heraushält; ungeduldig mit Einzelheiten, rasch mit der Abstimmung oder der Verweisung in private Besprechungen; lässt andere gern Land nehmen, solange keiner Krieg führt." }
+source = "B-POWERS"
+
+[[power]]
+id = "austria"
+name = { en = "Austria-Hungary", it = "Austria-Ungheria", de = "Österreich-Ungarn" }
+adjective = { en = "Austro-Hungarian", it = "austro-ungarico", de = "österreichisch-ungarisch" }
+envoy = { en = "Count Andrássy", it = "il conte Andrássy", de = "Graf Andrássy" }
+envoys = { en = "Count Gyula Andrássy, Minister of the Imperial Household and for Foreign Affairs; Count Alajos Károlyi, ambassador in Berlin; Baron Heinrich von Haymerle, ambassador in Rome", it = "Il conte Gyula Andrássy, ministro della Casa imperiale e degli esteri; il conte Alajos Károlyi, ambasciatore a Berlino; il barone Heinrich von Haymerle, ambasciatore a Roma", de = "Graf Gyula Andrássy, Minister des kaiserlichen Hauses und des Äußern; Graf Alajos Károlyi, Botschafter in Berlin; Freiherr Heinrich von Haymerle, Botschafter in Rom" }
+title = { en = "Foreign Minister of Austria-Hungary", it = "Ministro degli esteri dell'Austria-Ungheria", de = "Außenminister Österreich-Ungarns" }
+colour = "#b8912f"
+rank = 2
+money = 35
+opinion = 55
+capital = "vienna"
+claims = ["bosnia-occupy", "novipazar-garrisons", "bulgaria-three", "danube-commission", "antivari-montenegro"]
+persona = { en = "A Hungarian magnate, elegant and obstinate: wants Bosnia-Herzegovina occupied, not annexed, and no great Slav state on the monarchy's border; prefers that Europe hand him what he could take, and works hand in glove with London on Bulgaria.", it = "Un magnate ungherese, elegante e ostinato: vuole la Bosnia-Erzegovina occupata, non annessa, e nessun grande Stato slavo al confine della monarchia; preferisce che sia l'Europa a dargli ciò che potrebbe prendersi, e sulla Bulgaria va d'accordo con Londra.", de = "Ein ungarischer Magnat, elegant und hartnäckig: will Bosnien-Herzegowina besetzt, nicht annektiert, und keinen großen slawischen Staat an der Grenze der Monarchie; lässt sich lieber von Europa geben, was er nehmen könnte, und geht in der bulgarischen Frage mit London zusammen." }
+source = "B-POWERS"
+
+[[power]]
+id = "france"
+name = { en = "France", it = "Francia", de = "Frankreich" }
+adjective = { en = "French", it = "francese", de = "französisch" }
+envoy = { en = "M. Waddington", it = "il signor Waddington", de = "Herr Waddington" }
+envoys = { en = "William Henry Waddington, Minister for Foreign Affairs; Count de Saint-Vallier, ambassador in Berlin; Félix Desprez, director of political affairs", it = "William Henry Waddington, ministro degli esteri; il conte di Saint-Vallier, ambasciatore a Berlino; Félix Desprez, direttore degli affari politici", de = "William Henry Waddington, Außenminister; Graf de Saint-Vallier, Botschafter in Berlin; Félix Desprez, Direktor der politischen Abteilung" }
+title = { en = "Foreign Minister of the French Republic", it = "Ministro degli esteri della Repubblica francese", de = "Außenminister der Französischen Republik" }
+colour = "#4a6fa5"
+rank = 3
+money = 35
+opinion = 50
+claims = ["religion-equality", "holy-france", "greek-thessaly", "indemnity-bondholders"]
+persona = { en = "A scholar of inscriptions, English-educated, now minister of a young republic: correct, principled, wary of being drawn in; speaks for Greece, for religious liberty and for France's rights in the Holy Places, and has come on condition that Egypt, Syria and Alsace-Lorraine stay off the table.", it = "Uno studioso di epigrafi, educato in Inghilterra, ora ministro di una giovane repubblica: corretto, di principi, attento a non farsi coinvolgere; parla per la Grecia, per la libertà religiosa e per i diritti della Francia nei Luoghi Santi, ed è venuto a patto che Egitto, Siria e Alsazia-Lorena restino fuori discussione.", de = "Ein in England erzogener Inschriftenforscher, jetzt Minister einer jungen Republik: korrekt, grundsatzfest, vorsichtig, sich nicht hineinziehen zu lassen; spricht für Griechenland, für die Religionsfreiheit und für Frankreichs Rechte an den Heiligen Stätten und ist nur unter der Bedingung gekommen, dass Ägypten, Syrien und Elsass-Lothringen nicht verhandelt werden." }
+source = "B-POWERS"
+
+[[power]]
+id = "britain"
+name = { en = "Britain", it = "Gran Bretagna", de = "Großbritannien" }
+adjective = { en = "British", it = "britannico", de = "britisch" }
+envoy = { en = "the Earl of Beaconsfield", it = "il conte di Beaconsfield", de = "der Earl of Beaconsfield" }
+envoys = { en = "Benjamin Disraeli, Earl of Beaconsfield, Prime Minister; the Marquess of Salisbury, Foreign Secretary; Lord Odo Russell, ambassador in Berlin", it = "Benjamin Disraeli, conte di Beaconsfield, primo ministro; il marchese di Salisbury, ministro degli esteri; lord Odo Russell, ambasciatore a Berlino", de = "Benjamin Disraeli, Earl of Beaconsfield, Premierminister; der Marquess of Salisbury, Außenminister; Lord Odo Russell, Botschafter in Berlin" }
+title = { en = "Prime Minister", it = "Primo ministro", de = "Premierminister" }
+colour = "#a23b3b"
+rank = 4
+money = 55
+opinion = 60
+claims = ["bulgaria-three", "rumelia-garrisons", "cyprus-convention", "bayazid-ottoman", "straits-salisbury"]
+persona = { en = "Two men: Disraeli, old, ill and theatrical, who alone speaks English to the congress and plays for the Sultan's 'real frontier' on the Balkans; and Salisbury, exact and sardonic, who has settled most of it beforehand. Both mean to keep Russia from the Aegean and the Straits, and are ready to threaten to leave.", it = "Due uomini: Disraeli, vecchio, malato e teatrale, l'unico che parla inglese al congresso e punta a una 'vera frontiera' del sultano sui Balcani; e Salisbury, preciso e sarcastico, che ha già sistemato quasi tutto in anticipo. Entrambi vogliono tenere la Russia lontana dall'Egeo e dagli Stretti, e sono pronti a minacciare di andarsene.", de = "Zwei Männer: Disraeli, alt, krank und theatralisch, der als Einziger englisch zum Kongress spricht und auf eine 'wirkliche Grenze' des Sultans am Balkan setzt; und Salisbury, genau und sarkastisch, der das meiste schon vorher geregelt hat. Beide wollen Russland von der Ägäis und den Meerengen fernhalten und sind bereit, mit der Abreise zu drohen." }
+source = "B-POWERS"
+
+[[power]]
+id = "italy"
+name = { en = "Italy", it = "Italia", de = "Italien" }
+adjective = { en = "Italian", it = "italiano", de = "italienisch" }
+envoy = { en = "Count Corti", it = "il conte Corti", de = "Graf Corti" }
+envoys = { en = "Count Luigi Corti, Minister for Foreign Affairs; Count Edoardo de Launay, ambassador in Berlin", it = "Il conte Luigi Corti, ministro degli esteri; il conte Edoardo de Launay, ambasciatore a Berlino", de = "Graf Luigi Corti, Außenminister; Graf Edoardo de Launay, Botschafter in Berlin" }
+title = { en = "Foreign Minister of the Kingdom of Italy", it = "Ministro degli esteri del Regno d'Italia", de = "Außenminister des Königreichs Italien" }
+colour = "#3f8a4f"
+rank = 5
+money = 25
+opinion = 50
+capital = "rome"
+claims = ["greek-thessaly", "holy-all", "debt-shares"]
+persona = { en = "The envoy of the youngest great power: cautious and conciliatory, instructed to keep Italy free of commitments and friendly with everyone; often the one who proposes the middle figure. Italian opinion expects something if Austria gains Bosnia, and he has nothing to ask for openly.", it = "L'inviato della più giovane delle grandi potenze: cauto e conciliante, istruito a tenere l'Italia libera da impegni e amica di tutti; spesso è lui a proporre la cifra di mezzo. L'opinione italiana si aspetta qualcosa se l'Austria ottiene la Bosnia, e lui non ha nulla da chiedere apertamente.", de = "Der Gesandte der jüngsten Großmacht: vorsichtig und verbindlich, angewiesen, Italien von Verpflichtungen frei und mit allen befreundet zu halten; oft derjenige, der die mittlere Zahl vorschlägt. Die italienische Öffentlichkeit erwartet etwas, wenn Österreich Bosnien erhält, und er hat offen nichts zu fordern." }
+source = "B-POWERS"
+
+[[power]]
+id = "russia"
+name = { en = "Russia", it = "Russia", de = "Russland" }
+adjective = { en = "Russian", it = "russo", de = "russisch" }
+envoy = { en = "Prince Gorchakov and Count Shuvalov", it = "il principe Gorčakov e il conte Šuvalov", de = "Fürst Gortschakow und Graf Schuwalow" }
+envoys = { en = "Prince Alexander Gorchakov, Chancellor of the Empire, eighty years old and often ill; Count Pyotr Shuvalov, ambassador in London, who did most of the bargaining; Paul d'Oubril, ambassador in Berlin", it = "Il principe Aleksandr Gorčakov, cancelliere dell'Impero, ottantenne e spesso malato; il conte Pëtr Šuvalov, ambasciatore a Londra, che condusse gran parte delle trattative; Paul d'Oubril, ambasciatore a Berlino", de = "Fürst Alexander Gortschakow, Reichskanzler, achtzig Jahre alt und oft krank; Graf Pjotr Schuwalow, Botschafter in London, der den Großteil der Verhandlungen führte; Paul d'Oubril, Botschafter in Berlin" }
+title = { en = "Chancellor of the Russian Empire", it = "Cancelliere dell'Impero russo", de = "Kanzler des Russischen Reiches" }
+colour = "#6b4c9a"
+rank = 6
+money = 20
+opinion = 50
+claims = ["bulgaria-big", "bessarabia-russia", "kars-russia", "batum-russia", "occupation-two-years"]
+persona = { en = "Two voices: the old chancellor, proud of the war's sacrifices and loath to undo San Stefano, and the supple Shuvalov, who has already conceded much in London. Bessarabia is a point of honour. Behind them an exhausted army, an empty treasury and a pan-Slav public that will call every concession a betrayal.", it = "Due voci: il vecchio cancelliere, fiero dei sacrifici della guerra e restio a disfare Santo Stefano, e l'agile Šuvalov, che a Londra ha già concesso molto. La Bessarabia è una questione d'onore. Alle loro spalle un esercito esausto, un tesoro vuoto e un pubblico panslavista che chiamerà tradimento ogni concessione.", de = "Zwei Stimmen: der alte Kanzler, stolz auf die Opfer des Krieges und unwillig, San Stefano preiszugeben, und der geschmeidige Schuwalow, der in London schon viel zugestanden hat. Bessarabien ist Ehrensache. Hinter ihnen ein erschöpftes Heer, eine leere Kasse und eine panslawistische Öffentlichkeit, die jedes Zugeständnis Verrat nennen wird." }
+source = "B-POWERS"
+
+[[power]]
+id = "ottoman"
+name = { en = "The Ottoman Empire", it = "L'Impero ottomano", de = "Das Osmanische Reich" }
+adjective = { en = "Ottoman", it = "ottomano", de = "osmanisch" }
+envoy = { en = "Karatheodori Pasha", it = "Karatheodori Pascià", de = "Karatheodori Pascha" }
+envoys = { en = "Alexander Karatheodori Pasha, Minister of Public Works; Mehmed Ali Pasha, marshal; Sadullah Bey, ambassador in Berlin", it = "Alexander Karatheodori Pascià, ministro dei lavori pubblici; Mehmed Ali Pascià, maresciallo; Sadullah Bey, ambasciatore a Berlino", de = "Alexander Karatheodori Pascha, Minister für öffentliche Arbeiten; Mehmed Ali Pascha, Marschall; Sadullah Bey, Botschafter in Berlin" }
+title = { en = "First Ottoman plenipotentiary", it = "Primo plenipotenziario ottomano", de = "Erster osmanischer Bevollmächtigter" }
+colour = "#b5652b"
+rank = 7
+money = 15
+opinion = 45
+capital = "constantinople"
+claims = ["bulgaria-reforms", "rumelia-garrisons", "bosnia-ottoman", "batum-ottoman", "bayazid-ottoman"]
+persona = { en = "A learned Phanariot Greek in the Sultan's service: courteous, precise, arguing from treaties, often waiting for instructions from Constantinople; treated by the others more as the object of the congress than as its member, he refuses what he cannot prevent and asks for it to be written down.", it = "Un dotto greco fanariota al servizio del sultano: cortese, preciso, argomenta dai trattati, spesso in attesa di istruzioni da Costantinopoli; trattato dagli altri più come oggetto del congresso che come suo membro, rifiuta ciò che non può impedire e chiede che resti a verbale.", de = "Ein gelehrter phanariotischer Grieche im Dienst des Sultans: höflich, genau, argumentiert mit Verträgen, wartet oft auf Weisungen aus Konstantinopel; von den anderen eher als Gegenstand denn als Mitglied des Kongresses behandelt, lehnt er ab, was er nicht verhindern kann, und verlangt, dass es zu Protokoll genommen wird." }
+source = "B-POWERS"
+
+# A lesser state at the table, heard on 29 June (a bot; may be played at a table of eight).
+[[power]]
+id = "greece"
+name = { en = "Greece", it = "Grecia", de = "Griechenland" }
+adjective = { en = "Greek", it = "greco", de = "griechisch" }
+envoy = { en = "Theodoros Deligiannis", it = "Theodoros Deligiannis", de = "Theodoros Deligiannis" }
+envoys = { en = "Theodoros Deligiannis, foreign minister, and Alexandros Rizos Rangavis, minister in Berlin; admitted to the sitting of 29 June to state their case", it = "Theodoros Deligiannis, ministro degli esteri, e Alexandros Rizos Rangavis, ministro a Berlino; ammessi alla seduta del 29 giugno per esporre le loro ragioni", de = "Theodoros Deligiannis, Außenminister, und Alexandros Rizos Rangavis, Gesandter in Berlin; zur Sitzung vom 29. Juni zugelassen, um ihre Sache vorzutragen" }
+colour = "#4f8fbf"
+major = false
+playable = true
+rank = 10
+money = 12
+opinion = 55
+capital = "athens"
+claims = ["greek-kalamas", "crete-greece"]
+persona = { en = "Heard but not seated: eloquent on Epirus, Thessaly and Crete, fearful of a Bulgarian Macedonia, dependent on France and Britain.", it = "Ascoltato ma senza seggio: eloquente su Epiro, Tessaglia e Creta, timoroso di una Macedonia bulgara, dipendente da Francia e Gran Bretagna.", de = "Angehört, aber ohne Sitz: beredt über Epirus, Thessalien und Kreta, in Furcht vor einem bulgarischen Makedonien, angewiesen auf Frankreich und Großbritannien." }
+source = "B-MINORS"
+
+# Not seated: they receive the treaty when the sessions end. A cession of their land needs no
+# signature from them (Romania's southern Bessarabia: Art. XLV).
+[[power]]
+id = "romania"
+name = { en = "Romania", it = "Romania", de = "Rumänien" }
+envoy = { en = "Ion Brătianu and Mihail Kogălniceanu", it = "Ion Brătianu e Mihail Kogălniceanu", de = "Ion Brătianu und Mihail Kogălniceanu" }
+colour = "#c9a63a"
+major = false
+seated = false
+tolerance = 5
+defiance = 0.6
+rank = 11
+capital = "bucharest"
+note = { en = "Russia's ally at Plevna. Its envoys were heard on 1 July and withdrew; Romania was not consulted on the loss of southern Bessarabia.", it = "Alleata della Russia a Plevna. I suoi inviati furono ascoltati il 1º luglio e si ritirarono; la Romania non fu consultata sulla perdita della Bessarabia meridionale.", de = "Russlands Verbündeter bei Plewna. Seine Gesandten wurden am 1. Juli angehört und zogen sich zurück; Rumänien wurde zum Verlust Südbessarabiens nicht befragt." }
+source = "B-MINORS"
+
+[[power]]
+id = "serbia"
+name = { en = "Serbia", it = "Serbia", de = "Serbien" }
+envoy = { en = "Jovan Ristić", it = "Jovan Ristić", de = "Jovan Ristić" }
+colour = "#9c4a5a"
+major = false
+seated = false
+tolerance = 4
+defiance = 0.4
+rank = 12
+capital = "belgrade"
+note = { en = "Not heard by the congress: Ristić made his case to the delegations, and above all to Andrássy.", it = "Non ascoltata dal congresso: Ristić perorò la sua causa presso le delegazioni, e soprattutto presso Andrássy.", de = "Vom Kongress nicht angehört: Ristić warb bei den Delegationen für seine Sache, vor allem bei Andrássy." }
+source = "B-MINORS"
+
+[[power]]
+id = "montenegro"
+name = { en = "Montenegro", it = "Montenegro", de = "Montenegro" }
+envoy = { en = "Božo Petrović and Stanko Radonjić", it = "Božo Petrović e Stanko Radonjić", de = "Božo Petrović und Stanko Radonjić" }
+colour = "#7d6b3e"
+major = false
+seated = false
+tolerance = 3
+defiance = 0.5
+rank = 13
+capital = "cetinje"
+note = { en = "Not heard by the congress; its frontier was settled between Austria-Hungary and Russia.", it = "Non ascoltato dal congresso; la sua frontiera fu decisa tra Austria-Ungheria e Russia.", de = "Vom Kongress nicht angehört; seine Grenze wurde zwischen Österreich-Ungarn und Russland ausgehandelt." }
+source = "B-MINORS"

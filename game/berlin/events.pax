@@ -1,0 +1,184 @@
+# Events of the Congress of Berlin. Dates and sources: DATA.md, "B-EVENTS". A session stands for
+# two or three of the twenty sittings (scenario.toml, calendar).
+
+# 30 May 1878: Salisbury and Shuvalov sign a secret memorandum in London: Bulgaria divided at the
+# Balkans, Bessarabia and Kars-Batum conceded to Russia, Bayazid back to the Porte.
+event memorandum
+    toggle secret
+    round 1
+    once
+    do message memorandum
+    do affinity britain russia add 3
+    do table bulgaria-three bessarabia-russia bayazid-ottoman
+    do table kars-russia batum-freeport
+end
+
+# 4 June 1878: the Cyprus Convention, signed at Constantinople, still secret.
+event cyprus-signed
+    toggle secret
+    round 1
+    once
+    do message cyprus-signed
+    do affinity britain ottoman add 2
+    do table cyprus-convention
+end
+
+# 6 June 1878: Britain and Austria-Hungary agree in London; Britain backs Andrássy on Bosnia.
+event anglo-austrian
+    toggle secret
+    round 1
+    once
+    do message anglo-austrian
+    do affinity britain austria add 3
+end
+
+# 14 June 1878: the Globe prints the full text of the Salisbury–Shuvalov memorandum.
+event globe
+    toggle secret
+    after memorandum
+    round 2
+    once
+    do message globe
+    do opinion britain add -4
+    do affinity ottoman britain add -2
+    do affinity austria britain add -1
+end
+
+# 19–22 June 1878: Beaconsfield lets it be known that he has ordered a special train; on 22 June the
+# British proposals on Eastern Rumelia are adopted (Protocol 4).
+event train
+    round 2
+    once
+    if slot.rumelia-army is 0
+    do message train
+    do clock add 1
+    do affinity russia britain add -2
+    do table rumelia-garrisons sofia-bulgaria
+end
+
+# 22 and 24 June 1878: Gorchakov absent through illness; Shuvalov speaks for Russia (Protocols 4–5).
+event gorchakov-ill
+    round 2
+    once
+    do message gorchakov-ill
+    do affinity russia britain add 1
+    do affinity russia austria add 1
+end
+
+# 28 June 1878: Salisbury proposes that Austria-Hungary occupy and administer Bosnia-Herzegovina;
+# the Ottoman plenipotentiaries refuse (Protocol 8).
+event bosnia-proposal
+    round 4
+    once
+    if slot.bosnia is 0
+    do message bosnia-proposal
+    do opinion ottoman add -2
+    do table bosnia-occupy
+end
+
+# 1 July 1878: Brătianu and Kogălniceanu are heard, state their case and withdraw (Protocol 10).
+event romanians-heard
+    round 5
+    once
+    do message romanians-heard
+    do opinion russia add -1
+    if slot.romania-independence is 0 and slot.dobruja is 0
+    do table dobruja-romania romania-independence
+end
+
+# 22 June 1878 (Old Style; 4 July New Style): Ivan Aksakov's speech in Moscow against the congress.
+event aksakov
+    toggle press
+    round 6
+    once
+    do message aksakov
+    do opinion russia add -4
+end
+
+# Early July 1878: the Cyprus Convention becomes known; French anger, British reassurance on Tunis.
+event cyprus-revealed
+    toggle secret
+    after cyprus-signed
+    round 7
+    once
+    do message cyprus-revealed
+    do opinion france add -3
+    do affinity france britain add -3
+    if treaty.has.cyprus-convention is 1
+    do table tunisia-france
+end
+
+# 13 July 1878: Andrássy gives the Porte a secret assurance that the occupation is provisional.
+event provisional
+    round 8
+    once
+    if treaty.has.bosnia-occupy is 1
+    do message provisional
+    do opinion ottoman add 2
+    do affinity austria ottoman add 2
+end
+
+# 29 July – 20 October 1878: the occupation of Bosnia-Herzegovina meets armed resistance.
+event bosnia-campaign
+    toggle press
+    on end
+    once
+    if treaty.has.bosnia-occupy is 1
+    do message bosnia-campaign
+    do opinion austria add -3
+end
+
+# The powers not at the table refuse the treaty they received (the game's counterfactual).
+event romania-refuses
+    on refused
+    once
+    if var.refused.romania is 1
+    do message romania-refuses
+    do opinion russia add -3
+    do opinion germany add -3
+end
+event serbia-refuses
+    on refused
+    once
+    if var.refused.serbia is 1
+    do message serbia-refuses
+    do opinion austria add -2
+    do opinion germany add -2
+end
+event montenegro-refuses
+    on refused
+    once
+    if var.refused.montenegro is 1
+    do message montenegro-refuses
+    do opinion austria add -2
+    do opinion germany add -2
+end
+
+# Weighted (one random event a session at most).
+# Protocol 7, 26 June: the president's wish to expedite the business of the congress.
+event expedite
+    weight 2
+    from 2
+    do message expedite
+    do opinion germany add 1
+    do clock add -0.5
+end
+
+# The Russian army at San Stefano, the British fleet in the Sea of Marmara (Protocol 1).
+event armies
+    weight 1
+    from 3
+    if stalled atLeast 1
+    do message armies
+    do clock add 0.5
+    do exhaustion russia add 1
+end
+
+# Petitions pour in: each protocol from the second lists those received.
+event petitions
+    weight 1
+    from 2
+    until 7
+    once
+    do message petitions
+end

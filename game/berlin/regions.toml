@@ -1,0 +1,292 @@
+# Places on the map: who held them in law (sovereign) and who held them on the ground when the
+# congress opened (June 1878), with forces in place (game units). Coordinates from Wikipedia;
+# sources and confidence in DATA.md, "B-REGIONS". A town stands for its district: Tarnovo for
+# the principality north of the Balkans, Philippopolis for Eastern Rumelia, Üsküb (Skopje) for
+# Macedonia, Kars for Kars and Ardahan. The places of the absent states (Romania, Serbia,
+# Montenegro) are theirs in law; Niš, Pirot and Antivari are held by Serbian and Montenegrin troops.
+
+[[region]]
+id = "constantinople"
+name = { en = "Constantinople", it = "Costantinopoli", de = "Konstantinopel" }
+lat = 41.008
+lon = 28.978
+sovereign = "ottoman"
+value = 0
+label = "e"
+[[region]]
+id = "vienna"
+name = { en = "Vienna", it = "Vienna", de = "Wien" }
+lat = 48.208
+lon = 16.372
+sovereign = "austria"
+value = 0
+label = "s"
+[[region]]
+id = "rome"
+name = { en = "Rome", it = "Roma", de = "Rom" }
+lat = 41.893
+lon = 12.483
+sovereign = "italy"
+value = 0
+label = "s"
+[[region]]
+id = "athens"
+name = { en = "Athens", it = "Atene", de = "Athen" }
+lat = 37.984
+lon = 23.728
+sovereign = "greece"
+value = 0
+label = "e"
+[[region]]
+id = "bucharest"
+name = { en = "Bucharest", it = "Bucarest", de = "Bukarest" }
+lat = 44.426
+lon = 26.103
+sovereign = "romania"
+value = 0
+label = "n"
+[[region]]
+id = "belgrade"
+name = { en = "Belgrade", it = "Belgrado", de = "Belgrad" }
+lat = 44.787
+lon = 20.457
+sovereign = "serbia"
+value = 0
+label = "n"
+[[region]]
+id = "cetinje"
+name = { en = "Cetinje", it = "Cettigne", de = "Cetinje" }
+lat = 42.390
+lon = 18.914
+sovereign = "montenegro"
+value = 0
+label = "w"
+[[region]]
+id = "bulgaria"
+name = { en = "Bulgaria (Tărnovo)", it = "Bulgaria (Tărnovo)", de = "Bulgarien (Tarnowo)" }
+lat = 43.081
+lon = 25.629
+sovereign = "ottoman"
+occupier = "russia"
+forces = { russia = 3, ottoman = 1 }
+front = "balkan"
+value = 3
+label = "n"
+[[region]]
+id = "sofia"
+name = { en = "The sanjak of Sofia", it = "Il sangiaccato di Sofia", de = "Der Sandschak Sofia" }
+lat = 42.698
+lon = 23.322
+sovereign = "ottoman"
+occupier = "russia"
+forces = { russia = 1 }
+front = "balkan"
+value = 1
+label = "w"
+[[region]]
+id = "rumelia"
+name = { en = "Eastern Rumelia (Philippopolis)", it = "Rumelia orientale (Filippopoli)", de = "Ostrumelien (Philippopel)" }
+lat = 42.150
+lon = 24.750
+sovereign = "ottoman"
+occupier = "russia"
+forces = { russia = 3, ottoman = 1 }
+front = "balkan"
+value = 3
+label = "s"
+[[region]]
+id = "macedonia"
+name = { en = "Macedonia (Üsküb)", it = "Macedonia (Üsküb)", de = "Makedonien (Üsküb)" }
+lat = 41.997
+lon = 21.428
+sovereign = "ottoman"
+forces = { ottoman = 2 }
+value = 3
+label = "s"
+[[region]]
+id = "bessarabia"
+name = { en = "Southern Bessarabia", it = "Bessarabia meridionale", de = "Südbessarabien" }
+lat = 45.680
+lon = 28.610
+sovereign = "romania"
+occupier = "russia"
+forces = { russia = 2 }
+value = 3
+label = "n"
+[[region]]
+id = "dobruja"
+name = { en = "The Dobruja (Tulcea)", it = "La Dobrugia (Tulcea)", de = "Die Dobrudscha (Tulcea)" }
+lat = 45.180
+lon = 28.800
+sovereign = "ottoman"
+occupier = "russia"
+forces = { russia = 1 }
+value = 2
+label = "e"
+[[region]]
+id = "nis"
+name = { en = "Niš", it = "Niš", de = "Nisch" }
+lat = 43.321
+lon = 21.896
+sovereign = "ottoman"
+occupier = "serbia"
+forces = { serbia = 2 }
+value = 2
+label = "w"
+[[region]]
+id = "pirot"
+name = { en = "Pirot and Vranje", it = "Pirot e Vranje", de = "Pirot und Vranje" }
+lat = 43.155
+lon = 22.585
+sovereign = "ottoman"
+occupier = "serbia"
+forces = { serbia = 1 }
+value = 1
+label = "e"
+[[region]]
+id = "antivari"
+name = { en = "Antivari (Bar)", it = "Antivari (Bar)", de = "Antivari (Bar)" }
+lat = 42.093
+lon = 19.100
+sovereign = "ottoman"
+occupier = "montenegro"
+forces = { montenegro = 1 }
+value = 1
+label = "s"
+[[region]]
+id = "podgorica"
+name = { en = "Podgorica and Nikšić", it = "Podgorica e Nikšić", de = "Podgorica und Nikšić" }
+lat = 42.441
+lon = 19.263
+sovereign = "ottoman"
+occupier = "montenegro"
+forces = { montenegro = 1, ottoman = 1 }
+value = 2
+label = "e"
+[[region]]
+id = "bosnia"
+name = { en = "Bosnia (Sarajevo)", it = "Bosnia (Sarajevo)", de = "Bosnien (Sarajevo)" }
+lat = 43.856
+lon = 18.413
+sovereign = "ottoman"
+forces = { ottoman = 2, austria = 1 }
+front = "bosnian"
+value = 4
+label = "n"
+[[region]]
+id = "herzegovina"
+name = { en = "Herzegovina (Mostar)", it = "Erzegovina (Mostar)", de = "Herzegowina (Mostar)" }
+lat = 43.343
+lon = 17.808
+sovereign = "ottoman"
+forces = { ottoman = 1, austria = 1 }
+front = "bosnian"
+value = 2
+label = "w"
+[[region]]
+id = "novipazar"
+name = { en = "The sanjak of Novi Pazar", it = "Il sangiaccato di Novi Pazar", de = "Der Sandschak Novi Pazar" }
+lat = 43.137
+lon = 20.512
+sovereign = "ottoman"
+forces = { ottoman = 1 }
+front = "bosnian"
+value = 1
+label = "s"
+[[region]]
+id = "thessaly"
+name = { en = "Thessaly (Larissa)", it = "Tessaglia (Larissa)", de = "Thessalien (Larisa)" }
+lat = 39.639
+lon = 22.419
+sovereign = "ottoman"
+forces = { ottoman = 2, greece = 1 }
+front = "greek"
+value = 3
+label = "e"
+[[region]]
+id = "epirus"
+name = { en = "Epirus (Janina)", it = "Epiro (Giannina)", de = "Epirus (Janina)" }
+lat = 39.665
+lon = 20.853
+sovereign = "ottoman"
+forces = { ottoman = 1 }
+front = "greek"
+value = 2
+label = "w"
+[[region]]
+id = "crete"
+name = { en = "Crete", it = "Creta", de = "Kreta" }
+lat = 35.513
+lon = 24.018
+sovereign = "ottoman"
+forces = { ottoman = 1 }
+value = 2
+label = "s"
+[[region]]
+id = "cyprus"
+name = { en = "Cyprus", it = "Cipro", de = "Zypern" }
+lat = 35.175
+lon = 33.364
+sovereign = "ottoman"
+value = 2
+label = "s"
+[[region]]
+id = "kars"
+name = { en = "Kars and Ardahan", it = "Kars e Ardahan", de = "Kars und Ardahan" }
+lat = 40.602
+lon = 43.097
+sovereign = "ottoman"
+occupier = "russia"
+forces = { russia = 2, ottoman = 1 }
+front = "caucasus"
+value = 3
+label = "s"
+[[region]]
+id = "batum"
+name = { en = "Batum", it = "Batumi", de = "Batum" }
+lat = 41.642
+lon = 41.636
+sovereign = "ottoman"
+forces = { ottoman = 2, russia = 1 }
+front = "caucasus"
+value = 2
+label = "w"
+[[region]]
+id = "bayazid"
+name = { en = "Bayazid and the Alashkerd", it = "Bayazid e l'Alashkerd", de = "Bajasid und das Alaschkert-Tal" }
+lat = 39.548
+lon = 44.084
+sovereign = "ottoman"
+occupier = "russia"
+forces = { russia = 1, ottoman = 1 }
+front = "caucasus"
+value = 1
+label = "w"
+[[region]]
+id = "trento"
+name = { en = "The Trentino", it = "Il Trentino", de = "Das Trentino" }
+lat = 46.067
+lon = 11.121
+sovereign = "austria"
+forces = { austria = 1 }
+value = 3
+label = "e"
+
+[[front]]
+id = "balkan"
+name = { en = "The Balkans", it = "I Balcani", de = "Der Balkan" }
+sides = [["russia"], ["ottoman", "britain"]]
+[[front]]
+id = "caucasus"
+name = { en = "The Caucasus", it = "Il Caucaso", de = "Der Kaukasus" }
+sides = [["russia"], ["ottoman", "britain"]]
+[[front]]
+id = "bosnian"
+name = { en = "Bosnia", it = "La Bosnia", de = "Bosnien" }
+sides = [["austria"], ["ottoman"]]
+active = false
+[[front]]
+id = "greek"
+name = { en = "Thessaly and Epirus", it = "Tessaglia ed Epiro", de = "Thessalien und Epirus" }
+sides = [["greece"], ["ottoman"]]
+active = false

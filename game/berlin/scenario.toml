@@ -1,0 +1,101 @@
+# The Congress of Berlin, 13 June – 13 July 1878, as an OpenCongress scenario. Sources and the
+# simplifications this makes: DATA.md (in the game's folder root), sections B-….
+include = ["powers.toml", "regions.toml", "clauses.toml", "objectives.toml", "history.toml"]
+scripts = ["events.pax"]
+
+[scenario]
+id = "berlin"
+name = { en = "The Congress of Berlin", it = "Il Congresso di Berlino", de = "Der Berliner Kongress" }
+dates = { en = "13 June – 13 July 1878", it = "13 giugno – 13 luglio 1878", de = "13. Juni – 13. Juli 1878" }
+year = 1878
+map = "map.json"
+style = "modern"
+language = "en"
+languages = ["en", "it", "de"]
+rounds = $rounds
+# The congress held twenty plenary sittings (Hertslet, No. 528); a game session stands for two or three.
+calendar = [
+  { en = "13–19 June 1878 (sittings 1–3)", it = "13–19 giugno 1878 (sedute 1–3)", de = "13.–19. Juni 1878 (Sitzungen 1–3)" },
+  { en = "22–24 June (sittings 4–5)", it = "22–24 giugno (sedute 4–5)", de = "22.–24. Juni (Sitzungen 4–5)" },
+  { en = "25–26 June (sittings 6–7)", it = "25–26 giugno (sedute 6–7)", de = "25.–26. Juni (Sitzungen 6–7)" },
+  { en = "28–29 June (sittings 8–9)", it = "28–29 giugno (sedute 8–9)", de = "28.–29. Juni (Sitzungen 8–9)" },
+  { en = "1–2 July (sittings 10–11)", it = "1–2 luglio (sedute 10–11)", de = "1.–2. Juli (Sitzungen 10–11)" },
+  { en = "4–6 July (sittings 12–14)", it = "4–6 luglio (sedute 12–14)", de = "4.–6. Juli (Sitzungen 12–14)" },
+  { en = "8–10 July (sittings 15–17)", it = "8–10 luglio (sedute 15–17)", de = "8.–10. Juli (Sitzungen 15–17)" },
+  { en = "11–13 July (sittings 18–20)", it = "11–13 luglio (sedute 18–20)", de = "11.–13. Juli (Sitzungen 18–20)" },
+]
+intro = { en = "The Treaty of San Stefano has made a Big Bulgaria from the Danube to the Aegean. The Russian army stands at the gates of Constantinople, the British fleet in the Sea of Marmara. Bismarck calls the powers to Berlin to revise the treaty and offers himself as an honest broker; but London has already struck secret bargains with St Petersburg, Vienna and the Sultan.", it = "La pace di Santo Stefano ha creato una Grande Bulgaria dal Danubio all'Egeo. L'esercito russo è alle porte di Costantinopoli, la flotta britannica nel Mar di Marmara. Bismarck chiama le potenze a Berlino per rivedere il trattato e si offre come onesto sensale; ma Londra ha già concluso patti segreti con Pietroburgo, con Vienna e con il sultano.", de = "Der Frieden von San Stefano hat ein Großbulgarien von der Donau bis zur Ägäis geschaffen. Das russische Heer steht vor Konstantinopel, die britische Flotte im Marmarameer. Bismarck ruft die Mächte nach Berlin, um den Vertrag zu revidieren, und bietet sich als ehrlicher Makler an; doch London hat bereits geheime Abmachungen mit Sankt Petersburg, Wien und dem Sultan getroffen." }
+seats_max = 8
+
+[war]
+resume_at = $resume_at
+collapse_at = $collapse_at
+shift = $shift
+stall_money = 2
+stall_opinion = 3
+stall_exhaustion = 1
+final_rounds = 3
+
+[score]
+durable_bonus = 4
+humiliation = 5
+opinion_bonus = 4
+collapse_penalty = 15
+collapse_share = 0.5
+status_quo = 0.35
+
+[hand]
+draw = $draw
+conflict = 2
+
+[agenda]
+per_round = 7
+per_power = 2
+max_clauses = 3
+lapse = 2
+events_per_round = 1
+
+# Bismarck, president of the congress: the "honest broker" of his Reichstag speech of February 1878
+# tables a compromise each session from the second. Germany is also a player with its own aims.
+[[mediator]]
+id = "bismarck"
+name = { en = "Prince Bismarck, president of the congress", it = "Il principe di Bismarck, presidente del congresso", de = "Fürst Bismarck, Präsident des Kongresses" }
+power = "germany"
+every = $mediator_every
+about = { en = "Bismarck presided over all twenty sittings, pressed for speed and steered disputes into private talks among the powers concerned. He tables the most fought-over compromise still open.", it = "Bismarck presiedette tutte e venti le sedute, spinse per far presto e dirottò le controversie in colloqui privati tra le potenze interessate. Propone il compromesso più conteso ancora aperto.", de = "Bismarck leitete alle zwanzig Sitzungen, drängte auf Eile und verwies Streitfragen in private Besprechungen der beteiligten Mächte. Er legt den umstrittensten noch offenen Kompromiss vor." }
+source = "B-POWERS"
+
+[[toggle]]
+id = "secret"
+group = "events"
+name = { en = "The secret agreements", it = "Gli accordi segreti", de = "Die Geheimabkommen" }
+about = { en = "Britain's bargains made before the congress: with Russia (30 May), the Sultan (Cyprus, 4 June) and Austria-Hungary (6 June); and how they came out.", it = "I patti britannici conclusi prima del congresso: con la Russia (30 maggio), il sultano (Cipro, 4 giugno) e l'Austria-Ungheria (6 giugno); e come vennero alla luce.", de = "Die britischen Abmachungen vor dem Kongress: mit Russland (30. Mai), dem Sultan (Zypern, 4. Juni) und Österreich-Ungarn (6. Juni); und wie sie bekannt wurden." }
+needs = ["events"]
+[[toggle]]
+id = "press"
+group = "events"
+name = { en = "Opinion at home", it = "L'opinione in patria", de = "Die öffentliche Meinung daheim" }
+about = { en = "The pan-Slav outcry in Moscow and the cost of occupying Bosnia.", it = "Lo sdegno panslavista a Mosca e il prezzo dell'occupazione della Bosnia.", de = "Die panslawistische Empörung in Moskau und der Preis der Besetzung Bosniens." }
+needs = ["events"]
+
+[[preset]]
+id = "salon"
+name = { en = "Salon", it = "Salotto", de = "Salon" }
+about = { en = "Short and gentle: six sessions, helpful bots, everyone's historical aims in the open, no spies or gifts, a slow war clock.", it = "Breve e gentile: sei sessioni, bot disponibili, gli obiettivi storici di tutti allo scoperto, niente spie né doni, un orologio della guerra lento.", de = "Kurz und sanft: sechs Sitzungen, hilfsbereite Bots, die historischen Ziele aller offen, keine Spione und keine Geschenke, eine langsame Kriegsuhr." }
+toggles = { open_aims = true, spies = false, bribes = false, letters = false, threats = false, durable = true, guide = true }
+difficulty = "easy"
+rounds = 6
+speed = 0.5
+[[preset]]
+id = "congress"
+name = { en = "Congress", it = "Congresso", de = "Kongress" }
+about = { en = "The standard game: eight sessions, every tool of influence, objectives secret.", it = "La partita normale: otto sessioni, tutti gli strumenti d'influenza, obiettivi segreti.", de = "Das normale Spiel: acht Sitzungen, alle Mittel der Einflussnahme, geheime Ziele." }
+toggles = { open_aims = false, guide = true }
+difficulty = "normal"
+[[preset]]
+id = "machiavelli"
+name = { en = "Machiavelli", it = "Machiavelli", de = "Machiavelli" }
+about = { en = "Hidden objectives, spies and bribes everywhere, a fast war clock, cunning bots.", it = "Obiettivi nascosti, spie e corruzione ovunque, un orologio della guerra veloce, bot astuti.", de = "Verborgene Ziele, Spione und Bestechung überall, eine schnelle Kriegsuhr, gerissene Bots." }
+toggles = { open_aims = false, spies = true, bribes = true, letters = true, threats = true, guide = false }
+difficulty = "hard"
+speed = 1.5
