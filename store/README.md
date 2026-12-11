@@ -2,7 +2,8 @@
 
 What Plenipotentiaries's store pages use, on Wavedash and on itch.io. None of it is in the game's builds
 (`tools/assemble.sh` copies only the game's own folders). Made by `tools/store-art.mjs` from the phone
-screenshots `tools/playthrough.mjs` takes (390 × 844), composed in the game's own look and fonts.
+screenshots `tools/playthrough.mjs` takes (390 × 844), composed in the game's own look and fonts; the
+preview video by `tools/store/video.mjs` (Playwright; how to run it is at its top).
 
 | File | Size | What it shows |
 |---|---|---|
@@ -19,14 +20,13 @@ screenshots `tools/playthrough.mjs` takes (390 × 844), composed in the game's o
 | `screenshot-8.png` | 1920 × 1080 | Lodi 1454: instructions, the hall, a letter (in Italian). |
 | `screenshot-9.png` | 1920 × 1080 | What really happened: every hand revealed, the treaty against history. |
 | `screenshot-10.png` | 1920 × 1080 | Setup and presets, the title, a session's summary. |
+| `preview.webm` | 1280 × 720, ~49 s, VP8 | A solo congress at Paris 1919 on a desktop (three columns), in English: the title's six congresses, Paris chosen, Wilson's secret instructions, the hall and its step guide, a package drafted in the clause picker, a sealed letter from another delegation, the signatures with Sign and Reject, the session's summary, then (the other sessions played off camera) the debrief. A ring on each tap; no sound. |
 | `listing.md` | | The store text in Italian and English, credits, classification. |
-
-No preview video yet: record one (a session at Vienna, the map, a package deal, the debrief) before
-publishing on Wavedash, which shows one.
 
 ## Where each goes
 
-**Wavedash** (Developer Portal): cover `cover.png`; the ten screenshots in order; description, genre
+**Wavedash** (Developer Portal): cover `cover.png`; the ten screenshots in order; the trailer
+`preview.webm`; description, genre
 and tags from `listing.md`. The game id goes in `wavedash.toml` (empty now) or the repository variable
 `WAVEDASH_GAME_ID_PLENIPOTENTIARIES`.
 
