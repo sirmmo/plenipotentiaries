@@ -1,0 +1,865 @@
+# The issues before the conference and the clauses that may settle them. Clauses sharing a `slot`
+# exclude each other. `historical = true` marks what the Treaty of Versailles (or, for the Adriatic,
+# the treaties that followed it) actually did; DATA.md gives the article and the source for each issue.
+# `signers`: the German questions were settled by the Council of Four (the United States, Britain,
+# France, Italy), with the lesser state concerned; Germany, not at the table, signs nothing here and
+# receives the whole treaty at the end. `public`: how the clause looks to each power's public at home
+# (gains +, losses −); Germany's column decides whether it accepts the treaty and whether the peace is
+# durable (DATA.md, P-DURABLE).
+
+# ---- Alsace-Lorraine ----------------------------------------------------------------------------
+[[issue]]
+id = "alsace"
+name = { en = "Alsace-Lorraine", it = "L'Alsazia-Lorena", de = "Elsass-Lothringen" }
+about = { en = "Taken by Germany in 1871, occupied by French troops since the armistice. The eighth of the Fourteen Points says the wrong of 1871 should be righted; Germany asks for a plebiscite.", it = "Presa dalla Germania nel 1871, occupata dalle truppe francesi dall'armistizio. L'ottavo dei Quattordici punti chiede di riparare il torto del 1871; la Germania chiede un plebiscito.", de = "1871 von Deutschland genommen, seit dem Waffenstillstand von französischen Truppen besetzt. Der achte der Vierzehn Punkte verlangt, das Unrecht von 1871 wiedergutzumachen; Deutschland fordert eine Volksabstimmung." }
+source = "P-WEST"
+regions = ["strasbourg"]
+order = 1
+
+[[clause]]
+id = "alsace-france"
+issue = "alsace"
+kind = "cede"
+region = "strasbourg"
+to = "france"
+signers = ["usa", "britain", "france", "italy"]
+public = { france = 4, germany = -1 }
+historical = true
+short = { en = "Alsace-Lorraine restored to France", it = "L'Alsazia-Lorena restituita alla Francia", de = "Elsass-Lothringen an Frankreich zurück" }
+text = { en = "The territories ceded in 1871 'are restored to French sovereignty as from the date of the Armistice of November 11, 1918' (art. 51), without a plebiscite.", it = "I territori ceduti nel 1871 tornano alla sovranità francese a partire dalla data dell'armistizio dell'11 novembre 1918 (art. 51), senza plebiscito.", de = "Die 1871 abgetretenen Gebiete kommen mit Wirkung vom Waffenstillstand des 11. November 1918 wieder unter französische Souveränität (Art. 51), ohne Volksabstimmung." }
+[[clause]]
+id = "alsace-plebiscite"
+issue = "alsace"
+kind = "principle"
+region = "strasbourg"
+signers = ["usa", "britain", "france", "italy"]
+public = { france = -4, germany = 1 }
+short = { en = "A plebiscite in Alsace-Lorraine", it = "Un plebiscito in Alsazia-Lorena", de = "Eine Volksabstimmung in Elsass-Lothringen" }
+text = { en = "The inhabitants vote on their future, as Germany asked in its counter-proposals; France refused any vote.", it = "Gli abitanti votano sul loro futuro, come chiese la Germania nelle sue controproposte; la Francia rifiutò ogni voto.", de = "Die Einwohner stimmen über ihre Zukunft ab, wie Deutschland in seinen Gegenvorschlägen verlangte; Frankreich lehnte jede Abstimmung ab." }
+
+# ---- The Saar ------------------------------------------------------------------------------------
+[[issue]]
+id = "saar"
+name = { en = "The Saar", it = "La Saar", de = "Das Saargebiet" }
+about = { en = "France wants the coal of the Saar for its flooded northern mines, and much of the frontier of 1814; Wilson will not annex a German population.", it = "La Francia vuole il carbone della Saar per le sue miniere del nord allagate, e buona parte della frontiera del 1814; Wilson non vuole annettere una popolazione tedesca.", de = "Frankreich will die Kohle der Saar als Ersatz für seine gefluteten nordfranzösischen Gruben und große Teile der Grenze von 1814; Wilson will keine deutsche Bevölkerung annektieren." }
+source = "P-WEST"
+regions = ["saar"]
+order = 2
+
+[[clause]]
+id = "saar-annex"
+issue = "saar"
+kind = "cede"
+region = "saar"
+to = "france"
+signers = ["usa", "britain", "france", "italy"]
+public = { france = 3, germany = -4, usa = -1 }
+short = { en = "The Saar annexed to France", it = "La Saar annessa alla Francia", de = "Das Saargebiet an Frankreich" }
+[[clause]]
+id = "saar-league"
+issue = "saar"
+kind = "neutral"
+region = "saar"
+signers = ["usa", "britain", "france", "italy"]
+public = { france = 2, germany = -2 }
+historical = true
+compromise = true
+short = { en = "Saar mines to France, the territory under the League, a plebiscite after fifteen years", it = "Le miniere della Saar alla Francia, il territorio alla Società delle Nazioni, un plebiscito dopo quindici anni", de = "Saargruben an Frankreich, das Gebiet unter dem Völkerbund, Volksabstimmung nach fünfzehn Jahren" }
+text = { en = "Germany cedes the coal mines to France in full ownership (art. 45); a League commission governs the territory, whose inhabitants choose their sovereignty after fifteen years (art. 49).", it = "La Germania cede le miniere di carbone in piena proprietà alla Francia (art. 45); una commissione della Società governa il territorio, i cui abitanti scelgono la sovranità dopo quindici anni (art. 49).", de = "Deutschland tritt die Kohlengruben Frankreich zu vollem Eigentum ab (Art. 45); eine Kommission des Völkerbunds regiert das Gebiet, dessen Einwohner nach fünfzehn Jahren über die Staatszugehörigkeit entscheiden (Art. 49)." }
+[[clause]]
+id = "saar-mines"
+issue = "saar"
+kind = "trade"
+region = "saar"
+signers = ["usa", "britain", "france", "italy"]
+public = { france = 1, germany = -1 }
+short = { en = "Saar coal delivered to France, German sovereignty unchanged", it = "Carbone della Saar alla Francia, sovranità tedesca invariata", de = "Saarkohle für Frankreich, deutsche Souveränität unverändert" }
+
+# ---- The Rhineland -------------------------------------------------------------------------------
+[[issue]]
+id = "rhine"
+name = { en = "The Rhineland", it = "La Renania", de = "Das Rheinland" }
+about = { en = "Foch and Clemenceau want Germany kept off the left bank of the Rhine for good, as a buffer state; Wilson and Lloyd George call that a new Alsace-Lorraine, and offer guarantees instead.", it = "Foch e Clemenceau vogliono la Germania fuori per sempre dalla riva sinistra del Reno, con uno Stato cuscinetto; Wilson e Lloyd George la chiamano una nuova Alsazia-Lorena e offrono invece garanzie.", de = "Foch und Clemenceau wollen Deutschland dauerhaft vom linken Rheinufer fernhalten, mit einem Pufferstaat; Wilson und Lloyd George nennen das ein neues Elsass-Lothringen und bieten stattdessen Garantien." }
+source = "P-RHINE"
+regions = ["cologne", "koblenz", "mainz"]
+order = 3
+
+[[clause]]
+id = "rhine-buffer"
+issue = "rhine"
+slot = "rhine-status"
+kind = "principle"
+region = "mainz"
+regions = ["cologne", "koblenz"]
+signers = ["usa", "britain", "france", "italy"]
+public = { france = 4, germany = -6, britain = -1, usa = -1 }
+short = { en = "A Rhenish buffer state, separated from Germany", it = "Uno Stato renano cuscinetto, separato dalla Germania", de = "Ein rheinischer Pufferstaat, von Deutschland getrennt" }
+text = { en = "The left bank becomes an autonomous state under lasting Allied occupation, as Foch's memoranda and Tardieu's note of February 1919 proposed.", it = "La riva sinistra diventa uno Stato autonomo sotto occupazione alleata permanente, come proponevano i memorandum di Foch e la nota di Tardieu del febbraio 1919.", de = "Das linke Ufer wird ein autonomer Staat unter dauerhafter alliierter Besetzung, wie Fochs Denkschriften und Tardieus Note vom Februar 1919 vorschlugen." }
+[[clause]]
+id = "rhine-occupation"
+issue = "rhine"
+slot = "rhine-status"
+kind = "demilitarise"
+region = "mainz"
+regions = ["cologne", "koblenz"]
+signers = ["usa", "britain", "france", "italy"]
+public = { france = 2, germany = -3 }
+historical = true
+compromise = true
+short = { en = "Allied occupation of the left bank for fifteen years, evacuated in stages", it = "Occupazione alleata della riva sinistra per quindici anni, sgomberata per tappe", de = "Alliierte Besetzung des linken Rheinufers für fünfzehn Jahre, schrittweise geräumt" }
+text = { en = "The left bank and the bridgeheads are occupied for fifteen years as a guarantee of execution, Cologne evacuated after five, Koblenz after ten, Mainz after fifteen (arts. 428–429).", it = "La riva sinistra e le teste di ponte sono occupate per quindici anni come garanzia d'esecuzione; Colonia sgomberata dopo cinque, Coblenza dopo dieci, Magonza dopo quindici (artt. 428–429).", de = "Das linke Ufer und die Brückenköpfe werden als Garantie der Ausführung fünfzehn Jahre besetzt; Köln nach fünf, Koblenz nach zehn, Mainz nach fünfzehn Jahren geräumt (Art. 428–429)." }
+[[clause]]
+id = "rhine-short"
+issue = "rhine"
+slot = "rhine-status"
+kind = "demilitarise"
+region = "mainz"
+regions = ["cologne", "koblenz"]
+signers = ["usa", "britain", "france", "italy"]
+public = { france = -2, germany = -1 }
+short = { en = "A short occupation, only until the first payments are made", it = "Un'occupazione breve, solo fino ai primi pagamenti", de = "Eine kurze Besetzung, nur bis zu den ersten Zahlungen" }
+[[clause]]
+id = "rhine-demilitarised"
+issue = "rhine"
+slot = "rhine-demil"
+kind = "demilitarise"
+region = "cologne"
+signers = ["usa", "britain", "france", "italy"]
+public = { france = 1, germany = -1 }
+historical = true
+short = { en = "The Rhineland demilitarised for good", it = "La Renania smilitarizzata per sempre", de = "Das Rheinland auf Dauer entmilitarisiert" }
+text = { en = "No German fortifications or troops on the left bank, nor on the right bank west of a line 50 km east of the Rhine (arts. 42–44).", it = "Nessuna fortificazione o truppa tedesca sulla riva sinistra, né sulla destra a ovest di una linea a 50 km dal Reno (artt. 42–44).", de = "Keine deutschen Befestigungen oder Truppen auf dem linken Ufer und auf dem rechten Ufer westlich einer Linie 50 km östlich des Rheins (Art. 42–44)." }
+[[clause]]
+id = "guarantee-treaty"
+issue = "rhine"
+slot = "guarantee"
+kind = "guarantee"
+by = ["usa", "britain"]
+of = "france"
+signers = ["usa", "britain", "france"]
+public = { france = 3, usa = -1 }
+historical = true
+short = { en = "An Anglo-American guarantee to France", it = "Una garanzia anglo-americana alla Francia", de = "Eine britisch-amerikanische Garantie für Frankreich" }
+text = { en = "Britain and the United States promise to come to France's aid against unprovoked German aggression (two treaties signed on 28 June 1919; the American Senate never ratified its own, and the British one lapsed with it).", it = "Gran Bretagna e Stati Uniti promettono di soccorrere la Francia contro un'aggressione tedesca non provocata (due trattati firmati il 28 giugno 1919; il Senato americano non ratificò mai il suo, e quello britannico decadde con esso).", de = "Großbritannien und die Vereinigten Staaten versprechen Frankreich Beistand gegen einen nicht provozierten deutschen Angriff (zwei Verträge vom 28. Juni 1919; der amerikanische Senat ratifizierte seinen nie, und der britische entfiel mit ihm)." }
+
+# ---- Poland, Danzig, Upper Silesia, Memel ---------------------------------------------------------
+[[issue]]
+id = "poland"
+name = { en = "Poland, Danzig and the corridor", it = "La Polonia, Danzica e il corridoio", de = "Polen, Danzig und der Korridor" }
+about = { en = "The thirteenth Point promises an independent Poland with free and secure access to the sea. But the road to the sea runs through German West Prussia, and Danzig is a German city.", it = "Il tredicesimo punto promette una Polonia indipendente con un accesso libero e sicuro al mare. Ma la via al mare passa per la Prussia occidentale tedesca, e Danzica è una città tedesca.", de = "Der dreizehnte Punkt verspricht ein unabhängiges Polen mit freiem und sicherem Zugang zum Meer. Doch der Weg zum Meer führt durch das deutsche Westpreußen, und Danzig ist eine deutsche Stadt." }
+source = "P-POLAND"
+regions = ["posen", "bromberg", "danzig", "memel"]
+order = 4
+
+[[clause]]
+id = "poland-recognised"
+issue = "poland"
+slot = "poland-state"
+kind = "recognise"
+by = ["usa", "britain", "france", "italy", "japan"]
+of = "poland"
+public = { poland = 2 }
+historical = true
+short = { en = "Germany recognises the complete independence of Poland", it = "La Germania riconosce la piena indipendenza della Polonia", de = "Deutschland erkennt die volle Unabhängigkeit Polens an" }
+[[clause]]
+id = "posen-poland"
+issue = "poland"
+slot = "posen"
+kind = "cede"
+region = "posen"
+to = "poland"
+signers = ["usa", "britain", "france", "italy", "poland"]
+public = { poland = 2, germany = -1 }
+historical = true
+short = { en = "Posen to Poland", it = "Poznań alla Polonia", de = "Posen an Polen" }
+[[clause]]
+id = "posen-germany"
+issue = "poland"
+slot = "posen"
+kind = "keep"
+region = "posen"
+to = "germany"
+signers = ["usa", "britain", "france", "italy", "poland"]
+public = { poland = -3 }
+short = { en = "Posen stays German, with rights for its Poles", it = "Poznań resta tedesca, con diritti per i polacchi", de = "Posen bleibt deutsch, mit Rechten für seine Polen" }
+[[clause]]
+id = "corridor-wide"
+issue = "poland"
+slot = "corridor"
+kind = "cede"
+region = "bromberg"
+to = "poland"
+signers = ["usa", "britain", "france", "italy", "poland"]
+public = { poland = 4, germany = -5, britain = -1 }
+short = { en = "West Prussia to Poland, Marienwerder included", it = "La Prussia occidentale alla Polonia, Marienwerder compresa", de = "Westpreußen an Polen, Marienwerder eingeschlossen" }
+text = { en = "The Polish commission's first line: a broad corridor including the Marienwerder district east of the Vistula, without a vote.", it = "La prima linea della commissione polacca: un corridoio ampio che comprende il distretto di Marienwerder a est della Vistola, senza voto.", de = "Die erste Linie der Polenkommission: ein breiter Korridor einschließlich des Bezirks Marienwerder östlich der Weichsel, ohne Abstimmung." }
+[[clause]]
+id = "corridor-poland"
+issue = "poland"
+slot = "corridor"
+kind = "cede"
+region = "bromberg"
+to = "poland"
+signers = ["usa", "britain", "france", "italy", "poland"]
+public = { poland = 3, germany = -3 }
+historical = true
+compromise = true
+short = { en = "The corridor to Poland, plebiscites at Marienwerder and Allenstein", it = "Il corridoio alla Polonia, plebisciti a Marienwerder e Allenstein", de = "Der Korridor an Polen, Abstimmungen in Marienwerder und Allenstein" }
+[[clause]]
+id = "corridor-none"
+issue = "poland"
+slot = "corridor"
+kind = "keep"
+region = "bromberg"
+to = "germany"
+signers = ["usa", "britain", "france", "italy", "poland"]
+public = { poland = -3 }
+short = { en = "No corridor: Poland gets free transit to the sea across Germany", it = "Nessun corridoio: la Polonia ottiene il libero transito al mare attraverso la Germania", de = "Kein Korridor: Polen erhält freien Transit zum Meer durch Deutschland" }
+[[clause]]
+id = "danzig-poland"
+issue = "poland"
+slot = "danzig"
+kind = "cede"
+region = "danzig"
+to = "poland"
+signers = ["usa", "britain", "france", "italy", "poland"]
+public = { poland = 3, germany = -4, britain = -1 }
+short = { en = "Danzig to Poland", it = "Danzica alla Polonia", de = "Danzig an Polen" }
+[[clause]]
+id = "danzig-free"
+issue = "poland"
+slot = "danzig"
+kind = "neutral"
+region = "danzig"
+signers = ["usa", "britain", "france", "italy", "poland"]
+public = { poland = 1, germany = -2 }
+historical = true
+compromise = true
+short = { en = "Danzig a Free City under the League, in the Polish customs area", it = "Danzica città libera sotto la Società delle Nazioni, nell'area doganale polacca", de = "Danzig Freie Stadt unter dem Völkerbund, im polnischen Zollgebiet" }
+text = { en = "Danzig becomes a Free City 'placed under the protection of the League of Nations' (arts. 100–108), with a League High Commissioner; Poland conducts its foreign relations and has free use of the port.", it = "Danzica diventa una città libera posta sotto la protezione della Società delle Nazioni (artt. 100–108), con un alto commissario; la Polonia ne conduce le relazioni estere e usa liberamente il porto.", de = "Danzig wird eine Freie Stadt unter dem Schutz des Völkerbunds (Art. 100–108), mit einem Hohen Kommissar; Polen führt ihre auswärtigen Beziehungen und nutzt den Hafen frei." }
+[[clause]]
+id = "danzig-germany"
+issue = "poland"
+slot = "danzig"
+kind = "keep"
+region = "danzig"
+to = "germany"
+signers = ["usa", "britain", "france", "italy", "poland"]
+public = { poland = -2 }
+short = { en = "Danzig stays German, a free port for Poland", it = "Danzica resta tedesca, porto franco per la Polonia", de = "Danzig bleibt deutsch, ein Freihafen für Polen" }
+[[clause]]
+id = "silesia-poland"
+issue = "poland"
+slot = "silesia"
+kind = "cede"
+region = "kattowitz"
+to = "poland"
+signers = ["usa", "britain", "france", "italy", "poland"]
+public = { poland = 3, germany = -4 }
+short = { en = "Upper Silesia to Poland", it = "L'Alta Slesia alla Polonia", de = "Oberschlesien an Polen" }
+text = { en = "As in the draft handed to the Germans on 7 May 1919: the coal and industry of Upper Silesia go to Poland without a vote.", it = "Come nella bozza consegnata ai tedeschi il 7 maggio 1919: il carbone e l'industria dell'Alta Slesia vanno alla Polonia senza voto.", de = "Wie im Entwurf, der den Deutschen am 7. Mai 1919 übergeben wurde: Kohle und Industrie Oberschlesiens gehen ohne Abstimmung an Polen." }
+[[clause]]
+id = "silesia-plebiscite"
+issue = "poland"
+slot = "silesia"
+kind = "principle"
+region = "kattowitz"
+signers = ["usa", "britain", "france", "italy", "poland"]
+public = { poland = 1, germany = -1 }
+historical = true
+compromise = true
+short = { en = "A plebiscite in Upper Silesia", it = "Un plebiscito in Alta Slesia", de = "Eine Volksabstimmung in Oberschlesien" }
+text = { en = "The inhabitants 'will be called upon to indicate by a vote whether they wish to be attached to Germany or to Poland' (art. 88): Lloyd George's concession of June 1919 to the German objections.", it = "Gli abitanti sono chiamati a indicare con un voto se vogliono appartenere alla Germania o alla Polonia (art. 88): la concessione di Lloyd George del giugno 1919 alle obiezioni tedesche.", de = "Die Einwohner werden aufgerufen, durch Abstimmung zu erklären, ob sie zu Deutschland oder zu Polen gehören wollen (Art. 88): Lloyd Georges Zugeständnis vom Juni 1919 an die deutschen Einwände." }
+[[clause]]
+id = "silesia-germany"
+issue = "poland"
+slot = "silesia"
+kind = "keep"
+region = "kattowitz"
+to = "germany"
+signers = ["usa", "britain", "france", "italy", "poland"]
+public = { poland = -2 }
+short = { en = "Upper Silesia stays German", it = "L'Alta Slesia resta tedesca", de = "Oberschlesien bleibt deutsch" }
+[[clause]]
+id = "memel-allies"
+issue = "poland"
+slot = "memel"
+kind = "principle"
+region = "memel"
+signers = ["usa", "britain", "france", "italy", "japan"]
+public = { germany = -1 }
+historical = true
+short = { en = "Memel renounced to the Principal Allied Powers", it = "Memel ceduta alle principali potenze alleate", de = "Memel an die alliierten Hauptmächte abgetreten" }
+[[clause]]
+id = "memel-germany"
+issue = "poland"
+slot = "memel"
+kind = "keep"
+region = "memel"
+to = "germany"
+signers = ["usa", "britain", "france", "italy", "japan"]
+short = { en = "Memel stays German", it = "Memel resta tedesca", de = "Memel bleibt deutsch" }
+
+# ---- Reparations and Article 231 ----------------------------------------------------------------
+[[issue]]
+id = "reparations"
+name = { en = "Reparations", it = "Le riparazioni", de = "Die Reparationen" }
+about = { en = "Northern France and Belgium are in ruins, and the British and French publics were promised that Germany would pay. How much, for what, and can it pay? The Americans want a fixed sum Germany can meet.", it = "La Francia del nord e il Belgio sono in rovina, e al pubblico britannico e francese è stato promesso che la Germania pagherà. Quanto, per che cosa, e può pagare? Gli americani vogliono una somma fissa che la Germania possa sostenere.", de = "Nordfrankreich und Belgien liegen in Trümmern, und der britischen und französischen Öffentlichkeit wurde versprochen, dass Deutschland zahlt. Wie viel, wofür, und kann es zahlen? Die Amerikaner wollen eine feste Summe, die Deutschland aufbringen kann." }
+source = "P-REPARATIONS"
+order = 5
+
+[[clause]]
+id = "rep-full"
+issue = "reparations"
+slot = "rep-sum"
+kind = "indemnity"
+from = "germany"
+to = "france"
+amount = 480
+signers = ["usa", "britain", "france", "italy", "belgium"]
+public = { france = 3, britain = 2, belgium = 1, usa = -1, germany = -6 }
+short = { en = "Germany pays the whole cost of the war", it = "La Germania paga l'intero costo della guerra", de = "Deutschland zahlt die gesamten Kriegskosten" }
+text = { en = "A sum on the scale of the British Cunliffe committee's estimate (about 480 billion gold marks), far beyond what most experts thought Germany could pay.", it = "Una somma dell'ordine della stima del comitato britannico Cunliffe (circa 480 miliardi di marchi oro), ben oltre ciò che la maggior parte degli esperti riteneva pagabile.", de = "Eine Summe in der Größenordnung der Schätzung des britischen Cunliffe-Ausschusses (rund 480 Milliarden Goldmark), weit über dem, was die meisten Sachverständigen für zahlbar hielten." }
+[[clause]]
+id = "rep-commission"
+issue = "reparations"
+slot = "rep-sum"
+kind = "indemnity"
+from = "germany"
+to = "france"
+amount = 20
+signers = ["usa", "britain", "france", "italy", "belgium"]
+public = { france = 2, britain = 1, belgium = 1, germany = -3 }
+historical = true
+compromise = true
+short = { en = "No sum fixed: a Reparation Commission to set it by May 1921, 20 billion gold marks meanwhile", it = "Nessuna somma fissata: una Commissione delle riparazioni la stabilirà entro maggio 1921, intanto 20 miliardi di marchi oro", de = "Keine feste Summe: eine Reparationskommission setzt sie bis Mai 1921 fest, bis dahin 20 Milliarden Goldmark" }
+text = { en = "The amount is left to an inter-Allied Reparation Commission, to be notified by 1 May 1921 (art. 233); meanwhile Germany pays the equivalent of 20,000,000,000 gold marks (art. 235).", it = "L'ammontare è affidato a una Commissione interalleata delle riparazioni, da notificare entro il 1° maggio 1921 (art. 233); intanto la Germania paga l'equivalente di 20 miliardi di marchi oro (art. 235).", de = "Die Höhe bleibt einer interalliierten Reparationskommission überlassen, mitzuteilen bis zum 1. Mai 1921 (Art. 233); bis dahin zahlt Deutschland den Gegenwert von 20 Milliarden Goldmark (Art. 235)." }
+[[clause]]
+id = "rep-fixed"
+issue = "reparations"
+slot = "rep-sum"
+kind = "indemnity"
+from = "germany"
+to = "france"
+amount = 40
+signers = ["usa", "britain", "france", "italy", "belgium"]
+public = { usa = 1, france = -2, britain = -1, germany = -2 }
+short = { en = "A fixed, moderate sum written into the treaty", it = "Una somma fissa e moderata scritta nel trattato", de = "Eine feste, maßvolle Summe im Vertrag" }
+text = { en = "A total Germany can pay, fixed now, as the American experts urged (Keynes, in December 1919, proposed 10 billion dollars, about 40 billion gold marks).", it = "Un totale che la Germania possa pagare, fissato subito, come chiedevano gli esperti americani (Keynes, nel dicembre 1919, propose 10 miliardi di dollari, circa 40 miliardi di marchi oro).", de = "Eine Gesamtsumme, die Deutschland zahlen kann, sofort festgelegt, wie die amerikanischen Sachverständigen drängten (Keynes schlug im Dezember 1919 10 Milliarden Dollar vor, rund 40 Milliarden Goldmark)." }
+[[clause]]
+id = "rep-pensions"
+issue = "reparations"
+slot = "pensions"
+kind = "principle"
+signers = ["usa", "britain", "france", "italy", "belgium"]
+public = { britain = 2, france = 1, usa = -1, germany = -2 }
+historical = true
+short = { en = "War pensions and separation allowances counted as damage", it = "Le pensioni di guerra e gli assegni alle famiglie contati come danni", de = "Kriegsrenten und Familienunterstützungen als Schaden gerechnet" }
+text = { en = "On Smuts's opinion of 31 March 1919, Wilson agreed that pensions count as civilian damage (Annex I to Part VIII), which roughly doubled the bill and raised Britain's share.", it = "Sul parere di Smuts del 31 marzo 1919, Wilson accettò che le pensioni contino come danni civili (allegato I alla parte VIII), il che all'incirca raddoppiò il conto e accrebbe la quota britannica.", de = "Auf Smuts' Gutachten vom 31. März 1919 hin akzeptierte Wilson, dass Renten als zivile Schäden gelten (Anlage I zu Teil VIII); das verdoppelte die Rechnung ungefähr und hob den britischen Anteil." }
+[[clause]]
+id = "belgian-priority"
+issue = "reparations"
+slot = "belgian-priority"
+kind = "indemnity"
+from = "germany"
+to = "belgium"
+amount = 2
+signers = ["usa", "britain", "france", "italy", "belgium"]
+public = { belgium = 2, germany = -1 }
+historical = true
+short = { en = "Belgium paid first, and its war debts charged to Germany", it = "Il Belgio pagato per primo, e i suoi debiti di guerra a carico della Germania", de = "Belgien zuerst bezahlt, seine Kriegsschulden zu Lasten Deutschlands" }
+[[clause]]
+id = "art231"
+issue = "reparations"
+slot = "responsibility"
+kind = "principle"
+signers = ["usa", "britain", "france", "italy", "belgium"]
+public = { france = 1, britain = 1, germany = -4 }
+historical = true
+compromise = true
+short = { en = "Article 231: Germany accepts responsibility for all the loss and damage", it = "Articolo 231: la Germania accetta la responsabilità di tutte le perdite e i danni", de = "Artikel 231: Deutschland erkennt die Verantwortung für alle Verluste und Schäden an" }
+text = { en = "'The Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage' suffered 'as a consequence of the war imposed upon them by the aggression of Germany and her allies.' Drafted as a legal basis for reparations, it was read in Germany as a verdict of guilt.", it = "I governi alleati e associati affermano, e la Germania accetta, la responsabilità della Germania e dei suoi alleati per tutte le perdite e i danni subiti in conseguenza della guerra imposta dalla loro aggressione. Scritto come base giuridica delle riparazioni, fu letto in Germania come un verdetto di colpa.", de = "Die alliierten und assoziierten Regierungen erklären, und Deutschland erkennt an, dass Deutschland und seine Verbündeten als Urheber für alle Verluste und Schäden verantwortlich sind, die infolge des ihnen durch den Angriff Deutschlands und seiner Verbündeten aufgezwungenen Krieges entstanden. Als Rechtsgrundlage der Reparationen formuliert, wurde er in Deutschland als Schuldspruch gelesen." }
+[[clause]]
+id = "liability-civilian"
+issue = "reparations"
+slot = "responsibility"
+kind = "principle"
+signers = ["usa", "britain", "france", "italy", "belgium"]
+public = { usa = 1, france = -1, germany = -1 }
+short = { en = "Liability for civilian damage only, as in the Lansing note", it = "Responsabilità solo per i danni ai civili, come nella nota Lansing", de = "Haftung nur für zivile Schäden, wie in der Lansing-Note" }
+text = { en = "Germany makes good the damage done to the civilian population and its property, the formula of the pre-armistice agreement of 5 November 1918, with no general statement of responsibility.", it = "La Germania ripara i danni arrecati alla popolazione civile e ai suoi beni, la formula dell'accordo pre-armistizio del 5 novembre 1918, senza alcuna dichiarazione generale di responsabilità.", de = "Deutschland ersetzt die der Zivilbevölkerung und ihrem Eigentum zugefügten Schäden, die Formel der Vorwaffenstillstandsvereinbarung vom 5. November 1918, ohne allgemeine Verantwortlichkeitserklärung." }
+
+# ---- The German colonies -------------------------------------------------------------------------
+[[issue]]
+id = "colonies"
+name = { en = "The German colonies", it = "Le colonie tedesche", de = "Die deutschen Kolonien" }
+about = { en = "The Allies took Germany's colonies during the war. The Dominions want to keep what they conquered; Wilson wants no annexations. Nobody asks the peoples who live there.", it = "Gli Alleati hanno preso le colonie tedesche durante la guerra. I dominions vogliono tenere ciò che hanno conquistato; Wilson non vuole annessioni. Nessuno chiede ai popoli che vi abitano.", de = "Die Alliierten haben Deutschlands Kolonien im Krieg genommen. Die Dominions wollen behalten, was sie erobert haben; Wilson will keine Annexionen. Niemand fragt die Völker, die dort leben." }
+source = "P-COLONIES"
+order = 6
+
+[[clause]]
+id = "colonies-annexed"
+issue = "colonies"
+slot = "colonies"
+kind = "principle"
+signers = ["usa", "britain", "france", "italy", "japan"]
+public = { britain = 2, japan = 1, usa = -2, germany = -3 }
+short = { en = "The colonies annexed by the powers that conquered them", it = "Le colonie annesse dalle potenze che le conquistarono", de = "Die Kolonien von den Mächten annektiert, die sie erobert haben" }
+text = { en = "South West Africa to South Africa, New Guinea to Australia, Samoa to New Zealand, the rest to Britain, France and Japan, as the Dominions demanded in January 1919. The inhabitants are not consulted.", it = "L'Africa del Sud-Ovest al Sudafrica, la Nuova Guinea all'Australia, Samoa alla Nuova Zelanda, il resto a Gran Bretagna, Francia e Giappone, come chiesero i dominions nel gennaio 1919. Gli abitanti non sono consultati.", de = "Südwestafrika an Südafrika, Neuguinea an Australien, Samoa an Neuseeland, der Rest an Großbritannien, Frankreich und Japan, wie die Dominions im Januar 1919 verlangten. Die Bewohner werden nicht gefragt." }
+[[clause]]
+id = "mandates"
+issue = "colonies"
+slot = "colonies"
+kind = "league"
+signers = ["usa", "britain", "france", "italy", "japan"]
+public = { usa = 2, britain = 1, france = 1, germany = -1 }
+historical = true
+compromise = true
+short = { en = "The colonies renounced and governed as League mandates", it = "Le colonie cedute e amministrate come mandati della Società delle Nazioni", de = "Die Kolonien abgetreten und als Völkerbundsmandate verwaltet" }
+text = { en = "Germany renounces its overseas possessions in favour of the Principal Allied and Associated Powers (art. 119); they are governed by 'advanced nations' as Mandatories of the League, their peoples' welfare declared 'a sacred trust of civilisation' (Covenant, art. 22). The peoples concerned were not consulted, and the mandatories were the conquerors.", it = "La Germania rinuncia ai possedimenti d'oltremare a favore delle principali potenze alleate e associate (art. 119); li governano nazioni 'progredite' come mandatarie della Società, e il benessere dei loro popoli è dichiarato una missione sacra di civiltà (Patto, art. 22). I popoli interessati non furono consultati, e i mandatari furono i conquistatori.", de = "Deutschland verzichtet zugunsten der alliierten und assoziierten Hauptmächte auf seine überseeischen Besitzungen (Art. 119); 'fortgeschrittene Nationen' verwalten sie als Mandatare des Völkerbunds, das Wohl ihrer Völker wird zu einer heiligen Aufgabe der Zivilisation erklärt (Satzung, Art. 22). Die betroffenen Völker wurden nicht gefragt, und die Mandatare waren die Eroberer." }
+[[clause]]
+id = "colonies-returned"
+issue = "colonies"
+slot = "colonies"
+kind = "principle"
+signers = ["usa", "britain", "france", "italy", "japan"]
+public = { germany = 2, britain = -3, france = -2, japan = -2 }
+short = { en = "Germany keeps its colonies as a mandatory power", it = "La Germania conserva le colonie come potenza mandataria", de = "Deutschland behält seine Kolonien als Mandatarmacht" }
+[[clause]]
+id = "japan-pacific"
+issue = "colonies"
+slot = "pacific"
+kind = "league"
+signers = ["usa", "britain", "japan"]
+public = { japan = 2, usa = -1 }
+historical = true
+short = { en = "Japan the mandatory of the German islands north of the Equator", it = "Il Giappone mandatario delle isole tedesche a nord dell'equatore", de = "Japan Mandatar der deutschen Inseln nördlich des Äquators" }
+[[clause]]
+id = "italy-africa"
+issue = "colonies"
+slot = "italy-africa"
+kind = "principle"
+signers = ["britain", "france", "italy"]
+public = { italy = 1, britain = -1 }
+short = { en = "Colonial compensation for Italy in Africa", it = "Compensi coloniali per l'Italia in Africa", de = "Koloniale Entschädigung für Italien in Afrika" }
+text = { en = "Frontier rectifications for Libya and Somalia, as article 13 of the Treaty of London promised if Britain and France gained German colonies (settled later, in 1919–1924).", it = "Rettifiche di frontiera per la Libia e la Somalia, come prometteva l'articolo 13 del Patto di Londra se Gran Bretagna e Francia avessero ottenuto colonie tedesche (regolate più tardi, nel 1919–1924).", de = "Grenzberichtigungen für Libyen und Somalia, wie Artikel 13 des Londoner Vertrags versprach, falls Großbritannien und Frankreich deutsche Kolonien erhielten (später, 1919–1924, geregelt)." }
+
+# ---- The League of Nations -------------------------------------------------------------------------
+[[issue]]
+id = "league"
+name = { en = "The League of Nations", it = "La Società delle Nazioni", de = "Der Völkerbund" }
+about = { en = "Wilson's great aim: a covenant of nations, written into the treaty itself. France wants a League with an army; Japan wants the equality of nations in it; the American Senate wants the Monroe Doctrine safe.", it = "Il grande obiettivo di Wilson: un patto tra le nazioni, scritto nel trattato stesso. La Francia vuole una Società con un esercito; il Giappone vuole che vi sia sancita l'eguaglianza delle nazioni; il Senato americano vuole salva la dottrina Monroe.", de = "Wilsons großes Ziel: ein Bund der Nationen, im Vertrag selbst festgeschrieben. Frankreich will einen Völkerbund mit Armee; Japan will darin die Gleichheit der Nationen; der amerikanische Senat will die Monroe-Doktrin gesichert sehen." }
+source = "P-LEAGUE"
+order = 7
+
+[[clause]]
+id = "covenant"
+issue = "league"
+slot = "covenant"
+kind = "league"
+signers = ["usa", "britain", "france", "italy", "japan"]
+public = { usa = 3, britain = 1 }
+historical = true
+compromise = true
+short = { en = "The Covenant of the League, Part I of the treaty", it = "Il Patto della Società delle Nazioni, parte I del trattato", de = "Die Völkerbundsatzung als Teil I des Vertrags" }
+text = { en = "An Assembly, a Council with the great powers as permanent members, a Secretariat; members respect and preserve each other's territory and independence against aggression (art. 10), and sanctions bind them against a member that goes to war in breach of it (art. 16).", it = "Un'Assemblea, un Consiglio con le grandi potenze come membri permanenti, un Segretariato; i membri rispettano e difendono l'integrità e l'indipendenza reciproche contro le aggressioni (art. 10), e sanzioni li impegnano contro chi va in guerra violandolo (art. 16).", de = "Eine Versammlung, ein Rat mit den Großmächten als ständigen Mitgliedern, ein Sekretariat; die Mitglieder achten und wahren einander Gebiet und Unabhängigkeit gegen Angriffe (Art. 10), und Sanktionen verpflichten sie gegen ein Mitglied, das unter Bruch der Satzung Krieg führt (Art. 16)." }
+[[clause]]
+id = "league-army"
+issue = "league"
+slot = "covenant"
+kind = "league"
+signers = ["usa", "britain", "france", "italy", "japan"]
+public = { france = 2, usa = -2, britain = -2 }
+short = { en = "A League with its own international force", it = "Una Società con una forza internazionale propria", de = "Ein Völkerbund mit eigener internationaler Streitmacht" }
+text = { en = "Léon Bourgeois's French proposal: a permanent general staff and an international army to enforce the League's decisions.", it = "La proposta francese di Léon Bourgeois: uno stato maggiore permanente e un esercito internazionale per far rispettare le decisioni della Società.", de = "Der französische Vorschlag Léon Bourgeois': ein ständiger Generalstab und eine internationale Armee, um die Beschlüsse des Völkerbunds durchzusetzen." }
+[[clause]]
+id = "covenant-separate"
+issue = "league"
+slot = "covenant"
+kind = "league"
+signers = ["usa", "britain", "france", "italy", "japan"]
+public = { usa = -3, france = 1 }
+short = { en = "The peace first, the League later in a separate treaty", it = "Prima la pace, la Società più tardi con un trattato a parte", de = "Erst der Frieden, der Völkerbund später in einem eigenen Vertrag" }
+[[clause]]
+id = "monroe-doctrine"
+issue = "league"
+slot = "monroe"
+kind = "principle"
+signers = ["usa", "britain", "france", "italy", "japan"]
+public = { usa = 2, france = -1 }
+historical = true
+short = { en = "The Covenant leaves the Monroe Doctrine untouched", it = "Il Patto non tocca la dottrina Monroe", de = "Die Satzung lässt die Monroe-Doktrin unberührt" }
+[[clause]]
+id = "germany-admitted"
+issue = "league"
+slot = "germany-league"
+kind = "league"
+signers = ["usa", "britain", "france", "italy", "japan"]
+public = { germany = 3, france = -3, belgium = -1 }
+short = { en = "Germany admitted to the League at once", it = "La Germania ammessa subito nella Società", de = "Deutschland sofort in den Völkerbund aufgenommen" }
+text = { en = "Germany joins the League as an equal from the start, as its delegation asked (it was admitted only in 1926).", it = "La Germania entra da subito nella Società come pari, come chiedeva la sua delegazione (fu ammessa solo nel 1926).", de = "Deutschland tritt dem Völkerbund von Anfang an als Gleicher bei, wie seine Delegation verlangte (aufgenommen wurde es erst 1926)." }
+[[clause]]
+id = "racial-equality"
+issue = "league"
+slot = "equality"
+kind = "principle"
+signers = ["usa", "britain", "france", "italy", "japan"]
+public = { japan = 3, china = 1, britain = -2, usa = -1 }
+short = { en = "The equality of nations and just treatment of their nationals, in the Covenant", it = "L'eguaglianza delle nazioni e il giusto trattamento dei loro cittadini, nel Patto", de = "Die Gleichheit der Nationen und gerechte Behandlung ihrer Angehörigen, in der Satzung" }
+text = { en = "Japan's amendment to the Covenant's preamble endorsing the equality of nations and the just treatment of their nationals. On 11 April 1919 eleven of the seventeen members of the League commission voted for it and none against; Wilson, in the chair, ruled that it needed unanimity, and it was left out. Australia's prime minister Hughes had led the opposition.", it = "L'emendamento giapponese al preambolo del Patto che sanciva l'eguaglianza delle nazioni e il giusto trattamento dei loro cittadini. L'11 aprile 1919 undici dei diciassette membri della commissione lo votarono e nessuno contro; Wilson, che presiedeva, stabilì che serviva l'unanimità, e fu escluso. Il primo ministro australiano Hughes aveva guidato l'opposizione.", de = "Japans Zusatz zur Präambel der Satzung, der die Gleichheit der Nationen und die gerechte Behandlung ihrer Angehörigen bekräftigte. Am 11. April 1919 stimmten elf der siebzehn Mitglieder der Völkerbundkommission dafür und keines dagegen; Wilson, der den Vorsitz führte, entschied, es brauche Einstimmigkeit, und er entfiel. Australiens Premierminister Hughes hatte den Widerstand angeführt." }
+[[clause]]
+id = "ilo"
+issue = "league"
+slot = "labour"
+kind = "principle"
+signers = ["usa", "britain", "france", "italy", "japan"]
+public = { britain = 1, belgium = 1 }
+historical = true
+short = { en = "An International Labour Organisation", it = "Un'Organizzazione internazionale del lavoro", de = "Eine Internationale Arbeitsorganisation" }
+
+# ---- The Adriatic ---------------------------------------------------------------------------------
+[[issue]]
+id = "adriatic"
+name = { en = "Fiume and the Adriatic", it = "Fiume e l'Adriatico", de = "Fiume und die Adria" }
+about = { en = "The secret Treaty of London (1915) promised Italy Trieste, Istria, the Brenner and northern Dalmatia, but not Fiume. Italy now wants Fiume too; the new Yugoslav kingdom wants the coast; Wilson was never bound by the Treaty of London.", it = "Il Patto segreto di Londra (1915) prometteva all'Italia Trieste, l'Istria, il Brennero e la Dalmazia settentrionale, ma non Fiume. Ora l'Italia vuole anche Fiume; il nuovo regno jugoslavo vuole la costa; Wilson non fu mai vincolato dal Patto di Londra.", de = "Der geheime Londoner Vertrag (1915) versprach Italien Triest, Istrien, den Brenner und Norddalmatien, aber nicht Fiume. Nun will Italien auch Fiume; das neue jugoslawische Königreich will die Küste; Wilson war an den Londoner Vertrag nie gebunden." }
+source = "P-ADRIATIC"
+regions = ["fiume", "zara", "trieste", "bolzano"]
+order = 8
+
+[[clause]]
+id = "fiume-italy"
+issue = "adriatic"
+slot = "fiume"
+kind = "cede"
+region = "fiume"
+to = "italy"
+signers = ["usa", "britain", "france", "italy", "scs"]
+public = { italy = 4, scs = -4, usa = -1 }
+short = { en = "Fiume to Italy", it = "Fiume all'Italia", de = "Fiume an Italien" }
+[[clause]]
+id = "fiume-free"
+issue = "adriatic"
+slot = "fiume"
+kind = "neutral"
+region = "fiume"
+signers = ["usa", "britain", "france", "italy", "scs"]
+public = { italy = -2 }
+historical = true
+compromise = true
+short = { en = "Fiume a free state", it = "Fiume Stato libero", de = "Fiume ein Freistaat" }
+text = { en = "Neither Italian nor Yugoslav: a free state, as Italy and the Yugoslav kingdom agreed at Rapallo in November 1920 (Paris left Fiume unsettled; Italy annexed it in 1924).", it = "Né italiana né jugoslava: uno Stato libero, come convennero Italia e regno jugoslavo a Rapallo nel novembre 1920 (Parigi lasciò Fiume irrisolta; l'Italia la annesse nel 1924).", de = "Weder italienisch noch jugoslawisch: ein Freistaat, wie Italien und das jugoslawische Königreich im November 1920 in Rapallo vereinbarten (Paris ließ Fiume ungeklärt; Italien annektierte es 1924)." }
+[[clause]]
+id = "fiume-scs"
+issue = "adriatic"
+slot = "fiume"
+kind = "cede"
+region = "fiume"
+to = "scs"
+signers = ["usa", "britain", "france", "italy", "scs"]
+public = { scs = 3, italy = -6 }
+short = { en = "Fiume to the Kingdom of the Serbs, Croats and Slovenes", it = "Fiume al Regno dei Serbi, Croati e Sloveni", de = "Fiume an das Königreich der Serben, Kroaten und Slowenen" }
+[[clause]]
+id = "dalmatia-london"
+issue = "adriatic"
+slot = "dalmatia"
+kind = "cede"
+region = "zara"
+to = "italy"
+signers = ["usa", "britain", "france", "italy", "scs"]
+public = { italy = 3, scs = -4 }
+short = { en = "Northern Dalmatia to Italy, as the Treaty of London promised", it = "La Dalmazia settentrionale all'Italia, come prometteva il Patto di Londra", de = "Norddalmatien an Italien, wie der Londoner Vertrag versprach" }
+[[clause]]
+id = "dalmatia-zara"
+issue = "adriatic"
+slot = "dalmatia"
+kind = "cede"
+region = "zara"
+to = "scs"
+signers = ["usa", "britain", "france", "italy", "scs"]
+public = { scs = 2, italy = -2 }
+historical = true
+compromise = true
+short = { en = "Dalmatia to the Yugoslav kingdom, Zara alone to Italy", it = "La Dalmazia al regno jugoslavo, solo Zara all'Italia", de = "Dalmatien an das jugoslawische Königreich, nur Zara an Italien" }
+text = { en = "As settled at Rapallo in 1920: Dalmatia goes to the Kingdom of the Serbs, Croats and Slovenes, except the city of Zara (Zadar) and a few islands.", it = "Come si stabilì a Rapallo nel 1920: la Dalmazia va al Regno dei Serbi, Croati e Sloveni, tranne la città di Zara e alcune isole.", de = "Wie 1920 in Rapallo geregelt: Dalmatien geht an das Königreich der Serben, Kroaten und Slowenen, außer der Stadt Zara (Zadar) und einigen Inseln." }
+[[clause]]
+id = "istria-italy"
+issue = "adriatic"
+slot = "istria"
+kind = "cede"
+region = "trieste"
+to = "italy"
+signers = ["usa", "britain", "france", "italy", "scs"]
+public = { italy = 2, scs = -2 }
+historical = true
+short = { en = "Trieste and all Istria to Italy", it = "Trieste e tutta l'Istria all'Italia", de = "Triest und ganz Istrien an Italien" }
+[[clause]]
+id = "istria-wilson"
+issue = "adriatic"
+slot = "istria"
+kind = "cede"
+region = "trieste"
+to = "italy"
+part = 0.6
+signers = ["usa", "britain", "france", "italy", "scs"]
+public = { italy = -1, scs = 1 }
+compromise = true
+short = { en = "Trieste and western Istria to Italy, the east to the Yugoslavs (the Wilson line)", it = "Trieste e l'Istria occidentale all'Italia, l'est agli jugoslavi (la linea Wilson)", de = "Triest und Westistrien an Italien, der Osten an die Jugoslawen (die Wilson-Linie)" }
+[[clause]]
+id = "brenner-italy"
+issue = "adriatic"
+slot = "brenner"
+kind = "cede"
+region = "bolzano"
+to = "italy"
+signers = ["usa", "britain", "france", "italy"]
+public = { italy = 2 }
+historical = true
+short = { en = "The Brenner frontier: South Tyrol to Italy", it = "La frontiera del Brennero: l'Alto Adige all'Italia", de = "Die Brennergrenze: Südtirol an Italien" }
+text = { en = "The strategic frontier of the Treaty of London, with some 250,000 German-speaking Tyroleans, against the ninth Point's 'clearly recognizable lines of nationality' (settled in the Treaty of Saint-Germain).", it = "La frontiera strategica del Patto di Londra, con circa 250.000 tirolesi di lingua tedesca, contro le linee di nazionalità chiaramente riconoscibili del nono punto (stabilita nel trattato di Saint-Germain).", de = "Die strategische Grenze des Londoner Vertrags, mit rund 250.000 deutschsprachigen Tirolern, gegen die klar erkennbaren Nationalitätenlinien des neunten Punktes (geregelt im Vertrag von Saint-Germain)." }
+[[clause]]
+id = "brenner-language"
+issue = "adriatic"
+slot = "brenner"
+kind = "principle"
+region = "bolzano"
+signers = ["usa", "britain", "france", "italy"]
+public = { italy = -3 }
+short = { en = "A frontier along the language line at Salurn", it = "Una frontiera lungo il confine linguistico di Salorno", de = "Eine Grenze an der Sprachgrenze bei Salurn" }
+[[clause]]
+id = "scs-recognised"
+issue = "adriatic"
+slot = "scs-state"
+kind = "recognise"
+by = ["usa", "britain", "france"]
+of = "scs"
+signers = ["usa", "britain", "france", "italy"]
+public = { scs = 2, italy = -1 }
+historical = true
+short = { en = "The Kingdom of the Serbs, Croats and Slovenes recognised", it = "Il Regno dei Serbi, Croati e Sloveni riconosciuto", de = "Das Königreich der Serben, Kroaten und Slowenen anerkannt" }
+
+# ---- Shandong and China ---------------------------------------------------------------------------
+[[issue]]
+id = "shandong"
+name = { en = "Shandong", it = "Lo Shandong", de = "Shandong" }
+about = { en = "Japan took Germany's leasehold at Jiaozhou (Kiautschou) and its railway in 1914, and holds secret promises from Britain and France, and China's own agreements of 1915 and 1918. China, which declared war on Germany in 1917, wants Shandong back.", it = "Il Giappone prese nel 1914 la concessione tedesca di Jiaozhou (Kiautschou) e la sua ferrovia, e ha promesse segrete di Gran Bretagna e Francia e gli accordi con la Cina stessa del 1915 e del 1918. La Cina, che dichiarò guerra alla Germania nel 1917, rivuole lo Shandong.", de = "Japan nahm 1914 das deutsche Pachtgebiet Kiautschou und seine Bahn und hält geheime Zusagen Großbritanniens und Frankreichs sowie Chinas eigene Abkommen von 1915 und 1918. China, das Deutschland 1917 den Krieg erklärte, will Shandong zurück." }
+source = "P-SHANDONG"
+order = 9
+
+[[clause]]
+id = "shandong-japan"
+issue = "shandong"
+slot = "shandong"
+kind = "principle"
+signers = ["usa", "britain", "france", "japan"]
+public = { japan = 3, china = -5, usa = -1 }
+historical = true
+short = { en = "Germany's rights in Shandong to Japan", it = "I diritti tedeschi nello Shandong al Giappone", de = "Deutschlands Rechte in Shandong an Japan" }
+text = { en = "'Germany renounces, in favour of Japan, all her rights, title and privileges' in Shandong (art. 156); Japan promises orally to hand back sovereignty and keep the economic rights (decided on 30 April 1919).", it = "La Germania rinuncia a favore del Giappone a tutti i suoi diritti, titoli e privilegi nello Shandong (art. 156); il Giappone promette a voce di restituire la sovranità tenendo i diritti economici (deciso il 30 aprile 1919).", de = "Deutschland verzichtet zugunsten Japans auf alle seine Rechte, Titel und Privilegien in Shandong (Art. 156); Japan verspricht mündlich, die Souveränität zurückzugeben und die wirtschaftlichen Rechte zu behalten (beschlossen am 30. April 1919)." }
+[[clause]]
+id = "shandong-china"
+issue = "shandong"
+slot = "shandong"
+kind = "principle"
+signers = ["usa", "britain", "france", "japan", "china"]
+public = { china = 4, japan = -6 }
+short = { en = "Shandong returned directly to China", it = "Lo Shandong restituito direttamente alla Cina", de = "Shandong direkt an China zurück" }
+[[clause]]
+id = "shandong-league"
+issue = "shandong"
+slot = "shandong"
+kind = "principle"
+signers = ["usa", "britain", "france", "japan", "china"]
+public = { china = 1, japan = -3 }
+compromise = true
+short = { en = "Shandong held by the Five Powers, then returned to China", it = "Lo Shandong affidato alle cinque potenze, poi restituito alla Cina", de = "Shandong in der Hand der fünf Mächte, danach an China zurück" }
+[[clause]]
+id = "china-1915-void"
+issue = "shandong"
+slot = "china-1915"
+kind = "principle"
+signers = ["usa", "britain", "france", "japan", "china"]
+public = { china = 3, japan = -4 }
+short = { en = "China's agreements of 1915 with Japan annulled", it = "Gli accordi del 1915 tra Cina e Giappone annullati", de = "Chinas Abkommen von 1915 mit Japan aufgehoben" }
+text = { en = "China asked the conference to cancel the agreements imposed with the Twenty-One Demands of 1915; the Council held it outside its competence.", it = "La Cina chiese alla conferenza di annullare gli accordi imposti con le Ventuno domande del 1915; il Consiglio la ritenne fuori dalla sua competenza.", de = "China bat die Konferenz, die mit den Einundzwanzig Forderungen von 1915 erzwungenen Abkommen aufzuheben; der Rat erklärte sich für unzuständig." }
+[[clause]]
+id = "boxer-china"
+issue = "shandong"
+slot = "china-rights"
+kind = "principle"
+signers = ["usa", "britain", "france", "japan"]
+public = { china = 1 }
+historical = true
+short = { en = "Germany gives up its Boxer indemnity and concessions in China", it = "La Germania rinuncia all'indennità dei Boxer e alle concessioni in Cina", de = "Deutschland verzichtet auf die Boxer-Entschädigung und die Konzessionen in China" }
+
+# ---- Disarmament ------------------------------------------------------------------------------------
+[[issue]]
+id = "arms"
+name = { en = "Disarming Germany", it = "Il disarmo della Germania", de = "Die Entwaffnung Deutschlands" }
+about = { en = "How small an army, and raised how? Foch wants a short-service conscript army, Lloyd George a small long-service one. The navy and the air arm are to go.", it = "Quanto piccolo l'esercito, e reclutato come? Foch vuole un esercito di leva a ferma breve, Lloyd George uno piccolo di volontari a ferma lunga. La marina e l'aviazione devono sparire.", de = "Wie klein soll das Heer sein, und wie aufgestellt? Foch will ein Wehrpflichtheer mit kurzer Dienstzeit, Lloyd George ein kleines Berufsheer. Flotte und Luftwaffe sollen verschwinden." }
+source = "P-ARMS"
+order = 10
+
+[[clause]]
+id = "army-100k"
+issue = "arms"
+slot = "army"
+kind = "demilitarise"
+signers = ["usa", "britain", "france", "italy"]
+public = { france = 1, germany = -2 }
+historical = true
+short = { en = "An army of 100,000 volunteers, no conscription, no general staff", it = "Un esercito di 100.000 volontari, niente leva, niente stato maggiore", de = "Ein Heer von 100.000 Freiwilligen, keine Wehrpflicht, kein Generalstab" }
+text = { en = "The army 'must not exceed one hundred thousand men' (art. 160); 'Universal compulsory military service shall be abolished in Germany' (art. 173).", it = "L'esercito non deve superare i centomila uomini (art. 160); il servizio militare obbligatorio è abolito (art. 173).", de = "Das Heer darf hunderttausend Mann nicht übersteigen (Art. 160); die allgemeine Wehrpflicht wird in Deutschland abgeschafft (Art. 173)." }
+[[clause]]
+id = "army-200k"
+issue = "arms"
+slot = "army"
+kind = "demilitarise"
+signers = ["usa", "britain", "france", "italy"]
+public = { france = 1, britain = -1, germany = -1 }
+compromise = true
+short = { en = "A short-service conscript army of 200,000", it = "Un esercito di leva a ferma breve di 200.000 uomini", de = "Ein Wehrpflichtheer von 200.000 Mann mit kurzer Dienstzeit" }
+[[clause]]
+id = "no-airforce"
+issue = "arms"
+slot = "air"
+kind = "demilitarise"
+signers = ["usa", "britain", "france", "italy"]
+public = { germany = -1 }
+historical = true
+short = { en = "No military or naval air forces", it = "Nessuna aviazione militare o navale", de = "Keine Land- oder Marineluftstreitkräfte" }
+[[clause]]
+id = "fleet-limits"
+issue = "arms"
+slot = "fleet"
+kind = "demilitarise"
+signers = ["usa", "britain", "france", "italy", "japan"]
+public = { britain = 2, germany = -2 }
+historical = true
+short = { en = "The German fleet surrendered; six battleships and no submarines left", it = "La flotta tedesca consegnata; restano sei corazzate e nessun sommergibile", de = "Die deutsche Flotte ausgeliefert; sechs Linienschiffe, keine U-Boote" }
+[[clause]]
+id = "fleet-shared"
+issue = "arms"
+slot = "fleet"
+kind = "demilitarise"
+signers = ["usa", "britain", "france", "italy", "japan"]
+public = { france = 1, italy = 1, britain = -1, germany = -2 }
+short = { en = "The interned German fleet divided among the victors", it = "La flotta tedesca internata divisa tra i vincitori", de = "Die internierte deutsche Flotte unter den Siegern aufgeteilt" }
+text = { en = "France and Italy asked for shares of the German warships interned at Scapa Flow; Britain and the United States preferred to see them sunk. Germany is limited as in the treaty either way.", it = "Francia e Italia chiesero una parte delle navi da guerra tedesche internate a Scapa Flow; Gran Bretagna e Stati Uniti preferivano vederle affondate. In ogni caso la Germania è limitata come nel trattato.", de = "Frankreich und Italien verlangten Anteile an den in Scapa Flow internierten deutschen Kriegsschiffen; Großbritannien und die Vereinigten Staaten sahen sie lieber versenkt. Deutschland wird in jedem Fall wie im Vertrag beschränkt." }
+[[clause]]
+id = "general-disarmament"
+issue = "arms"
+slot = "general"
+kind = "principle"
+signers = ["usa", "britain", "france", "italy", "japan"]
+public = { usa = 1, france = -1, germany = 1 }
+historical = true
+short = { en = "German disarmament as the first step to a general limitation of armaments", it = "Il disarmo tedesco come primo passo verso una limitazione generale degli armamenti", de = "Deutschlands Abrüstung als erster Schritt zu einer allgemeinen Rüstungsbeschränkung" }
+text = { en = "The preamble to Part V presents the German limits as made 'to render possible the initiation of a general limitation of the armaments of all nations' (and the Covenant, art. 8). The others never disarmed as Germany read it promised.", it = "Il preambolo della parte V presenta i limiti tedeschi come il mezzo per rendere possibile l'avvio di una limitazione generale degli armamenti di tutte le nazioni (e il Patto, art. 8). Gli altri non disarmarono mai come la Germania intese promesso.", de = "Die Präambel zu Teil V stellt die deutschen Beschränkungen als Mittel dar, eine allgemeine Rüstungsbeschränkung aller Nationen einzuleiten (und die Satzung, Art. 8). Die anderen rüsteten nie so ab, wie Deutschland es als versprochen las." }
+
+# ---- Schleswig, Belgium, Austria ----------------------------------------------------------------------
+[[issue]]
+id = "borders"
+name = { en = "Schleswig, Belgium and Austria", it = "Lo Schleswig, il Belgio e l'Austria", de = "Schleswig, Belgien und Österreich" }
+about = { en = "Smaller frontiers: Denmark's old claim to Schleswig, Belgium's to Eupen and Malmedy, and the German Austrians who voted to join Germany in November 1918.", it = "Frontiere minori: l'antica pretesa danese sullo Schleswig, quella belga su Eupen e Malmedy, e gli austriaci tedeschi che nel novembre 1918 votarono per unirsi alla Germania.", de = "Kleinere Grenzen: Dänemarks alter Anspruch auf Schleswig, Belgiens auf Eupen und Malmedy, und die Deutschösterreicher, die im November 1918 für den Anschluss an Deutschland stimmten." }
+source = "P-BORDERS"
+regions = ["flensburg", "eupen", "vienna"]
+order = 11
+
+[[clause]]
+id = "schleswig-plebiscite"
+issue = "borders"
+slot = "schleswig"
+kind = "principle"
+region = "flensburg"
+signers = ["usa", "britain", "france", "italy"]
+historical = true
+compromise = true
+short = { en = "A plebiscite in two zones of Schleswig", it = "Un plebiscito in due zone dello Schleswig", de = "Eine Volksabstimmung in zwei Zonen Schleswigs" }
+text = { en = "'The frontier between Germany and Denmark shall be fixed in conformity with the wishes of the population' (art. 109): the north voted Danish in February 1920, the Flensburg zone German in March.", it = "La frontiera tra Germania e Danimarca è fissata secondo la volontà della popolazione (art. 109): il nord votò per la Danimarca nel febbraio 1920, la zona di Flensburg per la Germania in marzo.", de = "Die Grenze zwischen Deutschland und Dänemark wird nach dem Willen der Bevölkerung festgesetzt (Art. 109): der Norden stimmte im Februar 1920 für Dänemark, die Flensburger Zone im März für Deutschland." }
+[[clause]]
+id = "schleswig-three"
+issue = "borders"
+slot = "schleswig"
+kind = "principle"
+region = "flensburg"
+signers = ["usa", "britain", "france", "italy"]
+public = { germany = -1 }
+short = { en = "A plebiscite in three zones, down to the Eider", it = "Un plebiscito in tre zone, fino all'Eider", de = "Eine Abstimmung in drei Zonen, bis zur Eider" }
+[[clause]]
+id = "eupen-belgium"
+issue = "borders"
+slot = "eupen"
+kind = "cede"
+region = "eupen"
+to = "belgium"
+signers = ["usa", "britain", "france", "italy", "belgium"]
+public = { belgium = 2, germany = -1 }
+historical = true
+short = { en = "Eupen and Malmedy to Belgium, after a public register", it = "Eupen e Malmedy al Belgio, dopo un registro pubblico", de = "Eupen und Malmedy an Belgien, nach öffentlichen Listen" }
+text = { en = "Ceded to Belgium (art. 34); for six months registers at Eupen and Malmedy record who wishes to stay German, an open, unsecret consultation.", it = "Cedute al Belgio (art. 34); per sei mesi registri a Eupen e Malmedy raccolgono chi desidera restare tedesco, una consultazione pubblica e non segreta.", de = "An Belgien abgetreten (Art. 34); sechs Monate lang tragen Listen in Eupen und Malmedy ein, wer deutsch bleiben will, eine offene, nicht geheime Befragung." }
+[[clause]]
+id = "neutrality-ended"
+issue = "borders"
+slot = "neutrality"
+kind = "principle"
+signers = ["usa", "britain", "france", "italy", "belgium"]
+public = { belgium = 1 }
+historical = true
+short = { en = "The treaties of 1839 on Belgian neutrality abrogated", it = "Abrogati i trattati del 1839 sulla neutralità belga", de = "Die Verträge von 1839 über die belgische Neutralität aufgehoben" }
+[[clause]]
+id = "anschluss-banned"
+issue = "borders"
+slot = "anschluss"
+kind = "principle"
+region = "vienna"
+signers = ["usa", "britain", "france", "italy"]
+public = { france = 1, italy = 1, germany = -1 }
+historical = true
+short = { en = "Austria's independence inalienable without the League Council's consent", it = "L'indipendenza dell'Austria inalienabile senza il consenso del Consiglio della Società", de = "Österreichs Unabhängigkeit unabänderlich ohne Zustimmung des Völkerbundsrats" }
+text = { en = "Germany respects the independence of Austria, which 'shall be inalienable, except with the consent of the Council of the League of Nations' (art. 80): no union of Germany and Austria.", it = "La Germania rispetta l'indipendenza dell'Austria, che è inalienabile salvo consenso del Consiglio della Società delle Nazioni (art. 80): nessuna unione tra Germania e Austria.", de = "Deutschland achtet die Unabhängigkeit Österreichs, die ohne Zustimmung des Völkerbundsrats unabänderlich ist (Art. 80): keine Vereinigung Deutschlands mit Österreich." }
+[[clause]]
+id = "anschluss-allowed"
+issue = "borders"
+slot = "anschluss"
+kind = "principle"
+region = "vienna"
+signers = ["usa", "britain", "france", "italy"]
+public = { germany = 3, france = -4, italy = -3 }
+short = { en = "German Austria free to join Germany", it = "L'Austria tedesca libera di unirsi alla Germania", de = "Deutschösterreich darf sich Deutschland anschließen" }
+
+# ---- The Kaiser and the war criminals ---------------------------------------------------------------
+[[issue]]
+id = "trials"
+name = { en = "The Kaiser and the war criminals", it = "Il Kaiser e i criminali di guerra", de = "Der Kaiser und die Kriegsverbrecher" }
+about = { en = "The British election rang with calls to try the Kaiser, now in exile in the Netherlands. The Americans doubt a court can try a head of state; the Japanese are uneasy about it.", it = "La campagna elettorale britannica risuonò di richieste di processare il Kaiser, ora esule nei Paesi Bassi. Gli americani dubitano che un tribunale possa giudicare un capo di Stato; i giapponesi ne sono a disagio.", de = "Im britischen Wahlkampf wurde laut gefordert, den Kaiser vor Gericht zu stellen, der nun im niederländischen Exil lebt. Die Amerikaner bezweifeln, dass ein Gericht ein Staatsoberhaupt richten kann; die Japaner sind beunruhigt." }
+source = "P-TRIALS"
+order = 12
+
+[[clause]]
+id = "kaiser-trial"
+issue = "trials"
+slot = "kaiser"
+kind = "principle"
+signers = ["usa", "britain", "france", "italy", "japan"]
+public = { britain = 2, france = 1, usa = -1, germany = -2 }
+historical = true
+short = { en = "The Kaiser arraigned before an international tribunal", it = "Il Kaiser deferito a un tribunale internazionale", de = "Der Kaiser vor ein internationales Gericht gestellt" }
+text = { en = "William II is arraigned 'for a supreme offence against international morality and the sanctity of treaties' before five judges, one each from the five powers; the Netherlands is asked to surrender him (art. 227). It refused, and he was never tried.", it = "Guglielmo II è accusato di offesa suprema alla morale internazionale e alla santità dei trattati davanti a cinque giudici, uno per ciascuna delle cinque potenze; ai Paesi Bassi se ne chiede la consegna (art. 227). Rifiutarono, e non fu mai processato.", de = "Wilhelm II. wird wegen schwerster Verletzung des internationalen Sittengesetzes und der Heiligkeit der Verträge vor fünf Richter gestellt, je einen der fünf Mächte; die Niederlande werden um seine Auslieferung ersucht (Art. 227). Sie lehnten ab, und er wurde nie angeklagt." }
+[[clause]]
+id = "kaiser-none"
+issue = "trials"
+slot = "kaiser"
+kind = "principle"
+signers = ["usa", "britain", "france", "italy", "japan"]
+public = { britain = -2, france = -1 }
+compromise = true
+short = { en = "No trial of the Kaiser", it = "Nessun processo al Kaiser", de = "Kein Prozess gegen den Kaiser" }
+[[clause]]
+id = "war-criminals"
+issue = "trials"
+slot = "criminals"
+kind = "principle"
+signers = ["usa", "britain", "france", "italy", "belgium"]
+public = { france = 1, belgium = 1, germany = -2 }
+historical = true
+short = { en = "Germany hands over those accused of war crimes to Allied military tribunals", it = "La Germania consegna gli accusati di crimini di guerra ai tribunali militari alleati", de = "Deutschland liefert der Kriegsverbrechen Beschuldigte an alliierte Militärgerichte aus" }

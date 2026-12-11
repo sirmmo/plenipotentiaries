@@ -1,0 +1,250 @@
+# Places on the map: who held them in law (sovereign) and who occupied them when the conference opened
+# (January 1919), with the forces in place (game units). Coordinates from Wikipedia; sources and
+# confidence per place in DATA.md, P-REGIONS. Simplifications: a city stands for its province; the lands
+# of the fallen Habsburg monarchy (Fiume, Dalmatia, Istria, South Tyrol, German Austria) have no
+# sovereign at the table; Shandong, the German colonies and the Pacific islands are off the map.
+
+[[region]]
+id = "paris"
+name = { en = "Paris", it = "Parigi", de = "Paris" }
+lat = 48.857
+lon = 2.352
+sovereign = "france"
+value = 0
+label = "s"
+[[region]]
+id = "london"
+name = { en = "London", it = "Londra", de = "London" }
+lat = 51.507
+lon = -0.128
+sovereign = "britain"
+value = 0
+label = "n"
+[[region]]
+id = "rome"
+name = { en = "Rome", it = "Roma", de = "Rom" }
+lat = 41.893
+lon = 12.483
+sovereign = "italy"
+value = 0
+label = "s"
+[[region]]
+id = "berlin"
+name = { en = "Berlin", it = "Berlino", de = "Berlin" }
+lat = 52.520
+lon = 13.405
+sovereign = "germany"
+forces = { germany = 3 }
+value = 0
+label = "e"
+[[region]]
+id = "warsaw"
+name = { en = "Warsaw", it = "Varsavia", de = "Warschau" }
+lat = 52.230
+lon = 21.011
+sovereign = "poland"
+forces = { poland = 2 }
+value = 0
+label = "e"
+[[region]]
+id = "brussels"
+name = { en = "Brussels", it = "Bruxelles", de = "Brüssel" }
+lat = 50.847
+lon = 4.353
+sovereign = "belgium"
+value = 0
+label = "w"
+[[region]]
+id = "belgrade"
+name = { en = "Belgrade", it = "Belgrado", de = "Belgrad" }
+lat = 44.817
+lon = 20.457
+sovereign = "scs"
+value = 0
+label = "s"
+[[region]]
+id = "strasbourg"
+name = { en = "Alsace-Lorraine", it = "Alsazia-Lorena", de = "Elsass-Lothringen" }
+lat = 48.573
+lon = 7.752
+sovereign = "germany"
+occupier = "france"
+forces = { france = 3 }
+front = "rhine"
+value = 4
+label = "s"
+[[region]]
+id = "saar"
+name = { en = "The Saar", it = "La Saar", de = "Das Saargebiet" }
+lat = 49.234
+lon = 6.997
+sovereign = "germany"
+occupier = "france"
+forces = { france = 1 }
+front = "rhine"
+value = 2
+label = "w"
+[[region]]
+id = "cologne"
+name = { en = "Cologne and the lower Rhine", it = "Colonia e il basso Reno", de = "Köln und der Niederrhein" }
+lat = 50.937
+lon = 6.960
+sovereign = "germany"
+occupier = "britain"
+forces = { britain = 2 }
+front = "rhine"
+value = 2
+label = "e"
+[[region]]
+id = "koblenz"
+name = { en = "Koblenz", it = "Coblenza", de = "Koblenz" }
+lat = 50.356
+lon = 7.594
+sovereign = "germany"
+occupier = "usa"
+forces = { usa = 2 }
+front = "rhine"
+value = 1
+label = "e"
+[[region]]
+id = "mainz"
+name = { en = "Mainz and the Palatinate", it = "Magonza e il Palatinato", de = "Mainz und die Pfalz" }
+lat = 49.999
+lon = 8.274
+sovereign = "germany"
+occupier = "france"
+forces = { france = 2 }
+front = "rhine"
+value = 2
+label = "e"
+[[region]]
+id = "eupen"
+name = { en = "Eupen and Malmedy", it = "Eupen e Malmedy", de = "Eupen und Malmedy" }
+lat = 50.630
+lon = 6.030
+sovereign = "germany"
+occupier = "belgium"
+forces = { belgium = 1 }
+front = "rhine"
+value = 1
+label = "w"
+[[region]]
+id = "flensburg"
+name = { en = "Northern Schleswig", it = "Schleswig settentrionale", de = "Nordschleswig" }
+lat = 54.793
+lon = 9.447
+sovereign = "germany"
+value = 1
+label = "n"
+[[region]]
+id = "danzig"
+name = { en = "Danzig", it = "Danzica", de = "Danzig" }
+lat = 54.352
+lon = 18.646
+sovereign = "germany"
+forces = { germany = 1 }
+value = 2
+label = "n"
+[[region]]
+id = "bromberg"
+name = { en = "West Prussia", it = "Prussia occidentale", de = "Westpreußen" }
+lat = 53.123
+lon = 18.008
+sovereign = "germany"
+forces = { germany = 1 }
+front = "posen"
+value = 3
+label = "w"
+[[region]]
+id = "posen"
+name = { en = "Posen", it = "Poznań", de = "Posen" }
+lat = 52.408
+lon = 16.934
+sovereign = "germany"
+occupier = "poland"
+forces = { poland = 2, germany = 1 }
+front = "posen"
+value = 2
+label = "s"
+[[region]]
+id = "kattowitz"
+name = { en = "Upper Silesia", it = "Alta Slesia", de = "Oberschlesien" }
+lat = 50.264
+lon = 19.024
+sovereign = "germany"
+forces = { germany = 2 }
+front = "posen"
+value = 3
+label = "e"
+[[region]]
+id = "memel"
+name = { en = "Memel", it = "Memel", de = "Memel" }
+lat = 55.703
+lon = 21.144
+sovereign = "germany"
+value = 1
+label = "w"
+[[region]]
+id = "vienna"
+name = { en = "German Austria", it = "Austria tedesca", de = "Deutschösterreich" }
+lat = 48.208
+lon = 16.372
+value = 0
+label = "s"
+[[region]]
+id = "bolzano"
+name = { en = "South Tyrol", it = "Alto Adige", de = "Südtirol" }
+lat = 46.498
+lon = 11.355
+occupier = "italy"
+forces = { italy = 1 }
+value = 1
+label = "n"
+[[region]]
+id = "trieste"
+name = { en = "Trieste and Istria", it = "Trieste e l'Istria", de = "Triest und Istrien" }
+lat = 45.650
+lon = 13.777
+occupier = "italy"
+forces = { italy = 2 }
+front = "adriatic"
+value = 2
+label = "w"
+[[region]]
+id = "fiume"
+name = { en = "Fiume", it = "Fiume", de = "Fiume" }
+lat = 45.327
+lon = 14.442
+occupier = "italy"
+forces = { italy = 2, scs = 1 }
+front = "adriatic"
+value = 2
+label = "e"
+[[region]]
+id = "zara"
+name = { en = "Northern Dalmatia", it = "Dalmazia settentrionale", de = "Norddalmatien" }
+lat = 44.119
+lon = 15.231
+occupier = "italy"
+forces = { italy = 1, scs = 1 }
+front = "adriatic"
+value = 2
+label = "w"
+
+# The armistice line on the Rhine: a war would resume there if the armistice broke down.
+[[front]]
+id = "rhine"
+name = { en = "The Rhine", it = "Il Reno", de = "Der Rhein" }
+sides = [["germany"], ["france", "britain", "usa", "belgium"]]
+active = false
+# The Greater Poland Uprising (from 27 December 1918) until the armistice of Trier (16 February 1919).
+[[front]]
+id = "posen"
+name = { en = "Posen and West Prussia", it = "Poznań e la Prussia occidentale", de = "Posen und Westpreußen" }
+sides = [["germany"], ["poland"]]
+# Italian and Yugoslav troops face each other on the Adriatic.
+[[front]]
+id = "adriatic"
+name = { en = "The Adriatic", it = "L'Adriatico", de = "Die Adria" }
+sides = [["italy"], ["scs"]]
+active = false

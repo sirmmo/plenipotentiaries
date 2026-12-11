@@ -1,0 +1,154 @@
+# The powers of the Paris Peace Conference. The five "Principal Allied and Associated Powers" are the
+# players; Poland, the Kingdom of the Serbs, Croats and Slovenes and China may be played at tables of
+# 6 to 8; Belgium is a bot. Germany is not at the table (seated = false): it receives the treaty at
+# the end and accepts or refuses it. Envoys and dates: DATA.md, P-POWERS. Money, opinion and forces
+# are game numbers, not historical figures.
+
+[[power]]
+id = "usa"
+name = { en = "The United States", it = "Stati Uniti", de = "Vereinigte Staaten" }
+adjective = { en = "American", it = "americano", de = "amerikanisch" }
+envoy = { en = "President Wilson", it = "il presidente Wilson", de = "Präsident Wilson" }
+envoys = { en = "Woodrow Wilson in person (away in Washington from mid-February to mid-March 1919); Colonel Edward House; Robert Lansing, Secretary of State; Henry White; General Tasker Bliss", it = "Woodrow Wilson in persona (a Washington da metà febbraio a metà marzo 1919); il colonnello Edward House; Robert Lansing, segretario di Stato; Henry White; il generale Tasker Bliss", de = "Woodrow Wilson persönlich (von Mitte Februar bis Mitte März 1919 in Washington); Oberst Edward House; Außenminister Robert Lansing; Henry White; General Tasker Bliss" }
+title = { en = "President of the United States", it = "Presidente degli Stati Uniti", de = "Präsident der Vereinigten Staaten" }
+colour = "#2f5d7c"
+rank = 1
+money = 60
+opinion = 50
+claims = ["covenant", "mandates", "monroe-doctrine", "fiume-free", "general-disarmament"]
+persona = { en = "A professor turned president: high-minded, lecturing, sure of his principles and of the peoples behind him; will bend on details to save the League, which he puts above everything; stiff and stubborn when crossed; his Senate and a Republican Congress watch from home.", it = "Un professore diventato presidente: elevato nei toni, didascalico, sicuro dei suoi principi e dei popoli che crede lo seguano; cede sui dettagli pur di salvare la Società delle Nazioni, che mette sopra ogni cosa; rigido e ostinato se contraddetto; da casa lo osservano il Senato e un Congresso repubblicano.", de = "Ein Professor, der Präsident wurde: hochgesinnt, belehrend, seiner Grundsätze und der Völker hinter ihm sicher; gibt in Einzelheiten nach, um den Völkerbund zu retten, den er über alles stellt; steif und starrsinnig, wenn man ihm widerspricht; zu Hause beobachten ihn der Senat und ein republikanischer Kongress." }
+source = "P-POWERS"
+
+[[power]]
+id = "britain"
+name = { en = "The British Empire", it = "Impero britannico", de = "Britisches Weltreich" }
+adjective = { en = "British", it = "britannico", de = "britisch" }
+envoy = { en = "Mr Lloyd George", it = "Lloyd George", de = "Lloyd George" }
+envoys = { en = "David Lloyd George, Prime Minister; Arthur Balfour, Foreign Secretary; Bonar Law and Lord Milner; the Dominions' own delegates, among them Hughes (Australia), Smuts and Botha (South Africa), Borden (Canada), Massey (New Zealand)", it = "David Lloyd George, primo ministro; Arthur Balfour, ministro degli esteri; Bonar Law e lord Milner; i delegati dei dominions, tra cui Hughes (Australia), Smuts e Botha (Sudafrica), Borden (Canada), Massey (Nuova Zelanda)", de = "David Lloyd George, Premierminister; Außenminister Arthur Balfour; Bonar Law und Lord Milner; die eigenen Delegierten der Dominions, darunter Hughes (Australien), Smuts und Botha (Südafrika), Borden (Kanada), Massey (Neuseeland)" }
+title = { en = "Prime Minister", it = "Primo ministro", de = "Premierminister" }
+colour = "#a23b3b"
+rank = 2
+money = 45
+opinion = 60
+claims = ["fleet-limits", "rep-pensions", "colonies-annexed", "kaiser-trial", "danzig-free"]
+persona = { en = "Quick, charming, a brilliant improviser who changes position when the wind changes; elected in December on promises to make Germany pay, he fears a peace so harsh that Germany turns Bolshevik; wants the German fleet gone and the Dominions satisfied.", it = "Rapido, seducente, brillante improvvisatore che cambia posizione col vento; eletto a dicembre promettendo di far pagare la Germania, teme una pace così dura da spingerla al bolscevismo; vuole sparita la flotta tedesca e soddisfatti i dominions.", de = "Schnell, charmant, ein glänzender Improvisator, der die Haltung wechselt, wenn der Wind dreht; im Dezember mit dem Versprechen gewählt, Deutschland zahlen zu lassen, fürchtet er einen so harten Frieden, dass Deutschland bolschewistisch wird; will die deutsche Flotte beseitigt und die Dominions zufrieden sehen." }
+source = "P-POWERS"
+
+[[power]]
+id = "france"
+name = { en = "France", it = "Francia", de = "Frankreich" }
+adjective = { en = "French", it = "francese", de = "französisch" }
+envoy = { en = "Monsieur Clemenceau", it = "Clemenceau", de = "Clemenceau" }
+envoys = { en = "Georges Clemenceau, Prime Minister and president of the conference; Stéphen Pichon, foreign minister; André Tardieu, his chief negotiator; Marshal Foch on the military terms", it = "Georges Clemenceau, presidente del Consiglio e presidente della conferenza; Stéphen Pichon, ministro degli esteri; André Tardieu, suo negoziatore principale; il maresciallo Foch per le clausole militari", de = "Georges Clemenceau, Ministerpräsident und Präsident der Konferenz; Außenminister Stéphen Pichon; André Tardieu, sein wichtigster Unterhändler; Marschall Foch für die militärischen Bestimmungen" }
+title = { en = "President of the Council of Ministers", it = "Presidente del Consiglio dei ministri", de = "Präsident des Ministerrats" }
+colour = "#3f5fa8"
+rank = 3
+money = 35
+opinion = 60
+claims = ["alsace-france", "rhine-buffer", "saar-annex", "rep-full", "guarantee-treaty"]
+persona = { en = "The old 'Tiger': sardonic, tireless, a realist who has seen Germany invade France twice; wants security above all, on the Rhine and in guarantees, and reparation for a devastated north; scornful of grand principles, but will trade a buffer state for a solid alliance.", it = "La vecchia 'Tigre': sardonico, instancabile, un realista che ha visto la Germania invadere due volte la Francia; vuole sicurezza sopra ogni cosa, sul Reno e nelle garanzie, e riparazioni per un nord devastato; sprezzante dei grandi principi, ma scambierebbe uno Stato cuscinetto con un'alleanza solida.", de = "Der alte 'Tiger': sarkastisch, unermüdlich, ein Realist, der Deutschland zweimal in Frankreich hat einfallen sehen; will vor allem Sicherheit, am Rhein und in Garantien, und Wiedergutmachung für einen verwüsteten Norden; verachtet große Prinzipien, würde aber einen Pufferstaat gegen ein festes Bündnis tauschen." }
+source = "P-POWERS"
+
+[[power]]
+id = "italy"
+name = { en = "Italy", it = "Italia", de = "Italien" }
+adjective = { en = "Italian", it = "italiano", de = "italienisch" }
+envoy = { en = "Signor Orlando", it = "Orlando", de = "Orlando" }
+envoys = { en = "Vittorio Emanuele Orlando, Prime Minister; Sidney Sonnino, foreign minister and the author of the Treaty of London of 1915", it = "Vittorio Emanuele Orlando, presidente del Consiglio; Sidney Sonnino, ministro degli esteri e artefice del Patto di Londra del 1915", de = "Vittorio Emanuele Orlando, Ministerpräsident; Sidney Sonnino, Außenminister und Urheber des Londoner Vertrags von 1915" }
+title = { en = "President of the Council of Ministers", it = "Presidente del Consiglio dei ministri", de = "Präsident des Ministerrats" }
+colour = "#3f7f4f"
+rank = 4
+money = 20
+opinion = 55
+claims = ["fiume-italy", "dalmatia-london", "brenner-italy", "istria-italy"]
+persona = { en = "Two men in one delegation: Orlando warm, eloquent, conciliatory, speaking little English; Sonnino stern, unbending, holding the others to the letter of the Treaty of London. Both know that the crowds at home want Fiume as well.", it = "Due uomini in una delegazione: Orlando caloroso, eloquente, conciliante, che parla poco l'inglese; Sonnino severo, inflessibile, che inchioda gli altri alla lettera del Patto di Londra. Entrambi sanno che le piazze in patria vogliono anche Fiume.", de = "Zwei Männer in einer Delegation: Orlando warmherzig, beredt, versöhnlich, kaum des Englischen mächtig; Sonnino streng, unbeugsam, der die anderen auf den Buchstaben des Londoner Vertrags festnagelt. Beide wissen, dass die Menge zu Hause auch Fiume will." }
+source = "P-POWERS"
+
+[[power]]
+id = "japan"
+name = { en = "Japan", it = "Giappone", de = "Japan" }
+adjective = { en = "Japanese", it = "giapponese", de = "japanisch" }
+envoy = { en = "Marquis Saionji", it = "il marchese Saionji", de = "Marquis Saionji" }
+envoys = { en = "Saionji Kinmochi, head of the delegation; Baron Makino Nobuaki, who spoke for Japan in the commissions; Viscount Chinda Sutemi, ambassador in London", it = "Saionji Kinmochi, capo della delegazione; il barone Makino Nobuaki, che parlò per il Giappone nelle commissioni; il visconte Chinda Sutemi, ambasciatore a Londra", de = "Saionji Kinmochi, Leiter der Delegation; Baron Makino Nobuaki, der Japan in den Kommissionen vertrat; Vicomte Chinda Sutemi, Botschafter in London" }
+title = { en = "Plenipotentiary of the Emperor of Japan", it = "Plenipotenziario dell'imperatore del Giappone", de = "Bevollmächtigter des Kaisers von Japan" }
+colour = "#b5652f"
+rank = 5
+money = 30
+opinion = 50
+claims = ["shandong-japan", "japan-pacific", "racial-equality"]
+persona = { en = "Courteous, reserved and precise; speaks little on European questions and firmly on Asian ones; wants to be treated as an equal among the great powers, keep what Japan took from Germany in Shandong and the Pacific, and see the equality of nations written into the Covenant.", it = "Cortese, riservato e preciso; parla poco delle questioni europee e con fermezza di quelle asiatiche; vuole essere trattato da pari tra le grandi potenze, tenere ciò che il Giappone tolse alla Germania nello Shandong e nel Pacifico, e vedere l'eguaglianza delle nazioni scritta nel Patto.", de = "Höflich, zurückhaltend und genau; spricht wenig zu europäischen Fragen und bestimmt zu asiatischen; will als Gleicher unter den Großmächten behandelt werden, behalten, was Japan Deutschland in Shandong und im Pazifik genommen hat, und die Gleichheit der Nationen in der Satzung festgeschrieben sehen." }
+source = "P-POWERS"
+
+# ---- Not at the table ---------------------------------------------------------------------------
+[[power]]
+id = "germany"
+name = { en = "Germany", it = "Germania", de = "Deutschland" }
+adjective = { en = "German", it = "tedesco", de = "deutsch" }
+envoy = { en = "Count Brockdorff-Rantzau", it = "il conte Brockdorff-Rantzau", de = "Graf Brockdorff-Rantzau" }
+envoys = { en = "Ulrich von Brockdorff-Rantzau, foreign minister, head of the delegation summoned to Versailles in late April to receive the terms; the treaty was signed for Germany by Hermann Müller and Johannes Bell", it = "Ulrich von Brockdorff-Rantzau, ministro degli esteri, a capo della delegazione convocata a Versailles a fine aprile per ricevere le condizioni; il trattato fu firmato per la Germania da Hermann Müller e Johannes Bell", de = "Ulrich von Brockdorff-Rantzau, Außenminister, Leiter der Ende April nach Versailles bestellten Delegation, die die Bedingungen entgegennehmen sollte; unterzeichnet haben für Deutschland Hermann Müller und Johannes Bell" }
+title = { en = "Foreign Minister of the German Reich", it = "Ministro degli esteri del Reich tedesco", de = "Reichsminister des Auswärtigen" }
+colour = "#5a5a5a"
+rank = 9
+seated = false
+tolerance = 22
+defiance = 0.5
+capital = "berlin"
+persona = { en = "Proud, cold and correct; the new republic's envoy, convinced that Germany laid down its arms on the basis of the Fourteen Points and that the terms betray them.", it = "Orgoglioso, freddo e corretto; l'inviato della nuova repubblica, convinto che la Germania abbia deposto le armi sulla base dei Quattordici punti e che le condizioni li tradiscano.", de = "Stolz, kühl und korrekt; der Gesandte der neuen Republik, überzeugt, dass Deutschland die Waffen auf der Grundlage der Vierzehn Punkte niedergelegt hat und dass die Bedingungen sie verraten." }
+note = { en = "Not admitted to the negotiations: the draft treaty was handed to the German delegation on 7 May 1919, its written objections were answered with an ultimatum on 16 June, and the National Assembly voted to sign on 22–23 June.", it = "Non ammessa ai negoziati: la bozza fu consegnata alla delegazione tedesca il 7 maggio 1919, le sue obiezioni scritte ebbero in risposta un ultimatum il 16 giugno, e l'Assemblea nazionale votò di firmare il 22–23 giugno.", de = "Zu den Verhandlungen nicht zugelassen: Der Vertragsentwurf wurde der deutschen Delegation am 7. Mai 1919 übergeben, ihre schriftlichen Einwände am 16. Juni mit einem Ultimatum beantwortet, und die Nationalversammlung stimmte am 22./23. Juni der Unterzeichnung zu." }
+source = "P-GERMANY"
+
+# ---- The lesser states (Poland, the SHS Kingdom and China may be played; Belgium is a bot) ----
+[[power]]
+id = "poland"
+name = { en = "Poland", it = "Polonia", de = "Polen" }
+envoy = { en = "Roman Dmowski and Ignacy Paderewski", it = "Roman Dmowski e Ignacy Paderewski", de = "Roman Dmowski und Ignacy Paderewski" }
+colour = "#c0506a"
+major = false
+playable = true
+rank = 10
+money = 12
+capital = "warsaw"
+claims = ["danzig-poland", "corridor-wide", "silesia-poland", "posen-poland"]
+persona = { en = "Dmowski argues from history and maps, at length and with hard nationalism; Paderewski, the famous pianist, charms; both want Poland strong, with Danzig and a wide road to the sea.", it = "Dmowski argomenta con la storia e le carte, a lungo e con un nazionalismo duro; Paderewski, il celebre pianista, incanta; entrambi vogliono una Polonia forte, con Danzica e un'ampia via al mare.", de = "Dmowski argumentiert mit Geschichte und Karten, ausführlich und hart nationalistisch; Paderewski, der berühmte Pianist, bezaubert; beide wollen ein starkes Polen, mit Danzig und einem breiten Weg zum Meer." }
+source = "P-POLAND"
+
+[[power]]
+id = "scs"
+name = { en = "The Kingdom of the Serbs, Croats and Slovenes", it = "Regno dei Serbi, Croati e Sloveni", de = "Königreich der Serben, Kroaten und Slowenen" }
+envoy = { en = "Nikola Pašić and Ante Trumbić", it = "Nikola Pašić e Ante Trumbić", de = "Nikola Pašić und Ante Trumbić" }
+colour = "#5f86a8"
+major = false
+playable = true
+rank = 11
+money = 10
+capital = "belgrade"
+claims = ["fiume-scs", "dalmatia-zara", "scs-recognised"]
+persona = { en = "An old Serbian statesman and a Croat lawyer from Dalmatia, not always of one mind; they count on Wilson against Italy's claims on the Adriatic coast.", it = "Un vecchio statista serbo e un avvocato croato dalmata, non sempre concordi; contano su Wilson contro le pretese italiane sulla costa adriatica.", de = "Ein alter serbischer Staatsmann und ein kroatischer Anwalt aus Dalmatien, nicht immer einer Meinung; sie zählen auf Wilson gegen Italiens Ansprüche an der Adriaküste." }
+note = { en = "Seated at the conference as Serbia; the Allies recognised the new kingdom only during 1919.", it = "Sedeva alla conferenza come Serbia; gli Alleati riconobbero il nuovo regno solo nel corso del 1919.", de = "Saß auf der Konferenz als Serbien; die Alliierten erkannten das neue Königreich erst im Lauf des Jahres 1919 an." }
+source = "P-ADRIATIC"
+
+[[power]]
+id = "china"
+name = { en = "China", it = "Cina", de = "China" }
+envoy = { en = "Lu Zhengxiang and Wellington Koo", it = "Lu Zhengxiang e Wellington Koo", de = "Lu Zhengxiang und Wellington Koo" }
+colour = "#c9a227"
+major = false
+playable = true
+rank = 12
+money = 8
+claims = ["shandong-china", "china-1915-void"]
+persona = { en = "The young Koo, Columbia-trained and eloquent, argues China's case in perfect English: Shandong is Chinese, the birthplace of Confucius, and China too declared war on Germany.", it = "Il giovane Koo, formato alla Columbia ed eloquente, perora la causa cinese in un inglese perfetto: lo Shandong è cinese, la terra di Confucio, e anche la Cina ha dichiarato guerra alla Germania.", de = "Der junge Koo, an der Columbia ausgebildet und beredt, vertritt Chinas Sache in vollendetem Englisch: Shandong ist chinesisch, die Heimat des Konfuzius, und auch China hat Deutschland den Krieg erklärt." }
+source = "P-SHANDONG"
+
+[[power]]
+id = "belgium"
+name = { en = "Belgium", it = "Belgio", de = "Belgien" }
+envoy = { en = "Paul Hymans", it = "Paul Hymans", de = "Paul Hymans" }
+colour = "#8a6d3a"
+major = false
+rank = 13
+money = 10
+capital = "brussels"
+claims = ["belgian-priority", "eupen-belgium"]
+persona = { en = "The invaded neutral: insistent on priority in reparations and on the end of a neutrality that did not protect it.", it = "Il neutrale invaso: insiste sulla priorità nelle riparazioni e sulla fine di una neutralità che non lo protesse.", de = "Der überfallene Neutrale: besteht auf Vorrang bei den Reparationen und auf dem Ende einer Neutralität, die ihn nicht geschützt hat." }
+source = "P-BELGIUM"

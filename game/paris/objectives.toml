@@ -1,0 +1,697 @@
+# Each power's objectives: its secret instructions. A hand is the power's fixed (historical) aims plus
+# `draw` more drawn by weight from its pool. `forms` are the clauses that achieve an objective (with
+# partial shares); `avoid` the clauses that spoil it; `measure = "peace"` is the share of great powers
+# (Germany included) the treaty does not humiliate. Germany, not at the table, has no objectives.
+# Sources: DATA.md, the `source` key's section. No objective rewards the rejection of the racial
+# equality proposal, and none asks for anything to be done to the mandates' peoples (P-COLONIES).
+
+# ---- The United States (Wilson) --------------------------------------------------------------------
+[[objective]]
+id = "usa-covenant"
+power = "usa"
+kind = "principle"
+weight = 18
+fixed = true
+name = { en = "The League written into the treaty", it = "La Società scritta nel trattato", de = "Der Völkerbund im Vertrag" }
+forms = [{ clause = "covenant", share = 1 }, { clause = "league-army", share = 0.6 }, { clause = "covenant-separate", share = 0.25 }]
+source = "P-LEAGUE"
+[[objective]]
+id = "usa-just-peace"
+power = "usa"
+kind = "principle"
+weight = 10
+fixed = true
+measure = "peace"
+name = { en = "A peace the defeated can live with", it = "Una pace con cui gli sconfitti possano vivere", de = "Ein Frieden, mit dem die Besiegten leben können" }
+hint = { en = "Counts the great powers, Germany included, that the treaty does not humiliate.", it = "Conta le grandi potenze, Germania compresa, che il trattato non umilia.", de = "Zählt die Großmächte, Deutschland eingeschlossen, die der Vertrag nicht demütigt." }
+avoid = [{ clause = "rep-full", share = 0.5 }, { clause = "rhine-buffer", share = 0.5 }]
+source = "P-DURABLE"
+[[objective]]
+id = "usa-mandates"
+power = "usa"
+kind = "principle"
+weight = 9
+draw = 2
+name = { en = "No annexations: the colonies as mandates", it = "Nessuna annessione: le colonie come mandati", de = "Keine Annexionen: die Kolonien als Mandate" }
+forms = [{ clause = "mandates" }]
+avoid = [{ clause = "colonies-annexed" }]
+source = "P-COLONIES"
+[[objective]]
+id = "usa-monroe"
+power = "usa"
+kind = "principle"
+weight = 6
+draw = 1
+forms = [{ clause = "monroe-doctrine" }]
+source = "P-LEAGUE"
+[[objective]]
+id = "usa-fiume"
+power = "usa"
+kind = "principle"
+weight = 8
+draw = 2
+name = { en = "Fiume not Italian", it = "Fiume non italiana", de = "Fiume nicht italienisch" }
+forms = [{ clause = "fiume-free", share = 1 }, { clause = "fiume-scs", share = 0.8 }]
+avoid = [{ clause = "fiume-italy" }]
+source = "P-ADRIATIC"
+[[objective]]
+id = "usa-sea"
+power = "usa"
+kind = "principle"
+weight = 7
+draw = 1
+name = { en = "Poland's free and secure access to the sea", it = "Un accesso libero e sicuro della Polonia al mare", de = "Polens freier und sicherer Zugang zum Meer" }
+forms = [{ clause = "corridor-poland", share = 1 }, { clause = "corridor-wide", share = 0.8 }, { clause = "corridor-none", share = 0.3 }]
+source = "P-POLAND"
+[[objective]]
+id = "usa-no-buffer"
+power = "usa"
+kind = "principle"
+weight = 7
+draw = 1.5
+name = { en = "No new Alsace-Lorraine on the Rhine", it = "Nessuna nuova Alsazia-Lorena sul Reno", de = "Kein neues Elsass-Lothringen am Rhein" }
+forms = [{ clause = "rhine-occupation", share = 1 }, { clause = "rhine-short", share = 1 }]
+avoid = [{ clause = "rhine-buffer" }, { clause = "saar-annex", share = 0.6 }]
+source = "P-RHINE"
+[[objective]]
+id = "usa-fixed-sum"
+power = "usa"
+kind = "indemnity"
+weight = 7
+draw = 1
+name = { en = "Reparations Germany can pay", it = "Riparazioni che la Germania possa pagare", de = "Reparationen, die Deutschland zahlen kann" }
+forms = [{ clause = "rep-fixed", share = 1 }, { clause = "rep-commission", share = 0.5 }]
+avoid = [{ clause = "rep-full" }]
+source = "P-REPARATIONS"
+[[objective]]
+id = "usa-disarm"
+power = "usa"
+kind = "principle"
+weight = 5
+draw = 1
+forms = [{ clause = "general-disarmament" }]
+source = "P-ARMS"
+[[objective]]
+id = "usa-civilian"
+power = "usa"
+kind = "principle"
+weight = 5
+draw = 1
+name = { en = "Keep to the pre-armistice terms", it = "Restare fedeli ai patti pre-armistizio", de = "Bei den Vorwaffenstillstandsbedingungen bleiben" }
+forms = [{ clause = "liability-civilian", share = 1 }, { clause = "art231", share = 0.5 }]
+avoid = [{ clause = "rep-pensions", share = 0.5 }]
+source = "P-REPARATIONS"
+[[objective]]
+id = "usa-china"
+power = "usa"
+kind = "principle"
+weight = 6
+fixed = true
+name = { en = "Do not hand Shandong to Japan outright", it = "Non consegnare senz'altro lo Shandong al Giappone", de = "Shandong nicht einfach Japan überlassen" }
+forms = [{ clause = "shandong-league", share = 1 }, { clause = "shandong-china", share = 1 }]
+avoid = [{ clause = "shandong-japan", share = 0.5 }]
+source = "P-SHANDONG"
+[[objective]]
+id = "usa-plebiscites"
+power = "usa"
+kind = "principle"
+weight = 4
+draw = 1
+name = { en = "Let the people of Schleswig choose", it = "Lasciare scegliere la gente dello Schleswig", de = "Die Menschen in Schleswig entscheiden lassen" }
+forms = [{ clause = "schleswig-plebiscite", share = 1 }, { clause = "schleswig-three", share = 0.8 }]
+source = "P-BORDERS"
+[[objective]]
+id = "usa-scs"
+power = "usa"
+kind = "principle"
+weight = 4
+draw = 0.5
+forms = [{ clause = "scs-recognised" }]
+source = "P-ADRIATIC"
+
+# ---- The British Empire (Lloyd George) -------------------------------------------------------------
+[[objective]]
+id = "bri-fleet"
+power = "britain"
+kind = "security"
+weight = 10
+fixed = true
+name = { en = "The German fleet gone", it = "Via la flotta tedesca", de = "Die deutsche Flotte beseitigt" }
+forms = [{ clause = "fleet-limits", share = 1 }, { clause = "fleet-shared", share = 0.4 }]
+source = "P-ARMS"
+[[objective]]
+id = "bri-pay"
+power = "britain"
+kind = "indemnity"
+weight = 13
+fixed = true
+name = { en = "Make Germany pay, with a fair share for Britain", it = "Far pagare la Germania, con una giusta quota per la Gran Bretagna", de = "Deutschland zahlen lassen, mit einem gerechten Anteil für Großbritannien" }
+forms = [{ clause = "rep-full", share = 1 }, { clause = "rep-pensions", share = 0.7 }]
+source = "P-REPARATIONS"
+[[objective]]
+id = "bri-dominions"
+power = "britain"
+kind = "territory"
+weight = 12
+fixed = true
+name = { en = "The Dominions keep the colonies they took", it = "I dominions tengono le colonie che presero", de = "Die Dominions behalten die eroberten Kolonien" }
+forms = [{ clause = "colonies-annexed", share = 1 }, { clause = "mandates", share = 0.6 }]
+source = "P-COLONIES"
+[[objective]]
+id = "bri-fontainebleau"
+power = "britain"
+kind = "security"
+weight = 10
+draw = 2
+measure = "peace"
+name = { en = "No peace that drives Germany to Bolshevism", it = "Nessuna pace che spinga la Germania al bolscevismo", de = "Kein Frieden, der Deutschland in den Bolschewismus treibt" }
+hint = { en = "Lloyd George's memorandum of 25 March 1919: counts the great powers the treaty does not humiliate.", it = "Il memorandum di Lloyd George del 25 marzo 1919: conta le grandi potenze che il trattato non umilia.", de = "Lloyd Georges Denkschrift vom 25. März 1919: zählt die Großmächte, die der Vertrag nicht demütigt." }
+avoid = [{ clause = "danzig-poland", share = 0.5 }, { clause = "silesia-poland", share = 0.5 }, { clause = "corridor-wide", share = 0.5 }]
+source = "P-DURABLE"
+[[objective]]
+id = "bri-danzig"
+power = "britain"
+kind = "principle"
+weight = 8
+draw = 2
+name = { en = "No German city handed to Poland", it = "Nessuna città tedesca consegnata alla Polonia", de = "Keine deutsche Stadt an Polen" }
+forms = [{ clause = "danzig-free", share = 1 }, { clause = "danzig-germany", share = 0.8 }]
+avoid = [{ clause = "danzig-poland" }, { clause = "corridor-wide", share = 0.5 }]
+source = "P-POLAND"
+[[objective]]
+id = "bri-silesia"
+power = "britain"
+kind = "principle"
+weight = 6
+draw = 1
+forms = [{ clause = "silesia-plebiscite", share = 1 }, { clause = "silesia-germany", share = 0.6 }]
+avoid = [{ clause = "silesia-poland" }]
+source = "P-POLAND"
+[[objective]]
+id = "bri-kaiser"
+power = "britain"
+kind = "prestige"
+weight = 6
+draw = 1.5
+forms = [{ clause = "kaiser-trial" }]
+source = "P-TRIALS"
+[[objective]]
+id = "bri-no-buffer"
+power = "britain"
+kind = "security"
+weight = 7
+draw = 1.5
+name = { en = "A short occupation, no Rhenish buffer state", it = "Un'occupazione breve, nessuno Stato cuscinetto renano", de = "Eine kurze Besetzung, kein rheinischer Pufferstaat" }
+forms = [{ clause = "rhine-short", share = 1 }, { clause = "rhine-occupation", share = 0.6 }]
+avoid = [{ clause = "rhine-buffer" }]
+source = "P-RHINE"
+[[objective]]
+id = "bri-guarantee"
+power = "britain"
+kind = "guarantee"
+weight = 5
+draw = 1
+forms = [{ clause = "guarantee-treaty" }]
+source = "P-RHINE"
+[[objective]]
+id = "bri-army"
+power = "britain"
+kind = "security"
+weight = 5
+draw = 1
+name = { en = "A small professional German army, not a conscript one", it = "Un piccolo esercito tedesco di professione, non di leva", de = "Ein kleines deutsches Berufsheer, kein Wehrpflichtheer" }
+forms = [{ clause = "army-100k" }]
+source = "P-ARMS"
+[[objective]]
+id = "bri-ilo"
+power = "britain"
+kind = "principle"
+weight = 3
+draw = 0.5
+forms = [{ clause = "ilo" }]
+source = "P-LEAGUE"
+
+# ---- France (Clemenceau) ---------------------------------------------------------------------------
+[[objective]]
+id = "fra-alsace"
+power = "france"
+kind = "territory"
+weight = 14
+fixed = true
+forms = [{ clause = "alsace-france" }]
+source = "P-WEST"
+[[objective]]
+id = "fra-rhine"
+power = "france"
+kind = "security"
+weight = 16
+fixed = true
+name = { en = "Security on the Rhine", it = "Sicurezza sul Reno", de = "Sicherheit am Rhein" }
+forms = [{ clause = "rhine-buffer", share = 1 }, { clause = "rhine-occupation", share = 0.65 }, { clause = "rhine-short", share = 0.2 }]
+source = "P-RHINE"
+[[objective]]
+id = "fra-reparations"
+power = "france"
+kind = "indemnity"
+weight = 13
+fixed = true
+name = { en = "Germany pays for the devastated regions", it = "La Germania paga per le regioni devastate", de = "Deutschland zahlt für die verwüsteten Gebiete" }
+forms = [{ clause = "rep-full", share = 1 }, { clause = "rep-commission", share = 0.75 }, { clause = "rep-fixed", share = 0.35 }]
+source = "P-REPARATIONS"
+[[objective]]
+id = "fra-saar"
+power = "france"
+kind = "territory"
+weight = 9
+draw = 3
+name = { en = "The coal of the Saar", it = "Il carbone della Saar", de = "Die Kohle der Saar" }
+forms = [{ clause = "saar-annex", share = 1 }, { clause = "saar-league", share = 0.75 }, { clause = "saar-mines", share = 0.4 }]
+source = "P-WEST"
+[[objective]]
+id = "fra-guarantee"
+power = "france"
+kind = "guarantee"
+weight = 9
+draw = 2
+name = { en = "An Anglo-American guarantee", it = "Una garanzia anglo-americana", de = "Eine britisch-amerikanische Garantie" }
+forms = [{ clause = "guarantee-treaty" }]
+source = "P-RHINE"
+[[objective]]
+id = "fra-demil"
+power = "france"
+kind = "fortress"
+weight = 7
+draw = 2
+forms = [{ clause = "rhine-demilitarised" }]
+source = "P-RHINE"
+[[objective]]
+id = "fra-army"
+power = "france"
+kind = "security"
+weight = 7
+draw = 2
+name = { en = "A disarmed Germany", it = "Una Germania disarmata", de = "Ein entwaffnetes Deutschland" }
+forms = [{ clause = "army-100k", share = 1 }, { clause = "army-200k", share = 0.7 }]
+source = "P-ARMS"
+[[objective]]
+id = "fra-anschluss"
+power = "france"
+kind = "security"
+weight = 7
+draw = 1.5
+name = { en = "No union of Germany and Austria", it = "Nessuna unione tra Germania e Austria", de = "Keine Vereinigung Deutschlands mit Österreich" }
+forms = [{ clause = "anschluss-banned" }]
+avoid = [{ clause = "anschluss-allowed" }]
+source = "P-BORDERS"
+[[objective]]
+id = "fra-poland"
+power = "france"
+kind = "security"
+weight = 7
+draw = 1.5
+name = { en = "A strong Poland, an ally in Germany's rear", it = "Una Polonia forte, un'alleata alle spalle della Germania", de = "Ein starkes Polen, ein Verbündeter in Deutschlands Rücken" }
+forms = [{ clause = "silesia-poland", share = 1 }, { clause = "silesia-plebiscite", share = 0.5 }]
+source = "P-POLAND"
+[[objective]]
+id = "fra-air"
+power = "france"
+kind = "security"
+weight = 4
+draw = 1
+forms = [{ clause = "no-airforce" }]
+source = "P-ARMS"
+[[objective]]
+id = "fra-fleet"
+power = "france"
+kind = "prestige"
+weight = 5
+draw = 1
+name = { en = "A share of the German fleet", it = "Una parte della flotta tedesca", de = "Ein Anteil an der deutschen Flotte" }
+forms = [{ clause = "fleet-shared" }]
+source = "P-ARMS"
+[[objective]]
+id = "fra-guilt"
+power = "france"
+kind = "principle"
+weight = 5
+draw = 1
+forms = [{ clause = "art231" }]
+source = "P-REPARATIONS"
+[[objective]]
+id = "fra-league-force"
+power = "france"
+kind = "guarantee"
+weight = 4
+draw = 0.5
+forms = [{ clause = "league-army" }]
+source = "P-LEAGUE"
+[[objective]]
+id = "fra-no-german-seat"
+power = "france"
+kind = "prestige"
+weight = 4
+draw = 1
+name = { en = "Germany kept out of the League for now", it = "La Germania tenuta per ora fuori dalla Società", de = "Deutschland vorerst aus dem Völkerbund heraushalten" }
+avoid = [{ clause = "germany-admitted" }]
+source = "P-LEAGUE"
+
+# ---- Italy (Orlando and Sonnino) -------------------------------------------------------------------
+[[objective]]
+id = "ita-dalmatia"
+power = "italy"
+kind = "territory"
+weight = 12
+fixed = true
+name = { en = "The Treaty of London: Dalmatia", it = "Il Patto di Londra: la Dalmazia", de = "Der Londoner Vertrag: Dalmatien" }
+forms = [{ clause = "dalmatia-london", share = 1 }, { clause = "dalmatia-zara", share = 0.35 }]
+source = "P-ADRIATIC"
+[[objective]]
+id = "ita-fiume"
+power = "italy"
+kind = "territory"
+weight = 13
+fixed = true
+name = { en = "Fiume Italian", it = "Fiume italiana", de = "Fiume italienisch" }
+forms = [{ clause = "fiume-italy", share = 1 }, { clause = "fiume-free", share = 0.4 }]
+source = "P-ADRIATIC"
+[[objective]]
+id = "ita-brenner"
+power = "italy"
+kind = "security"
+weight = 11
+fixed = true
+name = { en = "The Brenner frontier", it = "La frontiera del Brennero", de = "Die Brennergrenze" }
+forms = [{ clause = "brenner-italy" }]
+source = "P-ADRIATIC"
+[[objective]]
+id = "ita-istria"
+power = "italy"
+kind = "territory"
+weight = 8
+draw = 2
+forms = [{ clause = "istria-italy", share = 1 }, { clause = "istria-wilson", share = 0.5 }]
+source = "P-ADRIATIC"
+[[objective]]
+id = "ita-no-scs"
+power = "italy"
+kind = "prestige"
+weight = 5
+draw = 1
+name = { en = "No recognition of the Yugoslav kingdom yet", it = "Nessun riconoscimento del regno jugoslavo, per ora", de = "Noch keine Anerkennung des jugoslawischen Königreichs" }
+avoid = [{ clause = "scs-recognised" }]
+source = "P-ADRIATIC"
+[[objective]]
+id = "ita-reparations"
+power = "italy"
+kind = "indemnity"
+weight = 6
+draw = 1
+forms = [{ clause = "rep-commission", share = 1 }, { clause = "rep-full", share = 1 }, { clause = "rep-fixed", share = 0.5 }]
+source = "P-REPARATIONS"
+[[objective]]
+id = "ita-africa"
+power = "italy"
+kind = "territory"
+weight = 5
+draw = 1
+forms = [{ clause = "italy-africa" }]
+source = "P-COLONIES"
+[[objective]]
+id = "ita-anschluss"
+power = "italy"
+kind = "security"
+weight = 5
+draw = 1
+name = { en = "No great Germany at the Brenner", it = "Nessuna grande Germania al Brennero", de = "Kein Großdeutschland am Brenner" }
+forms = [{ clause = "anschluss-banned" }]
+avoid = [{ clause = "anschluss-allowed" }]
+source = "P-BORDERS"
+[[objective]]
+id = "ita-fleet"
+power = "italy"
+kind = "prestige"
+weight = 5
+draw = 1
+name = { en = "A share of the German and Austrian fleets", it = "Una parte delle flotte tedesca e austriaca", de = "Ein Anteil an der deutschen und österreichischen Flotte" }
+forms = [{ clause = "fleet-shared" }]
+source = "P-ARMS"
+[[objective]]
+id = "ita-equal"
+power = "italy"
+kind = "prestige"
+weight = 4
+draw = 0.5
+name = { en = "A seat on the League Council", it = "Un seggio nel Consiglio della Società", de = "Ein Sitz im Völkerbundsrat" }
+forms = [{ clause = "covenant", share = 1 }, { clause = "league-army", share = 1 }]
+source = "P-LEAGUE"
+
+# ---- Japan (Saionji and Makino) -------------------------------------------------------------------
+[[objective]]
+id = "jap-shandong"
+power = "japan"
+kind = "territory"
+weight = 14
+fixed = true
+name = { en = "Germany's rights in Shandong", it = "I diritti tedeschi nello Shandong", de = "Deutschlands Rechte in Shandong" }
+forms = [{ clause = "shandong-japan", share = 1 }, { clause = "shandong-league", share = 0.45 }]
+source = "P-SHANDONG"
+[[objective]]
+id = "jap-pacific"
+power = "japan"
+kind = "territory"
+weight = 9
+fixed = true
+name = { en = "The German islands north of the Equator", it = "Le isole tedesche a nord dell'equatore", de = "Die deutschen Inseln nördlich des Äquators" }
+forms = [{ clause = "japan-pacific" }]
+source = "P-COLONIES"
+[[objective]]
+id = "jap-equality"
+power = "japan"
+kind = "principle"
+weight = 9
+fixed = true
+name = { en = "The equality of nations in the Covenant", it = "L'eguaglianza delle nazioni nel Patto", de = "Die Gleichheit der Nationen in der Satzung" }
+forms = [{ clause = "racial-equality" }]
+source = "P-EQUALITY"
+[[objective]]
+id = "jap-council"
+power = "japan"
+kind = "prestige"
+weight = 7
+draw = 1
+name = { en = "A permanent seat among the great powers", it = "Un seggio permanente tra le grandi potenze", de = "Ein ständiger Sitz unter den Großmächten" }
+forms = [{ clause = "covenant", share = 1 }, { clause = "league-army", share = 1 }]
+source = "P-LEAGUE"
+[[objective]]
+id = "jap-1915"
+power = "japan"
+kind = "security"
+weight = 4
+draw = 1
+name = { en = "The 1915 agreements with China stand", it = "Gli accordi del 1915 con la Cina restano validi", de = "Die Abkommen von 1915 mit China bleiben gültig" }
+avoid = [{ clause = "china-1915-void" }]
+source = "P-SHANDONG"
+[[objective]]
+id = "jap-annex"
+power = "japan"
+kind = "territory"
+weight = 5
+draw = 1
+name = { en = "The islands annexed outright", it = "Le isole annesse senz'altro", de = "Die Inseln unmittelbar annektiert" }
+forms = [{ clause = "colonies-annexed", share = 1 }, { clause = "mandates", share = 0.5 }]
+source = "P-COLONIES"
+[[objective]]
+id = "jap-reparations"
+power = "japan"
+kind = "indemnity"
+weight = 4
+draw = 0.5
+forms = [{ clause = "rep-commission", share = 1 }, { clause = "rep-fixed", share = 0.8 }]
+source = "P-REPARATIONS"
+[[objective]]
+id = "jap-fleet"
+power = "japan"
+kind = "prestige"
+weight = 3
+draw = 0.5
+name = { en = "A share of the German warships", it = "Una parte delle navi da guerra tedesche", de = "Ein Anteil an den deutschen Kriegsschiffen" }
+forms = [{ clause = "fleet-shared" }]
+source = "P-ARMS"
+[[objective]]
+id = "jap-no-trial"
+power = "japan"
+kind = "dynasty"
+weight = 4
+draw = 0.5
+name = { en = "No court for a sovereign", it = "Nessun tribunale per un sovrano", de = "Kein Gericht über einen Souverän" }
+forms = [{ clause = "kaiser-none" }]
+source = "P-TRIALS"
+
+# ---- Poland (Dmowski and Paderewski) ----------------------------------------------------------------
+[[objective]]
+id = "pol-danzig"
+power = "poland"
+kind = "territory"
+weight = 14
+fixed = true
+forms = [{ clause = "danzig-poland", share = 1 }, { clause = "danzig-free", share = 0.6 }, { clause = "danzig-germany", share = 0.15 }]
+source = "P-POLAND"
+[[objective]]
+id = "pol-corridor"
+power = "poland"
+kind = "territory"
+weight = 14
+fixed = true
+name = { en = "A wide road to the sea", it = "Un'ampia via al mare", de = "Ein breiter Weg zum Meer" }
+forms = [{ clause = "corridor-wide", share = 1 }, { clause = "corridor-poland", share = 0.8 }, { clause = "corridor-none", share = 0.2 }]
+source = "P-POLAND"
+[[objective]]
+id = "pol-silesia"
+power = "poland"
+kind = "territory"
+weight = 10
+draw = 1
+forms = [{ clause = "silesia-poland", share = 1 }, { clause = "silesia-plebiscite", share = 0.45 }]
+source = "P-POLAND"
+[[objective]]
+id = "pol-posen"
+power = "poland"
+kind = "territory"
+weight = 9
+draw = 1
+forms = [{ clause = "posen-poland" }]
+source = "P-POLAND"
+[[objective]]
+id = "pol-recognised"
+power = "poland"
+kind = "prestige"
+weight = 6
+draw = 1
+forms = [{ clause = "poland-recognised" }]
+source = "P-POLAND"
+
+# ---- The Kingdom of the Serbs, Croats and Slovenes (Pašić and Trumbić) -------------------------------
+[[objective]]
+id = "scs-recognition"
+power = "scs"
+kind = "prestige"
+weight = 12
+fixed = true
+forms = [{ clause = "scs-recognised" }]
+source = "P-ADRIATIC"
+[[objective]]
+id = "scs-fiume"
+power = "scs"
+kind = "territory"
+weight = 12
+fixed = true
+name = { en = "Fiume not Italian", it = "Fiume non italiana", de = "Fiume nicht italienisch" }
+forms = [{ clause = "fiume-scs", share = 1 }, { clause = "fiume-free", share = 0.6 }]
+avoid = [{ clause = "fiume-italy" }]
+source = "P-ADRIATIC"
+[[objective]]
+id = "scs-dalmatia"
+power = "scs"
+kind = "territory"
+weight = 10
+draw = 1
+name = { en = "The Dalmatian coast", it = "La costa dalmata", de = "Die dalmatinische Küste" }
+forms = [{ clause = "dalmatia-zara" }]
+avoid = [{ clause = "dalmatia-london" }]
+source = "P-ADRIATIC"
+[[objective]]
+id = "scs-istria"
+power = "scs"
+kind = "territory"
+weight = 6
+draw = 1
+forms = [{ clause = "istria-wilson" }]
+source = "P-ADRIATIC"
+[[objective]]
+id = "scs-reparations"
+power = "scs"
+kind = "indemnity"
+weight = 4
+draw = 1
+forms = [{ clause = "rep-commission", share = 1 }, { clause = "rep-full", share = 1 }]
+source = "P-REPARATIONS"
+
+# ---- China (Lu Zhengxiang and Wellington Koo) -------------------------------------------------------
+[[objective]]
+id = "chi-shandong"
+power = "china"
+kind = "territory"
+weight = 20
+fixed = true
+name = { en = "Shandong back to China", it = "Lo Shandong alla Cina", de = "Shandong zurück an China" }
+forms = [{ clause = "shandong-china", share = 1 }, { clause = "shandong-league", share = 0.6 }]
+avoid = [{ clause = "shandong-japan" }]
+source = "P-SHANDONG"
+[[objective]]
+id = "chi-1915"
+power = "china"
+kind = "principle"
+weight = 8
+draw = 1
+forms = [{ clause = "china-1915-void" }]
+source = "P-SHANDONG"
+[[objective]]
+id = "chi-boxer"
+power = "china"
+kind = "indemnity"
+weight = 5
+draw = 1
+forms = [{ clause = "boxer-china" }]
+source = "P-SHANDONG"
+[[objective]]
+id = "chi-equality"
+power = "china"
+kind = "principle"
+weight = 5
+draw = 1
+name = { en = "The equality of nations in the Covenant", it = "L'eguaglianza delle nazioni nel Patto", de = "Die Gleichheit der Nationen in der Satzung" }
+forms = [{ clause = "racial-equality" }]
+source = "P-EQUALITY"
+[[objective]]
+id = "chi-league"
+power = "china"
+kind = "principle"
+weight = 4
+draw = 1
+forms = [{ clause = "covenant" }]
+source = "P-LEAGUE"
+
+# ---- Belgium (Hymans), a bot -----------------------------------------------------------------------
+[[objective]]
+id = "bel-priority"
+power = "belgium"
+kind = "indemnity"
+weight = 14
+fixed = true
+forms = [{ clause = "belgian-priority" }]
+source = "P-BELGIUM"
+[[objective]]
+id = "bel-eupen"
+power = "belgium"
+kind = "territory"
+weight = 10
+fixed = true
+forms = [{ clause = "eupen-belgium" }]
+source = "P-BELGIUM"
+[[objective]]
+id = "bel-neutrality"
+power = "belgium"
+kind = "principle"
+weight = 6
+fixed = true
+forms = [{ clause = "neutrality-ended" }]
+source = "P-BELGIUM"
+[[objective]]
+id = "bel-justice"
+power = "belgium"
+kind = "principle"
+weight = 5
+fixed = true
+name = { en = "Justice for the crimes of the invasion", it = "Giustizia per i crimini dell'invasione", de = "Gerechtigkeit für die Verbrechen der Invasion" }
+forms = [{ clause = "war-criminals" }]
+source = "P-TRIALS"

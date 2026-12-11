@@ -1,0 +1,182 @@
+# Events of the Paris Peace Conference. Dates and sources: DATA.md, P-EVENTS. A session is about a
+# month: 18 January ... 28 June 1919.
+
+# 18 January 1919: the conference opens at the Quai d'Orsay; the Council of Ten meets.
+event opening
+    round 1
+    once
+    do message opening
+    do opinion usa add 2
+end
+
+# 16 February 1919: the armistice, renewed at Trier, extends to the Polish front in Posen.
+event trier
+    round 2
+    once
+    do message trier
+    do front posen off
+    do affinity france poland add 2
+end
+
+# 14 February – 14 March 1919: Wilson sails home; House negotiates in his place.
+event wilson-away
+    round 2
+    once
+    do message wilson-away
+    do opinion usa add -2
+    do affinity usa france add 1
+end
+
+# 25 March 1919: Lloyd George's Fontainebleau memorandum warns against a peace that drives Germany
+# to Bolshevism. Danzig as a free city follows from it.
+event fontainebleau
+    round 3
+    once
+    if slot.danzig is 0
+    do message fontainebleau
+    do table danzig-free
+    do affinity britain france add -2
+end
+
+# 21 March 1919: Béla Kun's Soviet Republic in Hungary; April, a Soviet republic in Munich.
+event soviets
+    toggle revolution
+    round 3
+    once
+    do message soviets
+    do clock add 0.5
+    do opinion majors add -1
+end
+
+# 3–7 April 1919: Wilson falls ill and orders the George Washington to stand by to take him home.
+event george-washington
+    round 4
+    once
+    if treaty.count atMost 12
+    do message george-washington
+    do clock add 0.5
+    do affinity usa france add -2
+end
+
+# 11 April 1919: the League commission votes on Japan's equality amendment; Wilson rules that it
+# needs unanimity. A message, with no score to anyone for the rejection.
+event equality-vote
+    round 4
+    once
+    if slot.equality is 0
+    do message equality-vote
+    do affinity japan usa add -2
+    do affinity japan britain add -2
+end
+
+# 23–24 April 1919: Wilson's appeal to the Italian people over Fiume; Orlando and Sonnino leave
+# Paris; they return on 5–7 May.
+event walkout
+    toggle walkout
+    round 5
+    once
+    if slot.fiume is 0
+    do message walkout
+    do opinion italy add 5
+    do affinity usa italy add -5
+    do clock add 0.5
+end
+
+# 4 May 1919: students in Beijing march against the Shandong decision.
+event may-fourth
+    round 6
+    once
+    if treaty.has.shandong-japan is 1
+    do message may-fourth
+    do opinion china add -6
+    do affinity china japan add -3
+end
+
+# 7 May 1919: the draft treaty is handed to the German delegation at the Trianon Palace Hotel.
+event draft-handed
+    round 6
+    once
+    do message draft-handed
+    do opinion france add 2
+end
+
+# 29 May 1919: the German counter-proposals; in June Lloyd George presses for concessions and
+# Upper Silesia gets a plebiscite.
+event counter-proposals
+    round 7
+    once
+    if slot.silesia is 0
+    do message counter-proposals
+    do table silesia-plebiscite
+end
+
+# The blockade of Germany goes on through the winter and spring.
+event blockade
+    weight 1
+    from 2
+    do message blockade
+    do opinion britain add -1
+    do opinion usa add -1
+end
+
+# The commissions report and the Council of Four works through them, often late into the night.
+event reports
+    weight 2
+    from 2
+    do message reports
+    do clock add -0.5
+end
+
+# Demobilisation: the armies go home, and the victors' power to impose terms shrinks.
+event demobilisation
+    weight 1
+    from 3
+    if stalled atLeast 1
+    do message demobilisation
+    do exhaustion majors add 1
+    do money majors add -2
+end
+
+# Spartacists, Freikorps, soldiers' councils: unrest in Central Europe.
+event unrest
+    toggle revolution
+    weight 1
+    from 2
+    do message unrest
+    do opinion majors add -1
+end
+
+# ---- If Germany refuses the treaty (a counterfactual: DATA.md, P-REFUSAL) -------------------------
+# The blockade is renewed and Foch's armies advance from the Rhine bridgeheads.
+event refused
+    toggle ultimatum
+    on refused
+    once
+    if var.refused.germany is 1
+    do message refused
+    do opinion majors add -8
+    do exhaustion majors add 2
+    do money majors add -10
+end
+
+# If tension already ran high (the war clock at 6 or more), the armistice breaks down and the
+# peace is lost in a new campaign.
+event refused-war
+    toggle ultimatum
+    on refused
+    once
+    if var.refused.germany is 1 and clock atLeast 6
+    do message refused-war
+    do collapse
+end
+
+# Otherwise a refusal may still end in war: a risk, not a certainty.
+event refused-risk
+    toggle ultimatum
+    on refused
+    once
+    if var.refused.germany is 1 and clock less 6
+    chance 0.25
+    do message refused-war
+    do collapse
+end

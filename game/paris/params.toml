@@ -1,0 +1,6 @@
+# Numbers of the Paris scenario, used as $name in its files (a run may override them).
+rounds = 8
+resume_at = 2
+collapse_at = 9
+shift = 0.25
+draw = 5

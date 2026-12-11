@@ -1,0 +1,11 @@
+{
+  "style": "modern",
+  "underdog": "japan",
+  "treaty": { "en": "The Treaty of Versailles", "it": "Il Trattato di Versailles", "de": "Der Versailler Vertrag" },
+  "statesDuring": "play",
+  "statesNote": "OpenHistoricalMap's states on 28 June 1919, the day of the signing. The treaty came into force on 10 January 1920, so Germany still has its old frontiers, except Alsace-Lorraine, which OpenHistoricalMap gives to France from 22 November 1918. OpenHistoricalMap has no Poland, Austria, Hungary or Kingdom of the Serbs, Croats and Slovenes for that day (only its Bosnian and Croatian provinces), so those lands are left blank.",
+  "states": {
+    "German Reich": "germany", "French Republic": "france", "United Kingdom of Great Britain and Ireland": "britain",
+    "Italy": "italy", "Belgium": "belgium", "Province of Bosnia and Herzegovina": "scs", "Province of Croatia and Slavonia": "scs"
+  }
+}

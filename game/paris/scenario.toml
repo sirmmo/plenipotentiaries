@@ -1,0 +1,104 @@
+# The Paris Peace Conference, January – June 1919, and the Treaty of Versailles (28 June 1919), as an
+# OpenCongress scenario. Sources and the simplifications this makes: DATA.md (in the game's folder root).
+include = ["powers.toml", "regions.toml", "clauses.toml", "objectives.toml", "history.toml"]
+scripts = ["events.pax"]
+
+[scenario]
+id = "paris"
+name = { en = "The Paris Peace Conference", it = "La Conferenza di pace di Parigi", de = "Die Pariser Friedenskonferenz" }
+dates = { en = "January – June 1919", it = "gennaio – giugno 1919", de = "Januar – Juni 1919" }
+year = 1919
+map = "map.json"
+style = "modern"
+language = "en"
+languages = ["en", "it", "de"]
+rounds = $rounds
+calendar = [
+  { en = "January 1919", it = "gennaio 1919", de = "Januar 1919" },
+  { en = "February 1919", it = "febbraio 1919", de = "Februar 1919" },
+  { en = "March 1919", it = "marzo 1919", de = "März 1919" },
+  { en = "early April 1919", it = "inizio aprile 1919", de = "Anfang April 1919" },
+  { en = "late April 1919", it = "fine aprile 1919", de = "Ende April 1919" },
+  { en = "May 1919", it = "maggio 1919", de = "Mai 1919" },
+  { en = "early June 1919", it = "inizio giugno 1919", de = "Anfang Juni 1919" },
+  { en = "late June 1919", it = "fine giugno 1919", de = "Ende Juni 1919" },
+]
+intro = { en = "The armistice holds, the blockade of Germany has not been lifted, and the map of Europe lies in pieces. In Paris the victors meet to make the peace: Wilson with his Fourteen Points and his League, Clemenceau with France's dead and its fear for the Rhine, Lloyd George with an election promise to make Germany pay, Orlando with the Treaty of London, Saionji and Makino for Japan. Germany is not invited: it will be handed the treaty at the end, to sign or to refuse. Can the victors make a peace that lasts?", it = "L'armistizio regge, il blocco della Germania non è stato tolto e la carta d'Europa è in pezzi. A Parigi i vincitori si riuniscono per fare la pace: Wilson con i suoi Quattordici punti e la sua Società delle Nazioni, Clemenceau con i morti della Francia e la paura per il Reno, Lloyd George con la promessa elettorale di far pagare la Germania, Orlando con il Patto di Londra, Saionji e Makino per il Giappone. La Germania non è invitata: riceverà il trattato alla fine, da firmare o da respingere. Sapranno i vincitori fare una pace che duri?", de = "Der Waffenstillstand hält, die Blockade gegen Deutschland ist nicht aufgehoben, und die Landkarte Europas liegt in Scherben. In Paris treten die Sieger zusammen, um den Frieden zu schließen: Wilson mit seinen Vierzehn Punkten und seinem Völkerbund, Clemenceau mit den Toten Frankreichs und der Sorge um den Rhein, Lloyd George mit dem Wahlversprechen, Deutschland zahlen zu lassen, Orlando mit dem Londoner Vertrag, Saionji und Makino für Japan. Deutschland ist nicht eingeladen: Es bekommt den Vertrag am Ende vorgelegt, zur Unterschrift oder zur Ablehnung. Gelingt den Siegern ein Frieden, der Bestand hat?" }
+seats_max = 8
+
+[war]
+resume_at = $resume_at
+collapse_at = $collapse_at
+shift = $shift
+stall_money = 2
+stall_opinion = 3
+stall_exhaustion = 1
+final_rounds = 3
+
+# The durable-peace bonus is the lesson of this scenario, so it is worth more than at Vienna or Lodi:
+# a treaty that humiliates no great power (Germany, not at the table, included) adds it to every
+# seat's score. Whether the real treaty was too harsh is a debated question: DATA.md, P-DURABLE.
+[score]
+durable_bonus = 10
+humiliation = 10
+opinion_bonus = 4
+collapse_penalty = 15
+collapse_share = 0.5
+status_quo = 0.35
+
+[hand]
+draw = $draw
+conflict = 3
+
+[agenda]
+per_round = 7
+per_power = 2
+max_clauses = 3
+lapse = 2
+events_per_round = 1
+
+[[mediator]]
+id = "commissions"
+name = { en = "The expert commissions", it = "Le commissioni di esperti", de = "Die Sachverständigenkommissionen" }
+every = 2
+about = { en = "A game convention: the conference sent its hardest questions (Poland, reparations, the Covenant, the frontiers) to commissions of experts, whose reports the Council of Four argued over. Here they table compromises.", it = "Una convenzione del gioco: la conferenza affidava le questioni più difficili (la Polonia, le riparazioni, il Patto, le frontiere) a commissioni di esperti, sui cui rapporti discuteva il Consiglio dei Quattro. Qui propongono compromessi.", de = "Eine Spielkonvention: Die Konferenz übergab ihre schwierigsten Fragen (Polen, Reparationen, Völkerbundsatzung, Grenzen) Sachverständigenkommissionen, über deren Berichte der Rat der Vier stritt. Hier legen sie Kompromisse vor." }
+source = "P-POWERS"
+
+[[toggle]]
+id = "walkout"
+group = "events"
+name = { en = "The Italian walkout", it = "L'abbandono della delegazione italiana", de = "Der Auszug der Italiener" }
+needs = ["events"]
+[[toggle]]
+id = "revolution"
+group = "events"
+name = { en = "Revolution in Central Europe", it = "La rivoluzione nell'Europa centrale", de = "Revolution in Mitteleuropa" }
+needs = ["events"]
+[[toggle]]
+id = "ultimatum"
+group = "events"
+name = { en = "What follows a German refusal", it = "Che cosa segue a un rifiuto tedesco", de = "Was auf eine deutsche Ablehnung folgt" }
+about = { en = "Germany may refuse a treaty it finds too harsh. With this on, a refusal brings the blockade back, an Allied advance and, if tension runs high, war.", it = "La Germania può respingere un trattato che giudica troppo duro. Con questa opzione, un rifiuto riporta il blocco, un'avanzata alleata e, se la tensione è alta, la guerra.", de = "Deutschland kann einen Vertrag ablehnen, den es für zu hart hält. Ist dies eingeschaltet, bringt eine Ablehnung die Blockade zurück, einen alliierten Vormarsch und, wenn die Spannung hoch ist, den Krieg." }
+needs = ["events"]
+
+[[preset]]
+id = "salon"
+name = { en = "Salon", it = "Salotto", de = "Salon" }
+about = { en = "Short and gentle: six sessions, helpful bots, everyone's historical aims in the open, no spies or gifts, a slow war clock, and a German refusal brings no war.", it = "Breve e gentile: sei sessioni, bot disponibili, gli obiettivi storici di tutti allo scoperto, niente spie né doni, un orologio della guerra lento, e un rifiuto tedesco non porta la guerra.", de = "Kurz und sanft: sechs Sitzungen, hilfsbereite Bots, die historischen Ziele aller offen, keine Spione und keine Geschenke, eine langsame Kriegsuhr, und eine deutsche Ablehnung bringt keinen Krieg." }
+toggles = { open_aims = true, spies = false, bribes = false, letters = false, threats = false, durable = true, guide = true, ultimatum = false }
+difficulty = "easy"
+rounds = 6
+speed = 0.5
+[[preset]]
+id = "congress"
+name = { en = "Congress", it = "Congresso", de = "Kongress" }
+about = { en = "The standard game: eight sessions, every tool of influence, objectives secret.", it = "La partita normale: otto sessioni, tutti gli strumenti d'influenza, obiettivi segreti.", de = "Das normale Spiel: acht Sitzungen, alle Mittel der Einflussnahme, geheime Ziele." }
+toggles = { open_aims = false, guide = true }
+difficulty = "normal"
+[[preset]]
+id = "machiavelli"
+name = { en = "Machiavelli", it = "Machiavelli", de = "Machiavelli" }
+about = { en = "Hidden objectives, spies and bribes everywhere, a fast war clock, cunning bots.", it = "Obiettivi nascosti, spie e corruzione ovunque, un orologio della guerra veloce, bot astuti.", de = "Verborgene Ziele, überall Spione und Bestechung, eine schnelle Kriegsuhr, gerissene Bots." }
+toggles = { open_aims = false, spies = true, bribes = true, letters = true, threats = true, guide = false }
+difficulty = "hard"
+speed = 1.5
