@@ -44,6 +44,10 @@ const slide = (w, h, cls, title, line, imgs, kind = 'h2') => `<html><head><style
 
 const V = (p) => find('vienna-phone-en', p);
 const L = (p) => find('lodi-phone-it', p);
+const P = (p) => find('paris-phone-it', p);
+const W = (p) => find('westphalia-phone-it', p);
+const B = (p) => find('berlin-phone-de', p);
+const U = (p) => find('utrecht-phone-en', p);
 const browser = await chromium.launch();
 const page = await browser.newPage();
 async function render(html, w, h, file) {
@@ -52,17 +56,19 @@ async function render(html, w, h, file) {
   await page.waitForTimeout(300);
   await page.screenshot({ path: join(root, 'store', file) });
 }
-await render(slide(1920, 1080, '', 'Plenipotentiaries', 'The war is over. The peace is not.<br>Vienna 1815 · Lodi 1454', [V(/hall-session1/), V(/map/), L(/hall-session1/)], 'h1'), 1920, 1080, 'cover.png');
+await render(slide(1920, 1080, '', 'Plenipotentiaries', 'The war is over. The peace is not.<br>Six peace tables, from Lodi 1454 to Paris 1919', [V(/hall-session1/), P(/map/), L(/hall-session1/)], 'h1'), 1920, 1080, 'cover.png');
 await render(slide(1920, 600, '', 'Plenipotentiaries', 'The war is over. The peace is not.', [V(/map/), L(/map/)], 'h1'), 1920, 600, 'itch-banner.png');
 await render(slide(960, 300, '', 'Plenipotentiaries', 'Diplomacy at the end of a war', [], 'h1'), 960, 300, 'itch-banner-960.png');
 await render(`<html><head><style>${css} .frame{padding:0 40px;justify-content:center;text-align:center;flex-direction:column;gap:6px} h1{font-size:62px;margin:0} p{font-size:24px} .rule{margin:14px auto}</style></head><body><div class="frame" style="--w:630px;--h:500px">
   <svg width="120" height="120" viewBox="0 0 100 100"><polygon points="${Array.from({ length: 18 }, (_, i) => { const a = (i / 18) * Math.PI * 2; const r = 44 + (i % 2) * 4; return `${(50 + Math.cos(a) * r).toFixed(1)},${(50 + Math.sin(a) * r).toFixed(1)}`; }).join(' ')}" fill="#6e1d17"/><circle cx="50" cy="50" r="36" fill="#9b2c22"/><circle cx="50" cy="50" r="29" fill="none" stroke="#6e1d17" stroke-width="3"/><text x="50" y="63" text-anchor="middle" font-size="36" font-family="Bodoni Moda" fill="#f4ecd9">P</text></svg>
-  <h1>Plenipotentiaries</h1><div class="rule"></div><p>The war is over. The peace is not.<br>Vienna 1815 · Lodi 1454</p></div></body></html>`, 630, 500, 'itch-cover.png');
+  <h1>Plenipotentiaries</h1><div class="rule"></div><p>The war is over. The peace is not.<br>Six peace tables, 1454–1919</p></div></body></html>`, 630, 500, 'itch-cover.png');
 const slides = [
   ['', 'Secret instructions', 'Lands, fortresses, money, principles: partial gains count partially.', [V(/instructions/), V(/hall-session1/), V(/clause-picker/)]],
   ['', 'The front, the occupations, the treaty', 'The armies stand where the ceasefire left them.', [V(/map/), V(/session-summary/), L(/map/)]],
   ['', '"I sign 4 if you sign 7"', 'Packages, conditional signatures, the agenda by precedence.', [V(/signatures/), V(/hall-session3/), L(/signatures/)]],
   ['', 'Letters, sealed', 'Offers, promises that bind no one, and spies who read them.', [V(/letters/), V(/letter/), V(/write-letter/)]],
+  ['', 'Six peace tables', 'Lodi 1454, Westphalia 1648, Utrecht 1713, Vienna 1815, Berlin 1878, Paris 1919.', [W(/title/), B(/hall-session1/), U(/map/)]],
+  ['', 'Paris, 1919', 'Wilson, Lloyd George, Clemenceau, Orlando and Japan; Germany is not at the table.', [P(/instructions/), P(/hall-session1/), P(/debrief\.png/)]],
   ['', 'The congress dances', 'Balls, gifts, favours, troops at the front.', [V(/influence-ball/), V(/plenary/), L(/influence-ball/)]],
   ['lodi', 'Lodi, 1454', 'Sforza, Venice, Cosimo, Alfonso and the Pope, after Constantinople.', [L(/instructions/), L(/hall-session1/), L(/letter/)]],
   ['', 'What really happened', 'Every hand revealed; your treaty against history.', [V(/debrief\.png/), L(/debrief\.png/), V(/title/)]],
