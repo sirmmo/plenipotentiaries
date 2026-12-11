@@ -1,0 +1,19 @@
+{
+  "style": "baroque",
+  "underdog": "spain",
+  "statesDuring": "debrief",
+  "statesNote": "OpenHistoricalMap's states on 24 October 1648, the day both instruments were signed: shown only after the congress, as the outcome. Saxony, the Palatinate and Flanders have no OHM polygon for that date and are left blank; OHM draws Catalonia, then under French occupation, inside France.",
+  "states": {
+    "Royaume de France": "france", "Trois-Évêchés": "france",
+    "Österreichischer Reichskreis": "emperor", "Země Koruny české": "emperor",
+    "España": "spain", "Franche Comté de Bourgogne": "spain", "Estado de Milán": "spain",
+    "Hertogdom Brabant": "spain", "Comté de Hainaut": "spain", "Herzogtum Luxemburg": "spain", "Comté de Namur": "spain",
+    "Herzogtum Limburg": "spain", "Herzogtum Obergeldern": "spain", "Comté d'Artois": "spain", "Cambrésis": "spain", "Heerlijkheid Mechelen": "spain",
+    "Republiek der Zeven Verenigde Nederlanden": "dutch",
+    "Konungariket Sverige": "sweden", "Schwedisch-Pommern": "sweden", "Schwedisch Wismar": "sweden", "Bremen-Verden": "sweden",
+    "Churfürstenthum Baiern": "bavaria",
+    "Kurfürstentum Brandenburg": "brandenburg", "Herzogtum Preußen": "brandenburg", "Herzogtum Kleve": "brandenburg", "Grafschaft Mark": "brandenburg", "Hochstift Cammin": "brandenburg",
+    "Hessen-Kassel": "hesse", "Eidgenossenschaft": "swiss", "Republica de Venezia": "venice", "Status Ecclesiasticus": "papacy",
+    "Duché de Lorraine": "lorraine", "Duché de Bar": "lorraine"
+  }
+}

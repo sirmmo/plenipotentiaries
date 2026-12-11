@@ -1,0 +1,843 @@
+# Each power's objectives: its secret instructions (the format: see the Vienna scenario). A hand is
+# the fixed (historical) aims plus `draw` more drawn by weight. Venice, the mediator, has measured
+# aims: a peace that humiliates no great power, and a settlement of many clauses. Sources: DATA.md.
+
+# ---- The Emperor (Trauttmansdorff) ---------------------------------------------------------------
+[[objective]]
+id = "emp-hereditary"
+power = "emperor"
+kind = "principle"
+weight = 4
+fixed = true
+name = { en = "No toleration imposed in the hereditary lands", it = "Nessuna tolleranza imposta nelle terre ereditarie", de = "Keine aufgezwungene Duldung in den Erblanden" }
+forms = [{ clause = "hereditary-exempt" }]
+source = "W-RELIGION"
+[[objective]]
+id = "emp-authority"
+power = "emperor"
+kind = "prestige"
+weight = 14
+fixed = true
+name = { en = "Keep the Emperor's authority in the Empire", it = "Conservare l'autorità dell'imperatore nell'Impero", de = "Die kaiserliche Autorität im Reich wahren" }
+forms = [{ clause = "prague-army", share = 1 }, { clause = "ius-foederis", share = 0.25 }]
+source = "W-CONSTITUTION"
+[[objective]]
+id = "emp-alsace"
+power = "emperor"
+kind = "territory"
+weight = 16
+fixed = true
+name = { en = "Give France as little of Alsace as possible", it = "Dare alla Francia meno Alsazia possibile", de = "Frankreich so wenig vom Elsass geben wie möglich" }
+forms = [{ clause = "alsace-habsburg", share = 1 }, { clause = "alsace-france", share = 0.2 }, { clause = "alsace-fief", share = 0.15 }]
+source = "W-ALSACE"
+[[objective]]
+id = "emp-breisach"
+power = "emperor"
+kind = "fortress"
+weight = 6
+draw = 2
+name = { en = "No French Breisach", it = "Niente Breisach francese", de = "Kein französisches Breisach" }
+forms = [{ clause = "breisach-empire", share = 1 }, { clause = "breisach-razed", share = 0.56 }]
+source = "W-ALSACE"
+[[objective]]
+id = "emp-spain"
+power = "emperor"
+kind = "dynasty"
+weight = 7
+draw = 2.5
+name = { en = "Do not abandon the Spanish cousins", it = "Non abbandonare i cugini spagnoli", de = "Die spanischen Vettern nicht im Stich lassen" }
+avoid = [{ clause = "emperor-no-aid" }]
+source = "W-SPAIN"
+[[objective]]
+id = "emp-army-money"
+power = "emperor"
+kind = "indemnity"
+weight = 6
+draw = 1.5
+name = { en = "Pay the Swedish army off cheaply", it = "Congedare l'esercito svedese a buon mercato", de = "Das schwedische Heer billig abfinden" }
+forms = [{ clause = "army-low", share = 1 }, { clause = "army-5m", share = 0.4 }]
+source = "W-ARMY"
+[[objective]]
+id = "emp-bavaria"
+power = "emperor"
+kind = "guarantee"
+weight = 4
+draw = 1
+name = { en = "Keep faith with Bavaria", it = "Mantenere la parola data alla Baviera", de = "Bayern die Treue halten" }
+forms = [{ clause = "electorate-eighth", share = 1 }, { clause = "electorate-bavaria", share = 1 }, { clause = "electorate-alternate", share = 0.4 }]
+source = "W-PALATINATE"
+[[objective]]
+id = "emp-normative"
+power = "emperor"
+kind = "principle"
+weight = 7
+draw = 1.5
+name = { en = "A late normative date for the Church", it = "Una data normativa tarda per la Chiesa", de = "Ein spätes Normaljahr für die Kirche" }
+forms = [{ clause = "normative-1627", share = 1 }, { clause = "normative-1624", share = 0.48 }]
+source = "W-RELIGION"
+[[objective]]
+id = "emp-amnesty"
+power = "emperor"
+kind = "security"
+weight = 6
+draw = 1.5
+name = { en = "No restitution for the Bohemian rebels", it = "Nessuna restituzione ai ribelli boemi", de = "Keine Restitution für die böhmischen Rebellen" }
+forms = [{ clause = "amnesty-prague", share = 1 }, { clause = "amnesty-general", share = 0.56 }]
+source = "W-PEACE"
+[[objective]]
+id = "emp-guarantee"
+power = "emperor"
+kind = "security"
+weight = 4
+draw = 1
+name = { en = "No foreign guarantors of the Empire's order", it = "Nessun garante straniero dell'ordine dell'Impero", de = "Keine fremden Garanten der Reichsordnung" }
+avoid = [{ clause = "guarantee-crowns" }]
+source = "W-PEACE"
+[[objective]]
+id = "emp-majority"
+power = "emperor"
+kind = "principle"
+weight = 5
+draw = 1
+name = { en = "The Catholic majority decides at the Diet", it = "Alla Dieta decide la maggioranza cattolica", de = "Am Reichstag entscheidet die katholische Mehrheit" }
+forms = [{ clause = "majority", share = 1 }, { clause = "parity", share = 0.32 }]
+source = "W-RELIGION"
+[[objective]]
+id = "emp-payment"
+power = "emperor"
+kind = "indemnity"
+weight = 4
+draw = 1
+forms = [{ clause = "alsace-payment" }]
+source = "W-ALSACE"
+[[objective]]
+id = "emp-lorraine"
+power = "emperor"
+kind = "dynasty"
+weight = 4
+draw = 0.5
+name = { en = "Duke Charles back in Lorraine", it = "Il duca Carlo di nuovo in Lorena", de = "Herzog Karl zurück nach Lothringen" }
+forms = [{ clause = "lorraine-restored", share = 1 }, { clause = "lorraine-deferred", share = 0.32 }]
+source = "W-FRONTIER"
+[[objective]]
+id = "emp-pomerania"
+power = "emperor"
+kind = "security"
+weight = 3
+draw = 0.5
+name = { en = "Satisfy Sweden in Pomerania, not in the hereditary lands", it = "Soddisfare la Svezia in Pomerania, non nelle terre ereditarie", de = "Schweden in Pommern zufriedenstellen, nicht in den Erblanden" }
+forms = [{ clause = "pomerania-split", share = 1 }, { clause = "pomerania-sweden", share = 0.24 }]
+source = "W-SWEDEN"
+[[objective]]
+id = "emp-metz"
+power = "emperor"
+kind = "territory"
+weight = 5
+draw = 1
+name = { en = "Keep the Empire's rights over Metz, Toul and Verdun", it = "Conservare i diritti dell'Impero su Metz, Toul e Verdun", de = "Die Reichsrechte über Metz, Toul und Verdun wahren" }
+forms = [{ clause = "metz-protectorate" }]
+source = "W-FRONTIER"
+[[objective]]
+id = "emp-decapole"
+power = "emperor"
+kind = "territory"
+weight = 4
+draw = 1
+name = { en = "The ten towns stay the Empire's", it = "Le dieci città restano all'Impero", de = "Die zehn Städte bleiben beim Reich" }
+forms = [{ clause = "decapole-free", share = 1 }, { clause = "decapole-ambiguous", share = 0.4 }]
+source = "W-ALSACE"
+[[objective]]
+id = "emp-philippsburg"
+power = "emperor"
+kind = "fortress"
+weight = 4
+draw = 1
+name = { en = "No French garrison on the right bank", it = "Nessuna guarnigione francese sulla riva destra", de = "Keine französische Besatzung am rechten Ufer" }
+forms = [{ clause = "philippsburg-restored" }]
+source = "W-ALSACE"
+
+# ---- France (Longueville, d'Avaux, Servien; Mazarin) ----------------------------------------------
+[[objective]]
+id = "fra-alsace"
+power = "france"
+kind = "territory"
+weight = 12
+fixed = true
+name = { en = "Alsace for the Crown", it = "L'Alsazia per la corona", de = "Das Elsass für die Krone" }
+forms = [{ clause = "alsace-france", share = 1 }, { clause = "alsace-fief", share = 0.48 }]
+source = "W-ALSACE"
+[[objective]]
+id = "fra-separate"
+power = "france"
+kind = "security"
+weight = 15
+fixed = true
+name = { en = "Separate the Emperor from Spain", it = "Separare l'imperatore dalla Spagna", de = "Den Kaiser von Spanien trennen" }
+forms = [{ clause = "emperor-no-aid" }]
+source = "W-SPAIN"
+[[objective]]
+id = "fra-breisach"
+power = "france"
+kind = "fortress"
+weight = 8
+draw = 2
+name = { en = "Breisach, the key to the Rhine", it = "Breisach, chiave del Reno", de = "Breisach, der Schlüssel zum Rhein" }
+forms = [{ clause = "breisach-france", share = 1 }, { clause = "breisach-razed", share = 0.24 }]
+source = "W-ALSACE"
+[[objective]]
+id = "fra-philippsburg"
+power = "france"
+kind = "fortress"
+weight = 4
+draw = 1.5
+forms = [{ clause = "philippsburg-france" }]
+source = "W-ALSACE"
+[[objective]]
+id = "fra-metz"
+power = "france"
+kind = "territory"
+weight = 5
+draw = 1.5
+forms = [{ clause = "metz-france" }]
+source = "W-FRONTIER"
+[[objective]]
+id = "fra-pinerolo"
+power = "france"
+kind = "fortress"
+weight = 3
+draw = 1
+forms = [{ clause = "pinerolo-france" }]
+source = "W-FRONTIER"
+[[objective]]
+id = "fra-decapole"
+power = "france"
+kind = "territory"
+weight = 4
+draw = 1
+name = { en = "The ten towns under the King", it = "Le dieci città sotto il re", de = "Die zehn Städte unter dem König" }
+forms = [{ clause = "decapole-france", share = 1 }, { clause = "decapole-ambiguous", share = 0.48 }]
+source = "W-ALSACE"
+[[objective]]
+id = "fra-liberty"
+power = "france"
+kind = "principle"
+weight = 7
+draw = 2
+name = { en = "German liberty: a weak Emperor", it = "Libertà germanica: un imperatore debole", de = "Teutsche Libertät: ein schwacher Kaiser" }
+forms = [{ clause = "alliances-free", share = 1 }, { clause = "ius-foederis", share = 0.64 }, { clause = "diet-rights", share = 0.4 }]
+source = "W-CONSTITUTION"
+[[objective]]
+id = "fra-guarantee"
+power = "france"
+kind = "guarantee"
+weight = 6
+draw = 1.5
+name = { en = "France a guarantor of the peace", it = "La Francia garante della pace", de = "Frankreich als Garant des Friedens" }
+forms = [{ clause = "guarantee-crowns" }]
+source = "W-PEACE"
+[[objective]]
+id = "fra-dutch"
+power = "france"
+kind = "security"
+weight = 8
+draw = 2
+name = { en = "No separate Dutch peace", it = "Nessuna pace olandese separata", de = "Kein niederländischer Sonderfriede" }
+forms = [{ clause = "dutch-france-joint" }]
+source = "W-DUTCH"
+[[objective]]
+id = "fra-exchange"
+power = "france"
+kind = "territory"
+weight = 6
+draw = 1
+name = { en = "Mazarin's exchange: the Netherlands for Catalonia", it = "Lo scambio di Mazzarino: i Paesi Bassi per la Catalogna", de = "Mazarins Tausch: die Niederlande gegen Katalonien" }
+forms = [{ clause = "netherlands-exchange" }]
+source = "W-SPAIN"
+[[objective]]
+id = "fra-bavaria"
+power = "france"
+kind = "guarantee"
+weight = 2
+draw = 0.5
+name = { en = "Protect Bavaria, the Catholic counterweight", it = "Proteggere la Baviera, il contrappeso cattolico", de = "Bayern schützen, das katholische Gegengewicht" }
+forms = [{ clause = "electorate-eighth", share = 1 }, { clause = "electorate-bavaria", share = 1 }]
+source = "W-PALATINATE"
+[[objective]]
+id = "fra-catalonia"
+power = "france"
+kind = "territory"
+weight = 5
+draw = 1
+name = { en = "Keep Catalonia", it = "Tenere la Catalogna", de = "Katalonien behalten" }
+forms = [{ clause = "catalonia-france", share = 1 }, { clause = "fs-truce", share = 0.4 }]
+source = "W-SPAIN"
+[[objective]]
+id = "fra-lorraine"
+power = "france"
+kind = "security"
+weight = 6
+draw = 1.5
+name = { en = "No Duke in Lorraine", it = "Nessun duca in Lorena", de = "Kein Herzog in Lothringen" }
+forms = [{ clause = "lorraine-france", share = 1 }, { clause = "lorraine-deferred", share = 0.64 }]
+source = "W-FRONTIER"
+[[objective]]
+id = "fra-swiss"
+power = "france"
+kind = "principle"
+weight = 3
+draw = 1
+forms = [{ clause = "swiss-exempt" }]
+source = "W-SWISS"
+[[objective]]
+id = "fra-spain-peace"
+power = "france"
+kind = "territory"
+weight = 4
+draw = 1
+name = { en = "A victor's peace with Spain", it = "Una pace da vincitore con la Spagna", de = "Ein Siegfrieden mit Spanien" }
+forms = [{ clause = "fs-peace", share = 1 }, { clause = "fs-truce", share = 0.32 }]
+source = "W-SPAIN"
+
+# ---- Sweden (Johan Oxenstierna, Salvius) --------------------------------------------------------
+[[objective]]
+id = "swe-pomerania"
+power = "sweden"
+kind = "territory"
+weight = 14
+fixed = true
+name = { en = "Pomerania and the mouths of the Oder", it = "La Pomerania e le foci dell'Oder", de = "Pommern und die Odermündungen" }
+forms = [{ clause = "pomerania-sweden", share = 1 }, { clause = "pomerania-split", share = 0.7 }]
+source = "W-SWEDEN"
+[[objective]]
+id = "swe-army"
+power = "sweden"
+kind = "indemnity"
+weight = 14
+fixed = true
+name = { en = "Pay for the army", it = "La paga per l'esercito", de = "Geld für das Heer" }
+forms = [{ clause = "army-high", share = 1 }, { clause = "army-5m", share = 0.64 }, { clause = "army-low", share = 0.16 }]
+source = "W-ARMY"
+[[objective]]
+id = "swe-bremen"
+power = "sweden"
+kind = "territory"
+weight = 8
+draw = 2
+forms = [{ clause = "bremen-sweden" }]
+source = "W-SWEDEN"
+[[objective]]
+id = "swe-wismar"
+power = "sweden"
+kind = "fortress"
+weight = 4
+draw = 1
+forms = [{ clause = "wismar-sweden" }]
+source = "W-SWEDEN"
+[[objective]]
+id = "swe-estate"
+power = "sweden"
+kind = "prestige"
+weight = 6
+draw = 1.5
+forms = [{ clause = "sweden-estate" }]
+source = "W-SWEDEN"
+[[objective]]
+id = "swe-normative"
+power = "sweden"
+kind = "principle"
+weight = 8
+draw = 2
+name = { en = "An early normative year for the Protestants", it = "Un anno normativo precoce per i protestanti", de = "Ein frühes Normaljahr für die Protestanten" }
+forms = [{ clause = "normative-1618", share = 1 }, { clause = "normative-1624", share = 0.64 }]
+source = "W-RELIGION"
+[[objective]]
+id = "swe-amnesty"
+power = "sweden"
+kind = "principle"
+weight = 7
+draw = 2
+name = { en = "Amnesty for all who fought with us", it = "Amnistia per tutti quelli che combatterono con noi", de = "Amnestie für alle, die an unserer Seite kämpften" }
+forms = [{ clause = "amnesty-full", share = 1 }, { clause = "amnesty-general", share = 0.48 }]
+source = "W-PEACE"
+[[objective]]
+id = "swe-tolerance"
+power = "sweden"
+kind = "principle"
+weight = 4
+draw = 0.5
+name = { en = "Relief for the Protestants of the Emperor's lands", it = "Sollievo per i protestanti delle terre dell'imperatore", de = "Erleichterung für die Protestanten der Erblande" }
+forms = [{ clause = "hereditary-tolerance" }]
+source = "W-RELIGION"
+[[objective]]
+id = "swe-palatine"
+power = "sweden"
+kind = "dynasty"
+weight = 5
+draw = 1
+name = { en = "Restore the Palatine house", it = "Restaurare la casa palatina", de = "Das pfälzische Haus wiederherstellen" }
+forms = [{ clause = "electorate-restored", share = 1 }, { clause = "electorate-alternate", share = 0.48 }, { clause = "electorate-eighth", share = 0.48 }]
+source = "W-PALATINATE"
+[[objective]]
+id = "swe-guarantee"
+power = "sweden"
+kind = "guarantee"
+weight = 5
+draw = 1.5
+name = { en = "Sweden a guarantor of the peace", it = "La Svezia garante della pace", de = "Schweden als Garant des Friedens" }
+forms = [{ clause = "guarantee-crowns" }]
+source = "W-PEACE"
+[[objective]]
+id = "swe-liberty"
+power = "sweden"
+kind = "principle"
+weight = 5
+draw = 1
+name = { en = "The estates' liberties", it = "Le libertà degli Stati", de = "Die Freiheiten der Stände" }
+forms = [{ clause = "ius-foederis", share = 1 }, { clause = "alliances-free", share = 1 }]
+source = "W-CONSTITUTION"
+[[objective]]
+id = "swe-parity"
+power = "sweden"
+kind = "principle"
+weight = 5
+draw = 1
+forms = [{ clause = "parity" }]
+source = "W-RELIGION"
+[[objective]]
+id = "swe-reformandi"
+power = "sweden"
+kind = "principle"
+weight = 4
+draw = 1
+forms = [{ clause = "reformandi-limited" }]
+source = "W-RELIGION"
+
+[[objective]]
+id = "swe-no-protest"
+power = "sweden"
+kind = "guarantee"
+weight = 4
+draw = 1
+name = { en = "No papal protest shall undo the peace", it = "Nessuna protesta papale disfaccia la pace", de = "Kein päpstlicher Protest soll den Frieden aufheben" }
+forms = [{ clause = "anti-protest" }]
+source = "W-PEACE"
+[[objective]]
+id = "swe-allies"
+power = "sweden"
+kind = "guarantee"
+weight = 4
+draw = 1
+name = { en = "Satisfy our Hessian ally", it = "Soddisfare l'alleata d'Assia", de = "Die hessische Verbündete zufriedenstellen" }
+forms = [{ clause = "hesse-money" }]
+source = "W-ARMY"
+
+# ---- Spain (Peñaranda, Brun) ------------------------------------------------------------------
+[[objective]]
+id = "spa-emperor"
+power = "spain"
+kind = "dynasty"
+weight = 12
+fixed = true
+name = { en = "Keep the Emperor at Spain's side", it = "Tenere l'imperatore al fianco della Spagna", de = "Den Kaiser an Spaniens Seite halten" }
+avoid = [{ clause = "emperor-no-aid" }]
+source = "W-SPAIN"
+[[objective]]
+id = "spa-dutch-peace"
+power = "spain"
+kind = "security"
+weight = 9
+fixed = true
+name = { en = "Peace with the Dutch, to turn on France", it = "Pace con gli olandesi, per volgersi contro la Francia", de = "Frieden mit den Niederländern, um sich gegen Frankreich zu wenden" }
+forms = [{ clause = "dutch-truce", share = 1 }, { clause = "dutch-sovereign", share = 0.68 }]
+source = "W-DUTCH"
+[[objective]]
+id = "spa-generality"
+power = "spain"
+kind = "territory"
+weight = 6
+draw = 1.5
+forms = [{ clause = "generality-spain" }]
+source = "W-DUTCH"
+[[objective]]
+id = "spa-scheldt"
+power = "spain"
+kind = "trade"
+weight = 6
+draw = 1.5
+name = { en = "Open the Scheldt to Antwerp", it = "Aprire la Schelda ad Anversa", de = "Die Schelde für Antwerpen öffnen" }
+forms = [{ clause = "scheldt-open" }]
+source = "W-DUTCH"
+[[objective]]
+id = "spa-indies"
+power = "spain"
+kind = "trade"
+weight = 5
+draw = 1
+name = { en = "No Dutch rights in the Indies", it = "Nessun diritto olandese nelle Indie", de = "Keine niederländischen Rechte in den Indien" }
+avoid = [{ clause = "indies-dutch" }]
+source = "W-DUTCH"
+[[objective]]
+id = "spa-alsace"
+power = "spain"
+kind = "security"
+weight = 6
+draw = 1.5
+name = { en = "The Spanish Road: no French Alsace", it = "Il Cammino spagnolo: niente Alsazia francese", de = "Die Spanische Straße: kein französisches Elsass" }
+avoid = [{ clause = "alsace-france", share = 1 }, { clause = "breisach-france", share = 0.48 }, { clause = "alsace-fief", share = 0.4 }]
+source = "W-ALSACE"
+[[objective]]
+id = "spa-lorraine"
+power = "spain"
+kind = "dynasty"
+weight = 6
+draw = 1.5
+name = { en = "Restore our ally in Lorraine", it = "Restaurare il nostro alleato in Lorena", de = "Unseren Verbündeten in Lothringen wiederherstellen" }
+forms = [{ clause = "lorraine-restored" }]
+source = "W-FRONTIER"
+[[objective]]
+id = "spa-catalonia"
+power = "spain"
+kind = "territory"
+weight = 8
+draw = 2
+name = { en = "Catalonia back", it = "Riavere la Catalogna", de = "Katalonien zurück" }
+forms = [{ clause = "catalonia-spain", share = 1 }, { clause = "fs-peace", share = 0.48 }]
+source = "W-SPAIN"
+[[objective]]
+id = "spa-exchange"
+power = "spain"
+kind = "territory"
+weight = 3
+draw = 0.5
+name = { en = "Never the Netherlands to France", it = "Mai i Paesi Bassi alla Francia", de = "Niemals die Niederlande an Frankreich" }
+avoid = [{ clause = "netherlands-exchange" }]
+source = "W-SPAIN"
+[[objective]]
+id = "spa-truce"
+power = "spain"
+kind = "security"
+weight = 4
+draw = 1
+name = { en = "A breathing space with France", it = "Una tregua con la Francia", de = "Eine Atempause mit Frankreich" }
+forms = [{ clause = "fs-truce", share = 1 }, { clause = "fs-peace", share = 0.4 }]
+source = "W-SPAIN"
+# ---- The Dutch Republic (Pauw, de Knuyt) -------------------------------------------------------
+[[objective]]
+id = "dut-sovereign"
+power = "dutch"
+kind = "prestige"
+weight = 18
+fixed = true
+name = { en = "Sovereignty in so many words", it = "La sovranità nero su bianco", de = "Die Souveränität schwarz auf weiß" }
+forms = [{ clause = "dutch-sovereign", share = 1 }, { clause = "dutch-truce", share = 0.32 }]
+source = "W-DUTCH"
+[[objective]]
+id = "dut-scheldt"
+power = "dutch"
+kind = "trade"
+weight = 12
+fixed = true
+name = { en = "Keep the Scheldt closed", it = "Tenere chiusa la Schelda", de = "Die Schelde geschlossen halten" }
+forms = [{ clause = "scheldt-closed" }]
+source = "W-DUTCH"
+[[objective]]
+id = "dut-generality"
+power = "dutch"
+kind = "territory"
+weight = 8
+draw = 2
+forms = [{ clause = "generality-dutch" }]
+source = "W-DUTCH"
+[[objective]]
+id = "dut-indies"
+power = "dutch"
+kind = "trade"
+weight = 8
+draw = 2
+forms = [{ clause = "indies-dutch" }]
+source = "W-DUTCH"
+[[objective]]
+id = "dut-no-neighbour"
+power = "dutch"
+kind = "security"
+weight = 4
+draw = 0.5
+name = { en = "France as a friend, not a neighbour", it = "La Francia amica, non vicina", de = "Frankreich als Freund, nicht als Nachbar" }
+avoid = [{ clause = "netherlands-exchange" }]
+source = "W-DUTCH"
+[[objective]]
+id = "dut-free-hand"
+power = "dutch"
+kind = "security"
+weight = 4
+draw = 1.5
+name = { en = "No French veto on our peace", it = "Nessun veto francese sulla nostra pace", de = "Kein französisches Veto gegen unseren Frieden" }
+avoid = [{ clause = "dutch-france-joint" }]
+source = "W-DUTCH"
+[[objective]]
+id = "dut-palatine"
+power = "dutch"
+kind = "dynasty"
+weight = 4
+draw = 1
+name = { en = "Restore the Palatine family, our guests at The Hague", it = "Restaurare la famiglia palatina, nostra ospite all'Aia", de = "Die pfälzische Familie wiederherstellen, unsere Gäste in Den Haag" }
+forms = [{ clause = "electorate-restored", share = 1 }, { clause = "lowerpal-palatine", share = 0.56 }]
+source = "W-PALATINATE"
+[[objective]]
+id = "dut-calvinists"
+power = "dutch"
+kind = "principle"
+weight = 4
+draw = 1
+name = { en = "The Reformed faith recognised in the Empire", it = "La fede riformata riconosciuta nell'Impero", de = "Der reformierte Glaube im Reich anerkannt" }
+forms = [{ clause = "calvinists" }]
+source = "W-RELIGION"
+[[objective]]
+id = "dut-liberty"
+power = "dutch"
+kind = "security"
+weight = 3
+draw = 0.5
+name = { en = "A weak Empire on our border", it = "Un Impero debole al nostro confine", de = "Ein schwaches Reich an unserer Grenze" }
+forms = [{ clause = "ius-foederis", share = 1 }, { clause = "alliances-free", share = 1 }]
+source = "W-CONSTITUTION"
+
+# ---- Venice, the mediator (Contarini): measured aims ---------------------------------------------
+[[objective]]
+id = "ven-peace"
+power = "venice"
+kind = "prestige"
+weight = 12
+fixed = true
+measure = "peace"
+name = { en = "A peace that humiliates no crown", it = "Una pace che non umilii nessuna corona", de = "Ein Frieden, der keine Krone demütigt" }
+source = "W-VENUES"
+[[objective]]
+id = "ven-progress"
+power = "venice"
+kind = "prestige"
+weight = 10
+fixed = true
+measure = "progress"
+of = 14
+name = { en = "A settlement: fourteen clauses signed", it = "Un accordo: quattordici clausole firmate", de = "Eine Einigung: vierzehn unterzeichnete Artikel" }
+source = "W-VENUES"
+[[objective]]
+id = "ven-candia"
+power = "venice"
+kind = "security"
+weight = 8
+draw = 2
+name = { en = "Help against the Turks in Crete", it = "Aiuto contro i turchi a Candia", de = "Hilfe gegen die Türken auf Kreta" }
+forms = [{ clause = "candia-aid" }]
+source = "W-VENUES"
+[[objective]]
+id = "ven-catholic-peace"
+power = "venice"
+kind = "security"
+weight = 6
+draw = 1
+name = { en = "Peace between the Catholic crowns", it = "Pace tra le corone cattoliche", de = "Frieden zwischen den katholischen Kronen" }
+forms = [{ clause = "fs-peace", share = 1 }, { clause = "fs-truce", share = 0.7 }]
+source = "W-VENUES"
+
+# ---- The lesser states -------------------------------------------------------------------------
+[[objective]]
+id = "bav-electorate"
+power = "bavaria"
+kind = "dynasty"
+weight = 15
+fixed = true
+name = { en = "Keep the electoral hat", it = "Tenere il cappello elettorale", de = "Den Kurhut behalten" }
+forms = [{ clause = "electorate-bavaria", share = 1 }, { clause = "electorate-eighth", share = 1 }, { clause = "electorate-alternate", share = 0.4 }]
+source = "W-PALATINATE"
+[[objective]]
+id = "bav-upperpal"
+power = "bavaria"
+kind = "territory"
+weight = 12
+fixed = true
+forms = [{ clause = "upperpal-bavaria" }]
+source = "W-PALATINATE"
+[[objective]]
+id = "bav-lowerpal"
+power = "bavaria"
+kind = "territory"
+weight = 6
+draw = 1
+forms = [{ clause = "lowerpal-bavaria" }]
+source = "W-PALATINATE"
+[[objective]]
+id = "bav-catholic"
+power = "bavaria"
+kind = "principle"
+weight = 6
+draw = 1
+name = { en = "The Church keeps what it recovered", it = "La Chiesa conserva ciò che ha recuperato", de = "Die Kirche behält, was sie zurückgewann" }
+forms = [{ clause = "normative-1627", share = 1 }, { clause = "normative-1624", share = 0.5 }]
+source = "W-RELIGION"
+[[objective]]
+id = "bav-alsace"
+power = "bavaria"
+kind = "security"
+weight = 5
+draw = 1
+name = { en = "Buy France off with Alsace", it = "Comprare la Francia con l'Alsazia", de = "Frankreich mit dem Elsass abfinden" }
+forms = [{ clause = "alsace-france", share = 1 }, { clause = "alsace-fief", share = 1 }]
+source = "W-ALSACE"
+[[objective]]
+id = "bav-liberty"
+power = "bavaria"
+kind = "principle"
+weight = 5
+draw = 1
+name = { en = "The princes' liberties", it = "Le libertà dei principi", de = "Die fürstlichen Freiheiten" }
+forms = [{ clause = "ius-foederis", share = 1 }, { clause = "alliances-free", share = 1 }, { clause = "diet-rights", share = 0.6 }]
+source = "W-CONSTITUTION"
+[[objective]]
+id = "bra-pomerania"
+power = "brandenburg"
+kind = "territory"
+weight = 15
+fixed = true
+name = { en = "Our Pomeranian inheritance", it = "La nostra eredità pomerana", de = "Unser pommersches Erbe" }
+forms = [{ clause = "pomerania-brandenburg", share = 1 }, { clause = "pomerania-split", share = 0.5 }]
+source = "W-SWEDEN"
+[[objective]]
+id = "bra-compensation"
+power = "brandenburg"
+kind = "territory"
+weight = 10
+fixed = true
+forms = [{ clause = "compensation-brandenburg" }]
+source = "W-SWEDEN"
+[[objective]]
+id = "bra-magdeburg"
+power = "brandenburg"
+kind = "territory"
+weight = 7
+draw = 1
+forms = [{ clause = "magdeburg-brandenburg", share = 1 }, { clause = "magdeburg-expectancy", share = 0.6 }]
+source = "W-SWEDEN"
+[[objective]]
+id = "bra-calvinists"
+power = "brandenburg"
+kind = "principle"
+weight = 8
+draw = 1
+name = { en = "The elector's Reformed faith recognised", it = "La fede riformata dell'elettore riconosciuta", de = "Das reformierte Bekenntnis des Kurfürsten anerkannt" }
+forms = [{ clause = "calvinists" }]
+source = "W-RELIGION"
+[[objective]]
+id = "bra-liberty"
+power = "brandenburg"
+kind = "principle"
+weight = 4
+draw = 1
+name = { en = "The princes' liberties", it = "Le libertà dei principi", de = "Die fürstlichen Freiheiten" }
+forms = [{ clause = "ius-foederis", share = 1 }, { clause = "alliances-free", share = 1 }, { clause = "diet-rights", share = 0.6 }]
+source = "W-CONSTITUTION"
+[[objective]]
+id = "bra-normative"
+power = "brandenburg"
+kind = "principle"
+weight = 5
+draw = 1
+name = { en = "An early normative year", it = "Un anno normativo precoce", de = "Ein frühes Normaljahr" }
+forms = [{ clause = "normative-1618", share = 1 }, { clause = "normative-1624", share = 0.7 }]
+source = "W-RELIGION"
+[[objective]]
+id = "sax-magdeburg"
+power = "saxony"
+kind = "territory"
+weight = 15
+fixed = true
+name = { en = "Magdeburg for the Saxon house", it = "Magdeburgo per la casa di Sassonia", de = "Magdeburg für das sächsische Haus" }
+forms = [{ clause = "magdeburg-saxony", share = 1 }, { clause = "magdeburg-expectancy", share = 0.6 }]
+source = "W-SWEDEN"
+[[objective]]
+id = "sax-lutheran"
+power = "saxony"
+kind = "principle"
+weight = 10
+fixed = true
+name = { en = "No Calvinists in the religious peace", it = "Nessun calvinista nella pace religiosa", de = "Keine Calvinisten im Religionsfrieden" }
+avoid = [{ clause = "calvinists" }]
+source = "W-RELIGION"
+[[objective]]
+id = "sax-prague"
+power = "saxony"
+kind = "principle"
+weight = 8
+fixed = true
+name = { en = "Hold to the Peace of Prague", it = "Restare fedeli alla pace di Praga", de = "Am Prager Frieden festhalten" }
+forms = [{ clause = "normative-1627", share = 1 }, { clause = "normative-1624", share = 0.6 }]
+source = "W-RELIGION"
+[[objective]]
+id = "pal-electorate"
+power = "palatinate"
+kind = "dynasty"
+weight = 15
+fixed = true
+name = { en = "The electoral dignity", it = "La dignità elettorale", de = "Die Kurwürde" }
+forms = [{ clause = "electorate-restored", share = 1 }, { clause = "electorate-alternate", share = 0.7 }, { clause = "electorate-eighth", share = 0.5 }]
+source = "W-PALATINATE"
+[[objective]]
+id = "pal-lowerpal"
+power = "palatinate"
+kind = "territory"
+weight = 15
+fixed = true
+forms = [{ clause = "lowerpal-palatine" }]
+source = "W-PALATINATE"
+[[objective]]
+id = "pal-upperpal"
+power = "palatinate"
+kind = "territory"
+weight = 6
+fixed = true
+forms = [{ clause = "upperpal-palatine" }]
+source = "W-PALATINATE"
+[[objective]]
+id = "pal-amnesty"
+power = "palatinate"
+kind = "principle"
+weight = 6
+fixed = true
+forms = [{ clause = "amnesty-full", share = 1 }, { clause = "amnesty-general", share = 0.7 }]
+source = "W-PEACE"
+[[objective]]
+id = "hes-calvinists"
+power = "hesse"
+kind = "principle"
+weight = 12
+fixed = true
+name = { en = "The Reformed faith recognised", it = "La fede riformata riconosciuta", de = "Der reformierte Glaube anerkannt" }
+forms = [{ clause = "calvinists" }]
+source = "W-RELIGION"
+[[objective]]
+id = "hes-money"
+power = "hesse"
+kind = "indemnity"
+weight = 10
+fixed = true
+forms = [{ clause = "hesse-money" }]
+source = "W-ARMY"
+[[objective]]
+id = "hes-normative"
+power = "hesse"
+kind = "principle"
+weight = 5
+fixed = true
+name = { en = "An early normative year", it = "Un anno normativo precoce", de = "Ein frühes Normaljahr" }
+forms = [{ clause = "normative-1618", share = 1 }, { clause = "normative-1624", share = 0.7 }]
+source = "W-RELIGION"
+[[objective]]
+id = "swi-exempt"
+power = "swiss"
+kind = "principle"
+weight = 20
+fixed = true
+name = { en = "Free of the Empire's courts", it = "Liberi dai tribunali dell'Impero", de = "Frei von den Reichsgerichten" }
+forms = [{ clause = "swiss-exempt", share = 1 }, { clause = "swiss-courts", share = 0.5 }]
+source = "W-SWISS"

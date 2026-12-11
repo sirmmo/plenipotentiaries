@@ -1,0 +1,155 @@
+# Events of the Westphalian congress. Dates and sources: DATA.md, "W-EVENTS". Sessions: 1 December
+# 1643, 2 June 1645, 3 December 1645, 4 May 1646, 5 September 1646, 6 March 1647, 7 September 1647,
+# 8 February 1648, 9 August 1648; the instruments were signed on 24 October 1648.
+
+# 12 December 1643: Torstensson's army turns from Moravia on Denmark; the Danish mediation lapses.
+event torstensson
+    round 1
+    once
+    do message torstensson
+    do clock add 0.5
+    do affinity sweden emperor add -2
+end
+
+# September 1644: Philippsburg falls to Enghien and Turenne. 6 March 1645: Jankau; the Swedes reach the Danube.
+event jankau
+    round 2
+    once
+    do message jankau
+    do occupy philippsburg france
+    do forces philippsburg france add 1
+    do forces prague sweden add 2
+    do opinion emperor add -3
+    do clock add 0.5
+end
+
+# 13/23 August 1645 (Old/New Style): the Peace of Brömsebro; the Swedes hold Bremen and Verden.
+event bromsebro
+    round 3
+    once
+    do message bromsebro
+    do occupy stade sweden
+    do forces stade sweden add 1
+    do money sweden add 3
+end
+
+# 25 November 1645 (ADB): Trauttmansdorff arrives at Münster with wide powers.
+event trauttmansdorff
+    round 3
+    once
+    do message trauttmansdorff
+    do reputation emperor add 3
+    do affinity emperor france add 2
+    do affinity emperor sweden add 2
+end
+
+# Early 1646 (date uncertain): Mazarin's plan to trade Catalonia for the Spanish Netherlands becomes known at The Hague.
+event exchange-leak
+    round 4
+    once
+    if slot.exchange is 0
+    do message exchange-leak
+    do affinity dutch france add -3
+    do affinity dutch spain add 3
+end
+
+# 13 September 1646: the Emperor and France agree the articles on France's satisfaction.
+event alsace-deal
+    round 5
+    once
+    if slot.alsace is 0
+    do message alsace-deal
+    do table alsace-france breisach-france alsace-payment
+end
+
+# 14 March 1647: the truce of Ulm; Bavaria leaves the war.
+event ulm
+    toggle ulm
+    round 6
+    once
+    do message ulm
+    do affinity bavaria emperor add -3
+    do affinity bavaria france add 3
+    do affinity bavaria sweden add 2
+    do forces amberg bavaria add -1
+end
+
+# September 1647: Maximilian renounces the truce and rejoins the Emperor.
+event ulm-ends
+    toggle ulm
+    after ulm
+    round 7
+    once
+    do message ulm-ends
+    do affinity bavaria emperor add 3
+    do affinity bavaria france add -2
+    do clock add 0.5
+end
+
+# 30 January 1648: Spain and the Dutch sign at Münster; sworn on 15 May.
+event munster-peace
+    toggle spanish-dutch
+    round 8
+    once
+    if slot.sovereignty is 0
+    do message munster-peace
+    do affinity dutch france add -2
+    do table dutch-sovereign generality-dutch scheldt-closed
+end
+
+# 17 May 1648: Zusmarshausen; 26 July: the Swedes take Prague's Lesser Town.
+event prague
+    round 9
+    once
+    do message prague
+    do occupy prague sweden
+    do forces prague sweden add 2
+    do opinion emperor add -4
+    do clock add 0.5
+end
+
+# 26–27 August 1648: the Day of the Barricades in Paris.
+event fronde
+    toggle fronde
+    round 9
+    once
+    do message fronde
+    do opinion france add -5
+    do money france add -6
+end
+
+# Quarrels over precedence and titles: who enters first, who is called Excellency.
+event ceremonial
+    weight 2
+    from 1
+    until 5
+    do message ceremonial
+    do affinity france spain add -1
+    do reputation majors add -1
+end
+
+# The armies live off the land while the talks drag on.
+event foraging
+    weight 1
+    from 3
+    if stalled atLeast 1
+    do message foraging
+    do clock add 0.5
+    do exhaustion majors add 1
+end
+
+# The Holy See refuses the peace: Chigi's protests at Münster and the brief Zelo domus Dei.
+event zelo
+    on refused
+    once
+    if var.refused.papacy is 1
+    do message zelo
+end
+
+# The Duke of Lorraine refuses a peace that leaves him out, and fights on in Spanish service.
+event lorraine-refuses
+    on refused
+    once
+    if var.refused.lorraine is 1
+    do message lorraine-refuses
+end

@@ -1,0 +1,924 @@
+# The issues before the congress and the clauses that may settle them. Clauses sharing a `slot`
+# exclude each other. `historical = true` marks what the two instruments of 24 October 1648 (IPM:
+# Münster, Emperor and France; IPO: Osnabrück, Emperor and Sweden) or the Spanish–Dutch Peace of
+# Münster (30 January 1648) actually said; DATA.md gives article and source for each. An issue's
+# `venue` is the table it was negotiated at; a package may not mix the two tables.
+
+# ---- France's satisfaction: Alsace (Münster) --------------------------------------------------
+[[issue]]
+id = "alsace"
+name = { en = "France's satisfaction: Alsace", it = "La soddisfazione della Francia: l'Alsazia", de = "Die Satisfaktion Frankreichs: das Elsass" }
+about = { en = "France's armies hold Alsace and Breisach, the Habsburg lands on the upper Rhine. What will the House of Austria give up, on what terms, and what becomes of the ten imperial towns?", it = "Gli eserciti francesi tengono l'Alsazia e Breisach, le terre asburgiche dell'alto Reno. Che cosa cederà la casa d'Austria, a quali condizioni, e che ne sarà delle dieci città imperiali?", de = "Frankreichs Heere halten das Elsass und Breisach, die habsburgischen Lande am Oberrhein. Was gibt das Haus Österreich auf, zu welchen Bedingungen, und was wird aus den zehn Reichsstädten?" }
+source = "W-ALSACE"
+venue = "munster"
+regions = ["alsace", "breisach", "hagenau", "philippsburg"]
+order = 1
+
+[[clause]]
+id = "alsace-france"
+issue = "alsace"
+slot = "alsace"
+kind = "cede"
+region = "alsace"
+to = "france"
+signers = ["emperor", "france"]
+public = { france = 3, emperor = -2, spain = -1 }
+historical = true
+short = { en = "Alsace to France in full sovereignty", it = "L'Alsazia alla Francia in piena sovranità", de = "Das Elsass an Frankreich mit voller Souveränität" }
+text = { en = "The House of Austria's rights in Upper and Lower Alsace and the Sundgau, and the Landvogtei over the ten imperial towns, pass to the Crown of France for ever (IPM §73).", it = "I diritti della casa d'Austria sull'Alta e Bassa Alsazia e sul Sundgau, e la prefettura provinciale sulle dieci città imperiali, passano per sempre alla corona di Francia (IPM §73).", de = "Die Rechte des Hauses Österreich am Ober- und Unterelsass und am Sundgau sowie die Landvogtei über die zehn Reichsstädte gehen für immer an die Krone Frankreich über (IPM §73)." }
+[[clause]]
+id = "alsace-fief"
+issue = "alsace"
+slot = "alsace"
+kind = "cede"
+region = "alsace"
+to = "france"
+signers = ["emperor", "france"]
+public = { france = 1, emperor = -2 }
+short = { en = "Alsace to France as a fief of the Empire", it = "L'Alsazia alla Francia come feudo dell'Impero", de = "Das Elsass an Frankreich als Reichslehen" }
+text = { en = "France holds Alsace from the Empire, with a seat and a vote at the Diet: what France itself asked for in January 1646. The Emperor, who wanted no French voice at the Diet, offered sovereignty instead.", it = "La Francia tiene l'Alsazia dall'Impero, con seggio e voto alla Dieta: ciò che la Francia stessa chiese nel gennaio 1646. L'imperatore, che non voleva una voce francese alla Dieta, offrì invece la sovranità.", de = "Frankreich trägt das Elsass vom Reich zu Lehen, mit Sitz und Stimme auf dem Reichstag: was Frankreich im Januar 1646 selbst verlangte. Der Kaiser, der keine französische Stimme im Reichstag wollte, bot stattdessen die Souveränität an." }
+[[clause]]
+id = "alsace-habsburg"
+issue = "alsace"
+slot = "alsace"
+kind = "restore"
+region = "alsace"
+to = "emperor"
+signers = ["emperor", "france"]
+public = { emperor = 2, france = -5 }
+short = { en = "Alsace back to the House of Austria", it = "L'Alsazia restituita alla casa d'Austria", de = "Das Elsass zurück an das Haus Österreich" }
+[[clause]]
+id = "breisach-france"
+issue = "alsace"
+slot = "breisach"
+kind = "cede"
+region = "breisach"
+to = "france"
+signers = ["emperor", "france"]
+public = { france = 2, emperor = -2 }
+historical = true
+short = { en = "Breisach to France", it = "Breisach alla Francia", de = "Breisach an Frankreich" }
+text = { en = "The fortress of Breisach, the key to the Rhine taken in 1638, passes to France (IPM §73).", it = "La fortezza di Breisach, chiave del Reno presa nel 1638, passa alla Francia (IPM §73).", de = "Die Festung Breisach, der 1638 eroberte Schlüssel zum Rhein, geht an Frankreich über (IPM §73)." }
+[[clause]]
+id = "breisach-razed"
+issue = "alsace"
+slot = "breisach"
+kind = "demilitarise"
+region = "breisach"
+signers = ["emperor", "france"]
+public = { france = -2 }
+compromise = true
+short = { en = "Breisach's walls razed, the town back to the Empire", it = "Le mura di Breisach rase al suolo, la città all'Impero", de = "Breisachs Mauern geschleift, die Stadt zurück an das Reich" }
+[[clause]]
+id = "breisach-empire"
+issue = "alsace"
+slot = "breisach"
+kind = "restore"
+region = "breisach"
+to = "emperor"
+signers = ["emperor", "france"]
+public = { emperor = 2, france = -3 }
+short = { en = "Breisach back to the House of Austria", it = "Breisach restituita alla casa d'Austria", de = "Breisach zurück an das Haus Österreich" }
+[[clause]]
+id = "decapole-ambiguous"
+issue = "alsace"
+slot = "decapole"
+kind = "cede"
+region = "hagenau"
+to = "france"
+part = 0.5
+signers = ["emperor", "france"]
+public = { france = 1 }
+historical = true
+compromise = true
+short = { en = "The ten towns: France's Landvogtei, their liberties kept", it = "Le dieci città: la prefettura alla Francia, le loro libertà salve", de = "Die zehn Städte: Landvogtei an Frankreich, ihre Freiheiten gewahrt" }
+text = { en = "France has the Landvogtei, yet the ten towns keep their liberty and immediacy under the Empire, 'so that' the King's sovereignty is not harmed: two readings of one text, argued over until Louis XIV settled them by force (IPM §§73, 87).", it = "La Francia ha la prefettura, ma le dieci città conservano libertà e immediatezza imperiale, 'in modo che' la sovranità del re non ne sia lesa: due letture dello stesso testo, contese finché Luigi XIV le risolse con la forza (IPM §§73, 87).", de = "Frankreich erhält die Landvogtei, doch die zehn Städte behalten ihre Freiheit und Reichsunmittelbarkeit, 'so dass' die Souveränität des Königs nicht verletzt werde: zwei Lesarten eines Textes, umstritten, bis Ludwig XIV. sie mit Gewalt entschied (IPM §§73, 87)." }
+[[clause]]
+id = "decapole-france"
+issue = "alsace"
+slot = "decapole"
+kind = "cede"
+region = "hagenau"
+to = "france"
+signers = ["emperor", "france"]
+public = { france = 2, emperor = -1 }
+short = { en = "The ten towns French in full sovereignty", it = "Le dieci città francesi in piena sovranità", de = "Die zehn Städte französisch mit voller Souveränität" }
+[[clause]]
+id = "decapole-free"
+issue = "alsace"
+slot = "decapole"
+kind = "neutral"
+region = "hagenau"
+signers = ["emperor", "france"]
+public = { emperor = 1, france = -2 }
+short = { en = "The ten towns stay free imperial towns", it = "Le dieci città restano libere città imperiali", de = "Die zehn Städte bleiben freie Reichsstädte" }
+[[clause]]
+id = "philippsburg-france"
+issue = "alsace"
+slot = "philippsburg"
+kind = "cede"
+region = "philippsburg"
+to = "france"
+part = 0.5
+signers = ["emperor", "france"]
+public = { france = 1, emperor = -1 }
+historical = true
+short = { en = "A French garrison in Philippsburg for ever", it = "Una guarnigione francese a Philippsburg per sempre", de = "Ewiges französisches Besatzungsrecht in Philippsburg" }
+text = { en = "The fortress stays the Bishop of Speyer's, but France has the perpetual right to garrison it (IPM §76).", it = "La fortezza resta del vescovo di Spira, ma la Francia ha il diritto perpetuo di presidiarla (IPM §76).", de = "Die Festung bleibt dem Bischof von Speyer, doch Frankreich hat das ewige Besatzungsrecht (IPM §76)." }
+[[clause]]
+id = "philippsburg-restored"
+issue = "alsace"
+slot = "philippsburg"
+kind = "restore"
+region = "philippsburg"
+to = "emperor"
+signers = ["emperor", "france"]
+public = { emperor = 1, france = -2 }
+short = { en = "Philippsburg back to the Bishop of Speyer, no garrison", it = "Philippsburg restituita al vescovo di Spira, senza guarnigione", de = "Philippsburg zurück an den Bischof von Speyer, ohne Besatzung" }
+[[clause]]
+id = "alsace-payment"
+issue = "alsace"
+slot = "alsace-payment"
+kind = "indemnity"
+from = "france"
+to = "emperor"
+amount = 3
+signers = ["emperor", "france"]
+public = { emperor = 1 }
+historical = true
+short = { en = "Three million livres to the Archduke for Alsace", it = "Tre milioni di lire all'arciduca per l'Alsazia", de = "Drei Millionen Livres an den Erzherzog für das Elsass" }
+text = { en = "France pays three million livres tournois to Archduke Ferdinand Charles of the Tyrol, whose line held the Alsatian rights (IPM §88).", it = "La Francia paga tre milioni di lire tornesi all'arciduca Ferdinando Carlo del Tirolo, il cui ramo deteneva i diritti alsaziani (IPM §88).", de = "Frankreich zahlt drei Millionen Livres tournois an Erzherzog Ferdinand Karl von Tirol, dessen Linie die elsässischen Rechte besaß (IPM §88)." }
+
+# ---- France's other frontiers: the Three Bishoprics, Pinerolo, Lorraine (Münster) -------------
+[[issue]]
+id = "frontier"
+name = { en = "Metz, Pinerolo and Lorraine", it = "Metz, Pinerolo e la Lorena", de = "Metz, Pinerolo und Lothringen" }
+about = { en = "France has held Metz, Toul and Verdun since 1552 and Pinerolo since 1631, and occupies the Duke of Lorraine's land. Will the Empire give up its rights? Will Duke Charles, fighting for Spain, get his duchy back?", it = "La Francia tiene Metz, Toul e Verdun dal 1552 e Pinerolo dal 1631, e occupa la terra del duca di Lorena. L'Impero rinuncerà ai suoi diritti? Il duca Carlo, che combatte per la Spagna, riavrà il suo ducato?", de = "Frankreich hält Metz, Toul und Verdun seit 1552 und Pinerolo seit 1631 und hat das Land des Herzogs von Lothringen besetzt. Gibt das Reich seine Rechte auf? Bekommt Herzog Karl, der für Spanien kämpft, sein Herzogtum zurück?" }
+source = "W-FRONTIER"
+venue = "munster"
+regions = ["metz", "pinerolo", "nancy"]
+order = 2
+
+[[clause]]
+id = "metz-france"
+issue = "frontier"
+slot = "metz"
+kind = "cede"
+region = "metz"
+to = "france"
+signers = ["emperor", "france"]
+public = { france = 2, emperor = -1 }
+historical = true
+short = { en = "Metz, Toul and Verdun French in full sovereignty", it = "Metz, Toul e Verdun francesi in piena sovranità", de = "Metz, Toul und Verdun französisch mit voller Souveränität" }
+text = { en = "The supreme dominion over the bishoprics and cities of Metz, Toul and Verdun, French-held since 1552, belongs to the Crown of France (IPM §70).", it = "Il supremo dominio sui vescovadi e le città di Metz, Toul e Verdun, in mano francese dal 1552, spetta alla corona di Francia (IPM §70).", de = "Die oberste Herrschaft über die Bistümer und Städte Metz, Toul und Verdun, seit 1552 in französischer Hand, steht der Krone Frankreich zu (IPM §70)." }
+[[clause]]
+id = "metz-protectorate"
+issue = "frontier"
+slot = "metz"
+kind = "neutral"
+region = "metz"
+signers = ["emperor", "france"]
+public = { emperor = 1, france = -3 }
+short = { en = "France keeps only its protectorate over the Three Bishoprics", it = "La Francia conserva solo il protettorato sui Tre Vescovadi", de = "Frankreich behält nur die Schutzherrschaft über die Drei Bistümer" }
+[[clause]]
+id = "pinerolo-france"
+issue = "frontier"
+slot = "pinerolo"
+kind = "cede"
+region = "pinerolo"
+to = "france"
+signers = ["emperor", "france"]
+public = { france = 1, emperor = -1 }
+historical = true
+short = { en = "Pinerolo to France", it = "Pinerolo alla Francia", de = "Pinerolo an Frankreich" }
+text = { en = "The Emperor and Empire confirm France's possession of Pinerolo, the gate into Piedmont (IPM §72).", it = "L'imperatore e l'Impero confermano alla Francia il possesso di Pinerolo, la porta del Piemonte (IPM §72).", de = "Kaiser und Reich bestätigen Frankreich den Besitz Pinerolos, des Tors nach Piemont (IPM §72)." }
+[[clause]]
+id = "lorraine-deferred"
+issue = "frontier"
+slot = "lorraine"
+kind = "principle"
+region = "nancy"
+signers = ["emperor", "france", "spain"]
+public = { lorraine = -3, spain = -2, emperor = -1 }
+historical = true
+compromise = true
+short = { en = "Lorraine left out, for later settlement", it = "La Lorena lasciata fuori, da regolare più tardi", de = "Lothringen ausgeklammert, später zu regeln" }
+text = { en = "The quarrel over Lorraine is put off, to arbiters or to the peace between France and Spain (IPM §4); meanwhile France stays in the duchy.", it = "La contesa sulla Lorena è rinviata, ad arbitri o alla pace tra Francia e Spagna (IPM §4); intanto la Francia resta nel ducato.", de = "Der Streit um Lothringen wird vertagt, an Schiedsrichter oder an den Frieden zwischen Frankreich und Spanien (IPM §4); einstweilen bleibt Frankreich im Herzogtum." }
+[[clause]]
+id = "lorraine-restored"
+issue = "frontier"
+slot = "lorraine"
+kind = "restore"
+region = "nancy"
+to = "lorraine"
+signers = ["emperor", "france", "spain"]
+public = { lorraine = 4, france = -3, spain = 1 }
+short = { en = "Duke Charles IV restored in Lorraine", it = "Il duca Carlo IV restaurato in Lorena", de = "Herzog Karl IV. in Lothringen wiederhergestellt" }
+[[clause]]
+id = "lorraine-france"
+issue = "frontier"
+slot = "lorraine"
+kind = "cede"
+region = "nancy"
+to = "france"
+signers = ["emperor", "france", "spain"]
+public = { france = 2, lorraine = -6, spain = -2, emperor = -1 }
+short = { en = "Lorraine annexed to France", it = "La Lorena annessa alla Francia", de = "Lothringen an Frankreich angegliedert" }
+
+# ---- The war of France and Spain (Münster) -----------------------------------------------------
+[[issue]]
+id = "spainwar"
+name = { en = "The war of France and Spain", it = "La guerra tra Francia e Spagna", de = "Der Krieg zwischen Frankreich und Spanien" }
+about = { en = "France and Spain have fought since 1635; Catalonia and Roussillon are in French hands. Mazarin wants the Emperor out of the Spanish war; Spain wants the Habsburg cousins to stand together.", it = "Francia e Spagna si combattono dal 1635; Catalogna e Rossiglione sono in mano francese. Mazzarino vuole l'imperatore fuori dalla guerra spagnola; la Spagna vuole che i cugini Asburgo restino uniti.", de = "Frankreich und Spanien führen seit 1635 Krieg; Katalonien und das Roussillon sind in französischer Hand. Mazarin will den Kaiser aus dem spanischen Krieg lösen; Spanien will, dass die habsburgischen Vettern zusammenstehen." }
+source = "W-SPAIN"
+venue = "munster"
+regions = ["barcelona", "perpignan", "brussels"]
+order = 3
+
+[[clause]]
+id = "emperor-no-aid"
+issue = "spainwar"
+slot = "noaid"
+kind = "principle"
+signers = ["emperor", "france"]
+public = { france = 2, spain = -3, emperor = -1 }
+historical = true
+short = { en = "The Empire stays out of the Spanish war", it = "L'Impero resta fuori dalla guerra di Spagna", de = "Das Reich hält sich aus dem spanischen Krieg heraus" }
+text = { en = "Neither the Emperor nor any estate shall aid France's present or future enemies; the Burgundian Circle stays a member of the Empire, but the Empire takes no part in the war between France and Spain (IPM §3).", it = "Né l'imperatore né alcuno Stato aiuteranno i nemici presenti o futuri della Francia; il Circolo di Borgogna resta membro dell'Impero, ma l'Impero non prende parte alla guerra tra Francia e Spagna (IPM §3).", de = "Weder der Kaiser noch ein Reichsstand unterstützt die gegenwärtigen oder künftigen Feinde Frankreichs; der Burgundische Reichskreis bleibt Glied des Reiches, aber das Reich nimmt am Krieg zwischen Frankreich und Spanien nicht teil (IPM §3)." }
+[[clause]]
+id = "emperor-aid-free"
+issue = "spainwar"
+slot = "noaid"
+kind = "principle"
+signers = ["emperor", "france"]
+public = { spain = 2, france = -2, emperor = 1 }
+short = { en = "The Emperor free to help his Spanish cousin", it = "L'imperatore libero di aiutare il cugino spagnolo", de = "Der Kaiser frei, seinem spanischen Vetter zu helfen" }
+[[clause]]
+id = "fs-peace"
+issue = "spainwar"
+slot = "fspeace"
+kind = "cede"
+region = "perpignan"
+to = "france"
+signers = ["france", "spain"]
+public = { france = 3, spain = -1 }
+short = { en = "Peace between France and Spain: Roussillon and Artois to France", it = "Pace tra Francia e Spagna: Rossiglione e Artois alla Francia", de = "Friede zwischen Frankreich und Spanien: Roussillon und Artois an Frankreich" }
+text = { en = "France keeps Roussillon and Artois and gives Catalonia back: roughly what the Peace of the Pyrenees did in 1659, eleven years and many battles later.", it = "La Francia tiene Rossiglione e Artois e restituisce la Catalogna: più o meno ciò che fece la pace dei Pirenei nel 1659, undici anni e molte battaglie dopo.", de = "Frankreich behält Roussillon und Artois und gibt Katalonien zurück: ungefähr das, was der Pyrenäenfriede 1659 festlegte, elf Jahre und viele Schlachten später." }
+[[clause]]
+id = "fs-truce"
+issue = "spainwar"
+slot = "fspeace"
+kind = "principle"
+signers = ["france", "spain"]
+public = { france = 1, spain = 1 }
+compromise = true
+short = { en = "A long truce between France and Spain", it = "Una lunga tregua tra Francia e Spagna", de = "Ein langer Waffenstillstand zwischen Frankreich und Spanien" }
+[[clause]]
+id = "netherlands-exchange"
+issue = "spainwar"
+slot = "exchange"
+kind = "cede"
+region = "brussels"
+to = "france"
+signers = ["france", "spain", "dutch"]
+public = { france = 4, spain = -2, dutch = -3 }
+short = { en = "The Spanish Netherlands to France, for Catalonia", it = "I Paesi Bassi spagnoli alla Francia, in cambio della Catalogna", de = "Die Spanischen Niederlande an Frankreich, gegen Katalonien" }
+text = { en = "Mazarin's scheme of 1646: Spain gives France the Spanish Netherlands and gets Catalonia and Roussillon back. When the Dutch heard of it, they hurried to make their own peace.", it = "Il disegno di Mazzarino del 1646: la Spagna dà alla Francia i Paesi Bassi spagnoli e riavrà Catalogna e Rossiglione. Quando gli olandesi lo seppero, si affrettarono a fare la propria pace.", de = "Mazarins Plan von 1646: Spanien überlässt Frankreich die Spanischen Niederlande und erhält Katalonien und das Roussillon zurück. Als die Niederländer davon erfuhren, beeilten sie sich mit ihrem eigenen Frieden." }
+[[clause]]
+id = "catalonia-spain"
+issue = "spainwar"
+slot = "catalonia"
+kind = "restore"
+region = "barcelona"
+to = "spain"
+signers = ["france", "spain"]
+public = { spain = 3, france = -2 }
+short = { en = "Catalonia back to the King of Spain", it = "La Catalogna restituita al re di Spagna", de = "Katalonien zurück an den König von Spanien" }
+[[clause]]
+id = "catalonia-france"
+issue = "spainwar"
+slot = "catalonia"
+kind = "keep"
+region = "barcelona"
+to = "france"
+signers = ["france", "spain"]
+public = { france = 2, spain = -4 }
+short = { en = "Catalonia stays under the French crown", it = "La Catalogna resta sotto la corona francese", de = "Katalonien bleibt unter der französischen Krone" }
+
+# ---- The Dutch Republic and Spain (Münster; a separate treaty, 30 January 1648) ----------------
+[[issue]]
+id = "dutch"
+name = { en = "The Republic and Spain", it = "La Repubblica e la Spagna", de = "Die Republik und Spanien" }
+about = { en = "Eighty years of war, a twelve-year truce, and war again since 1621. Spain may at last recognise the rebels as sovereign, if they make peace without France. And the trade: the Scheldt, the Indies.", it = "Ottant'anni di guerra, una tregua di dodici anni, e di nuovo guerra dal 1621. La Spagna può finalmente riconoscere sovrani i ribelli, se fanno pace senza la Francia. E i commerci: la Schelda, le Indie.", de = "Achtzig Jahre Krieg, ein zwölfjähriger Waffenstillstand und seit 1621 wieder Krieg. Spanien könnte die Rebellen endlich als souverän anerkennen, wenn sie ohne Frankreich Frieden schließen. Und der Handel: die Schelde, die Indien." }
+source = "W-DUTCH"
+venue = "munster"
+regions = ["bosch"]
+order = 4
+
+[[clause]]
+id = "dutch-sovereign"
+issue = "dutch"
+slot = "sovereignty"
+kind = "recognise"
+by = ["spain"]
+of = "dutch"
+signers = ["spain", "dutch"]
+public = { dutch = 4, spain = -2 }
+historical = true
+short = { en = "Spain recognises the United Provinces as sovereign", it = "La Spagna riconosce sovrane le Province Unite", de = "Spanien erkennt die Vereinigten Provinzen als souverän an" }
+text = { en = "The King of Spain declares the States General and their provinces free and sovereign states, over which he claims nothing (Peace of Münster, art. 1).", it = "Il re di Spagna dichiara gli Stati generali e le loro province Stati liberi e sovrani, sui quali non pretende nulla (pace di Münster, art. 1).", de = "Der König von Spanien erklärt die Generalstaaten und ihre Provinzen für freie und souveräne Staaten, auf die er keinen Anspruch erhebt (Friede von Münster, Art. 1)." }
+[[clause]]
+id = "dutch-truce"
+issue = "dutch"
+slot = "sovereignty"
+kind = "principle"
+signers = ["spain", "dutch"]
+public = { dutch = 1 }
+compromise = true
+short = { en = "A new long truce, as in 1609", it = "Una nuova lunga tregua, come nel 1609", de = "Ein neuer langer Waffenstillstand wie 1609" }
+[[clause]]
+id = "generality-dutch"
+issue = "dutch"
+slot = "generality"
+kind = "cede"
+region = "bosch"
+to = "dutch"
+signers = ["spain", "dutch"]
+public = { dutch = 2, spain = -1 }
+historical = true
+short = { en = "The Republic keeps its conquests in Brabant, Flanders and Limburg", it = "La Repubblica conserva le conquiste nel Brabante, nelle Fiandre e nel Limburgo", de = "Die Republik behält ihre Eroberungen in Brabant, Flandern und Limburg" }
+text = { en = "Each side keeps what it holds: 's-Hertogenbosch, Breda, Maastricht and the rest stay with the Republic, ruled by the States General as 'Generality Lands' (Peace of Münster, art. 3).", it = "Ciascuno tiene ciò che possiede: 's-Hertogenbosch, Breda, Maastricht e il resto restano alla Repubblica, governati dagli Stati generali come 'Terre della Generalità' (pace di Münster, art. 3).", de = "Jeder behält, was er besitzt: Herzogenbusch, Breda, Maastricht und das Übrige bleiben bei der Republik, von den Generalstaaten als 'Generalitätslande' regiert (Friede von Münster, Art. 3)." }
+[[clause]]
+id = "generality-spain"
+issue = "dutch"
+slot = "generality"
+kind = "restore"
+region = "bosch"
+to = "spain"
+signers = ["spain", "dutch"]
+public = { spain = 2, dutch = -3 }
+short = { en = "'s-Hertogenbosch, Breda and Maastricht back to Spain", it = "'s-Hertogenbosch, Breda e Maastricht restituite alla Spagna", de = "Herzogenbusch, Breda und Maastricht zurück an Spanien" }
+[[clause]]
+id = "scheldt-closed"
+issue = "dutch"
+slot = "scheldt"
+kind = "trade"
+signers = ["spain", "dutch"]
+public = { dutch = 2, spain = -2 }
+historical = true
+short = { en = "The Scheldt stays closed", it = "La Schelda resta chiusa", de = "Die Schelde bleibt geschlossen" }
+text = { en = "The Scheldt and the sea inlets of Zeeland stay closed by the States: Antwerp's sea trade must pass through Dutch hands (Peace of Münster, art. 14).", it = "La Schelda e i canali marittimi della Zelanda restano chiusi dagli Stati: il commercio marittimo di Anversa deve passare per mani olandesi (pace di Münster, art. 14).", de = "Die Schelde und die Seearme Seelands bleiben von den Staaten gesperrt: Antwerpens Seehandel muss durch niederländische Hände gehen (Friede von Münster, Art. 14)." }
+[[clause]]
+id = "scheldt-open"
+issue = "dutch"
+slot = "scheldt"
+kind = "trade"
+signers = ["spain", "dutch"]
+public = { spain = 2, dutch = -2 }
+short = { en = "The Scheldt open to Antwerp's ships", it = "La Schelda aperta alle navi di Anversa", de = "Die Schelde offen für Antwerpens Schiffe" }
+[[clause]]
+id = "indies-dutch"
+issue = "dutch"
+slot = "indies"
+kind = "trade"
+signers = ["spain", "dutch"]
+public = { dutch = 2, spain = -1 }
+historical = true
+short = { en = "Each keeps its forts and trade in the Indies", it = "Ciascuno conserva forti e commerci nelle Indie", de = "Jeder behält seine Festungen und seinen Handel in den Indien" }
+text = { en = "In the East and West Indies each side keeps the places it holds, and neither trades in the other's (Peace of Münster, arts. 5–6).", it = "Nelle Indie orientali e occidentali ciascuno conserva i luoghi che tiene e nessuno commercia in quelli dell'altro (pace di Münster, artt. 5–6).", de = "In Ost- und Westindien behält jede Seite die Plätze, die sie hält, und keine treibt Handel in denen der anderen (Friede von Münster, Art. 5–6)." }
+[[clause]]
+id = "dutch-france-joint"
+issue = "dutch"
+slot = "jointpeace"
+kind = "guarantee"
+by = ["dutch"]
+of = "france"
+signers = ["dutch", "france"]
+public = { france = 1, dutch = -2, spain = -1 }
+short = { en = "No Dutch peace with Spain without France", it = "Nessuna pace olandese con la Spagna senza la Francia", de = "Kein niederländischer Friede mit Spanien ohne Frankreich" }
+text = { en = "The Republic keeps its alliance promise of 1644: it makes peace with Spain only together with France.", it = "La Repubblica mantiene la promessa d'alleanza del 1644: fa la pace con la Spagna solo insieme alla Francia.", de = "Die Republik hält ihr Bündnisversprechen von 1644: Sie schließt Frieden mit Spanien nur gemeinsam mit Frankreich." }
+
+# ---- Sweden's satisfaction: Pomerania, Bremen, Wismar (Osnabrück) ------------------------------
+[[issue]]
+id = "pomerania"
+name = { en = "Sweden's satisfaction: Pomerania", it = "La soddisfazione della Svezia: la Pomerania", de = "Die Satisfaktion Schwedens: Pommern" }
+about = { en = "Sweden holds Pomerania, whose last duke died in 1637 and whose heir by treaty is Brandenburg. It wants the Baltic coast, Bremen and Verden, and a seat in the Empire; Brandenburg wants its inheritance, or bishoprics instead.", it = "La Svezia tiene la Pomerania, il cui ultimo duca morì nel 1637 e il cui erede per trattato è il Brandeburgo. Vuole la costa baltica, Brema e Verden e un seggio nell'Impero; il Brandeburgo vuole la sua eredità, o vescovadi in cambio.", de = "Schweden hält Pommern, dessen letzter Herzog 1637 starb und dessen vertraglicher Erbe Brandenburg ist. Es will die Ostseeküste, Bremen und Verden und Sitz und Stimme im Reich; Brandenburg will sein Erbe oder Stifter als Ersatz." }
+source = "W-SWEDEN"
+venue = "osnabruck"
+regions = ["stettin", "kolberg", "stade", "wismar", "halberstadt", "magdeburg"]
+order = 5
+
+[[clause]]
+id = "pomerania-split"
+issue = "pomerania"
+slot = "pomerania"
+kind = "cede"
+region = "stettin"
+to = "sweden"
+signers = ["emperor", "sweden", "brandenburg"]
+public = { sweden = 3, brandenburg = -2 }
+historical = true
+compromise = true
+short = { en = "Western Pomerania to Sweden, the east to Brandenburg", it = "La Pomerania occidentale alla Svezia, l'orientale al Brandeburgo", de = "Vorpommern an Schweden, Hinterpommern an Brandenburg" }
+text = { en = "Sweden takes Western Pomerania with Rügen, Stettin, Gartz, Damm, Gollnow, Wollin and the mouths of the Oder as a fief of the Empire; Brandenburg gets Eastern Pomerania (IPO X–XI).", it = "La Svezia prende la Pomerania occidentale con Rügen, Stettino, Gartz, Damm, Gollnow, Wollin e le foci dell'Oder come feudo dell'Impero; il Brandeburgo riceve la Pomerania orientale (IPO X–XI).", de = "Schweden erhält Vorpommern mit Rügen, Stettin, Gartz, Damm, Gollnow, Wollin und den Odermündungen als Reichslehen; Brandenburg bekommt Hinterpommern (IPO X–XI)." }
+[[clause]]
+id = "pomerania-sweden"
+issue = "pomerania"
+slot = "pomerania"
+kind = "cede"
+region = "stettin"
+regions = ["kolberg"]
+to = "sweden"
+signers = ["emperor", "sweden", "brandenburg"]
+public = { sweden = 5, brandenburg = -5 }
+short = { en = "All of Pomerania to Sweden", it = "Tutta la Pomerania alla Svezia", de = "Ganz Pommern an Schweden" }
+[[clause]]
+id = "pomerania-brandenburg"
+issue = "pomerania"
+slot = "pomerania"
+kind = "restore"
+region = "stettin"
+regions = ["kolberg"]
+to = "brandenburg"
+signers = ["emperor", "sweden", "brandenburg"]
+public = { brandenburg = 4, sweden = -4 }
+short = { en = "All of Pomerania to Brandenburg, its heir", it = "Tutta la Pomerania al Brandeburgo, suo erede", de = "Ganz Pommern an Brandenburg, den Erben" }
+[[clause]]
+id = "bremen-sweden"
+issue = "pomerania"
+slot = "bremen"
+kind = "cede"
+region = "stade"
+to = "sweden"
+signers = ["emperor", "sweden"]
+public = { sweden = 2, papacy = -1 }
+historical = true
+short = { en = "Bremen and Verden to Sweden as duchies", it = "Brema e Verden alla Svezia come ducati", de = "Bremen und Verden als Herzogtümer an Schweden" }
+text = { en = "The archbishopric of Bremen and the bishopric of Verden, secularised, go to Sweden as imperial duchies; the city of Bremen's own status is left unclear (IPO X).", it = "L'arcivescovado di Brema e il vescovado di Verden, secolarizzati, vanno alla Svezia come ducati imperiali; lo stato della città di Brema resta incerto (IPO X).", de = "Das Erzstift Bremen und das Stift Verden gehen säkularisiert als Reichsherzogtümer an Schweden; der Status der Stadt Bremen bleibt offen (IPO X)." }
+[[clause]]
+id = "bremen-church"
+issue = "pomerania"
+slot = "bremen"
+kind = "principle"
+region = "stade"
+signers = ["emperor", "sweden"]
+public = { sweden = -2 }
+short = { en = "Bremen and Verden stay church principalities", it = "Brema e Verden restano principati ecclesiastici", de = "Bremen und Verden bleiben geistliche Fürstentümer" }
+[[clause]]
+id = "wismar-sweden"
+issue = "pomerania"
+slot = "wismar"
+kind = "cede"
+region = "wismar"
+to = "sweden"
+signers = ["emperor", "sweden"]
+public = { sweden = 1 }
+historical = true
+short = { en = "Wismar to Sweden", it = "Wismar alla Svezia", de = "Wismar an Schweden" }
+[[clause]]
+id = "sweden-estate"
+issue = "pomerania"
+slot = "estate"
+kind = "recognise"
+by = ["emperor"]
+of = "sweden"
+signers = ["emperor", "sweden"]
+public = { sweden = 2 }
+historical = true
+short = { en = "Sweden an estate of the Empire, with seats at the Diet", it = "La Svezia Stato dell'Impero, con seggi alla Dieta", de = "Schweden Reichsstand mit Sitz und Stimme auf dem Reichstag" }
+[[clause]]
+id = "compensation-brandenburg"
+issue = "pomerania"
+slot = "compensation"
+kind = "cede"
+region = "halberstadt"
+to = "brandenburg"
+signers = ["emperor", "sweden", "brandenburg"]
+public = { brandenburg = 2, papacy = -1 }
+historical = true
+short = { en = "Halberstadt, Minden and Kammin to Brandenburg", it = "Halberstadt, Minden e Kammin al Brandeburgo", de = "Halberstadt, Minden und Cammin an Brandenburg" }
+text = { en = "For the Pomerania it gives up, Brandenburg gets the bishoprics of Halberstadt, Minden and Kammin, secularised as principalities (IPO XI).", it = "Per la Pomerania a cui rinuncia, il Brandeburgo riceve i vescovadi di Halberstadt, Minden e Kammin, secolarizzati come principati (IPO XI).", de = "Für das abgetretene Pommern erhält Brandenburg die Stifter Halberstadt, Minden und Cammin, säkularisiert als Fürstentümer (IPO XI)." }
+[[clause]]
+id = "magdeburg-expectancy"
+issue = "pomerania"
+slot = "magdeburg"
+kind = "cede"
+region = "magdeburg"
+to = "brandenburg"
+part = 0.5
+signers = ["emperor", "brandenburg", "saxony"]
+public = { brandenburg = 1, saxony = -1 }
+historical = true
+compromise = true
+short = { en = "Magdeburg to Brandenburg when its Saxon administrator dies", it = "Magdeburgo al Brandeburgo alla morte del suo amministratore sassone", de = "Magdeburg an Brandenburg nach dem Tod des sächsischen Administrators" }
+text = { en = "Duke August of Saxony keeps the archbishopric for life; then it passes to Brandenburg as a duchy (IPO XI; it did in 1680).", it = "Il duca Augusto di Sassonia tiene l'arcivescovado a vita; poi passa al Brandeburgo come ducato (IPO XI; accadde nel 1680).", de = "Herzog August von Sachsen behält das Erzstift auf Lebenszeit; danach fällt es als Herzogtum an Brandenburg (IPO XI; so geschah es 1680)." }
+[[clause]]
+id = "magdeburg-brandenburg"
+issue = "pomerania"
+slot = "magdeburg"
+kind = "cede"
+region = "magdeburg"
+to = "brandenburg"
+signers = ["emperor", "brandenburg", "saxony"]
+public = { brandenburg = 2, saxony = -2 }
+short = { en = "Magdeburg to Brandenburg at once", it = "Magdeburgo subito al Brandeburgo", de = "Magdeburg sofort an Brandenburg" }
+[[clause]]
+id = "magdeburg-saxony"
+issue = "pomerania"
+slot = "magdeburg"
+kind = "keep"
+region = "magdeburg"
+to = "saxony"
+signers = ["emperor", "brandenburg", "saxony"]
+public = { saxony = 1, brandenburg = -1 }
+short = { en = "Magdeburg stays with the Saxon house", it = "Magdeburgo resta alla casa di Sassonia", de = "Magdeburg bleibt beim sächsischen Haus" }
+
+# ---- The Swedish army's pay (Osnabrück) ---------------------------------------------------------
+[[issue]]
+id = "army"
+name = { en = "Satisfying the soldiers", it = "La soddisfazione dei soldati", de = "Die Satisfaktion der Soldateska" }
+about = { en = "Sweden's army will not leave Germany unpaid. Who pays, and how much? Its allies, Hesse-Kassel first, want their share.", it = "L'esercito svedese non lascerà la Germania senza essere pagato. Chi paga, e quanto? I suoi alleati, prima di tutti l'Assia-Kassel, vogliono la loro parte.", de = "Schwedens Heer verlässt Deutschland nicht unbezahlt. Wer zahlt, und wie viel? Die Verbündeten, allen voran Hessen-Kassel, wollen ihren Teil." }
+source = "W-ARMY"
+venue = "osnabruck"
+order = 6
+
+[[clause]]
+id = "army-5m"
+issue = "army"
+slot = "army"
+kind = "indemnity"
+from = "emperor"
+to = "sweden"
+amount = 5
+signers = ["emperor", "sweden"]
+public = { sweden = 2, emperor = -1, bavaria = -1, brandenburg = -1 }
+historical = true
+compromise = true
+short = { en = "Five million thalers for the Swedish soldiers", it = "Cinque milioni di talleri per i soldati svedesi", de = "Fünf Millionen Taler für die schwedische Soldateska" }
+text = { en = "Five million imperial thalers, raised by the circles of the Empire in instalments, to pay off the Swedish army (IPO XVI).", it = "Cinque milioni di talleri imperiali, raccolti a rate dai circoli dell'Impero, per congedare l'esercito svedese (IPO XVI).", de = "Fünf Millionen Reichstaler, in Raten von den Reichskreisen aufgebracht, zur Abdankung des schwedischen Heeres (IPO XVI)." }
+[[clause]]
+id = "army-high"
+issue = "army"
+slot = "army"
+kind = "indemnity"
+from = "emperor"
+to = "sweden"
+amount = 10
+signers = ["emperor", "sweden"]
+public = { sweden = 4, emperor = -4, bavaria = -2, brandenburg = -2 }
+short = { en = "Ten million thalers, as Sweden asked in May 1648", it = "Dieci milioni di talleri, come chiese la Svezia nel maggio 1648", de = "Zehn Millionen Taler, wie Schweden im Mai 1648 forderte" }
+[[clause]]
+id = "army-low"
+issue = "army"
+slot = "army"
+kind = "indemnity"
+from = "emperor"
+to = "sweden"
+amount = 2
+signers = ["emperor", "sweden"]
+public = { sweden = -3 }
+short = { en = "About 1.3 million, as the estates first offered", it = "Circa 1,3 milioni, come offrirono all'inizio gli Stati", de = "Rund 1,3 Millionen, wie die Stände zuerst anboten" }
+[[clause]]
+id = "hesse-money"
+issue = "army"
+slot = "hesse"
+kind = "indemnity"
+from = "emperor"
+to = "hesse"
+amount = 1
+signers = ["emperor", "sweden", "hesse"]
+public = { hesse = 2 }
+historical = true
+short = { en = "600,000 thalers for Hesse-Kassel", it = "600.000 talleri per l'Assia-Kassel", de = "600.000 Taler für Hessen-Kassel" }
+text = { en = "Hesse-Kassel gets 600,000 imperial thalers, paid by neighbouring Catholic prince-bishoprics and abbeys, and keeps the abbey of Hersfeld (IPO XV).", it = "L'Assia-Kassel riceve 600.000 talleri imperiali, pagati da principati vescovili e abbazie cattoliche vicine, e tiene l'abbazia di Hersfeld (IPO XV).", de = "Hessen-Kassel erhält 600.000 Reichstaler, gezahlt von benachbarten katholischen Hochstiften und Abteien, und behält die Abtei Hersfeld (IPO XV)." }
+
+# ---- Religion (Osnabrück) -----------------------------------------------------------------------
+[[issue]]
+id = "religion"
+name = { en = "Religion: the normative year", it = "La religione: l'anno normativo", de = "Die Religion: das Normaljahr" }
+about = { en = "Which churches, monasteries and villages belong to which faith? From what date does the count run? May a prince still change his subjects' religion, and are the Calvinists inside the peace?", it = "Quali chiese, monasteri e villaggi appartengono a quale fede? Da quale data si conta? Un principe può ancora cambiare la religione dei sudditi, e i calvinisti sono dentro la pace?", de = "Welche Kirchen, Klöster und Dörfer gehören welchem Bekenntnis? Ab welchem Stichtag wird gezählt? Darf ein Fürst noch die Religion seiner Untertanen bestimmen, und sind die Reformierten in den Frieden eingeschlossen?" }
+source = "W-RELIGION"
+venue = "osnabruck"
+order = 7
+
+[[clause]]
+id = "normative-1624"
+issue = "religion"
+slot = "normative"
+kind = "principle"
+signers = ["emperor", "sweden", "bavaria", "brandenburg", "saxony"]
+public = { sweden = 1, papacy = -3 }
+historical = true
+compromise = true
+short = { en = "The normative year 1624", it = "L'anno normativo 1624", de = "Das Normaljahr 1624" }
+text = { en = "Church lands and the exercise of religion return to their state on 1 January 1624 (IPO V).", it = "I beni ecclesiastici e l'esercizio della religione tornano allo stato del 1° gennaio 1624 (IPO V).", de = "Kirchengut und Religionsausübung kehren zum Stand vom 1. Januar 1624 zurück (IPO V)." }
+[[clause]]
+id = "normative-1618"
+issue = "religion"
+slot = "normative"
+kind = "principle"
+signers = ["emperor", "sweden", "bavaria", "brandenburg", "saxony"]
+public = { sweden = 2, brandenburg = 1, hesse = 1, palatinate = 1, emperor = -2, bavaria = -2, papacy = -5 }
+short = { en = "The normative year 1618, before the war", it = "L'anno normativo 1618, prima della guerra", de = "Das Normaljahr 1618, vor dem Krieg" }
+[[clause]]
+id = "normative-1627"
+issue = "religion"
+slot = "normative"
+kind = "principle"
+signers = ["emperor", "sweden", "bavaria", "brandenburg", "saxony"]
+public = { emperor = 1, bavaria = 1, sweden = -3, brandenburg = -1, papacy = -1 }
+short = { en = "The normative date of 1627, as at Prague", it = "La data normativa del 1627, come a Praga", de = "Der Stichtag von 1627 wie im Prager Frieden" }
+text = { en = "The Catholic offer: the date of the Peace of Prague (12 November 1627), which kept most of the Edict of Restitution's gains.", it = "L'offerta cattolica: la data della pace di Praga (12 novembre 1627), che salvava gran parte dei guadagni dell'Editto di restituzione.", de = "Das katholische Angebot: der Stichtag des Prager Friedens (12. November 1627), der die meisten Gewinne des Restitutionsedikts bewahrte." }
+[[clause]]
+id = "reformandi-limited"
+issue = "religion"
+slot = "reformandi"
+kind = "principle"
+signers = ["emperor", "sweden", "bavaria", "brandenburg", "saxony"]
+public = { sweden = 1, papacy = -2 }
+historical = true
+short = { en = "The ruler's right over religion bounded by 1624", it = "Il diritto del principe sulla religione limitato dal 1624", de = "Das Reformationsrecht der Fürsten an 1624 gebunden" }
+text = { en = "Rulers keep the right of reformation, but subjects keep the worship they had in 1624; others may worship privately at home and may not be forced to leave at once (IPO V).", it = "I principi conservano il diritto di riforma, ma i sudditi mantengono il culto che avevano nel 1624; gli altri possono pregare privatamente in casa e non possono essere costretti a partire subito (IPO V).", de = "Die Landesherren behalten das Reformationsrecht, doch die Untertanen behalten die Religionsausübung von 1624; andere dürfen ihren Glauben privat im Haus üben und nicht sofort vertrieben werden (IPO V)." }
+[[clause]]
+id = "cuius-regio"
+issue = "religion"
+slot = "reformandi"
+kind = "principle"
+signers = ["emperor", "sweden", "bavaria", "brandenburg", "saxony"]
+public = { emperor = 1, bavaria = 1, sweden = -2 }
+short = { en = "The ruler's right over religion as in 1555, unbounded", it = "Il diritto del principe sulla religione come nel 1555, senza limiti", de = "Das Reformationsrecht wie 1555, unbeschränkt" }
+[[clause]]
+id = "calvinists"
+issue = "religion"
+slot = "calvinists"
+kind = "principle"
+signers = ["emperor", "sweden", "brandenburg"]
+public = { brandenburg = 2, hesse = 2, palatinate = 1, saxony = -1, papacy = -2 }
+historical = true
+short = { en = "The Reformed included in the religious peace", it = "I riformati inclusi nella pace religiosa", de = "Die Reformierten in den Religionsfrieden eingeschlossen" }
+text = { en = "Those called the Reformed share the rights of the Lutherans under the religious peace (IPO VII).", it = "I cosiddetti riformati godono degli stessi diritti dei luterani nella pace religiosa (IPO VII).", de = "Die sogenannten Reformierten genießen dieselben Rechte wie die Augsburger Konfessionsverwandten im Religionsfrieden (IPO VII)." }
+[[clause]]
+id = "parity"
+issue = "religion"
+slot = "parity"
+kind = "principle"
+signers = ["emperor", "sweden", "bavaria", "saxony"]
+public = { sweden = 1, papacy = -1 }
+historical = true
+short = { en = "Parity: no majority vote in matters of religion", it = "Parità: nessun voto a maggioranza in materia di religione", de = "Parität: keine Mehrheitsentscheidung in Religionssachen" }
+text = { en = "In matters of religion the Diet's estates divide into two bodies and must agree amicably (itio in partes); the imperial courts are staffed by both confessions (IPO V).", it = "Nelle materie di religione gli Stati della Dieta si dividono in due corpi e devono accordarsi amichevolmente (itio in partes); i tribunali dell'Impero sono composti dalle due confessioni (IPO V).", de = "In Religionssachen gehen die Reichsstände in zwei Teile auseinander und müssen sich gütlich vergleichen (itio in partes); die Reichsgerichte werden mit Angehörigen beider Bekenntnisse besetzt (IPO V)." }
+[[clause]]
+id = "majority"
+issue = "religion"
+slot = "parity"
+kind = "principle"
+signers = ["emperor", "sweden", "bavaria", "saxony"]
+public = { emperor = 1, sweden = -2 }
+short = { en = "The Diet decides by majority, religion included", it = "La Dieta decide a maggioranza, anche sulla religione", de = "Der Reichstag entscheidet mit Mehrheit, auch über die Religion" }
+[[clause]]
+id = "hereditary-exempt"
+issue = "religion"
+slot = "hereditary"
+kind = "principle"
+signers = ["emperor", "sweden"]
+public = { emperor = 2, sweden = -1 }
+historical = true
+short = { en = "The Emperor's own lands exempt from the religious terms", it = "Le terre dell'imperatore esenti dalle clausole religiose", de = "Die kaiserlichen Erblande von den Religionsbestimmungen ausgenommen" }
+text = { en = "In his hereditary lands the Emperor keeps his right of reformation; only a few exceptions in Silesia are allowed, among them three Lutheran churches to be built outside the walls of Glogau, Jauer and Schweidnitz (IPO V).", it = "Nelle terre ereditarie l'imperatore conserva il diritto di riforma; sono ammesse solo poche eccezioni in Slesia, tra cui tre chiese luterane da costruire fuori dalle mura di Glogau, Jauer e Schweidnitz (IPO V).", de = "In seinen Erblanden behält der Kaiser das Reformationsrecht; nur wenige Ausnahmen in Schlesien werden zugestanden, darunter drei lutherische Kirchen vor den Mauern von Glogau, Jauer und Schweidnitz (IPO V)." }
+[[clause]]
+id = "hereditary-tolerance"
+issue = "religion"
+slot = "hereditary"
+kind = "principle"
+signers = ["emperor", "sweden"]
+public = { emperor = -3, sweden = 2, papacy = -2 }
+short = { en = "Protestant worship allowed in Bohemia and Austria", it = "Culto protestante ammesso in Boemia e in Austria", de = "Evangelischer Gottesdienst in Böhmen und Österreich erlaubt" }
+
+# ---- The Empire's constitution (Osnabrück) --------------------------------------------------------
+[[issue]]
+id = "constitution"
+name = { en = "The Emperor and the estates", it = "L'imperatore e gli Stati", de = "Kaiser und Reichsstände" }
+about = { en = "France and Sweden speak of 'German liberty' and want the princes free of the Emperor; Ferdinand III wants the Peace of Prague's order, one imperial army and no leagues.", it = "Francia e Svezia parlano di 'libertà germanica' e vogliono i principi liberi dall'imperatore; Ferdinando III vuole l'ordine della pace di Praga, un solo esercito imperiale e nessuna lega.", de = "Frankreich und Schweden reden von der 'teutschen Libertät' und wollen die Fürsten frei vom Kaiser; Ferdinand III. will die Ordnung des Prager Friedens, ein einziges Reichsheer und keine Bündnisse." }
+source = "W-CONSTITUTION"
+venue = "osnabruck"
+order = 8
+
+[[clause]]
+id = "diet-rights"
+issue = "constitution"
+slot = "diet"
+kind = "principle"
+signers = ["emperor", "sweden", "bavaria", "brandenburg"]
+public = { emperor = -1, bavaria = 1, brandenburg = 1 }
+historical = true
+short = { en = "The estates vote on laws, taxes, war and peace", it = "Gli Stati votano su leggi, tasse, guerra e pace", de = "Die Stände stimmen über Gesetze, Steuern, Krieg und Frieden ab" }
+text = { en = "The estates have their vote in every deliberation of the Empire: making or interpreting laws, declaring war, levying taxes and troops, making peace and alliances (IPO VIII).", it = "Gli Stati hanno voto in ogni deliberazione dell'Impero: fare o interpretare le leggi, dichiarare guerra, imporre tasse e leve, fare pace e alleanze (IPO VIII).", de = "Die Stände haben ihr Stimmrecht in allen Reichsberatungen: bei Gesetzen und ihrer Auslegung, Kriegserklärungen, Steuern und Truppenaushebungen, Frieden und Bündnissen (IPO VIII)." }
+[[clause]]
+id = "ius-foederis"
+issue = "constitution"
+slot = "alliances"
+kind = "principle"
+signers = ["emperor", "sweden", "bavaria", "brandenburg"]
+public = { emperor = -1, bavaria = 1, brandenburg = 1, sweden = 1 }
+historical = true
+compromise = true
+short = { en = "The estates may make alliances, not against the Emperor", it = "Gli Stati possono allearsi, ma non contro l'imperatore", de = "Die Stände dürfen Bündnisse schließen, nicht gegen den Kaiser" }
+text = { en = "Each estate may make alliances among themselves and with foreign powers, provided they are not against the Emperor and the Empire, the public peace or this treaty (IPO VIII).", it = "Ogni Stato può allearsi con gli altri e con potenze straniere, purché le alleanze non siano contro l'imperatore e l'Impero, la pace pubblica o questo trattato (IPO VIII).", de = "Jeder Stand darf Bündnisse untereinander und mit Auswärtigen schließen, sofern sie nicht gegen Kaiser und Reich, den Landfrieden oder diesen Frieden gerichtet sind (IPO VIII)." }
+[[clause]]
+id = "prague-army"
+issue = "constitution"
+slot = "alliances"
+kind = "principle"
+signers = ["emperor", "sweden", "bavaria", "brandenburg"]
+public = { emperor = 2, bavaria = -1, brandenburg = -2, sweden = -2 }
+short = { en = "No leagues: one imperial army, as at Prague", it = "Nessuna lega: un solo esercito imperiale, come a Praga", de = "Keine Bündnisse: ein Reichsheer wie im Prager Frieden" }
+[[clause]]
+id = "alliances-free"
+issue = "constitution"
+slot = "alliances"
+kind = "principle"
+signers = ["emperor", "sweden", "bavaria", "brandenburg"]
+public = { emperor = -3, sweden = 1, bavaria = 1, brandenburg = 1 }
+short = { en = "Unbounded 'German liberty' to make alliances", it = "Illimitata 'libertà germanica' di allearsi", de = "Unbeschränkte 'teutsche Libertät' für Bündnisse" }
+
+# ---- The Palatinate and the electorates (both tables) -------------------------------------------
+[[issue]]
+id = "electorate"
+name = { en = "The Palatinate and the electoral hat", it = "Il Palatinato e il cappello elettorale", de = "Die Pfalz und der Kurhut" }
+about = { en = "In 1623 the Emperor gave the outlawed Elector Palatine's dignity to Maximilian of Bavaria, and in 1628 the Upper Palatinate. Frederick's son Charles Louis wants it all back; Bavaria will keep what it won.", it = "Nel 1623 l'imperatore diede la dignità dell'elettore palatino bandito a Massimiliano di Baviera, e nel 1628 l'Alto Palatinato. Il figlio di Federico, Carlo Luigi, rivuole tutto; la Baviera terrà ciò che ha conquistato.", de = "1623 übertrug der Kaiser die Kurwürde des geächteten Pfalzgrafen auf Maximilian von Bayern, 1628 die Oberpfalz. Friedrichs Sohn Karl Ludwig will alles zurück; Bayern will behalten, was es gewann." }
+source = "W-PALATINATE"
+regions = ["heidelberg", "amberg"]
+order = 9
+
+[[clause]]
+id = "electorate-eighth"
+issue = "electorate"
+slot = "electorate"
+kind = "title"
+signers = ["emperor", "bavaria", "palatinate"]
+public = { bavaria = 2, palatinate = 1 }
+historical = true
+compromise = true
+short = { en = "Bavaria keeps its electorate; an eighth for the Palatine", it = "La Baviera tiene l'elettorato; un ottavo per il palatino", de = "Bayern behält die Kur; eine achte für den Pfälzer" }
+text = { en = "The electoral dignity stays with Maximilian and his line; a new, eighth electorate is created for Charles Louis (IPO IV).", it = "La dignità elettorale resta a Massimiliano e alla sua linea; un nuovo, ottavo elettorato è creato per Carlo Luigi (IPO IV).", de = "Die Kurwürde bleibt bei Maximilian und seiner Linie; für Karl Ludwig wird eine neue, achte Kur geschaffen (IPO IV)." }
+[[clause]]
+id = "electorate-bavaria"
+issue = "electorate"
+slot = "electorate"
+kind = "title"
+signers = ["emperor", "bavaria", "palatinate"]
+public = { bavaria = 3, palatinate = -3 }
+short = { en = "Bavaria keeps the electorate; nothing for the Palatine", it = "La Baviera tiene l'elettorato; nulla al palatino", de = "Bayern behält die Kur; nichts für den Pfälzer" }
+[[clause]]
+id = "electorate-restored"
+issue = "electorate"
+slot = "electorate"
+kind = "title"
+signers = ["emperor", "bavaria", "palatinate"]
+public = { palatinate = 3, bavaria = -4 }
+short = { en = "The electorate back to the Palatine line", it = "L'elettorato restituito alla linea palatina", de = "Die Kur zurück an die pfälzische Linie" }
+[[clause]]
+id = "electorate-alternate"
+issue = "electorate"
+slot = "electorate"
+kind = "title"
+signers = ["emperor", "bavaria", "palatinate"]
+public = { bavaria = -1, palatinate = 1 }
+short = { en = "The two Wittelsbach lines hold the electorate in turn", it = "Le due linee dei Wittelsbach tengono l'elettorato a turno", de = "Die beiden wittelsbachischen Linien führen die Kur im Wechsel" }
+[[clause]]
+id = "upperpal-bavaria"
+issue = "electorate"
+slot = "upperpal"
+kind = "keep"
+region = "amberg"
+to = "bavaria"
+signers = ["emperor", "bavaria", "palatinate"]
+public = { bavaria = 2, palatinate = -1 }
+historical = true
+short = { en = "The Upper Palatinate stays Bavarian", it = "L'Alto Palatinato resta bavarese", de = "Die Oberpfalz bleibt bayerisch" }
+[[clause]]
+id = "upperpal-palatine"
+issue = "electorate"
+slot = "upperpal"
+kind = "cede"
+region = "amberg"
+to = "palatinate"
+signers = ["emperor", "bavaria", "palatinate"]
+public = { palatinate = 2, bavaria = -3 }
+short = { en = "The Upper Palatinate back to Charles Louis", it = "L'Alto Palatinato restituito a Carlo Luigi", de = "Die Oberpfalz zurück an Karl Ludwig" }
+[[clause]]
+id = "lowerpal-palatine"
+issue = "electorate"
+slot = "lowerpal"
+kind = "restore"
+region = "heidelberg"
+to = "palatinate"
+signers = ["emperor", "bavaria", "palatinate"]
+public = { palatinate = 3, bavaria = -1 }
+historical = true
+short = { en = "The Lower Palatinate back to Charles Louis", it = "Il Basso Palatinato restituito a Carlo Luigi", de = "Die Unterpfalz zurück an Karl Ludwig" }
+[[clause]]
+id = "lowerpal-bavaria"
+issue = "electorate"
+slot = "lowerpal"
+kind = "keep"
+region = "heidelberg"
+to = "bavaria"
+signers = ["emperor", "bavaria", "palatinate"]
+public = { bavaria = 2, palatinate = -3 }
+short = { en = "The Lower Palatinate stays under Bavaria", it = "Il Basso Palatinato resta sotto la Baviera", de = "Die Unterpfalz bleibt unter Bayern" }
+
+# ---- The peace itself: amnesty, guarantee, protests (both tables) -------------------------------
+[[issue]]
+id = "peace"
+name = { en = "Amnesty, guarantee and protest", it = "Amnistia, garanzia e protesta", de = "Amnestie, Garantie und Protest" }
+about = { en = "Who is forgiven, and back to which year? Who guarantees the peace, and what if the Pope protests? And Venice asks the Christian princes for help against the Turks in Crete.", it = "Chi è perdonato, e fino a quale anno? Chi garantisce la pace, e che cosa accade se il papa protesta? E Venezia chiede ai principi cristiani aiuto contro i turchi a Candia.", de = "Wem wird vergeben, und bis zu welchem Jahr zurück? Wer garantiert den Frieden, und was gilt, wenn der Papst protestiert? Und Venedig bittet die christlichen Fürsten um Hilfe gegen die Türken auf Kreta." }
+source = "W-PEACE"
+order = 10
+
+[[clause]]
+id = "amnesty-general"
+issue = "peace"
+slot = "amnesty"
+kind = "principle"
+signers = ["emperor", "france", "sweden"]
+historical = true
+compromise = true
+short = { en = "A general amnesty back to 1618, the Emperor's lands excepted", it = "Un'amnistia generale fino al 1618, eccettuate le terre dell'imperatore", de = "Eine allgemeine Amnestie bis 1618, die kaiserlichen Erblande ausgenommen" }
+text = { en = "Perpetual oblivion and amnesty for all done since the war began, with restitution in the Empire; in the Emperor's hereditary lands the exiles get their persons pardoned but not their lands back (IPO II; IV §§51–53).", it = "Perpetuo oblio e amnistia per tutto ciò che è stato fatto dall'inizio della guerra, con restituzioni nell'Impero; nelle terre ereditarie dell'imperatore gli esuli ottengono il perdono ma non la restituzione dei beni (IPO II; IV §§51–53).", de = "Ewiges Vergessen und Amnestie für alles seit Beginn des Krieges Geschehene, mit Restitution im Reich; in den kaiserlichen Erblanden erhalten die Exulanten Straffreiheit, aber ihre Güter nicht zurück (IPO II; IV §§51–53)." }
+[[clause]]
+id = "amnesty-full"
+issue = "peace"
+slot = "amnesty"
+kind = "principle"
+signers = ["emperor", "france", "sweden"]
+public = { sweden = 1, palatinate = 1, emperor = -3 }
+short = { en = "Amnesty and restitution for all, the Bohemian exiles included", it = "Amnistia e restituzione per tutti, compresi gli esuli boemi", de = "Amnestie und Restitution für alle, auch für die böhmischen Exulanten" }
+[[clause]]
+id = "amnesty-prague"
+issue = "peace"
+slot = "amnesty"
+kind = "principle"
+signers = ["emperor", "france", "sweden"]
+public = { emperor = 1, sweden = -2, france = -1, palatinate = -1 }
+short = { en = "The amnesty of Prague, Bohemia and the Palatinate excluded", it = "L'amnistia di Praga, escluse la Boemia e il Palatinato", de = "Die Prager Amnestie, Böhmen und die Pfalz ausgenommen" }
+[[clause]]
+id = "guarantee-crowns"
+issue = "peace"
+slot = "guarantee"
+kind = "principle"
+signers = ["emperor", "france", "sweden"]
+public = { emperor = -2, france = 1, sweden = 1 }
+historical = true
+short = { en = "Every party guarantees the peace, France and Sweden included", it = "Tutte le parti garantiscono la pace, Francia e Svezia comprese", de = "Alle Parteien garantieren den Frieden, auch Frankreich und Schweden" }
+text = { en = "All parties are bound to defend the peace; if a wrong is not righted by law within three years, they take up arms for the injured party. The foreign crowns thereby become guarantors of the Empire's order (IPO XVII §§5–6).", it = "Tutte le parti sono tenute a difendere la pace; se un torto non è riparato per vie legali entro tre anni, prendono le armi per la parte lesa. Così le corone straniere diventano garanti dell'ordine dell'Impero (IPO XVII §§5–6).", de = "Alle Parteien sind verpflichtet, den Frieden zu verteidigen; wird ein Unrecht nicht binnen drei Jahren rechtlich behoben, greifen sie für den Geschädigten zu den Waffen. So werden die fremden Kronen zu Garanten der Reichsordnung (IPO XVII §§5–6)." }
+[[clause]]
+id = "anti-protest"
+issue = "peace"
+slot = "antiprotest"
+kind = "principle"
+signers = ["emperor", "france", "sweden"]
+public = { papacy = -4 }
+historical = true
+short = { en = "No protest, canon or appeal shall stand against the peace", it = "Nessuna protesta, canone o appello varrà contro la pace", de = "Kein Protest, Kanon oder Einspruch soll gegen den Frieden gelten" }
+text = { en = "No law, canon, council decree, privilege, protest or contradiction, whoever makes it, shall ever be heard against this peace (IPO XVII §3): written against the papal protest everyone expected.", it = "Nessuna legge, canone, decreto conciliare, privilegio, protesta o contraddizione, da chiunque venga, sarà mai ascoltata contro questa pace (IPO XVII §3): scritta contro la protesta papale che tutti si aspettavano.", de = "Kein Gesetz, Kanon, Konzilsbeschluss, Privileg, Protest oder Widerspruch, von wem auch immer, soll je gegen diesen Frieden gehört werden (IPO XVII §3): gegen den päpstlichen Protest geschrieben, den alle erwarteten." }
+[[clause]]
+id = "candia-aid"
+issue = "peace"
+slot = "candia"
+kind = "principle"
+signers = ["emperor", "france", "spain"]
+public = { venice = 3, france = -1, spain = -1, emperor = -1 }
+short = { en = "The Christian princes help Venice against the Turks in Crete", it = "I principi cristiani aiutano Venezia contro i turchi a Candia", de = "Die christlichen Fürsten helfen Venedig gegen die Türken auf Kreta" }
+
+# ---- The Swiss (Münster) --------------------------------------------------------------------------
+[[issue]]
+id = "swiss"
+name = { en = "The Swiss exemption", it = "L'esenzione svizzera", de = "Die Exemtion der Eidgenossenschaft" }
+about = { en = "The Imperial Chamber Court still summons Basel's citizens. Basel's burgomaster comes to ask for an end to it.", it = "La Camera imperiale cita ancora in giudizio i cittadini di Basilea. Il borgomastro di Basilea viene a chiedere che finisca.", de = "Das Reichskammergericht lädt noch immer Basler Bürger vor. Basels Bürgermeister kommt, um dem ein Ende zu setzen." }
+source = "W-SWISS"
+venue = "munster"
+regions = ["basel"]
+order = 11
+
+[[clause]]
+id = "swiss-exempt"
+issue = "swiss"
+slot = "swiss"
+kind = "neutral"
+region = "basel"
+signers = ["emperor", "france", "swiss"]
+public = { swiss = 3, france = 1, emperor = -1 }
+historical = true
+compromise = true
+short = { en = "The Confederation exempt from the Empire", it = "La Confederazione esente dall'Impero", de = "Die Eidgenossenschaft vom Reich eximiert" }
+text = { en = "The city of Basel and the other Swiss cantons are in possession of full liberty and exemption from the Empire, and not subject to its courts (IPM §61; IPO VI).", it = "La città di Basilea e gli altri cantoni svizzeri sono in possesso della piena libertà ed esenzione dall'Impero, e non soggetti ai suoi tribunali (IPM §61; IPO VI).", de = "Die Stadt Basel und die übrigen eidgenössischen Orte stehen im Besitz voller Freiheit und Exemtion vom Reich und sind seinen Gerichten nicht unterworfen (IPM §61; IPO VI)." }
+[[clause]]
+id = "swiss-courts"
+issue = "swiss"
+slot = "swiss"
+kind = "principle"
+region = "basel"
+signers = ["emperor", "france", "swiss"]
+public = { swiss = 1 }
+short = { en = "Only Basel freed from the Imperial Chamber Court", it = "Solo Basilea liberata dalla Camera imperiale", de = "Nur Basel vom Reichskammergericht befreit" }

@@ -1,0 +1,122 @@
+# The Peace of Westphalia (Münster and Osnabrück, 1643–1648), as an OpenCongress scenario. Two
+# tables: issues name their venue (Münster: the Emperor and France, Spain and the Dutch; Osnabrück:
+# the Emperor and Sweden, the Protestant estates). Sources and simplifications: DATA.md, "W-…".
+include = ["powers.toml", "regions.toml", "clauses.toml", "objectives.toml", "history.toml"]
+scripts = ["events.pax"]
+
+[scenario]
+id = "westphalia"
+name = { en = "The Peace of Westphalia", it = "La pace di Vestfalia", de = "Der Westfälische Friede" }
+dates = { en = "December 1643 – October 1648", it = "dicembre 1643 – ottobre 1648", de = "Dezember 1643 – Oktober 1648" }
+year = 1643
+map = "map.json"
+style = "baroque"
+language = "en"
+languages = ["en", "it", "de"]
+rounds = $rounds
+calendar = [
+  { en = "December 1643", it = "dicembre 1643", de = "Dezember 1643" },
+  { en = "June 1645", it = "giugno 1645", de = "Juni 1645" },
+  { en = "December 1645", it = "dicembre 1645", de = "Dezember 1645" },
+  { en = "May 1646", it = "maggio 1646", de = "Mai 1646" },
+  { en = "September 1646", it = "settembre 1646", de = "September 1646" },
+  { en = "March 1647", it = "marzo 1647", de = "März 1647" },
+  { en = "September 1647", it = "settembre 1647", de = "September 1647" },
+  { en = "February 1648", it = "febbraio 1648", de = "Februar 1648" },
+  { en = "August 1648", it = "agosto 1648", de = "August 1648" },
+]
+intro = { en = "The war has burned in Germany for twenty-five years. In two Westphalian towns, Münster for the Catholics and Osnabrück for the Protestants, the envoys of the Emperor, France, Sweden, Spain and the Dutch Republic meet with the princes of the Empire. Everything is open: Alsace and Pomerania, the Palatinate and the electorates, the religion of every village. The armies march on while the couriers ride.", it = "La guerra brucia in Germania da venticinque anni. In due città della Vestfalia, Münster per i cattolici e Osnabrück per i protestanti, gli inviati dell'imperatore, della Francia, della Svezia, della Spagna e della Repubblica olandese si incontrano con i principi dell'Impero. Tutto è aperto: l'Alsazia e la Pomerania, il Palatinato e gli elettorati, la religione di ogni villaggio. Gli eserciti marciano mentre i corrieri cavalcano.", de = "Seit fünfundzwanzig Jahren brennt der Krieg in Deutschland. In zwei westfälischen Städten, Münster für die Katholiken und Osnabrück für die Protestanten, treffen die Gesandten des Kaisers, Frankreichs, Schwedens, Spaniens und der niederländischen Republik auf die Fürsten des Reiches. Alles ist offen: das Elsass und Pommern, die Pfalz und die Kurwürde, die Konfession jedes Dorfes. Die Heere marschieren weiter, während die Kuriere reiten." }
+seats_max = 8
+
+[war]
+resume_at = $resume_at
+collapse_at = $collapse_at
+shift = $shift
+stall_money = 2
+stall_opinion = 3
+stall_exhaustion = 1
+final_rounds = 3
+
+[score]
+durable_bonus = 2
+humiliation = 6
+opinion_bonus = 2
+collapse_penalty = 15
+collapse_share = 0.5
+status_quo = 0.25
+
+[hand]
+draw = $draw
+conflict = 4
+
+[agenda]
+per_round = 5
+per_power = 2
+max_clauses = 3
+lapse = 2
+events_per_round = 1
+
+# Two tables. A package is negotiated at one of them; issues without a venue (the Palatinate, the
+# amnesty, the guarantee) went with either, and the two instruments were signed together.
+[[venue]]
+id = "munster"
+name = { en = "Münster", it = "Münster", de = "Münster" }
+about = { en = "The Catholic town: the Emperor and France, Spain and the Dutch Republic, the Catholic estates; the nuncio Chigi and the Venetian Contarini mediate.", it = "La città cattolica: l'imperatore e la Francia, la Spagna e la Repubblica olandese, gli Stati cattolici; mediano il nunzio Chigi e il veneziano Contarini.", de = "Die katholische Stadt: der Kaiser und Frankreich, Spanien und die Generalstaaten, die katholischen Reichsstände; der Nuntius Chigi und der Venezianer Contarini vermitteln." }
+source = "W-VENUES"
+[[venue]]
+id = "osnabruck"
+name = { en = "Osnabrück", it = "Osnabrück", de = "Osnabrück" }
+about = { en = "The Protestant town: the Emperor and Sweden, the Protestant estates. No mediator: once the Danish mediation lapsed, the parties dealt face to face.", it = "La città protestante: l'imperatore e la Svezia, gli Stati protestanti. Nessun mediatore: venuta meno la mediazione danese, le parti trattarono faccia a faccia.", de = "Die evangelische Stadt: der Kaiser und Schweden, die protestantischen Reichsstände. Kein Vermittler: nach dem Ende der dänischen Mediation verhandelten die Parteien unmittelbar." }
+source = "W-VENUES"
+
+[[mediator]]
+id = "contarini"
+name = { en = "Alvise Contarini, for Venice", it = "Alvise Contarini, per Venezia", de = "Alvise Contarini für Venedig" }
+power = "venice"
+every = 2
+about = { en = "The Venetian ambassador mediated at Münster between the Catholic crowns, and with the Protestants too, which the nuncio could not do.", it = "L'ambasciatore veneziano mediò a Münster tra le corone cattoliche, e anche con i protestanti, cosa che il nunzio non poteva fare.", de = "Der venezianische Botschafter vermittelte in Münster zwischen den katholischen Kronen und auch mit den Protestanten, was dem Nuntius verwehrt war." }
+source = "W-VENUES"
+[[mediator]]
+id = "chigi"
+name = { en = "Nuncio Fabio Chigi", it = "Il nunzio Fabio Chigi", de = "Nuntius Fabio Chigi" }
+every = 3
+about = { en = "The papal nuncio mediated between the Catholic powers at Münster; he would not deal with heretics, and in the end he protested against the peace.", it = "Il nunzio papale mediò tra le potenze cattoliche a Münster; non trattava con gli eretici e alla fine protestò contro la pace.", de = "Der päpstliche Nuntius vermittelte in Münster zwischen den katholischen Mächten; mit Ketzern verhandelte er nicht, und am Ende protestierte er gegen den Frieden." }
+source = "W-VENUES"
+
+[[toggle]]
+id = "ulm"
+group = "events"
+name = { en = "The Bavarian truce of Ulm", it = "La tregua bavarese di Ulma", de = "Der bayerische Waffenstillstand von Ulm" }
+needs = ["events"]
+[[toggle]]
+id = "spanish-dutch"
+group = "events"
+name = { en = "The separate Spanish–Dutch peace", it = "La pace separata ispano-olandese", de = "Der spanisch-niederländische Sonderfriede" }
+needs = ["events"]
+[[toggle]]
+id = "fronde"
+group = "events"
+name = { en = "The Fronde", it = "La Fronda", de = "Die Fronde" }
+needs = ["events"]
+
+[[preset]]
+id = "salon"
+name = { en = "Salon", it = "Salotto", de = "Salon" }
+about = { en = "Short and gentle: six sessions, helpful bots, everyone's historical aims in the open, no spies or gifts, a slow war clock.", it = "Breve e gentile: sei sessioni, bot disponibili, gli obiettivi storici di tutti allo scoperto, niente spie né doni, un orologio della guerra lento.", de = "Kurz und sanft: sechs Sitzungen, hilfsbereite Bots, alle historischen Ziele offen, keine Spione und keine Geschenke, eine langsame Kriegsuhr." }
+toggles = { open_aims = true, spies = false, bribes = false, letters = false, threats = false, durable = true, guide = true }
+difficulty = "easy"
+rounds = 6
+speed = 0.5
+[[preset]]
+id = "congress"
+name = { en = "Congress", it = "Congresso", de = "Kongress" }
+about = { en = "The standard game: nine sessions at two tables, every tool of influence, objectives secret.", it = "La partita normale: nove sessioni a due tavoli, tutti gli strumenti d'influenza, obiettivi segreti.", de = "Das normale Spiel: neun Sitzungen an zwei Tischen, alle Mittel der Einflussnahme, geheime Ziele." }
+toggles = { open_aims = false, guide = true }
+difficulty = "normal"
+[[preset]]
+id = "machiavelli"
+name = { en = "Machiavelli", it = "Machiavelli", de = "Machiavelli" }
+about = { en = "Hidden objectives, spies and bribes everywhere, a fast war clock, cunning bots.", it = "Obiettivi nascosti, spie e corruzione ovunque, un orologio della guerra veloce, bot astuti.", de = "Verborgene Ziele, überall Spione und Bestechung, eine schnelle Kriegsuhr, gerissene Bots." }
+toggles = { open_aims = false, spies = true, bribes = true, letters = true, threats = true, guide = false }
+difficulty = "hard"
+speed = 1.5

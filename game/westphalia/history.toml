@@ -1,0 +1,41 @@
+# What really happened, for the debrief. Sources: DATA.md, "W-HISTORY" and the issue sections.
+[[history]]
+power = "emperor"
+text = { en = "Ferdinand III gave up Alsace, Breisach and the Three Bishoprics to France and Western Pomerania, Bremen and Wismar to Sweden, accepted the normative year 1624, parity and the estates' right of alliance, and promised to stay out of the Spanish war; he kept his hereditary lands free of the religious terms and Bavaria in its electorate.", it = "Ferdinando III cedette alla Francia l'Alsazia, Breisach e i Tre Vescovadi e alla Svezia la Pomerania occidentale, Brema e Wismar, accettò l'anno normativo 1624, la parità e il diritto d'alleanza degli Stati, e promise di restare fuori dalla guerra spagnola; tenne le terre ereditarie libere dalle clausole religiose e la Baviera nel suo elettorato.", de = "Ferdinand III. trat das Elsass, Breisach und die Drei Bistümer an Frankreich, Vorpommern, Bremen und Wismar an Schweden ab, nahm das Normaljahr 1624, die Parität und das Bündnisrecht der Stände an und versprach, sich aus dem spanischen Krieg herauszuhalten; seine Erblande hielt er von den Religionsbestimmungen frei, Bayern bei der Kur." }
+clauses = ["hereditary-exempt", "ius-foederis", "electorate-eighth", "pomerania-split", "army-5m", "normative-1624", "alsace-payment", "amnesty-general"]
+source = "W-HISTORY"
+[[history]]
+power = "france"
+text = { en = "France got the Habsburg rights in Alsace with the Landvogtei over the ten towns, Breisach, the right to garrison Philippsburg, Metz, Toul, Verdun and Pinerolo, and the Emperor's promise not to help Spain. It became a guarantor of the peace, but the war with Spain went on until the Peace of the Pyrenees in 1659, and Lorraine was left out.", it = "La Francia ottenne i diritti asburgici in Alsazia con la prefettura sulle dieci città, Breisach, il diritto di presidio a Philippsburg, Metz, Toul, Verdun e Pinerolo, e la promessa dell'imperatore di non aiutare la Spagna. Divenne garante della pace, ma la guerra con la Spagna continuò fino alla pace dei Pirenei del 1659, e la Lorena restò fuori.", de = "Frankreich erhielt die habsburgischen Rechte im Elsass mit der Landvogtei über die zehn Städte, Breisach, das Besatzungsrecht in Philippsburg, Metz, Toul, Verdun und Pinerolo sowie das Versprechen des Kaisers, Spanien nicht zu helfen. Es wurde Garant des Friedens, doch der Krieg mit Spanien dauerte bis zum Pyrenäenfrieden 1659, und Lothringen blieb ausgeklammert." }
+clauses = ["alsace-france", "breisach-france", "philippsburg-france", "decapole-ambiguous", "metz-france", "pinerolo-france", "emperor-no-aid", "guarantee-crowns", "lorraine-deferred"]
+source = "W-HISTORY"
+[[history]]
+power = "sweden"
+text = { en = "Sweden got Western Pomerania with Stettin and the Oder mouths, Wismar, Bremen and Verden as imperial fiefs, seats at the Diet, five million thalers for its army, and the guarantee of the peace; Brandenburg kept Eastern Pomerania.", it = "La Svezia ottenne la Pomerania occidentale con Stettino e le foci dell'Oder, Wismar, Brema e Verden come feudi imperiali, seggi alla Dieta, cinque milioni di talleri per l'esercito e la garanzia della pace; il Brandeburgo tenne la Pomerania orientale.", de = "Schweden erhielt Vorpommern mit Stettin und den Odermündungen, Wismar, Bremen und Verden als Reichslehen, Sitz und Stimme auf dem Reichstag, fünf Millionen Taler für sein Heer und die Garantie des Friedens; Brandenburg behielt Hinterpommern." }
+clauses = ["pomerania-split", "bremen-sweden", "wismar-sweden", "sweden-estate", "army-5m", "guarantee-crowns", "normative-1624", "parity"]
+source = "W-HISTORY"
+[[history]]
+power = "spain"
+text = { en = "Spain made its own peace with the Dutch on 30 January 1648, recognising their sovereignty, leaving them their conquests, the closed Scheldt and their Indies trade. It lost the Emperor's help against France and fought on alone until 1659.", it = "La Spagna fece la sua pace con gli olandesi il 30 gennaio 1648, riconoscendone la sovranità e lasciando loro le conquiste, la Schelda chiusa e il commercio delle Indie. Perse l'aiuto dell'imperatore contro la Francia e continuò a combattere da sola fino al 1659.", de = "Spanien schloss am 30. Januar 1648 seinen eigenen Frieden mit den Niederländern, erkannte ihre Souveränität an und ließ ihnen die Eroberungen, die geschlossene Schelde und den Indienhandel. Es verlor die Hilfe des Kaisers gegen Frankreich und kämpfte bis 1659 allein weiter." }
+clauses = ["dutch-sovereign", "generality-dutch", "scheldt-closed", "indies-dutch", "emperor-no-aid"]
+source = "W-HISTORY"
+[[history]]
+power = "dutch"
+text = { en = "The Republic made peace with Spain without France, against its 1644 promise: Spain recognised its sovereignty, left it 's-Hertogenbosch, Breda and Maastricht, the closed Scheldt and its gains in the Indies. The ratifications were sworn at Münster on 15 May 1648.", it = "La Repubblica fece la pace con la Spagna senza la Francia, contro la promessa del 1644: la Spagna ne riconobbe la sovranità e le lasciò 's-Hertogenbosch, Breda e Maastricht, la Schelda chiusa e le conquiste nelle Indie. Le ratifiche furono giurate a Münster il 15 maggio 1648.", de = "Die Republik schloss gegen ihr Versprechen von 1644 Frieden mit Spanien ohne Frankreich: Spanien erkannte ihre Souveränität an und überließ ihr Herzogenbusch, Breda und Maastricht, die geschlossene Schelde und ihre Gewinne in den Indien. Die Ratifikationen wurden am 15. Mai 1648 in Münster beschworen." }
+clauses = ["dutch-sovereign", "generality-dutch", "scheldt-closed", "indies-dutch"]
+source = "W-HISTORY"
+[[history]]
+power = "bavaria"
+text = { en = "Maximilian kept the electorate and the Upper Palatinate; Charles Louis got the Lower Palatinate back and a new eighth electorate.", it = "Massimiliano tenne l'elettorato e l'Alto Palatinato; Carlo Luigi riebbe il Basso Palatinato e un nuovo, ottavo elettorato.", de = "Maximilian behielt die Kur und die Oberpfalz; Karl Ludwig bekam die Unterpfalz zurück und eine neue, achte Kur." }
+clauses = ["electorate-eighth", "upperpal-bavaria", "lowerpal-palatine"]
+source = "W-HISTORY"
+[[history]]
+power = "brandenburg"
+text = { en = "Brandenburg gave up Western Pomerania and got Eastern Pomerania, Halberstadt, Minden and Kammin, and the reversion of Magdeburg (it fell in 1680); the Reformed were included in the religious peace.", it = "Il Brandeburgo rinunciò alla Pomerania occidentale e ottenne la Pomerania orientale, Halberstadt, Minden e Kammin, e l'aspettativa su Magdeburgo (che giunse nel 1680); i riformati furono inclusi nella pace religiosa.", de = "Brandenburg verzichtete auf Vorpommern und erhielt Hinterpommern, Halberstadt, Minden und Cammin sowie die Anwartschaft auf Magdeburg (sie fiel 1680 an); die Reformierten wurden in den Religionsfrieden eingeschlossen." }
+clauses = ["pomerania-split", "compensation-brandenburg", "magdeburg-expectancy", "calvinists"]
+source = "W-HISTORY"
+[[history]]
+power = "venice"
+text = { en = "Contarini saw the Emperor's peace with France and Sweden signed, but not the peace between France and Spain he had worked for; the Christian princes sent Venice no real help in Crete, where the war went on until 1669.", it = "Contarini vide firmata la pace dell'imperatore con Francia e Svezia, ma non la pace tra Francia e Spagna per cui aveva lavorato; i principi cristiani non mandarono a Venezia un vero aiuto a Candia, dove la guerra durò fino al 1669.", de = "Contarini erlebte die Unterzeichnung des Friedens des Kaisers mit Frankreich und Schweden, nicht aber den Frieden zwischen Frankreich und Spanien, für den er gearbeitet hatte; wirkliche Hilfe auf Kreta, wo der Krieg bis 1669 dauerte, schickten die christlichen Fürsten Venedig nicht." }
+clauses = []
+source = "W-HISTORY"

@@ -1,0 +1,207 @@
+# The powers of the Westphalian congress. Five great powers are the players (the Emperor, France,
+# Sweden, Spain, the Dutch Republic); Bavaria, Brandenburg and Venice (the mediator, whose aims are
+# measured: a peace that humiliates no great power, and a settlement) may be played at tables of 6
+# to 8; Saxony, the Palatine heir, Hesse-Kassel and the Swiss are bots. The Holy See and the Duke of
+# Lorraine are not at the table (seated = false): they receive the treaty at the end and may refuse
+# it. Envoys and dates: DATA.md, "W-POWERS". Money, opinion and forces are game numbers.
+
+[[power]]
+id = "emperor"
+name = { en = "The Emperor", it = "L'imperatore", de = "Der Kaiser" }
+adjective = { en = "Imperial", it = "imperiale", de = "kaiserlich" }
+envoy = { en = "Count Trauttmansdorff", it = "il conte di Trauttmansdorff", de = "Graf Trauttmansdorff" }
+envoys = { en = "Maximilian von Trauttmansdorff, the Emperor's chief minister, at the congress from late November 1645 to July 1647; Count Johann Ludwig of Nassau-Hadamar and Isaak Volmar at Münster; Count Johann Maximilian of Lamberg and Johann Krane at Osnabrück", it = "Maximilian von Trauttmansdorff, primo ministro dell'imperatore, al congresso dalla fine di novembre 1645 al luglio 1647; il conte Johann Ludwig di Nassau-Hadamar e Isaak Volmar a Münster; il conte Johann Maximilian di Lamberg e Johann Krane a Osnabrück", de = "Maximilian von Trauttmansdorff, des Kaisers leitender Minister, auf dem Kongress von Ende November 1645 bis Juli 1647; Graf Johann Ludwig von Nassau-Hadamar und Isaak Volmar in Münster; Graf Johann Maximilian von Lamberg und Johann Krane in Osnabrück" }
+title = { en = "Obersthofmeister of the Emperor Ferdinand III", it = "Maggiordomo maggiore dell'imperatore Ferdinando III", de = "Obersthofmeister Kaiser Ferdinands III." }
+colour = "#5b4a36"
+rank = 1
+money = 25
+opinion = 45
+capital = "vienna"
+claims = ["hereditary-exempt", "prague-army", "alsace-fief", "normative-1627", "electorate-eighth", "pomerania-split"]
+persona = { en = "A patient, courteous and immensely capable courtier with wide powers and secret instructions to buy peace if he must; defends the Emperor's own lands and faith to the last, gives way on the rest piece by piece, and hates to abandon the Spanish cousins.", it = "Un cortigiano paziente, cortese e capacissimo, con ampi poteri e istruzioni segrete per comprare la pace se occorre; difende fino all'ultimo le terre e la fede dell'imperatore, cede il resto un pezzo alla volta e detesta abbandonare i cugini spagnoli.", de = "Ein geduldiger, höflicher und überaus fähiger Hofmann mit weiten Vollmachten und geheimen Weisungen, den Frieden notfalls zu erkaufen; verteidigt die Erblande und den Glauben des Kaisers bis zuletzt, gibt im Übrigen Stück um Stück nach und lässt die spanischen Vettern nur ungern im Stich." }
+source = "W-POWERS"
+
+[[power]]
+id = "france"
+name = { en = "France", it = "Francia", de = "Frankreich" }
+adjective = { en = "French", it = "francese", de = "französisch" }
+envoy = { en = "Longueville, d'Avaux and Servien", it = "Longueville, d'Avaux e Servien", de = "Longueville, d'Avaux und Servien" }
+envoys = { en = "Henri d'Orléans, Duke of Longueville, head of the embassy from June 1645; Claude de Mesmes, Count d'Avaux, and Abel Servien, rivals who distrusted each other; Cardinal Mazarin directing from Paris for the child king Louis XIV", it = "Henri d'Orléans, duca di Longueville, capo dell'ambasciata dal giugno 1645; Claude de Mesmes, conte d'Avaux, e Abel Servien, rivali che diffidavano l'uno dell'altro; il cardinale Mazzarino dirigeva da Parigi per il re bambino Luigi XIV", de = "Henri d'Orléans, Herzog von Longueville, Haupt der Gesandtschaft ab Juni 1645; Claude de Mesmes, Graf d'Avaux, und Abel Servien, Rivalen voller Misstrauen gegeneinander; Kardinal Mazarin lenkte von Paris aus für den unmündigen König Ludwig XIV." }
+title = { en = "Plenipotentiaries of the King of France", it = "Plenipotenziari del re di Francia", de = "Bevollmächtigte des Königs von Frankreich" }
+colour = "#34559b"
+rank = 2
+money = 40
+opinion = 50
+claims = ["alsace-france", "breisach-france", "emperor-no-aid", "metz-france", "guarantee-crowns", "ius-foederis"]
+persona = { en = "Grand, ceremonious and divided: a prince of the blood for show, a courtly diplomat and a hard bargainer who quarrel with each other. They speak of 'German liberty' against the House of Austria and want the Rhine's crossings and the Emperor's promise to leave Spain alone.", it = "Grandiosi, cerimoniosi e divisi: un principe del sangue per figura, un diplomatico di corte e un negoziatore duro che litigano tra loro. Parlano di 'libertà germanica' contro la casa d'Austria e vogliono i passaggi del Reno e la promessa dell'imperatore di lasciare sola la Spagna.", de = "Prunkvoll, zeremoniell und uneins: ein Prinz von Geblüt zur Repräsentation, ein höfischer Diplomat und ein harter Unterhändler, die einander bekämpfen. Sie reden von der 'teutschen Libertät' gegen das Haus Österreich und wollen die Rheinübergänge und das Versprechen des Kaisers, Spanien allein zu lassen." }
+source = "W-POWERS"
+
+[[power]]
+id = "spain"
+name = { en = "Spain", it = "Spagna", de = "Spanien" }
+adjective = { en = "Spanish", it = "spagnolo", de = "spanisch" }
+envoy = { en = "the Count of Peñaranda", it = "il conte di Peñaranda", de = "der Graf von Peñaranda" }
+envoys = { en = "Gaspar de Bracamonte, Count of Peñaranda, from 1645; Diego de Saavedra Fajardo until 1646; Antoine Brun, a Burgundian of Franche-Comté, who did most of the work with the Dutch; Joseph de Bergaigne, Archbishop of Cambrai", it = "Gaspar de Bracamonte, conte di Peñaranda, dal 1645; Diego de Saavedra Fajardo fino al 1646; Antoine Brun, borgognone della Franca Contea, che condusse gran parte del lavoro con gli olandesi; Joseph de Bergaigne, arcivescovo di Cambrai", de = "Gaspar de Bracamonte, Graf von Peñaranda, ab 1645; Diego de Saavedra Fajardo bis 1646; Antoine Brun aus der Freigrafschaft Burgund, der die Arbeit mit den Niederländern trug; Joseph de Bergaigne, Erzbischof von Cambrai" }
+title = { en = "Plenipotentiaries of Philip IV", it = "Plenipotenziari di Filippo IV", de = "Bevollmächtigte Philipps IV." }
+colour = "#a8322d"
+rank = 3
+money = 25
+opinion = 45
+claims = ["dutch-sovereign", "emperor-aid-free", "lorraine-restored", "catalonia-spain"]
+persona = { en = "Proud and short of money, with Catalonia and Portugal in revolt: Spain will make peace with the Dutch rebels at last, to turn on France, and begs the Emperor not to make his own peace without it.", it = "Orgogliosa e senza denaro, con la Catalogna e il Portogallo in rivolta: la Spagna farà finalmente pace con i ribelli olandesi, per volgersi contro la Francia, e supplica l'imperatore di non fare la sua pace senza di lei.", de = "Stolz und ohne Geld, mit Katalonien und Portugal im Aufstand: Spanien will endlich mit den niederländischen Rebellen Frieden schließen, um sich gegen Frankreich zu wenden, und beschwört den Kaiser, nicht ohne Spanien Frieden zu machen." }
+source = "W-POWERS"
+
+[[power]]
+id = "sweden"
+name = { en = "Sweden", it = "Svezia", de = "Schweden" }
+adjective = { en = "Swedish", it = "svedese", de = "schwedisch" }
+envoy = { en = "Johan Oxenstierna and Johan Adler Salvius", it = "Johan Oxenstierna e Johan Adler Salvius", de = "Johan Oxenstierna und Johan Adler Salvius" }
+envoys = { en = "Johan Oxenstierna, son of the Chancellor, and Johan Adler Salvius, the veteran diplomat who had Queen Christina's ear: the one haughty and slow, the other supple and in a hurry for peace", it = "Johan Oxenstierna, figlio del cancelliere, e Johan Adler Salvius, il diplomatico veterano ascoltato dalla regina Cristina: l'uno altero e lento, l'altro duttile e ansioso di pace", de = "Johan Oxenstierna, Sohn des Reichskanzlers, und Johan Adler Salvius, der erfahrene Diplomat mit dem Ohr der Königin Christina: der eine hochmütig und bedächtig, der andere geschmeidig und auf raschen Frieden bedacht" }
+title = { en = "Plenipotentiaries of Queen Christina", it = "Plenipotenziari della regina Cristina", de = "Bevollmächtigte der Königin Christina" }
+colour = "#d1a52c"
+rank = 4
+money = 30
+opinion = 55
+capital = "stockholm"
+claims = ["pomerania-sweden", "army-high", "bremen-sweden", "normative-1618", "amnesty-full", "sweden-estate"]
+persona = { en = "The victors' envoys, with an unpaid army in the heart of Germany: they want land on the Baltic shore, money for the soldiers and a voice in the Empire, and speak for the Protestant estates.", it = "Gli inviati dei vincitori, con un esercito non pagato nel cuore della Germania: vogliono terre sulla costa del Baltico, denaro per i soldati e una voce nell'Impero, e parlano per gli Stati protestanti.", de = "Die Gesandten der Sieger, mit einem unbezahlten Heer mitten in Deutschland: Sie wollen Land an der Ostseeküste, Geld für die Soldaten und Sitz und Stimme im Reich, und sie sprechen für die evangelischen Stände." }
+source = "W-POWERS"
+
+[[power]]
+id = "dutch"
+name = { en = "The Dutch Republic", it = "La Repubblica olandese", de = "Die Generalstaaten" }
+adjective = { en = "Dutch", it = "olandese", de = "niederländisch" }
+envoy = { en = "Adriaan Pauw and the deputies of the States General", it = "Adriaan Pauw e i deputati degli Stati generali", de = "Adriaan Pauw und die Deputierten der Generalstaaten" }
+envoys = { en = "Eight deputies of the States General, one or two for each province: Adriaan Pauw for Holland and Johan de Knuyt for Zeeland (the Prince of Orange's man) led", it = "Otto deputati degli Stati generali, uno o due per provincia: guidavano Adriaan Pauw per l'Olanda e Johan de Knuyt per la Zelanda (l'uomo del principe d'Orange)", de = "Acht Deputierte der Generalstaaten, ein oder zwei je Provinz: an der Spitze Adriaan Pauw für Holland und Johan de Knuyt für Seeland (der Mann des Prinzen von Oranien)" }
+title = { en = "Plenipotentiaries of the States General", it = "Plenipotenziari degli Stati generali", de = "Bevollmächtigte der Generalstaaten" }
+colour = "#e07a2a"
+rank = 5
+money = 45
+opinion = 55
+capital = "hague"
+claims = ["dutch-sovereign", "scheldt-closed", "generality-dutch", "indies-dutch"]
+persona = { en = "Merchants' envoys from seven provinces that rarely agree: Holland wants peace and trade, Zeeland and the House of Orange are tempted by the war and the French alliance. They want sovereignty in so many words, and they fear France as a neighbour more than Spain as an enemy.", it = "Inviati di mercanti di sette province raramente d'accordo: l'Olanda vuole pace e commerci, la Zelanda e la casa d'Orange sono tentate dalla guerra e dall'alleanza francese. Vogliono la sovranità nero su bianco e temono la Francia come vicina più della Spagna come nemica.", de = "Gesandte von Kaufleuten aus sieben selten einigen Provinzen: Holland will Frieden und Handel, Seeland und das Haus Oranien liebäugeln mit dem Krieg und dem französischen Bündnis. Sie wollen die Souveränität schwarz auf weiß und fürchten Frankreich als Nachbarn mehr als Spanien als Feind." }
+source = "W-POWERS"
+
+# The lesser states. Bavaria, Brandenburg and Venice may be played at tables of 6 to 8.
+[[power]]
+id = "venice"
+name = { en = "Venice", it = "Venezia", de = "Venedig" }
+envoy = { en = "Alvise Contarini", it = "Alvise Contarini", de = "Alvise Contarini" }
+envoys = { en = "Alvise Contarini, ambassador extraordinary of the Republic and mediator at Münster from November 1643", it = "Alvise Contarini, ambasciatore straordinario della Repubblica e mediatore a Münster dal novembre 1643", de = "Alvise Contarini, außerordentlicher Botschafter der Republik und Vermittler in Münster ab November 1643" }
+title = { en = "Mediator", it = "Mediatore", de = "Vermittler" }
+colour = "#2e8b88"
+major = false
+playable = true
+rank = 9
+money = 15
+capital = "venice"
+claims = ["candia-aid", "fs-peace"]
+persona = { en = "A seasoned, tireless mediator who wants a settlement that leaves no crown humiliated, and the Christian princes free to help Venice against the Turks in Crete.", it = "Un mediatore esperto e instancabile, che vuole un accordo che non umili nessuna corona e lasci i principi cristiani liberi di aiutare Venezia contro i turchi a Candia.", de = "Ein erfahrener, unermüdlicher Vermittler, der eine Einigung will, die keine Krone demütigt und die christlichen Fürsten frei macht, Venedig gegen die Türken auf Kreta beizustehen." }
+source = "W-VENUES"
+
+[[power]]
+id = "bavaria"
+name = { en = "Bavaria", it = "Baviera", de = "Bayern" }
+envoy = { en = "Haslang and Krebs, for Elector Maximilian", it = "Haslang e Krebs, per l'elettore Massimiliano", de = "Haslang und Krebs für Kurfürst Maximilian" }
+colour = "#6fa8d4"
+major = false
+playable = true
+rank = 10
+money = 15
+capital = "munich"
+claims = ["electorate-bavaria", "upperpal-bavaria", "alsace-france"]
+persona = { en = "The old elector who led the Catholic League: he will keep the electoral hat and the Upper Palatinate he won in the war, and would sooner buy France off with Alsace than lose them.", it = "Il vecchio elettore che guidò la Lega cattolica: terrà la dignità elettorale e l'Alto Palatinato conquistati in guerra, e preferisce comprare la Francia con l'Alsazia piuttosto che perderli.", de = "Der alte Kurfürst, der die katholische Liga führte: Er will den Kurhut und die Oberpfalz behalten, die er im Krieg gewann, und kauft Frankreich lieber mit dem Elsass ab, als sie zu verlieren." }
+source = "W-ESTATES"
+
+[[power]]
+id = "brandenburg"
+name = { en = "Brandenburg", it = "Brandeburgo", de = "Brandenburg" }
+envoy = { en = "Count Johann of Sayn-Wittgenstein", it = "il conte Johann di Sayn-Wittgenstein", de = "Graf Johann von Sayn-Wittgenstein" }
+colour = "#8a8f9c"
+major = false
+playable = true
+rank = 11
+money = 12
+capital = "berlin"
+claims = ["pomerania-brandenburg", "compensation-brandenburg", "calvinists"]
+persona = { en = "The young Calvinist elector's envoy: Pomerania is Brandenburg's by inheritance, and if Sweden must have part of it, Brandenburg wants bishoprics in exchange.", it = "L'inviato del giovane elettore calvinista: la Pomerania spetta al Brandeburgo per eredità, e se la Svezia deve averne una parte, il Brandeburgo vuole vescovadi in cambio.", de = "Der Gesandte des jungen reformierten Kurfürsten: Pommern gehört Brandenburg nach Erbrecht, und muss Schweden einen Teil davon haben, dann will Brandenburg Stifter als Ersatz." }
+source = "W-ESTATES"
+
+[[power]]
+id = "saxony"
+name = { en = "Saxony", it = "Sassonia", de = "Kursachsen" }
+envoy = { en = "Elector John George's envoys", it = "gli inviati dell'elettore Giovanni Giorgio", de = "die Gesandten Kurfürst Johann Georgs" }
+colour = "#4e9a77"
+major = false
+rank = 12
+money = 10
+capital = "dresden"
+claims = ["magdeburg-saxony", "normative-1627"]
+persona = { en = "Lutheran, loyal to the Emperor since Prague in 1635, suspicious of Calvinists and of Sweden.", it = "Luterana, fedele all'imperatore dalla pace di Praga del 1635, diffidente verso i calvinisti e la Svezia.", de = "Lutherisch, seit dem Prager Frieden von 1635 kaisertreu, misstrauisch gegenüber den Reformierten und Schweden." }
+source = "W-ESTATES"
+
+[[power]]
+id = "palatinate"
+name = { en = "The Palatine heir", it = "L'erede palatino", de = "Der pfälzische Erbe" }
+envoy = { en = "Charles Louis's envoys", it = "gli inviati di Carlo Luigi", de = "die Gesandten Karl Ludwigs" }
+colour = "#8a5ca8"
+major = false
+rank = 13
+money = 5
+note = { en = "Son of the 'Winter King' Frederick V, outlawed in 1621; his lands and electorate had gone to Bavaria.", it = "Figlio del 're d'inverno' Federico V, bandito nel 1621; le sue terre e l'elettorato erano passati alla Baviera.", de = "Sohn des 'Winterkönigs' Friedrich V., der 1621 geächtet worden war; Land und Kur waren an Bayern gegangen." }
+claims = ["electorate-restored", "lowerpal-palatine", "amnesty-full"]
+source = "W-ESTATES"
+
+[[power]]
+id = "hesse"
+name = { en = "Hesse-Kassel", it = "Assia-Kassel", de = "Hessen-Kassel" }
+envoy = { en = "Landgravine Amalie Elisabeth's envoys", it = "gli inviati della langravia Amalia Elisabetta", de = "die Gesandten der Landgräfin Amalie Elisabeth" }
+colour = "#c26a8a"
+major = false
+rank = 14
+money = 8
+capital = "kassel"
+claims = ["calvinists", "hesse-money"]
+persona = { en = "A Calvinist regent, Sweden's and France's most faithful German ally, who wants her troops paid and her faith recognised.", it = "Una reggente calvinista, l'alleata tedesca più fedele di Svezia e Francia, che vuole le sue truppe pagate e la sua fede riconosciuta.", de = "Eine reformierte Regentin, der treueste deutsche Verbündete Schwedens und Frankreichs, die ihre Truppen bezahlt und ihr Bekenntnis anerkannt sehen will." }
+source = "W-ESTATES"
+
+[[power]]
+id = "swiss"
+name = { en = "The Swiss Confederation", it = "La Confederazione svizzera", de = "Die Eidgenossenschaft" }
+envoy = { en = "Johann Rudolf Wettstein, burgomaster of Basel", it = "Johann Rudolf Wettstein, borgomastro di Basilea", de = "Johann Rudolf Wettstein, Bürgermeister von Basel" }
+colour = "#9c6b3a"
+major = false
+rank = 15
+money = 6
+capital = "basel"
+claims = ["swiss-exempt"]
+persona = { en = "A plain burgomaster who came to free Basel's merchants from the Imperial Chamber Court and left with the Confederation's exemption from the Empire.", it = "Un borgomastro alla buona, venuto a liberare i mercanti di Basilea dalla Camera imperiale e ripartito con l'esenzione della Confederazione dall'Impero.", de = "Ein schlichter Bürgermeister, der Basels Kaufleute vom Reichskammergericht befreien wollte und mit der Exemtion der Eidgenossenschaft vom Reich heimkehrte." }
+source = "W-ESTATES"
+
+# Not at the table: they receive the treaty when the sessions end, and may refuse it.
+[[power]]
+id = "papacy"
+name = { en = "The Holy See", it = "La Santa Sede", de = "Der Heilige Stuhl" }
+envoy = { en = "Pope Innocent X, through the nuncio Chigi", it = "papa Innocenzo X, tramite il nunzio Chigi", de = "Papst Innozenz X., durch den Nuntius Chigi" }
+colour = "#e3c75e"
+major = false
+seated = false
+tolerance = 4
+defiance = 1
+rank = 20
+note = { en = "The nuncio mediated, but the Holy See was no party to the peace: it judged what it would not sign.", it = "Il nunzio mediava, ma la Santa Sede non era parte della pace: giudicava ciò che non avrebbe firmato.", de = "Der Nuntius vermittelte, doch der Heilige Stuhl war nicht Partei des Friedens: Er urteilte über das, was er nicht unterschreiben würde." }
+source = "W-PAPACY"
+
+[[power]]
+id = "lorraine"
+name = { en = "Lorraine", it = "Lorena", de = "Lothringen" }
+envoy = { en = "Duke Charles IV's envoys, kept out by France", it = "gli inviati del duca Carlo IV, tenuti fuori dalla Francia", de = "die Gesandten Herzog Karls IV., von Frankreich ferngehalten" }
+colour = "#7b8f3a"
+major = false
+seated = false
+tolerance = 2
+defiance = 1
+rank = 21
+note = { en = "A duke without a duchy, his land occupied by France, his army in Spanish pay.", it = "Un duca senza ducato, la sua terra occupata dalla Francia, il suo esercito al soldo della Spagna.", de = "Ein Herzog ohne Herzogtum, sein Land von Frankreich besetzt, sein Heer in spanischem Sold." }
+source = "W-FRONTIER"

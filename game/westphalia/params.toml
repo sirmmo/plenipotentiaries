@@ -1,0 +1,6 @@
+# Numbers of the Westphalia scenario, used as $name in its files (a run may override them).
+rounds = 9
+resume_at = 2
+collapse_at = 7
+shift = 0.2
+draw = 3

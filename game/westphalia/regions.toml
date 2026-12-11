@@ -1,0 +1,318 @@
+# Places on the map: who held them in law (sovereign) and who occupied them as the congress opened
+# (late 1643), with forces in place (game units). Coordinates from Wikipedia; sources and confidence
+# in DATA.md, "W-REGIONS". Simplifications: a town stands for its province; "the Emperor" stands for
+# the House of Austria and for the Empire as a whole (the Three Bishoprics, Breisach, the Alsatian
+# Landvogtei); ecclesiastical principalities (Bremen, Halberstadt) have no sovereign power in the game.
+
+[[region]]
+id = "munster"
+name = { en = "Münster", it = "Münster", de = "Münster" }
+lat = 51.962
+lon = 7.626
+value = 0
+label = "s"
+[[region]]
+id = "osnabruck"
+name = { en = "Osnabrück", it = "Osnabrück", de = "Osnabrück" }
+lat = 52.279
+lon = 8.047
+value = 0
+label = "n"
+[[region]]
+id = "vienna"
+name = { en = "Vienna", it = "Vienna", de = "Wien" }
+lat = 48.208
+lon = 16.372
+sovereign = "emperor"
+value = 0
+label = "s"
+[[region]]
+id = "prague"
+name = { en = "Prague and Bohemia", it = "Praga e la Boemia", de = "Prag und Böhmen" }
+lat = 50.088
+lon = 14.421
+sovereign = "emperor"
+occupier = "emperor"
+forces = { emperor = 2 }
+front = "bohemia"
+value = 3
+label = "s"
+[[region]]
+id = "paris"
+name = { en = "Paris", it = "Parigi", de = "Paris" }
+lat = 48.857
+lon = 2.352
+sovereign = "france"
+value = 0
+[[region]]
+id = "stockholm"
+name = { en = "Stockholm", it = "Stoccolma", de = "Stockholm" }
+lat = 59.329
+lon = 18.069
+sovereign = "sweden"
+value = 0
+label = "w"
+[[region]]
+id = "hague"
+name = { en = "The Hague", it = "L'Aia", de = "Den Haag" }
+lat = 52.080
+lon = 4.300
+sovereign = "dutch"
+value = 0
+label = "n"
+[[region]]
+id = "brussels"
+name = { en = "The Spanish Netherlands", it = "I Paesi Bassi spagnoli", de = "Die Spanischen Niederlande" }
+lat = 50.847
+lon = 4.353
+sovereign = "spain"
+occupier = "spain"
+forces = { spain = 3, france = 1 }
+front = "flanders"
+value = 4
+label = "w"
+[[region]]
+id = "bosch"
+name = { en = "The Generality Lands", it = "Le Terre della Generalità", de = "Die Generalitätslande" }
+lat = 51.689
+lon = 5.304
+sovereign = "spain"
+occupier = "dutch"
+forces = { dutch = 2, spain = 1 }
+front = "flanders"
+value = 2
+label = "e"
+[[region]]
+id = "barcelona"
+name = { en = "Catalonia", it = "Catalogna", de = "Katalonien" }
+lat = 41.385
+lon = 2.173
+sovereign = "spain"
+occupier = "france"
+forces = { france = 2, spain = 2 }
+front = "catalonia"
+value = 3
+label = "w"
+[[region]]
+id = "perpignan"
+name = { en = "Roussillon", it = "Rossiglione", de = "Roussillon" }
+lat = 42.699
+lon = 2.895
+sovereign = "spain"
+occupier = "france"
+forces = { france = 1 }
+front = "catalonia"
+value = 2
+label = "e"
+[[region]]
+id = "metz"
+name = { en = "Metz, Toul and Verdun", it = "Metz, Toul e Verdun", de = "Metz, Toul und Verdun" }
+lat = 49.120
+lon = 6.176
+sovereign = "emperor"
+occupier = "france"
+forces = { france = 1 }
+value = 2
+label = "w"
+[[region]]
+id = "nancy"
+name = { en = "Lorraine", it = "Lorena", de = "Lothringen" }
+lat = 48.692
+lon = 6.184
+sovereign = "lorraine"
+occupier = "france"
+forces = { france = 1 }
+value = 2
+label = "w"
+[[region]]
+id = "alsace"
+name = { en = "Upper and Lower Alsace", it = "Alta e Bassa Alsazia", de = "Ober- und Unterelsass" }
+lat = 48.300
+lon = 7.350
+sovereign = "emperor"
+occupier = "france"
+forces = { france = 2 }
+front = "rhine"
+value = 3
+label = "w"
+[[region]]
+id = "breisach"
+name = { en = "Breisach", it = "Breisach", de = "Breisach" }
+lat = 48.032
+lon = 7.582
+sovereign = "emperor"
+occupier = "france"
+forces = { france = 1 }
+front = "rhine"
+value = 2
+label = "e"
+[[region]]
+id = "hagenau"
+name = { en = "The ten imperial towns", it = "Le dieci città imperiali", de = "Die zehn Reichsstädte" }
+lat = 48.816
+lon = 7.789
+sovereign = "emperor"
+occupier = "france"
+forces = { france = 1 }
+front = "rhine"
+value = 1
+label = "e"
+[[region]]
+id = "philippsburg"
+name = { en = "Philippsburg", it = "Philippsburg", de = "Philippsburg" }
+lat = 49.233
+lon = 8.457
+sovereign = "emperor"
+occupier = "emperor"
+forces = { emperor = 1, france = 1 }
+front = "rhine"
+value = 1
+label = "s"
+[[region]]
+id = "heidelberg"
+name = { en = "The Lower Palatinate", it = "Il Basso Palatinato", de = "Die Unterpfalz" }
+lat = 49.398
+lon = 8.672
+sovereign = "palatinate"
+occupier = "bavaria"
+forces = { bavaria = 1, spain = 1, france = 1 }
+front = "rhine"
+value = 2
+label = "e"
+[[region]]
+id = "amberg"
+name = { en = "The Upper Palatinate", it = "L'Alto Palatinato", de = "Die Oberpfalz" }
+lat = 49.445
+lon = 11.857
+sovereign = "bavaria"
+occupier = "bavaria"
+forces = { bavaria = 1 }
+front = "bohemia"
+value = 2
+label = "e"
+[[region]]
+id = "munich"
+name = { en = "Munich", it = "Monaco di Baviera", de = "München" }
+lat = 48.137
+lon = 11.575
+sovereign = "bavaria"
+value = 0
+label = "s"
+[[region]]
+id = "berlin"
+name = { en = "Berlin", it = "Berlino", de = "Berlin" }
+lat = 52.520
+lon = 13.405
+sovereign = "brandenburg"
+value = 0
+label = "s"
+[[region]]
+id = "dresden"
+name = { en = "Dresden", it = "Dresda", de = "Dresden" }
+lat = 51.050
+lon = 13.740
+sovereign = "saxony"
+value = 0
+label = "e"
+[[region]]
+id = "kassel"
+name = { en = "Kassel", it = "Kassel", de = "Kassel" }
+lat = 51.312
+lon = 9.480
+sovereign = "hesse"
+value = 0
+label = "e"
+[[region]]
+id = "basel"
+name = { en = "Basel", it = "Basilea", de = "Basel" }
+lat = 47.560
+lon = 7.589
+sovereign = "swiss"
+value = 0
+label = "s"
+[[region]]
+id = "stettin"
+name = { en = "Western Pomerania", it = "Pomerania occidentale", de = "Vorpommern" }
+lat = 53.428
+lon = 14.553
+sovereign = "brandenburg"
+occupier = "sweden"
+forces = { sweden = 2 }
+value = 3
+label = "w"
+[[region]]
+id = "kolberg"
+name = { en = "Eastern Pomerania", it = "Pomerania orientale", de = "Hinterpommern" }
+lat = 54.176
+lon = 15.583
+sovereign = "brandenburg"
+occupier = "sweden"
+forces = { sweden = 1 }
+value = 2
+label = "n"
+[[region]]
+id = "stade"
+name = { en = "Bremen and Verden", it = "Brema e Verden", de = "Bremen und Verden" }
+lat = 53.600
+lon = 9.476
+value = 2
+label = "w"
+[[region]]
+id = "wismar"
+name = { en = "Wismar", it = "Wismar", de = "Wismar" }
+lat = 53.893
+lon = 11.465
+occupier = "sweden"
+forces = { sweden = 1 }
+value = 1
+label = "n"
+[[region]]
+id = "halberstadt"
+name = { en = "Halberstadt and Minden", it = "Halberstadt e Minden", de = "Halberstadt und Minden" }
+lat = 51.896
+lon = 11.047
+value = 2
+label = "w"
+[[region]]
+id = "magdeburg"
+name = { en = "Magdeburg", it = "Magdeburgo", de = "Magdeburg" }
+lat = 52.131
+lon = 11.640
+sovereign = "saxony"
+occupier = "saxony"
+value = 2
+label = "e"
+[[region]]
+id = "pinerolo"
+name = { en = "Pinerolo", it = "Pinerolo", de = "Pinerolo" }
+lat = 44.885
+lon = 7.331
+occupier = "france"
+forces = { france = 1 }
+value = 1
+label = "w"
+[[region]]
+id = "venice"
+name = { en = "Venice", it = "Venezia", de = "Venedig" }
+lat = 45.438
+lon = 12.336
+sovereign = "venice"
+value = 0
+label = "s"
+
+[[front]]
+id = "rhine"
+name = { en = "The Rhine", it = "Il Reno", de = "Der Rhein" }
+sides = [["france", "sweden", "hesse"], ["emperor", "bavaria", "spain"]]
+[[front]]
+id = "bohemia"
+name = { en = "Bohemia and Bavaria", it = "Boemia e Baviera", de = "Böhmen und Bayern" }
+sides = [["sweden"], ["emperor", "bavaria"]]
+[[front]]
+id = "flanders"
+name = { en = "Flanders", it = "Le Fiandre", de = "Flandern" }
+sides = [["france", "dutch"], ["spain"]]
+[[front]]
+id = "catalonia"
+name = { en = "Catalonia", it = "Catalogna", de = "Katalonien" }
+sides = [["france"], ["spain"]]
